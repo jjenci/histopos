@@ -3723,7 +3723,7 @@ exports[`t() > registra es y su diccionario no cambia sin querer 1`] = `
       "intro": "Los datos proceden de organismos públicos y proyectos abiertos. Cada serie conserva su licencia y su atribución, y las fichas las enseñan junto a cada cifra.",
       "licencia": "Licencia: {licencia}",
       "licencias": {
-        "atribucion": "Uso con atribución",
+        "atribucion": "Atribución · uso no comercial",
         "datosAbiertos": "Datos abiertos · atribución",
         "publico": "Uso público",
       },

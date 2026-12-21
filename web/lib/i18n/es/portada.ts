@@ -67,7 +67,7 @@ export const portada = {
     fuentes: {
       licencias: {
         datosAbiertos: "Datos abiertos · atribución",
-        atribucion: "Uso con atribución",
+        atribucion: "Atribución · uso no comercial",
         publico: "Uso público",
       },
       titulo: "Fuentes y licencias",

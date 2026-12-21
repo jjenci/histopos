@@ -69,7 +69,7 @@ export const portada: DeepString<typeof Es> = {
     fuentes: {
       licencias: {
         datosAbiertos: "Open data · attribution",
-        atribucion: "Use with attribution",
+        atribucion: "Attribution · non-commercial use",
         publico: "Public use",
       },
       titulo: "Sources and licenses",

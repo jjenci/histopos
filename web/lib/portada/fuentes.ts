@@ -21,7 +21,7 @@ export interface FuentePortada {
 
 export const FUENTES: readonly FuentePortada[] = [
   { id: "ine", nombre: "INE", url: "https://www.ine.es/", licencia: "Datos abiertos · atribución", claveLicencia: "portada.fuentes.licencias.datosAbiertos" },
-  { id: "fmi", nombre: "FMI", url: "https://www.imf.org/en/Data", licencia: "Uso con atribución", claveLicencia: "portada.fuentes.licencias.atribucion" },
+  { id: "fmi", nombre: "FMI", url: "https://www.imf.org/en/Data", licencia: "Atribución · uso no comercial", claveLicencia: "portada.fuentes.licencias.atribucion" },
   {
     id: "interior",
     nombre: "Ministerio del Interior",
@@ -31,6 +31,6 @@ export const FUENTES: readonly FuentePortada[] = [
   },
   { id: "ign", nombre: "IGN · es-atlas", url: "https://www.ign.es/", licencia: "CC BY 4.0" },
   { id: "geoboundaries", nombre: "geoBoundaries", url: "https://www.geoboundaries.org/", licencia: "CC BY 4.0" },
-  { id: "ohm", nombre: "OpenHistoricalMap", url: "https://www.openhistoricalmap.org/", licencia: "ODbL" },
+  { id: "ohm", nombre: "OpenHistoricalMap", url: "https://www.openhistoricalmap.org/", licencia: "CC0 1.0" },
   { id: "openfreemap", nombre: "OpenFreeMap", url: "https://openfreemap.org/", licencia: "ODbL" },
 ];
