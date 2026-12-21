@@ -1,11 +1,22 @@
 import type { NextConfig } from "next";
 
-// Orígenes extra del servidor de desarrollo (hosts o IPs separados por comas): p. ej. la IP de
-// una red privada desde la que se abre el `:3000`. Solo dev; sin la variable, ninguno.
-const ORIGENES_DEV_EXTRA = (process.env.DEV_ORIGENES_EXTRA ?? "")
-  .split(",")
-  .map((o) => o.trim())
-  .filter(Boolean);
+/**
+ * Solo dev: Next bloquea por defecto los recursos de desarrollo (HMR, chunks) pedidos
+ * desde un host distinto de "localhost", y el server corre dentro de un contenedor. Sin
+ * esto, un navegador headless (o el propio :3000 abierto por IP) no llega a hidratar y
+ * React Query nunca dispara sus consultas → la UI se queda en "Cargando datos…". No
+ * tiene efecto en producción. A los de siempre se suman los de `ALLOWED_DEV_ORIGINS` del
+ * `.env` (separados por comas): los hosts propios de cada máquina van ahí, no en el repo.
+ */
+const ORIGENES_DEV = ["127.0.0.1", "localhost", "dm-wt-web", "dm-gestor-web", "dm-hover-web", "dm-fondo-web", "dm-grupos-web", "dm-inferiores-web", "dm-fusion-web", "datamaps-web"];
+
+function origenesDev(): string[] {
+  const extra = (process.env.ALLOWED_DEV_ORIGINS ?? "")
+    .split(",")
+    .map((s) => s.trim())
+    .filter(Boolean);
+  return Array.from(new Set([...ORIGENES_DEV, ...extra]));
+}
 
 const nextConfig: NextConfig = {
   // Build de producción autocontenido (`.next/standalone`): solo las dependencias que el
@@ -18,12 +29,11 @@ const nextConfig: NextConfig = {
   // resuelve y el módulo del gancho viajaba en el bundle aunque no se montase. Con valor, Next la
   // sustituye y elimina la rama muerta (`exponerVista.test.tsx`).
   env: { NEXT_PUBLIC_E2E_HOOKS: process.env.NEXT_PUBLIC_E2E_HOOKS ?? "" },
-  // Solo dev: Next bloquea por defecto los recursos de desarrollo (HMR, chunks) pedidos
-  // desde un host distinto de "localhost", y el server corre dentro de un contenedor. Sin
-  // esto, un navegador headless (o el propio :3000 abierto por IP) no llega a hidratar y
-  // React Query nunca dispara sus consultas → la UI se queda en "Cargando datos…". No
-  // tiene efecto en producción.
-  allowedDevOrigins: ["127.0.0.1", "localhost", "dm-wt-web", "dm-gestor-web", "dm-hover-web", "dm-fondo-web", "dm-grupos-web", "dm-inferiores-web", "dm-fusion-web", "datamaps-web", ...ORIGENES_DEV_EXTRA],
+  // Sin `X-Powered-By: Next.js`: no aporta nada y dice qué corre detrás.
+  poweredByHeader: false,
+  allowedDevOrigins: origenesDev(),
+  // Las cabeceras de seguridad (CSP, HSTS…) las pone `proxy.ts`, no `headers()`: allí se sabe
+  // si la petición es de una página o de la API, y si llega por HTTPS.
   async redirects() {
     return [
       // /simulador (página legacy previa al cockpit/workbench) se retiró: su

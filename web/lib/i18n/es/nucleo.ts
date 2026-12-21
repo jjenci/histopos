@@ -284,7 +284,8 @@ export const nucleo = {
         clasificacionInferida: "clasificación inferida",
         clasificacionManual: "clasificación manual",
       },
-      creditoBasemap: "Basemap OpenFreeMap/OSM · relieve Natural Earth y AWS Terrain Tiles",
+      // La ODbL exige «© OpenStreetMap contributors»: este crédito se quema en el PNG y encabeza los CSV.
+      creditoBasemap: "Mapa base © OpenStreetMap contributors (ODbL) vía OpenFreeMap · relieve Natural Earth y AWS Terrain Tiles",
       creditoGeometrias: "Geometrías: {fuente}",
       creditoResultados: "Resultados: {fuente}",
       creditoIndice: "Índice de fuentes: {fuente}",

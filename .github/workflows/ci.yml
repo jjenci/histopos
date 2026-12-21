@@ -1,9 +1,6 @@
 # CI de la app. Ejecuta lo mismo que se ejecuta a mano en el contenedor `web`
-# (ver docs/guia.md § 4): comprobación de tipos, linter, trinquete y la suite de tests.
-#
-# OJO: no corre `next build`. Es la comprobación más lenta con diferencia y necesita
-# el entorno de la app; `tsc --noEmit` ya caza los errores de tipos. Si algún día un
-# fallo se cuela hasta el build, ese es el momento de añadirlo, no antes.
+# (ver docs/guia.md § 4): comprobación de tipos, linter, trinquete, la suite de tests y el
+# `next build` de producción.
 name: CI
 
 on:
@@ -74,3 +71,20 @@ jobs:
 
       - name: Tests
         run: pnpm test
+
+      - name: Caché del compilador de Next
+        uses: actions/cache@v4
+        with:
+          path: web/.next/cache
+          key: next-${{ runner.os }}-${{ hashFiles('web/pnpm-lock.yaml') }}-${{ hashFiles('web/**/*.ts', 'web/**/*.tsx', 'web/**/*.css') }}
+          restore-keys: |
+            next-${{ runner.os }}-${{ hashFiles('web/pnpm-lock.yaml') }}-
+
+      # El build es lo que corre `web/Dockerfile`: un layout que deja de poder renderizarse o
+      # una ruta que importa algo que solo existe en dev no los ve `tsc`. Con un DSN de
+      # relleno, como el Dockerfile: el build no consulta la BD.
+      - name: Build
+        env:
+          DATABASE_URL: postgres://build:build@localhost:5432/build
+          NODE_OPTIONS: --max-old-space-size=4096
+        run: pnpm build

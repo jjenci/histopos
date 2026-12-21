@@ -80,10 +80,12 @@ services:
   # (dueño del esquema); se conectan a esta BD por la red `datamaps_net`.
 
   # ── Adminer (UI ligera para inspeccionar DB) ────────────────────────────────
+  # Solo con `--profile dev` (`docker compose --profile dev up -d`): en producción no arranca.
   adminer:
     image: adminer:4.8.1
     container_name: datamaps-adminer
     restart: unless-stopped
+    profiles: [dev]
     ports:
       - "127.0.0.1:${ADMINER_PORT:-8081}:8080"
     environment:
@@ -111,10 +113,29 @@ services:
       DATAMAPS_SESION_GENERACION: ${DATAMAPS_SESION_GENERACION:-0}
       # Fronteras históricas no comerciales (CShapes, Historical Basemaps): apagadas por defecto.
       DATAMAPS_PERMITIR_NO_COMERCIAL: ${DATAMAPS_PERMITIR_NO_COMERCIAL:-false}
+      # `cloudflare` cuando delante va el túnel: la IP del cliente sale de `CF-Connecting-IP`.
+      DATAMAPS_PROXY: ${DATAMAPS_PROXY:-}
+      # CSP: `aplicar` (defecto), `informe` (Report-Only) u `off` (`lib/core/cabeceras.ts`).
+      DATAMAPS_CSP: ${DATAMAPS_CSP:-}
+      SITE_URL: ${SITE_URL:-}
+      # `1` si la instancia cobra o lleva publicidad: deja de servir lo no comercial
+      # (`lib/datos/licencia.ts`).
+      DATAMAPS_MONETIZA: ${DATAMAPS_MONETIZA:-}
+      # `1` enseña el chip «beta» y su aviso (`lib/core/configPublica.ts`).
+      DATAMAPS_BETA: ${DATAMAPS_BETA:-}
+      # Datos del titular para las páginas legales (`lib/core/legal.ts`); sin ellos salen
+      # como «[pendiente]» y el arranque avisa.
+      DATAMAPS_TITULAR: ${DATAMAPS_TITULAR:-}
+      DATAMAPS_NIF: ${DATAMAPS_NIF:-}
+      DATAMAPS_DOMICILIO: ${DATAMAPS_DOMICILIO:-}
+      DATAMAPS_CONTACTO: ${DATAMAPS_CONTACTO:-}
+      DATAMAPS_JURISDICCION: ${DATAMAPS_JURISDICCION:-}
+      DATAMAPS_RETENCION_LOGS: ${DATAMAPS_RETENCION_LOGS:-}
+      DATAMAPS_PROXY_O_CDN: ${DATAMAPS_PROXY_O_CDN:-}
+      # Orígenes extra del servidor de desarrollo (`allowedDevOrigins`, web/next.config.ts).
+      ALLOWED_DEV_ORIGINS: ${ALLOWED_DEV_ORIGINS:-}
       NEXT_TELEMETRY_DISABLED: "1"
       NODE_ENV: ${NODE_ENV:-development}
-      # Orígenes extra del servidor de desarrollo (`allowedDevOrigins`, web/next.config.ts).
-      DEV_ORIGENES_EXTRA: ${DEV_ORIGENES_EXTRA:-}
       TZ: ${TZ:-Europe/Madrid}
       # Red de seguridad para el dev server: sin tope, V8 deja crecer el heap hasta ~4 GB
       # antes de recolectar en serio. Producción usa docker-compose.prod.yml (standalone).

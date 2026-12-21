@@ -36,6 +36,12 @@ curl -s https://dominio.es/explorador/entidad:iso_3166_1_alpha3:ESP | grep -o '<
 
 ## Qué se indexa
 
+Además de las fichas, las cinco páginas legales (`/aviso-legal`, `/privacidad`,
+`/condiciones-api`, `/licencia-exports`, `/licencias`; `lib/core/identidad.ts`) van en el
+sitemap y se indexan: con `SITE_URL` llevan canónica; sin ella, `noindex`. Su texto es el
+mismo en los dos árboles (en español), así que el sitemap solo anuncia la ruta en español y
+la de `/en` la señala como canónica.
+
 La política es una lista de **esquemas de código** del modelo único de entidades, en
 `lib/seo/indexable.ts`; el sitemap y el `robots` de cada ficha leen esa misma lista:
 

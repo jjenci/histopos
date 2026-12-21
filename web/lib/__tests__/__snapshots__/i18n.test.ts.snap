@@ -438,6 +438,12 @@ exports[`t() > registra es y su diccionario no cambia sin querer 1`] = `
       "sinVecina": "No hay ninguna ubicación en esa dirección",
     },
   },
+  "beta": {
+    "aviso": "Versión beta: los datos y las funciones pueden cambiar sin aviso.",
+    "avisoConContacto": "Versión beta: los datos y las funciones pueden cambiar sin aviso. Si ves algo raro, escribe a {contacto}.",
+    "chip": "beta",
+    "chipTitulo": "Versión beta: los datos y las funciones pueden cambiar sin aviso",
+  },
   "cabecera": {
     "admin": {
       "bloques": "Bloques",
@@ -747,10 +753,12 @@ exports[`t() > registra es y su diccionario no cambia sin querer 1`] = `
     },
   },
   "errorApp": {
+    "cuerpo": "No se ha podido mostrar esta página. Prueba a recargar; si sigue pasando, vuelve al mapa.",
     "empezarDeCero": "Empezar de cero",
     "irAlInicio": "Ir al mapa",
     "noEncontrada": "Esta página no existe",
     "noEncontradaDetalle": "Puede que el enlace esté mal o que la página se haya movido.",
+    "referencia": "No se ha podido mostrar esta página. Referencia del fallo: {digest}.",
     "reintentar": "Reintentar",
     "titulo": "Histopos no ha podido arrancar",
   },
@@ -1624,6 +1632,45 @@ exports[`t() > registra es y su diccionario no cambia sin querer 1`] = `
       "soltarTitulo": "Dejar de inspeccionar el grupo y volver a las ubicaciones del mapa",
     },
   },
+  "legal": {
+    "avisoLegal": {
+      "descripcion": "Quién edita el sitio, de dónde salen los datos y qué no garantizamos.",
+      "titulo": "Aviso legal",
+    },
+    "condicionesApi": {
+      "descripcion": "Cómo usar la API de lectura y qué licencias llevan los datos.",
+      "titulo": "Condiciones de la API",
+    },
+    "export": {
+      "entrega": "Este fichero se entrega bajo: {licencia}",
+      "fuentes": "Fuentes y licencias:",
+      "mas": "Más información: {url}",
+      "resultante": {
+        "atribucion": "atribución a cada fuente citada",
+        "copyleft": "compartir igual ({licencia}): lo que hagas con esto lleva la misma licencia",
+        "noComercial": "sin uso comercial",
+        "porConfirmar": "licencia por confirmar: comprueba la de cada fuente",
+        "sinClasificar": "la de cada fuente citada (sin clasificar)",
+        "sinDerivadas": "sin obras derivadas",
+      },
+      "titulo": "{producto} · exportado el {fecha} · vista: {vista}",
+      "tratamiento": "Datos tratados por {producto}: {tratamiento}",
+    },
+    "licenciaExports": {
+      "descripcion": "Qué licencia lleva un CSV, GeoJSON o PNG exportado.",
+      "titulo": "Licencia de las exportaciones",
+    },
+    "licencias": {
+      "descripcion": "Las fuentes de los datos, sus licencias y cómo se acreditan.",
+      "titulo": "Licencias y créditos",
+    },
+    "privacidad": {
+      "descripcion": "Qué se guarda de tu visita (casi nada), sin cuentas ni analítica.",
+      "titulo": "Privacidad",
+    },
+    "seccion": "Legal",
+    "soloEspanol": "Este texto legal solo está disponible en español.",
+  },
   "leyenda": {
     "categorica": {
       "heredado": "Tinte claro y borde discontinuo: valor de la unidad que la contiene",
@@ -2219,7 +2266,7 @@ exports[`t() > registra es y su diccionario no cambia sin querer 1`] = `
       "bloqueadoFuente": "Sin dato por licencia · {fuente} no permite obras derivadas",
       "calculado": "Calculado {formula}",
       "calculadoRelacion": "Calculado por una relación entre campos",
-      "creditoBasemap": "Basemap OpenFreeMap/OSM · relieve Natural Earth y AWS Terrain Tiles",
+      "creditoBasemap": "Mapa base © OpenStreetMap contributors (ODbL) vía OpenFreeMap · relieve Natural Earth y AWS Terrain Tiles",
       "creditoGeometrias": "Geometrías: {fuente}",
       "creditoIndice": "Índice de fuentes: {fuente}",
       "creditoResultados": "Resultados: {fuente}",
@@ -3619,6 +3666,10 @@ exports[`t() > registra es y su diccionario no cambia sin querer 1`] = `
       "trazaFijo": "(fijo)",
     },
   },
+  "pie": {
+    "copyright": "© {anio} {titular}",
+    "legal": "Legal",
+  },
   "portada": {
     "cabecera": {
       "github": "Código en GitHub",
@@ -3672,7 +3723,7 @@ exports[`t() > registra es y su diccionario no cambia sin querer 1`] = `
       "intro": "Los datos proceden de organismos públicos y proyectos abiertos. Cada serie conserva su licencia y su atribución, y las fichas las enseñan junto a cada cifra.",
       "licencia": "Licencia: {licencia}",
       "licencias": {
-        "atribucion": "Uso con atribución",
+        "atribucion": "Atribución · uso no comercial",
         "datosAbiertos": "Datos abiertos · atribución",
         "publico": "Uso público",
       },

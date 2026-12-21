@@ -1,0 +1,48 @@
+# Publicación por Cloudflare Tunnel. Se suma a los otros dos ficheros:
+#
+#   docker compose -f docker-compose.yml -f docker-compose.prod.yml -f docker-compose.tunel.yml up -d web cloudflared
+#
+# `cloudflared` abre una conexión SALIENTE hacia Cloudflare y le entrega las peticiones a
+# `http://web:3000` por la red interna. No se publica ningún puerto: la web no escucha en
+# ninguna IP pública y nadie puede saltarse Cloudflare aunque conozca la IP del servidor.
+# El certificado TLS, la caché y el WAF los pone Cloudflare (docs/despliegue.md).
+services:
+  cloudflared:
+    # Versión fija, nunca `latest`: se sube a mano tras leer las notas de la versión.
+    image: cloudflare/cloudflared:2026.12.2
+    container_name: histopos-tunnel
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run
+    environment:
+      # Token del túnel (Zero Trust → Networks → Tunnels). Quien lo tenga puede hacerse pasar
+      # por este servidor: va en el fichero de entorno con permisos 600, nunca en el repo.
+      TUNNEL_TOKEN: "${CLOUDFLARE_TUNNEL_TOKEN:?falta CLOUDFLARE_TUNNEL_TOKEN (token del túnel de Cloudflare)}"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 128m
+    pids_limit: 128
+    depends_on:
+      web:
+        condition: service_healthy
+    networks: [datamaps_net]
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    # Sin `ports:` a propósito. La imagen no trae shell ni curl, así que no lleva healthcheck:
+    # el estado del túnel se mira en el panel de Cloudflare y en `docker logs histopos-tunnel`.
+
+  web:
+    environment:
+      # La IP del visitante sale de `CF-Connecting-IP`, que escribe el borde de Cloudflare. Solo es
+      # de fiar porque el contenedor no es alcanzable por otro camino que el túnel.
+      DATAMAPS_PROXY: cloudflare
+    # Endurecimiento del contenedor público. `read_only` no está puesto: Next escribe en
+    # `.next/cache`; antes de activarlo hay que probarlo con `tmpfs` en esa ruta y en `/tmp`.
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    pids_limit: 256
+    # Techo de CPU: una ráfaga de visitas no deja sin CPU a la BD ni al resto del servidor.
+    cpus: ${WEB_PROD_CPUS:-1.0}

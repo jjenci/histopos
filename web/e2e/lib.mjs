@@ -96,8 +96,19 @@ export async function pagina(browser, tema, { ventana = VENTANA } = {}) {
     },
     [CLAVE_TEMA, valor],
   );
-  const page = await context.newPage();
   const errores = [];
+  // Violaciones de la Content-Security-Policy (`proxy.ts`): el navegador las anuncia como un
+  // evento del documento y como `console.error`, pero ese mensaje lleva la URL bloqueada y
+  // `RUIDO_CONSOLA` taparía las de los hosts de teselas. El evento se apunta ANTES del filtro.
+  await context.exposeBinding("__cspViolacion", (_fuente, detalle) => {
+    errores.push(`csp: ${detalle}`);
+  });
+  await context.addInitScript(() => {
+    document.addEventListener("securitypolicyviolation", (e) => {
+      window.__cspViolacion?.(`${e.violatedDirective} bloquea ${e.blockedURI || "inline"} en ${e.documentURI}`);
+    });
+  });
+  const page = await context.newPage();
   /** Fallos de hosts externos de OpenHistoricalMap (5xx o red): solo el flujo 4 los usa para saltarse. */
   const ohmCaido = [];
   page.on("response", (r) => {
@@ -117,6 +128,8 @@ export async function pagina(browser, tema, { ventana = VENTANA } = {}) {
   page.on("console", (m) => {
     if (m.type() !== "error") return;
     const t = m.text();
+    // Una violación de CSP se registra aunque nombre un host del ruido: es un fallo nuestro.
+    if (/Content Security Policy/i.test(t)) return void errores.push(`console.error: ${t}`);
     if (!RUIDO_CONSOLA.some((re) => re.test(t))) errores.push(`console.error: ${t}`);
   });
   return { context, page, errores, ohmCaido };

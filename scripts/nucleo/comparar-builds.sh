@@ -317,6 +317,7 @@ arrancar() {
     --env-file "$ENV_FILE" --env-file "$ENV_FILE_PROD" --memory "$MEM_SERVIDOR" "${USUARIO[@]}" \
     -v "$CACHE:$CACHE" -w "$dir" -p "127.0.0.1:$puerto:3000" \
     -e NODE_ENV=production -e HOSTNAME=0.0.0.0 -e PORT=3000 -e NEXT_TELEMETRY_DISABLED=1 \
+    -e DATAMAPS_ARRANQUE=avisar \
     -e NODE_OPTIONS="--max-old-space-size=$HEAP_SERVIDOR" \
     "$IMG_NODE" node server.js >/dev/null || return 1
   local limite=$((SECONDS + LIMITE_ARRANQUE))

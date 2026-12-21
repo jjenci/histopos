@@ -7,6 +7,7 @@ import { Suspense, useState, type FormEvent } from "react";
 import { useSearchParams } from "next/navigation";
 import { useLocale, useRouter, useT } from "@/lib/i18n/navegacion";
 import { Button } from "@/components/ui/Button";
+import { PieApp } from "@/components/shell/PieApp";
 import { destinoSeguro } from "@/lib/core/acceso";
 import type { ClaveI18n } from "@/lib/i18n";
 
@@ -74,8 +75,11 @@ function FormularioAcceso() {
 
 export default function AccesoPage() {
   return (
-    <Suspense>
-      <FormularioAcceso />
-    </Suspense>
+    <>
+      <Suspense>
+        <FormularioAcceso />
+      </Suspense>
+      <PieApp />
+    </>
   );
 }

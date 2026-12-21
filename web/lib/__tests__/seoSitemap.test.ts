@@ -1,5 +1,6 @@
 // @vitest-environment node
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { RUTAS_LEGALES } from "@/lib/core/identidad";
 
 const sqlMock = vi.fn<(...args: unknown[]) => Promise<Record<string, unknown>[]>>(async () => []);
 vi.mock("@/lib/db", () => ({ sql: (...a: unknown[]) => sqlMock(...a) }));
@@ -34,6 +35,12 @@ describe("entradasSitemap", () => {
       "https://d.example/en",
       "https://d.example/inicio",
       "https://d.example/en/inicio",
+      // Las páginas legales, solo en español: su texto es el mismo en los dos árboles.
+      "https://d.example/aviso-legal",
+      "https://d.example/privacidad",
+      "https://d.example/condiciones-api",
+      "https://d.example/licencia-exports",
+      "https://d.example/licencias",
       "https://d.example/explorador/entidad:iso_3166_1_alpha3:ESP",
       "https://d.example/en/explorador/entidad:iso_3166_1_alpha3:ESP",
       "https://d.example/explorador/entidad:ine_municipio:28079",
@@ -42,7 +49,13 @@ describe("entradasSitemap", () => {
   });
 
   it("cada URL dice sus alternativas, para la portada y /inicio también", () => {
-    const [portada, , inicio, , ficha] = entradasSitemap("https://d.example", [E("iso_3166_1_alpha3", "ESP")]);
+    const r = entradasSitemap("https://d.example", [E("iso_3166_1_alpha3", "ESP")]);
+    const [portada, , inicio] = r;
+    // Entre las portadas y las fichas van las páginas legales, que no tienen gemela que anunciar.
+    const legal = r[4];
+    const ficha = r[4 + RUTAS_LEGALES.length];
+    expect(legal.url).toBe(`https://d.example${RUTAS_LEGALES[0]}`);
+    expect(legal.alternates).toBeUndefined();
     expect(portada.alternates?.languages).toEqual({
       es: "https://d.example/",
       en: "https://d.example/en",
@@ -185,6 +198,7 @@ describe("sitemapCompleto", () => {
       "https://d.example/en",
       "https://d.example/inicio",
       "https://d.example/en/inicio",
+      ...RUTAS_LEGALES.map((l) => `https://d.example${l}`),
       "https://d.example/explorador/entidad:ine_ccaa:09",
       "https://d.example/en/explorador/entidad:ine_ccaa:09",
     ]);

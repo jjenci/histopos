@@ -382,6 +382,9 @@ arrancar_servidor() {
   # fallaría por la configuración, no por la app. El .env de desarrollo no la trae, así que
   # se pone una de usar y tirar, como la que tiene producción (las páginas privadas
   # redirigen a /acceso). Se pasa por nombre para que no salga en `ps`.
+  # `DATAMAPS_ARRANQUE=avisar`: el servidor de producción comprueba al arrancar que se conecta
+  # como `app_web` (`web/lib/core/arranque.ts`) y sale si no; este arnés usa el .env de
+  # desarrollo, que trae el DSN común, así que aquí la comprobación solo avisa.
   local token
   token=$(od -An -N24 -tx1 /dev/urandom | tr -d ' \n') || return 1
   # Sin --rm: si muere al arrancar, sus logs siguen ahí para enseñarlos. El trap lo borra.
@@ -389,7 +392,7 @@ arrancar_servidor() {
     --network "$RED" --env-file "$ENV_FILE" --memory "$MEM_SERVIDOR" \
     "${VOLS[@]}" -w "$DIR_SERVIDOR" \
     -e NODE_ENV=production -e HOSTNAME=0.0.0.0 -e PORT=3000 -e NEXT_TELEMETRY_DISABLED=1 \
-    -e DATAMAPS_ADMIN_TOKEN \
+    -e DATAMAPS_ADMIN_TOKEN -e DATAMAPS_ARRANQUE=avisar \
     "$IMG_NODE" node server.js >/dev/null || return 1
   # Espera activa a que `/` conteste 2xx (wget de busybox, dentro del propio contenedor).
   local limite=$((SECONDS + LIMITE_ARRANQUE))

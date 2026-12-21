@@ -118,6 +118,7 @@ describe("una ruta por familia", () => {
 const FUERA: Record<string, string> = {
   "salud/route.ts": "tiene su propio tope y su 503",
   "acceso/route.ts": "no lee la BD",
+  "config/route.ts": "no lee la BD: sirve la configuración pública del entorno",
 };
 
 const ENVOLTORIO = /conBdNoDisponible|esErrorTransitorioBd|respuestaNoDisponible|responderAgentes\(|responder\(|errorTransitorioLectura/;

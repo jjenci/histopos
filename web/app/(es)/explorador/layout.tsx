@@ -14,6 +14,7 @@ import { useSearchParams } from "next/navigation";
 import { useLocale, usePathname, useT } from "@/lib/i18n/navegacion";
 import { Suspense } from "react";
 import { CabeceraApp, SubNav } from "@/components/shell/CabeceraApp";
+import { PieApp } from "@/components/shell/PieApp";
 import { getTipos } from "@/lib/agentes/cliente";
 import { etiquetaTipoAgente } from "@/lib/agentes/etiquetas";
 import { TIPO_DEFECTO } from "@/lib/agentes/useFiltrosUrl";
@@ -61,6 +62,7 @@ export default function ExploradorLayout({ children }: { children: React.ReactNo
         }
       />
       {children}
+      <PieApp />
     </div>
   );
 }

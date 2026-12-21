@@ -12,6 +12,7 @@
 // ─────────────────────────────────────────────────────────────────────────────
 
 import type { MetadataRoute } from "next";
+import { RUTAS_LEGALES } from "@/lib/core/identidad";
 import { sql } from "@/lib/db";
 import {
   esquemasIndexables,
@@ -116,7 +117,10 @@ export function entradasSitemap(sitio: string | null, filas: readonly EntidadInd
     const ruta = (l: string) => pathFicha(`entidad:${f.esquema}:${f.codigo}`, l);
     return LOCALES_SEO.map((l) => ({ url: `${sitio}${ruta(l)}`, alternates: alternativas(ruta) }));
   });
-  const todas = [...portadas, ...inicios, ...fichas];
+  // Las páginas legales: su texto está en español y es el mismo en los dos árboles, así que solo
+  // se anuncia la versión en español (la de `/en` apunta a ella con su canónica).
+  const legales = RUTAS_LEGALES.map((r) => ({ url: `${sitio}${r}` }));
+  const todas = [...portadas, ...inicios, ...legales, ...fichas];
   if (todas.length > UMBRAL_INDICE) {
     console.warn(
       `[sitemap] ${todas.length} URL: cerca (o por encima) del tope de ${MAX_URLS_SITEMAP}. Hay que pasar a un índice de sitemaps (docs/seo.md).`,

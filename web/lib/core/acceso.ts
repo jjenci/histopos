@@ -39,16 +39,32 @@ export type Decision =
   | { tipo: "redirige"; destino: string } // páginas privadas
   | { tipo: "corta"; status: 401 | 403 | 503; error: string; message: string };
 
+/** Tope de longitud del `destino`: una ruta de esta app nunca llega a eso. */
+export const DESTINO_MAX = 2048;
+
 /**
  * El `destino` de /acceso, solo si es una ruta de esta app: empieza por una sola `/`
- * (ni `//otro-sitio` ni `/\otro-sitio`, que el navegador trata como otro host) y no
- * es una URL absoluta. Cualquier otra cosa vuelve a "/": sin esto, un enlace con
- * `?destino=https://…` sacaría de la app a quien acaba de poner la contraseña.
+ * (ni `//otro-sitio` ni `/\otro-sitio`, que el navegador trata como otro host), no es
+ * una URL absoluta y no lleva caracteres de control ni espacios (el navegador los quita
+ * al interpretar la URL, así que `/\t/otro-sitio` acabaría en `//otro-sitio`). La última
+ * palabra la tiene el propio analizador de URL: resuelto contra un origen de mentira,
+ * el resultado tiene que seguir en ese origen. Cualquier otra cosa vuelve a "/": sin esto,
+ * un enlace con `?destino=https://…` sacaría de la app a quien acaba de poner la contraseña.
  */
 export function destinoSeguro(destino: string | null | undefined): string {
-  if (!destino || !destino.startsWith("/")) return "/";
+  if (!destino || destino.length > DESTINO_MAX) return "/";
+  if (!destino.startsWith("/")) return "/";
   if (destino.startsWith("//") || destino.startsWith("/\\")) return "/";
-  return destino;
+  if (/[\u0000-\u0020\u007F]/.test(destino)) return "/";
+  if (/^\/%5c/i.test(destino)) return "/";
+  let u: URL;
+  try {
+    u = new URL(destino, "http://origen-propio");
+  } catch {
+    return "/";
+  }
+  if (u.origin !== "http://origen-propio" || !u.pathname.startsWith("/")) return "/";
+  return `${u.pathname}${u.search}${u.hash}`;
 }
 
 export function esEscritura(metodo: string): boolean {

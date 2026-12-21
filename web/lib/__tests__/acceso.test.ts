@@ -9,7 +9,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { NextRequest } from "next/server";
-import { config, decidir, type Deps } from "@/proxy";
+import { config, decidir, esHttps, type Deps } from "@/proxy";
 import { RUTAS_EXENTAS, destinoSeguro } from "@/lib/core/acceso";
 
 const API_DIR = path.join(__dirname, "../../app/api");
@@ -260,15 +260,116 @@ describe("decidir · el matcher es contrato", () => {
 });
 
 describe("destinoSeguro · /acceso solo vuelve a rutas de esta app", () => {
-  it("una ruta interna, con su query, se respeta", () => {
+  it("una ruta interna, con su query y su fragmento, se respeta", () => {
     expect(destinoSeguro("/admin/territorios?nivel=provincia&codigo=28")).toBe(
       "/admin/territorios?nivel=provincia&codigo=28",
     );
+    expect(destinoSeguro("/ok?x=1#y")).toBe("/ok?x=1#y");
     expect(destinoSeguro("/")).toBe("/");
   });
   it("lo que saldría a otro host, o nada, vuelve a /", () => {
-    for (const malo of ["https://malo.example", "//malo.example/x", "/\\malo.example", "javascript:alert(1)", "admin", "", null, undefined]) {
+    for (const malo of [
+      "https://malo.example",
+      "//malo.example/x",
+      "/\\malo.example",
+      "/%5Cmalo.example",
+      "/%5cmalo.example",
+      "javascript:alert(1)",
+      "admin",
+      "",
+      null,
+      undefined,
+    ]) {
       expect(destinoSeguro(malo), String(malo)).toBe("/");
     }
+  });
+  it("los caracteres de control y los espacios, que el navegador quita, también vuelven a /", () => {
+    // `new URL("/\t/malo.example")` quita el tabulador y queda `//malo.example`: otro host.
+    for (const malo of ["/\t/malo.example", "/\n//malo.example", "/\r\n/x", "/ /malo.example", "/x\u0000y", "/x\u007Fy"]) {
+      expect(destinoSeguro(malo), JSON.stringify(malo)).toBe("/");
+    }
+  });
+  it("una cadena absurda de larga vuelve a /", () => {
+    expect(destinoSeguro(`/${"a".repeat(3000)}`)).toBe("/");
+  });
+});
+
+describe("decidir · cabeceras de seguridad en toda respuesta", () => {
+  it("una página lleva la CSP (sin nonce: las páginas son estáticas) y las cabeceras fijas", async () => {
+    const res = await decidir(mkReq("/"), mkDeps());
+    const csp = res.headers.get("content-security-policy");
+    expect(csp).toContain("script-src 'self' 'unsafe-inline'");
+    expect(csp).toContain("frame-ancestors 'none'");
+    expect(csp).not.toContain("nonce-");
+    expect(res.headers.get("x-frame-options")).toBe("DENY");
+    expect(res.headers.get("x-content-type-options")).toBe("nosniff");
+    expect(res.headers.get("referrer-policy")).toBe("strict-origin-when-cross-origin");
+    // La petición sigue hacia Next tal cual: nada que reenviar (no hay nonce que leer).
+    expect(res.headers.get("x-middleware-request-content-security-policy")).toBeNull();
+  });
+
+  it("una ruta de API lleva nosniff pero no CSP", async () => {
+    const res = await decidir(mkReq("/api/geom"), mkDeps());
+    expect(res.headers.get("content-security-policy")).toBeNull();
+    expect(res.headers.get("x-content-type-options")).toBe("nosniff");
+  });
+
+  it("en desarrollo la CSP admite eval y websockets; en producción no", async () => {
+    const dev = await decidir(mkReq("/"), mkDeps({ produccion: () => false }));
+    expect(dev.headers.get("content-security-policy")).toContain("'unsafe-eval'");
+    const prod = await decidir(mkReq("/"), mkDeps({ produccion: () => true }));
+    expect(prod.headers.get("content-security-policy")).not.toContain("'unsafe-eval'");
+    expect(prod.headers.get("content-security-policy")).not.toContain("ws:");
+  });
+
+  it("HSTS y upgrade-insecure-requests solo por HTTPS (HSTS, además, solo en producción)", async () => {
+    const sin = await decidir(mkReq("/"), mkDeps({ produccion: () => true, https: () => false }));
+    expect(sin.headers.get("strict-transport-security")).toBeNull();
+    expect(sin.headers.get("content-security-policy")).not.toContain("upgrade-insecure-requests");
+    const con = await decidir(mkReq("/"), mkDeps({ produccion: () => true, https: () => true }));
+    expect(con.headers.get("strict-transport-security")).toMatch(/max-age=\d+/);
+    expect(con.headers.get("content-security-policy")).toContain("upgrade-insecure-requests");
+    const dev = await decidir(mkReq("/"), mkDeps({ produccion: () => false, https: () => true }));
+    expect(dev.headers.get("strict-transport-security")).toBeNull();
+  });
+
+  it("`informe` manda Report-Only y `off` no manda CSP, pero sí el resto", async () => {
+    const informe = await decidir(mkReq("/"), mkDeps({ csp: () => "informe" }));
+    expect(informe.headers.get("content-security-policy")).toBeNull();
+    expect(informe.headers.get("content-security-policy-report-only")).toContain("script-src 'self'");
+    const off = await decidir(mkReq("/"), mkDeps({ csp: () => "off" }));
+    expect(off.headers.get("content-security-policy")).toBeNull();
+    expect(off.headers.get("content-security-policy-report-only")).toBeNull();
+    expect(off.headers.get("x-frame-options")).toBe("DENY");
+  });
+
+  it("las respuestas propias (redirección, 401) también las llevan", async () => {
+    const redir = await decidir(mkReq("/admin"), mkDeps({ credencialValida: () => false }));
+    expect(redir.status).toBe(307);
+    expect(redir.headers.get("x-frame-options")).toBe("DENY");
+    const corte = await decidir(mkReq("/api/admin/x", "GET"), mkDeps({ credencialValida: () => false }));
+    expect(corte.status).toBe(401);
+    expect(corte.headers.get("x-content-type-options")).toBe("nosniff");
+    expect(corte.headers.get("cache-control")).toBe("no-store");
+  });
+
+  it("sin `csp` ni `https` en las dependencias valen los del entorno: se aplica, y por HTTP", async () => {
+    // `mkDeps()` no los trae (lo exige «sus dependencias no tienen flags ni monetiza», arriba).
+    const res = await decidir(mkReq("/"), mkDeps());
+    expect(res.headers.get("content-security-policy")).toContain("default-src 'self'");
+    expect(res.headers.get("strict-transport-security")).toBeNull();
+  });
+});
+
+describe("esHttps", () => {
+  it("X-Forwarded-Proto: https o SITE_URL https; el `http` que rellena Next no decide", () => {
+    const con = (proto?: string) => ({ headers: new Headers(proto ? { "x-forwarded-proto": proto } : {}) });
+    expect(esHttps(con("https"), undefined)).toBe(true);
+    expect(esHttps(con("https, http"), undefined)).toBe(true);
+    expect(esHttps(con("http"), "https://x")).toBe(true);
+    expect(esHttps(con("http"), undefined)).toBe(false);
+    expect(esHttps(con(), "https://x")).toBe(true);
+    expect(esHttps(con(), "http://x")).toBe(false);
+    expect(esHttps(con(), undefined)).toBe(false);
   });
 });

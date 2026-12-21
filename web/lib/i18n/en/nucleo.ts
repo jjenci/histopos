@@ -285,7 +285,7 @@ export const nucleo: DeepString<typeof Es> = {
         clasificacionInferida: "inferred classification",
         clasificacionManual: "manual classification",
       },
-      creditoBasemap: "Basemap OpenFreeMap/OSM · relief Natural Earth and AWS Terrain Tiles",
+      creditoBasemap: "Basemap © OpenStreetMap contributors (ODbL) via OpenFreeMap · relief Natural Earth and AWS Terrain Tiles",
       creditoGeometrias: "Geometries: {fuente}",
       creditoResultados: "Results: {fuente}",
       creditoIndice: "Source index: {fuente}",
