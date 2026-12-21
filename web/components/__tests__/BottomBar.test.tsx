@@ -18,6 +18,13 @@ vi.mock("@/lib/store", () => ({ useAppStore: (sel: (s: typeof STATE) => unknown)
 vi.mock("@/lib/query/useCreditos", () => ({ useCreditos: () => ({}) }));
 vi.mock("@/lib/query/useIndicadores", () => ({ useIndicadores: () => ({ indicadores: [] }) }));
 vi.mock("@/components/procedencia/CreditosFuentes", () => ({ CreditosFuentes: () => <span data-testid="creditos" /> }));
+vi.mock("next/link", () => ({
+  default: ({ href, children, ...rest }: { href: string; children: React.ReactNode }) => (
+    <a href={href} {...rest}>
+      {children}
+    </a>
+  ),
+}));
 
 import BottomBar from "@/components/workbench/BottomBar";
 
@@ -62,5 +69,13 @@ describe("BottomBar · leyenda plegable en móvil", () => {
     const creditos = screen.getByTestId("creditos");
     expect(ocultoA(creditos, 390)).toBe(false);
     expect(ocultoA(creditos, 1280)).toBe(false);
+  });
+
+  it("junto a los créditos, el enlace a la página de licencias, a cualquier ancho", () => {
+    render(<BottomBar />);
+    const legal = screen.getByRole("link", { name: es.pie.legal });
+    expect(legal.getAttribute("href")).toBe("/licencias");
+    expect(ocultoA(legal, 390)).toBe(false);
+    expect(ocultoA(legal, 1280)).toBe(false);
   });
 });

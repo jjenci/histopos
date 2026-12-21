@@ -11,6 +11,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import { useEffect, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { STYLE_URL, estiloReserva } from "@/lib/map/estilo";
+import { ATRIBUCIONES_MAPA } from "@/lib/map/atribucion";
 import { useTokensMapa, type TokensMapa } from "@/lib/map/tokensMapa";
 import { useT } from "@/lib/i18n/navegacion";
 import { API, getJSON } from "./datos";
@@ -83,7 +84,7 @@ export default function MapaTerritorio() {
         style: STYLE_URL,
         center: [0, 30],
         zoom: 1.2,
-        attributionControl: { compact: true },
+        attributionControl: { compact: true, customAttribution: [...ATRIBUCIONES_MAPA] },
       });
     } catch {
       // Camino de error puntual al montar (sin WebGL).

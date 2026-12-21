@@ -32,6 +32,10 @@ RUN DATABASE_URL=postgres://build:build@localhost:5432/build pnpm build
 FROM node:22-alpine AS runtime
 WORKDIR /app
 ENV NODE_ENV=production NEXT_TELEMETRY_DISABLED=1 HOSTNAME=0.0.0.0 PORT=3000
+# Qué commit corre: lo enseña `/api/config` (`version`). Lo pasa el compose con
+# `--build-arg GIT_SHA=$(git rev-parse --short HEAD)`; sin él, "dev".
+ARG GIT_SHA=dev
+ENV DATAMAPS_VERSION=$GIT_SHA
 COPY --from=build --chown=node:node /app/.next/standalone ./
 COPY --from=build --chown=node:node /app/.next/static ./.next/static
 USER node

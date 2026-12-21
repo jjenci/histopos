@@ -13,6 +13,7 @@ import { useCrossEleccionData } from "@/lib/query/useCrossEleccionData";
 import { eleccionesDeMetricas } from "@/lib/query/evaluateQuery";
 import { pintaPorLente } from "@/lib/core/datoActivo";
 import { useCreditos } from "@/lib/query/useCreditos";
+import { fuentesCitadasDe } from "@/lib/export/licenciaVista";
 import { useFuentesNombradas } from "@/lib/query/useFuentesNombradas";
 import { claveEfectiva } from "@/lib/core/claveIndicador";
 import { nombreMetrica } from "@/lib/core/nombreMetrica";
@@ -106,7 +107,8 @@ export function ContenidoExportar({ cerrar }: { cerrar: () => void }) {
   const referenciadas = useMemo(() => eleccionesDeMetricas(metrica ? [metrica] : []), [metrica]);
   const { ctx } = useCrossEleccionData(referenciadas);
   const { indicadores } = useIndicadores();
-  const { lineas, fronteras } = useCreditos();
+  const creditos = useCreditos();
+  const { lineas, fronteras } = creditos;
   // La comparación, ya resuelta por el lienzo. Sus créditos se acreditan aparte: otra
   // elección u otro periodo pueden venir de otra fuente.
   const comparacion = useAppStore((s) => s.comparacion);
@@ -171,6 +173,9 @@ export function ContenidoExportar({ cerrar }: { cerrar: () => void }) {
     nivel,
     creditos: resuelta ? unirCreditos(lineas, lineasB) : lineas,
     fronteras,
+    // La cabecera de licencia del fichero: cada fuente con su licencia literal y su enlace.
+    licencia: { fuentes: fuentesCitadasDe(creditos, { locale }) },
+    sitio: typeof window !== "undefined" ? window.location.origin : null,
     geom: geom as VistaExportable["geom"],
     fuentes: fuentesExport,
     comparacion: resuelta

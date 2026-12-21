@@ -108,9 +108,12 @@ Dos repositorios sobre **una misma base de datos**:
   (`docker compose run --rm`) o encolándola desde la app (`ops.job`). El único proceso
   largo es `datamaps-worker` (`restart: unless-stopped`), que sondea esa cola y ejecuta
   cada trabajo como un subproceso; en reposo ocupa unas decenas de MB.
-- **Sin exposición directa.** El compose publica los puertos solo en `127.0.0.1`. Publicar la
-  aplicación es poner delante un proxy inverso con TLS, o un túnel, que llegue al puerto de la
-  web; Postgres y Adminer no se publican.
+- **Publicación detrás de un túnel o un proxy inverso, sin puertos abiertos.** El compose
+  publica los puertos solo en `127.0.0.1`; Postgres y Adminer no se publican. En producción
+  (`docker-compose.prod.yml`) la web escucha solo en loopback y el TLS lo pone lo que vaya
+  delante. El camino documentado es un túnel de Cloudflare (`docker-compose.tunel.yml`):
+  `cloudflared` abre una conexión saliente y no hace falta abrir ningún puerto
+  ([despliegue.md](despliegue.md)).
 - **Puerta única en `web/proxy.ts`**, no una comprobación por ruta. Decide con
   `lib/core/acceso.ts` (núcleo puro) si una petición necesita credencial —toda escritura y
   toda lectura de `/api/admin/**` o `/api/ingesta/**`— y responde 404 a las rutas de un dominio
@@ -134,9 +137,83 @@ Dos repositorios sobre **una misma base de datos**:
   `NEXT_PUBLIC_DOMINIOS_APAGADOS` se fija al construir ([guia.md § 3](guia.md)). Plantilla
   con todas: `env.example`.
   El compose le pasa como `DATABASE_URL` el valor de `DATABASE_URL_WEB` (rol `app_web`) si
-  está definido, o el DSN común si no. El contenedor de producción lanzado con `docker run
-  --env-file .env` recibe `DATABASE_URL` tal cual: para que use `app_web` hay que pasarle
-  `-e DATABASE_URL=<DSN de app_web>`.
+  está definido, o el DSN común si no; **en producción `DATABASE_URL_WEB` es obligatoria**:
+  `docker-compose.prod.yml` no arranca sin ella y `instrumentation.ts` (`lib/core/arranque.ts`,
+  `lib/arranqueNode.ts`) comprueba al arrancar con `NODE_ENV=production` que el usuario del DSN
+  es `app_web` (o el que diga `DATAMAPS_DB_ROL`) y que hay `DATAMAPS_ADMIN_TOKEN`; si no, el
+  servidor sale con error en vez de servir mal configurado. Sin `SITE_URL` o sin los datos del
+  titular solo avisa. El contenedor de producción lanzado con `docker run --env-file .env`
+  recibe `DATABASE_URL` tal cual: hay que pasarle `-e DATABASE_URL=<DSN de app_web>`.
+  `DATAMAPS_ARRANQUE=avisar` deja esos errores en avisos: es para los arneses que levantan la
+  build de producción contra la BD de desarrollo (`scripts/diseno/verificar.sh`,
+  `scripts/nucleo/comparar-builds.sh`), no para una instancia pública.
+- **Qué rutas pasan por la puerta de licencias, barrido.** La puerta es una sola
+  (`lib/datos/licencia.ts`, el único sitio que construye un 451: `unSitio451.test.ts`).
+  `lib/__tests__/licenciasRutas.test.ts` barre `app/api/**/route.ts` y exige que toda ruta con
+  GET importe la puerta, o esté en `lib/core/licenciasRutas.ts` con su motivo
+  (`RUTAS_SIN_LICENCIA`: catálogos, nombres, lo del operador, la procedencia), o sea un hueco
+  declarado (`RUTAS_PENDIENTES_DE_PUERTA`: hoy `/api/asentamientos` y `/api/geom/efectiva`,
+  que sirven datos de terceros sin preguntar a la puerta). Una ruta nueva sin clasificar rompe
+  el test; la lista de huecos solo puede encoger.
+- **Páginas legales, pie y créditos en los ficheros.** Aviso legal, privacidad, condiciones
+  de la API, licencia de las exportaciones y «Licencias y créditos» viven en los dos árboles
+  (`app/(es)/<ruta>` y `app/(en)/en/<ruta>`) y las pinta `components/legal/PaginaLegal.tsx`.
+  El texto es contenido en español, en el código y no en i18n (ver `docs/i18n.md`); en `/en`
+  se sirve el mismo texto con un aviso y la canónica apunta a la ruta en español. Son
+  dinámicas (`force-dynamic`): los datos del titular salen del entorno en ejecución
+  (`lib/core/legal.ts`: `DATAMAPS_TITULAR`, `_NIF`, `_DOMICILIO`, `_CONTACTO`,
+  `_JURISDICCION`, `_RETENCION_LOGS`, `_PROXY_O_CDN`); lo que falte se ve como «[pendiente]».
+  `/licencias` genera sus tablas de la BD (`lib/legal/fuentesServidas.ts`, memoizada una
+  hora): `raw.raw_sources` + `raw_license_evidence`, `indicadores.fuente_serie`,
+  `world.dataset_unit` y `hist.v_interpretacion_licencia`, y solo lista lo que la puerta de
+  licencias sirve (`bloqueoDe`, `decidirCapa`). El pie (`components/shell/PieApp.tsx`) va en
+  Explorador, acceso y las legales; el workbench enlaza desde el menú de la marca y la barra
+  inferior. El nombre con que firman exports y páginas legales vive en
+  `lib/core/identidad.ts` (`NOMBRE_PRODUCTO`).
+  El export de la vista lleva su licencia: el CSV y el GeoJSON, la cabecera de
+  `lib/core/exportLicencia.ts` (producto, fecha, vista, las líneas de crédito de siempre, cada
+  fuente con licencia y enlace, licencia resultante por `combinarFlagsDe`, URL de
+  `/licencias`), en el idioma de la página; el PNG, la URL en la banda. Los CSV de Tabla,
+  Series y Consultas llevan solo lo que exigen las lindes históricas (`filasCsvDeFronteras`).
+  El mapa base se acredita en el control de MapLibre con `© OpenStreetMap contributors`
+  enlazado y OpenFreeMap (`lib/map/atribucion.ts`).
+- **Errores y beta.** Tres capas de error: el `ErrorBoundary` de cada panel,
+  `components/ErrorApp.tsx` (el `error.tsx` de cada árbol: lo que ningún panel atrapó; en
+  producción enseña el `digest` del log y no el mensaje, que puede ser de Postgres) y
+  `app/global-error.tsx` (si falla el propio layout raíz). `DATAMAPS_BETA=1` enciende un chip
+  en la marca y un aviso único por navegador (`AvisoBeta`). Como las páginas se
+  prerenderizan, la configuración pública (`lib/core/configPublica.ts`: beta, contacto,
+  versión) no viaja en el HTML: la sirve `GET /api/config` y el cliente la pide al montar
+  (`lib/hooks/useConfigPublica.ts`). No es `NEXT_PUBLIC_*`: cambia sin reconstruir.
+- **Cabeceras de seguridad y CSP, puestas por el proxy** (`lib/core/cabeceras.ts`, puro).
+  Toda respuesta lleva `X-Content-Type-Options`, `X-Frame-Options: DENY`, `Referrer-Policy`,
+  `Permissions-Policy` y `Cross-Origin-Opener-Policy`; las páginas, además, la
+  `Content-Security-Policy` (las rutas `/api/*` no: son JSON). La política va **sin nonce**:
+  las páginas se prerenderizan (`app/raiz.tsx`) y un nonce por petición obligaría a leer
+  `headers()` en el layout raíz y a renderizar cada página en cada visita. Por eso
+  `script-src` es `'self' 'unsafe-inline'` (los scripts inline de hidratación de Next y el
+  antiparpadeo del tema); lo que la política cierra es el origen de scripts, marcos, objetos,
+  formularios y `<base>`, y a qué hosts habla el navegador. `style-src` admite inline
+  (MapLibre y `style={}`); `img-src`/`connect-src` llevan los hosts de teselas derivados de
+  `lib/map/estilo.ts` y `lib/map/geografiaBase.ts` (un host nuevo sin pasar por ahí rompe
+  `cabeceras.test.ts`); `worker-src 'self' blob:` y `child-src blob:` para los workers de
+  MapLibre. `Strict-Transport-Security` y `upgrade-insecure-requests` solo por HTTPS
+  (`X-Forwarded-Proto: https` o `SITE_URL` https), y HSTS solo en producción: la imagen vista
+  por HTTP en loopback o en la red privada no debe subir sus peticiones a HTTPS.
+  `DATAMAPS_CSP=informe` pasa a `Content-Security-Policy-Report-Only` (para diagnosticar sin
+  romper nada) y `off` la quita; el resto de cabeceras se queda. Detrás de Cloudflare conviene
+  tener apagados Rocket Loader, Email Obfuscation y Browser Insights: inyectan scripts de otro
+  origen y la CSP los bloquea.
+- **IP del cliente detrás de un proxy.** La del límite de intentos de `/api/acceso` sale de
+  `CF-Connecting-IP` solo con `DATAMAPS_PROXY=cloudflare` (el contenedor escucha en loopback
+  detrás del túnel y esa cabecera la pone Cloudflare); si no, de `X-Forwarded-For`. Adminer
+  solo arranca con `--profile dev`.
+- **Variables de entorno que añade la publicación** (todas de servidor y leídas en
+  ejecución, ninguna `NEXT_PUBLIC_*`): `SITE_URL` (`lib/seo/sitio.ts`), `DATAMAPS_CSP`,
+  `DATAMAPS_PROXY`, `DATAMAPS_BETA`, `DATAMAPS_DB_ROL`, `DATAMAPS_ARRANQUE`, las del titular
+  (arriba), `DATAMAPS_VERSION` (la pone la imagen desde el `GIT_SHA` del build) y
+  `ALLOWED_DEV_ORIGINS` (solo `next dev`: hosts de desarrollo de más, separados por comas,
+  que se suman a los de `next.config.ts`).
 
 - **Fronteras históricas de otras fuentes (160).** Además de OHM, el nivel país puede dibujarse
   con Cliopatria, CShapes 2.0 o Historical Basemaps. **Versión mínima del esquema: 160**. Cada

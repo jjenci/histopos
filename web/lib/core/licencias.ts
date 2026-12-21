@@ -61,6 +61,11 @@ export function puedeDerivar(f: FlagsLicencia | null | undefined): boolean {
   return f?.derivable === true;
 }
 
+/** ¿Consta que se puede usar con fines comerciales? Describe la licencia; servir lo decide `puedeServir`. */
+export function permiteUsoComercial(f: FlagsLicencia | null | undefined): boolean {
+  return f?.comercial === true;
+}
+
 /** ¿Hay que marcar el resultado como copyleft (componente CC BY-SA / ODbL)? */
 export function esCopyleft(f: FlagsLicencia | null | undefined): boolean {
   return f?.copyleft === true;

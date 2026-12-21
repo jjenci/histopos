@@ -217,6 +217,14 @@ export const FUERA_AMPLIADO: Readonly<Record<string, { reglas: readonly Regla[];
     reglas: ["js"],
     motivo: "las insignias de la ficha de una fuente («no redistribuible», «sin uso comercial»): enseña los flags, no decide servir",
   },
+  "components/legal/CondicionesApi.tsx": {
+    reglas: ["451"],
+    motivo: "texto legal: explica a quien usa la API qué significa un 451; no construye ninguna respuesta",
+  },
+  "components/legal/LicenciasYCreditos.tsx": {
+    reglas: ["451"],
+    motivo: "texto legal: dice que lo no redistribuible no se sirve (error 451); no construye ninguna respuesta",
+  },
 };
 
 /** `reglasDe` y, además, las otras formas del filtro SQL. */

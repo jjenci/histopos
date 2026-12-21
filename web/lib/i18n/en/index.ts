@@ -14,6 +14,7 @@ import { ingestaUi } from "./ingestaUi";
 import { admin } from "./admin";
 import { analisis } from "./analisis";
 import { ingesta } from "./ingesta";
+import { legal } from "./legal";
 import { mapa } from "./mapa";
 import { fronterasHist } from "./fronterasHist";
 import { portada } from "./portada";
@@ -37,6 +38,7 @@ export const en: Diccionario = {
   ...shell,
   ...admin,
   ...ingesta,
+  ...legal,
   ...seo,
   ...portada,
 };

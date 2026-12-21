@@ -3,6 +3,7 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { useEffect, useState, type ReactNode } from "react";
 import { ToastViewport } from "@/components/ui/Toast";
+import { AvisoBeta } from "@/components/shell/AvisoBeta";
 import { pedirMetaDatoSiFalta } from "@/lib/query/metaDatoCliente";
 import { NivelDemasiadoGrandeError } from "@/lib/query/territorio/nivelServido";
 
@@ -37,6 +38,8 @@ export function Providers({ children }: { children: ReactNode }) {
       {children}
       {/* La región de avisos: una sola para toda la app (Workbench, Admin, Ingesta…). */}
       <ToastViewport />
+      {/* El aviso de beta (`DATAMAPS_BETA=1`): no pinta nada, usa la región de avisos. */}
+      <AvisoBeta />
     </QueryClientProvider>
   );
 }

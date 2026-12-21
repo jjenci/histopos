@@ -27,6 +27,7 @@ import {
   House,
   Languages,
   Map as MapaIcono,
+  Scale,
   Settings2,
   type LucideIcon,
 } from "lucide-react";
@@ -35,6 +36,9 @@ import { navegarMenu } from "@/components/ui/navegarMenu";
 import { cn } from "@/components/ui/cn";
 import { propsDeshabilitado } from "@/components/ui/deshabilitadoConMotivo";
 import { rutaEnIdioma, type ClaveI18n, type Locale } from "@/lib/i18n";
+import { PAGINAS_LEGALES } from "@/lib/core/identidad";
+import { useConfigPublica } from "@/lib/hooks/useConfigPublica";
+import { Badge } from "@/components/ui/Badge";
 import { aplicarTema, type Tema } from "@/lib/tema";
 import { OpcionesTema, useTemaDocumento } from "./OpcionesTema";
 import Topo, { ALTO_TOPO_CABECERA } from "@/components/marca/Topo";
@@ -338,6 +342,25 @@ function MenuApps({
         ))}
       </div>
       <div role="separator" className="mx-2 my-1 h-px bg-border" />
+      {/* Las páginas legales (`PAGINAS_LEGALES`): en el workbench no hay pie donde ponerlas. */}
+      <div role="group" aria-labelledby={`${id}-legal`} className="flex flex-col gap-0.5">
+        <div id={`${id}-legal`} role="presentation" className="px-2 text-xs text-fg-subtle">
+          {t("pie.legal")}
+        </div>
+        {PAGINAS_LEGALES.map((p) => (
+          <Link
+            key={p.clave}
+            role="menuitem"
+            href={p.ruta}
+            onClick={cerrar}
+            className={cn(FILA, "items-center text-fg hover:bg-surface-2")}
+          >
+            <Scale className="h-4 w-4 shrink-0 text-fg-muted" aria-hidden />
+            {t(`legal.${p.clave}.titulo`)}
+          </Link>
+        ))}
+      </div>
+      <div role="separator" className="mx-2 my-1 h-px bg-border" />
       <OpcionesTema tema={tema} fijarTema={fijarTema} />
       {/* Navegación DURA: cada idioma tiene su layout raíz. El `href` lleva la ruta; al pulsar se
           añade la query, para no perder la vista (leerla aquí obligaría a un Suspense en el build). */}
@@ -385,6 +408,8 @@ export function AppNav({
   const pathname = usePathname();
   useAtajosApps(pathname);
   const tema = useTemaDocumento();
+  // `DATAMAPS_BETA=1` (`lib/core/configPublica.ts`): el chip dura lo que dure la beta.
+  const { beta } = useConfigPublica();
 
   return (
     <Popover
@@ -399,6 +424,11 @@ export function AppNav({
       >
         {marca}
         {t("appNav.marca")}
+        {beta && (
+          <Badge tono="acento" title={t("beta.chipTitulo")} className="ml-1">
+            {t("beta.chip")}
+          </Badge>
+        )}
         <ChevronDown className="h-3.5 w-3.5 text-fg-muted" aria-hidden />
       </button>
     </Popover>

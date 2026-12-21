@@ -18,6 +18,7 @@
 // cada página) lo cambia por uno v2. Con otra generación, el v1 ya no vale.
 
 import { createHmac, timingSafeEqual } from "node:crypto";
+import { isIP } from "node:net";
 import type { NextRequest } from "next/server";
 
 export const COOKIE = "dm_sesion";
@@ -126,14 +127,26 @@ export function cookieDeSesion(token: string) {
   };
 }
 
+/** Valor de `DATAMAPS_PROXY` con el que se confía en `CF-Connecting-IP`. */
+export const PROXY_CLOUDFLARE = "cloudflare";
+
 /**
- * La IP del cliente según el ÚLTIMO salto de `X-Forwarded-For`: el que añade el proxy que
- * tenemos delante, el único en el que se puede confiar. El primero lo escribe quien quiera
- * (`X-Forwarded-For: 1.2.3.4` desde el navegador del atacante), así que con él cada
- * intento podía estrenar IP y no llegar nunca al límite por IP. Sin proxy delante el
- * último también es del cliente; para eso está el límite global.
+ * La IP del cliente.
+ *
+ * Detrás del túnel de Cloudflare (`DATAMAPS_PROXY=cloudflare`), la que Cloudflare pone en
+ * `CF-Connecting-IP`: la cabecera la escribe su borde y el contenedor solo escucha en
+ * loopback, así que nadie más puede ponerla. Sin esa confianza declarada se ignora (un
+ * cliente directo la podría inventar) y vale el ÚLTIMO salto de `X-Forwarded-For`: el que
+ * añade el proxy que tenemos delante, el único en el que se puede confiar. El primero lo
+ * escribe quien quiera (`X-Forwarded-For: 1.2.3.4` desde el navegador del atacante), así que
+ * con él cada intento podía estrenar IP y no llegar nunca al límite por IP. Sin proxy delante
+ * el último también es del cliente; para eso está el límite global.
  */
-export function ipDeCliente(req: Pick<Request, "headers">): string {
+export function ipDeCliente(req: Pick<Request, "headers">, proxy: string | undefined = process.env.DATAMAPS_PROXY): string {
+  if (proxy === PROXY_CLOUDFLARE) {
+    const cf = req.headers.get("cf-connecting-ip")?.trim();
+    if (cf && isIP(cf)) return cf;
+  }
   const saltos = (req.headers.get("x-forwarded-for") ?? "")
     .split(",")
     .map((s) => s.trim())

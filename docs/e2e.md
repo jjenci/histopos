@@ -146,6 +146,14 @@ Esc, con el foco dentro, lo cierra y devuelve el foco al ⋯.
 
 En el móvil (390) se abre desde el mismo ⋯ de `1b-menu` y solo se mira el paso 1, `1c-onboarding-claro-390.png`.
 
+### Violaciones de la CSP
+
+`lib.mjs` registra en cada contexto el evento `securitypolicyviolation` y lo apunta como error (`csp: <directiva>
+bloquea <uri>`), antes del filtro de ruido: el mensaje de consola de una violación lleva la URL bloqueada y, con
+los hosts de teselas en `RUIDO_CONSOLA`, se taparía. Un `console.error` que mencione «Content Security Policy»
+también cuenta siempre. Si un flujo falla así, la política de `lib/core/cabeceras.ts` se ha quedado corta (un
+host nuevo, un worker); `DATAMAPS_CSP=informe` en el servidor deja ver el fallo sin romper la página.
+
 ## Variables de entorno
 
 | Variable | Significado |

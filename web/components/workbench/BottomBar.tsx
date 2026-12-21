@@ -2,10 +2,11 @@
 
 import { useMemo } from "react";
 import { ChevronUp } from "lucide-react";
+import { RUTA_LICENCIAS } from "@/lib/core/identidad";
 import { useAppStore } from "@/lib/store";
 import { ID_HOJA_LEYENDA } from "@/components/map/MapLegend";
 import { cn } from "@/components/ui/cn";
-import { useLocale, useT } from "@/lib/i18n/navegacion";
+import { Link, useLocale, useT } from "@/lib/i18n/navegacion";
 import { lensLeyenda } from "@/lib/core/lens";
 import { nombreMetrica } from "@/lib/core/nombreMetrica";
 import { metricaDelDato } from "@/lib/query/useDatoActivo";
@@ -79,7 +80,13 @@ export default function BottomBar() {
           {t("leyenda.movil.boton")} · <span className="font-medium text-fg">{etiqueta}</span>
         </span>
       </button>
-      <CreditosFuentes creditos={creditos} className="text-fg-subtle hover:text-fg" />
+      {/* Los créditos de las fuentes y, siempre a mano, la página de licencias. */}
+      <span className="flex min-w-0 items-center gap-3">
+        <CreditosFuentes creditos={creditos} className="text-fg-subtle hover:text-fg" />
+        <Link href={RUTA_LICENCIAS} className="shrink-0 text-fg-subtle hover:text-fg hover:underline">
+          {t("pie.legal")}
+        </Link>
+      </span>
     </footer>
   );
 }

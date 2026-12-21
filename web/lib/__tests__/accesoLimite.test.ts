@@ -117,4 +117,30 @@ describe("ipDeCliente", () => {
     expect(ipDeCliente(req({ "x-real-ip": "6.6.6.6" }))).toBe("6.6.6.6");
     expect(ipDeCliente(req({}))).toBe("desconocida");
   });
+  it("CF-Connecting-IP solo cuenta con DATAMAPS_PROXY=cloudflare", () => {
+    const h = { "cf-connecting-ip": "203.0.113.9", "x-forwarded-for": "203.0.113.9, 172.16.0.1" };
+    expect(ipDeCliente(req(h), "cloudflare")).toBe("203.0.113.9");
+    expect(ipDeCliente(req(h), undefined)).toBe("172.16.0.1");
+    expect(ipDeCliente(req(h), "otro")).toBe("172.16.0.1");
+    expect(ipDeCliente(req({ "cf-connecting-ip": "2001:db8::1" }), "cloudflare")).toBe("2001:db8::1");
+  });
+  it("una CF-Connecting-IP que no es una IP se ignora y se cae a XFF", () => {
+    expect(ipDeCliente(req({ "cf-connecting-ip": "abc", "x-forwarded-for": "7.7.7.7" }), "cloudflare")).toBe("7.7.7.7");
+    expect(ipDeCliente(req({ "cf-connecting-ip": "" }), "cloudflare")).toBe("desconocida");
+  });
+});
+
+describe("POST /api/acceso · detrás de Cloudflare", () => {
+  it("con DATAMAPS_PROXY=cloudflare cada CF-Connecting-IP tiene su cubo", async () => {
+    vi.stubEnv("DATAMAPS_PROXY", "cloudflare");
+    const post = await cargar();
+    const reqs = Array.from({ length: 6 }, (_, i) =>
+      new NextRequest("http://localhost:3000/api/acceso", {
+        method: "POST",
+        headers: { "content-type": "application/json", "cf-connecting-ip": `203.0.113.${i}` },
+        body: JSON.stringify({ clave: `mala-${i}` }),
+      }),
+    );
+    expect(await aLaVez(post, reqs)).toEqual(Array(6).fill(401));
+  });
 });

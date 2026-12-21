@@ -11,10 +11,20 @@ services:
     image: datamaps-web:prod
     build:
       context: ./web
+      args:
+        GIT_SHA: ${GIT_SHA:-dev}
     volumes: !reset []
     command: !reset null
+    # Solo loopback: delante va un proxy inverso o un túnel (p. ej. Cloudflare Tunnel), que es
+    # quien pone el TLS. Se quita el segundo publish de desarrollo (`WEB_ALT_BIND`).
+    ports: !reset
+      - "127.0.0.1:${WEB_PORT:-3000}:3000"
     environment:
       NODE_ENV: production
+      # En producción la web se conecta SIEMPRE con su propio rol (`app_web`, migración 148
+      # de datamaps-ingest): sin DATABASE_URL_WEB el compose se niega a arrancar, y
+      # `instrumentation.ts` vuelve a comprobarlo al arrancar el servidor.
+      DATABASE_URL: "${DATABASE_URL_WEB:?DATABASE_URL_WEB es obligatoria en producción, el DSN del rol app_web (docs/rol-app-web.md de datamaps-ingest)}"
       # URL pública del sitio (`https://…`, sin ruta). Sin ella las fichas del explorador salen
       # `noindex`, `robots.txt` pide `Disallow: /` y el sitemap va vacío (docs/seo.md).
       SITE_URL: ${SITE_URL:-}

@@ -19,6 +19,8 @@
 
 import { exportCSV, exportGeoJSON, triggerDownload } from "@/components/charts/export";
 import { CAMPO_CODIGO_EXPORTADO } from "./campoCodigo";
+import { bloqueLicencia, licenciaResultante, urlLicencias, type LicenciaExport } from "@/lib/core/exportLicencia";
+import { NOMBRE_PRODUCTO } from "@/lib/core/identidad";
 import { getMetricValue, type CrossContext } from "@/lib/query/evaluateQuery";
 import { obtenerMapa, obtenerMapas } from "@/lib/map/instancia";
 import { leerTokensMapa } from "@/lib/map/tokensMapa";
@@ -60,6 +62,13 @@ export interface VistaExportable {
    * pide que viaje con el fichero: su licencia, sus enlaces y sus avisos.
    */
   fronteras?: readonly CreditoFronteras[] | null;
+  /**
+   * Las fuentes citadas con su licencia (`fuentesCitadasDe`), para la cabecera del fichero
+   * (`bloqueLicencia`). Sin ella, el fichero lleva solo las líneas de crédito.
+   */
+  licencia?: LicenciaExport | null;
+  /** Origen público del sitio, para que el enlace a la página de licencias sea absoluto. */
+  sitio?: string | null;
   ctx?: CrossContext;
   /** El `FeatureCollection` que está pintando el mapa. */
   geom?: { type: string; features: Array<Record<string, unknown>> } | null;
@@ -174,6 +183,24 @@ export function filas(v: VistaExportable, locale: Locale = "es"): FilaExport[] {
 }
 
 /**
+ * Las líneas que encabezan el fichero. Siempre, las de crédito de siempre y lo que las lindes
+ * históricas exigen que viaje con él (`lineasDeExportacion`). Con `licencia`, además, el bloque
+ * completo (`bloqueLicencia`: producto, fecha y vista, las fuentes con su licencia y su enlace,
+ * la licencia resultante y dónde leer más).
+ */
+export function cabeceraLicencia(
+  v: Pick<VistaExportable, "creditos" | "fronteras" | "licencia" | "sitio" | "etiquetaValor" | "nivel">,
+  locale: Locale = "es",
+): string[] {
+  const creditos = [...v.creditos, ...lineasDeExportacion(v.fronteras ?? [], locale)];
+  if (!v.licencia) return creditos;
+  return bloqueLicencia(
+    { licencia: v.licencia, creditos, vista: `${v.etiquetaValor} · ${v.nivel}`, fecha: hoy(), sitio: v.sitio },
+    locale,
+  );
+}
+
+/**
  * CSV de la vista. Los créditos van en líneas de comentario `#` por delante: es
  * texto plano, sobrevive a que alguien reenvíe el fichero suelto, y las hojas de
  * cálculo lo tratan como filas que se pueden borrar si estorban.
@@ -208,7 +235,7 @@ export function exportarCsvVista(v: VistaExportable, locale: Locale = localeDelD
     cabecera = [...cabecera, t("datos.exportar.fuente", undefined, locale)];
     cuerpo = cuerpo.map((fila, i) => [...fila, fs[i].fuente ?? ""]);
   }
-  const creditos = [...v.creditos, ...lineasDeExportacion(v.fronteras ?? [], locale)].map((l) => [`# ${l}`]);
+  const creditos = cabeceraLicencia(v, locale).map((l) => [`# ${l}`]);
   exportCSV(nombreArchivo(v.nivel, "csv"), cabecera, [...creditos, ...cuerpo]);
 }
 
@@ -298,9 +325,19 @@ export function construirGeoJsonVista(v: VistaExportable, locale: Locale = "es")
     type: "FeatureCollection",
     // Los créditos viajan en el propio fichero: un GeoJSON suelto no lleva leyenda.
     metadata: {
-      fuente: "Histopos",
+      fuente: NOMBRE_PRODUCTO,
       creditos: v.creditos,
       ...(v.fronteras?.length ? { fronteras: metadatosDeFronteras(v.fronteras, locale) } : {}),
+      // Con qué licencia se entrega el fichero y dónde leer más (`lib/core/exportLicencia.ts`).
+      ...(v.licencia
+        ? {
+            licencia: {
+              fuentes: v.licencia.fuentes.map((f) => ({ credito: f.credito, licencia: f.licencia, url: f.url })),
+              resultante: licenciaResultante(v.licencia.fuentes, locale),
+            },
+            creditosUrl: urlLicencias(v.sitio),
+          }
+        : {}),
       nivel: v.nivel,
       exportado: hoy(),
       ...(cmp ? { comparacion: { eje: cmp.eje, a: cmp.etiquetaA, b: cmp.etiquetaB } } : {}),
@@ -392,6 +429,8 @@ export function componerPng(
     avisos?: readonly string[];
     /** Colores de la banda de créditos; por defecto, los del tema activo (el PNG sale como se ve). */
     colores?: { fondo: string; texto: string };
+    /** Dónde leer las licencias (`urlLicencias`), al final de la banda. */
+    url?: string | null;
   },
 ): HTMLCanvasElement | null {
   if (partes.length === 0) return null;
@@ -404,7 +443,7 @@ export function componerPng(
   const ctx = lienzo.getContext("2d");
   if (!ctx) return null;
   const FUENTE_BANDA = "16px system-ui, -apple-system, sans-serif";
-  const texto = [opts.rotulo, ...opts.creditos].filter(Boolean).join(" · ");
+  const texto = [opts.rotulo, ...opts.creditos, opts.url].filter(Boolean).join(" · ");
   let lineasBanda: string[] | null = null;
   if (opts.avisos?.length) {
     ctx.font = FUENTE_BANDA;
@@ -465,6 +504,7 @@ export async function exportarPngMapa(v: VistaExportable): Promise<boolean> {
     rotulo: v.comparacion?.rotulo,
     apilado,
     avisos: lineasDeExportacion(v.fronteras ?? [], localeDelDocumento()),
+    url: v.licencia ? urlLicencias(v.sitio) : null,
   });
   if (!lienzo) return false;
   return new Promise((resolve) => {

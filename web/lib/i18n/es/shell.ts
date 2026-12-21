@@ -3,6 +3,9 @@ export const shell = {
   // La última red de seguridad y el 404 de cada árbol (`components/ErrorApp.tsx`, `NoEncontrada.tsx`).
   errorApp: {
     titulo: "Histopos no ha podido arrancar",
+    // En producción no se enseña el mensaje interno del fallo: esto, o la referencia para buscarlo en el log.
+    cuerpo: "No se ha podido mostrar esta página. Prueba a recargar; si sigue pasando, vuelve al mapa.",
+    referencia: "No se ha podido mostrar esta página. Referencia del fallo: {digest}.",
     reintentar: "Reintentar",
     empezarDeCero: "Empezar de cero",
     noEncontrada: "Esta página no existe",

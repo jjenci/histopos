@@ -5,6 +5,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import { useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { QueryClientContext } from "@tanstack/react-query";
 import { registrarEspejo, registrarMapa } from "@/lib/map/instancia";
+import { ATRIBUCIONES_MAPA } from "@/lib/map/atribucion";
 import { TOKENS_POR_DEFECTO, rgbaDe, useTokensMapa, type TokensMapa } from "@/lib/map/tokensMapa";
 import { bordePorContraste } from "@/lib/map/bordeContraste";
 import { STYLE_URL, esFronteraAdministrativaBase, estiloReserva } from "@/lib/map/estilo";
@@ -1211,7 +1212,9 @@ export default function ElectionMap({
         // caja de España escrita aquí).
         bounds: cajaDeEncuadre(geom) ?? encuadreVacio,
         fitBoundsOptions: { padding: 40 },
-        attributionControl: { compact: true },
+        // La atribución del mapa base va explícita (`lib/map/atribucion.ts`): no depende de lo que
+        // declare el estilo del proveedor.
+        attributionControl: { compact: true, customAttribution: [...ATRIBUCIONES_MAPA] },
         // Una coropleta no se gira ni se inclina: con dos dedos (y sin brújula que lo
         // deshaga) el mapa quedaba torcido sin querer (§8). Zoom y desplazamiento, sí.
         dragRotate: false,

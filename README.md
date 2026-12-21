@@ -208,6 +208,8 @@ histopos/
   trabajar, convenciones y qué está abierto).
 - [docs/modelo-datos.md](docs/modelo-datos.md): el modelo dato × ubicación × tiempo y los esquemas.
 - [docs/arquitectura.md](docs/arquitectura.md): runtime, flujo de datos, rendimiento y operación.
+- [docs/despliegue.md](docs/despliegue.md): publicar en un dominio propio con Cloudflare Tunnel,
+  sin abrir puertos; lo que el servidor exige en producción.
 - [docs/nucleo.md](docs/nucleo.md): vocabulario y contrato del núcleo; módulos de dominio.
 - [docs/generalizacion.md](docs/generalizacion.md) e
   [inventario](docs/generalizacion-inventario.md): el plan para quitar los casos a medida.

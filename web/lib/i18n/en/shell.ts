@@ -4,6 +4,8 @@ import type { DeepString } from "../tipos";
 export const shell: DeepString<typeof Es> = {
   errorApp: {
     titulo: "Histopos could not start",
+    cuerpo: "This page could not be shown. Try reloading; if it keeps happening, go back to the map.",
+    referencia: "This page could not be shown. Error reference: {digest}.",
     reintentar: "Retry",
     empezarDeCero: "Start over",
     noEncontrada: "This page does not exist",
