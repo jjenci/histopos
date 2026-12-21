@@ -1,0 +1,25 @@
+# peticion	ind-deuda_pde_pib-ccaa
+# ruta	/api/indicadores?dim={"normalizacion":"pct_del_pib"}&indicador=deuda_pde_pib&nivel=ccaa
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	{"dataset":null,"fuente":null,"indicador":"deuda_pde_pib","licencia":{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"bde_estadisticas","redistribuible":true},"nivel":"ccaa","periodo":"2026-T1"}
+## items	17
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+01						{"serieId":452734,"valor":0.01}
+02						{"serieId":452752,"valor":0.09}
+03						{"serieId":452753,"valor":0}
+04						{"serieId":452740,"valor":0}
+05						{"serieId":452724,"valor":10.51}
+06						{"serieId":452747,"valor":16.92}
+07						{"serieId":452726,"valor":0}
+08						{"serieId":452725,"valor":0}
+09						{"serieId":452735,"valor":0.43}
+10						{"serieId":452766,"valor":0}
+11						{"serieId":452755,"valor":0}
+12						{"serieId":452769,"valor":13.98}
+13						{"serieId":452739,"valor":11.95}
+14						{"serieId":452763,"valor":31.06}
+15						{"serieId":452727,"valor":0.2}
+16						{"serieId":452728,"valor":0.07}
+17						{"serieId":452723,"valor":0}

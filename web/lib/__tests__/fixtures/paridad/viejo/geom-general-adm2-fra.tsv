@@ -1,0 +1,104 @@
+# peticion	geom-general-adm2-fra
+# ruta	/api/geom?nivel=adm2&ambitoNivel=pais&ambitoCodigo=FRA
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"ambito":{"codigo":"FRA","nombre":"Francia"},"type":"FeatureCollection"}
+## features	96
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+ADM:27600	Ain	ADM:503	178	5790	4.728,45.611,6.170,46.520	{"entidad_id":583944,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27601	Aisne	ADM:497	312	7400	2.958,48.838,4.256,50.070	{"entidad_id":583922,"n_hijos":5,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27602	Corse-du-Sud	ADM:505	268	4010	8.540,41.366,9.406,42.381	{"entidad_id":583976,"n_hijos":2,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27603	Haute-Corse	ADM:505	174	4700	8.574,41.832,9.560,43.012	{"entidad_id":583965,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27604	Allier	ADM:503	254	7380	2.277,45.931,4.006,46.804	{"entidad_id":583906,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27605	Alpes-de-Haute-Provence	ADM:504	215	7000	5.499,43.668,6.970,44.660	{"entidad_id":583973,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27606	Hautes-Alpes	ADM:504	223	5690	5.418,44.186,7.078,45.127	{"entidad_id":583926,"n_hijos":2,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27607	Alpes-Maritimes	ADM:504	180	4280	6.636,43.480,7.717,44.363	{"entidad_id":583972,"n_hijos":2,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27608	Ardèche	ADM:503	190	5560	3.861,44.264,4.886,45.366	{"entidad_id":583941,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27609	Ardennes	ADM:498	200	5240	4.024,49.227,5.393,50.169	{"entidad_id":583907,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27610	Ariège	ADM:502	204	4920	0.826,42.572,2.176,43.316	{"entidad_id":583923,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27611	Aube	ADM:498	215	6020	3.384,47.924,4.865,48.717	{"entidad_id":583890,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27612	Aude	ADM:502	238	6300	1.688,42.649,3.240,43.460	{"entidad_id":583950,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27613	Aveyron	ADM:502	269	8770	1.841,43.691,3.452,44.941	{"entidad_id":583984,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27614	Bouches-du-Rhône	ADM:504	339	4990	4.230,43.161,5.813,43.924	{"entidad_id":583935,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27615	Calvados	ADM:496	238	5580	-1.160,48.752,0.446,49.430	{"entidad_id":583929,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27616	Cantal	ADM:503	246	5770	2.063,44.616,3.370,45.479	{"entidad_id":583912,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27617	Charente	ADM:501	252	5970	-0.463,45.192,0.947,46.141	{"entidad_id":583891,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27618	Charente-Maritime	ADM:501	360	6890	-1.563,45.090,0.005,46.371	{"entidad_id":583966,"n_hijos":5,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27619	Cher	ADM:494	222	7310	1.774,46.421,3.080,47.629	{"entidad_id":583959,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27620	Corrèze	ADM:501	232	5910	1.227,44.922,2.529,45.765	{"entidad_id":583968,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27621	Côte-d'Or	ADM:495	296	8800	4.065,46.900,5.519,48.031	{"entidad_id":583927,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27622	Côtes d'Armor	ADM:500	434	6960	-3.666,48.033,-1.909,48.881	{"entidad_id":583925,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27623	Creuse	ADM:501	219	5600	1.373,45.664,2.611,46.455	{"entidad_id":583982,"n_hijos":2,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27624	Dordogne	ADM:501	267	9230	-0.041,44.572,1.448,45.715	{"entidad_id":583937,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27625	Doubs	ADM:495	199	5260	5.699,46.554,7.060,47.580	{"entidad_id":583978,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27626	Drôme	ADM:503	257	6560	4.649,44.116,5.830,45.344	{"entidad_id":583942,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27627	Eure	ADM:496	259	6020	0.297,48.666,1.803,49.485	{"entidad_id":583921,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27628	Eure-et-Loir	ADM:494	250	5930	0.756,47.954,1.995,48.941	{"entidad_id":583964,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27629	Gard	ADM:502	272	5870	3.262,43.463,4.844,44.460	{"entidad_id":583945,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27630	Haute-Garonne	ADM:502	353	6360	0.442,42.691,2.048,43.922	{"entidad_id":583943,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27631	Gers	ADM:502	238	6300	-0.282,43.311,1.202,44.080	{"entidad_id":583903,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27632	Gironde	ADM:501	253	10000	-1.260,44.194,0.315,45.568	{"entidad_id":583910,"n_hijos":6,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27633	Hérault	ADM:502	230	6230	2.540,43.213,4.194,43.973	{"entidad_id":583977,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27634	Ille-et-Vilaine	ADM:500	270	6840	-2.289,47.632,-1.016,48.712	{"entidad_id":583938,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27635	Indre	ADM:494	207	6900	0.867,46.347,2.204,47.278	{"entidad_id":583901,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27636	Indre-et-Loire	ADM:494	198	6150	0.053,46.737,1.366,47.710	{"entidad_id":583952,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27637	Isère	ADM:503	246	7880	4.742,44.696,6.359,45.883	{"entidad_id":583917,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27638	Jura	ADM:495	227	5050	5.252,46.261,6.207,47.306	{"entidad_id":583914,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27639	Landes	ADM:501	192	9350	-1.522,43.487,0.136,44.532	{"entidad_id":583916,"n_hijos":2,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27640	Loir-et-Cher	ADM:494	251	6410	0.580,47.186,2.248,48.133	{"entidad_id":583934,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27641	Loire	ADM:503	235	4800	3.688,45.231,4.760,46.276	{"entidad_id":583936,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27642	Haute-Loire	ADM:503	243	5000	3.083,44.744,4.491,45.427	{"entidad_id":583981,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27643	Loire-Atlantique	ADM:499	255	6960	-2.559,46.860,-0.947,47.835	{"entidad_id":583940,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27644	Loiret	ADM:494	264	6810	1.512,47.483,3.129,48.345	{"entidad_id":583918,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27645	Lot	ADM:502	207	5230	0.982,44.203,2.211,45.047	{"entidad_id":583908,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27646	Lot-et-Garonne	ADM:501	214	5380	-0.141,43.973,1.078,44.765	{"entidad_id":583958,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27647	Lozère	ADM:502	185	5180	2.982,44.110,3.998,44.976	{"entidad_id":583961,"n_hijos":2,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27648	Maine-et-Loire	ADM:499	241	7170	-1.354,46.969,0.235,47.810	{"entidad_id":583902,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27649	Manche	ADM:496	307	5990	-1.947,48.460,-0.735,49.727	{"entidad_id":583971,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27650	Marne	ADM:498	252	8180	3.396,48.517,5.040,49.408	{"entidad_id":583898,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27651	Haute-Marne	ADM:498	250	6260	4.627,47.577,5.891,48.689	{"entidad_id":583899,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27652	Mayenne	ADM:499	202	5210	-1.238,47.733,-0.049,48.568	{"entidad_id":583951,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27653	Meurthe-et-Moselle	ADM:498	381	5280	5.426,48.349,7.123,49.563	{"entidad_id":583894,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27654	Meuse	ADM:498	258	6230	4.888,48.409,5.854,49.617	{"entidad_id":583948,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27655	Moselle	ADM:498	337	6250	5.892,48.527,7.640,49.515	{"entidad_id":583905,"n_hijos":5,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27656	Nièvre	ADM:495	215	6860	2.845,46.651,4.232,47.588	{"entidad_id":583949,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27657	Nord	ADM:497	295	5740	2.089,49.969,4.228,51.089	{"entidad_id":583924,"n_hijos":6,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27658	Oise	ADM:497	338	5890	1.689,49.060,3.165,49.764	{"entidad_id":583979,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27659	Orne	ADM:496	255	6140	-0.861,48.180,0.976,48.973	{"entidad_id":583892,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27660	Pas-de-Calais	ADM:497	264	6690	1.557,50.020,3.188,51.003	{"entidad_id":583960,"n_hijos":7,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27661	Puy-de-Dôme	ADM:503	240	8010	2.388,45.287,3.985,46.256	{"entidad_id":583915,"n_hijos":5,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27662	Pyrénées-Atlantiques	ADM:501	246	7690	-1.790,42.778,0.030,43.597	{"entidad_id":583980,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27663	Hautes-Pyrénées	ADM:502	208	4520	-0.327,42.674,0.646,43.613	{"entidad_id":583975,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27664	Pyrénées-Orientales	ADM:502	179	4110	1.722,42.332,3.174,42.919	{"entidad_id":583956,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27665	Bas-Rhin	ADM:498	188	4800	6.941,48.120,8.233,49.078	{"entidad_id":583928,"n_hijos":5,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27666	Haut-Rhin	ADM:498	109	3530	6.841,47.421,7.622,48.310	{"entidad_id":583930,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27667	Rhône	ADM:503	177	3250	4.244,45.454,5.160,46.306	{"entidad_id":583896,"n_hijos":2,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27668	Haute-Saône	ADM:495	219	5390	5.367,47.253,6.824,48.024	{"entidad_id":583931,"n_hijos":2,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27669	Saône-et-Loire	ADM:495	342	8610	3.623,46.156,5.465,47.154	{"entidad_id":583911,"n_hijos":5,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27670	Sarthe	ADM:499	207	6240	-0.448,47.568,0.917,48.485	{"entidad_id":583963,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27671	Savoie	ADM:503	207	6280	5.623,45.052,7.185,45.938	{"entidad_id":583913,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27672	Haute-Savoie	ADM:503	148	4860	5.805,45.682,7.044,46.457	{"entidad_id":583962,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27673	Paris	ADM:493	21	101	2.225,48.816,2.470,48.902	{"entidad_id":583939,"n_hijos":1,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27674	Seine-Maritime	ADM:496	201	6290	0.066,49.251,1.791,50.072	{"entidad_id":583947,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27675	Seine-et-Marne	ADM:493	251	5930	2.392,48.120,3.559,49.118	{"entidad_id":583919,"n_hijos":5,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27676	Yvelines	ADM:493	157	2300	1.446,48.439,2.229,49.085	{"entidad_id":583955,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27677	Deux-Sèvres	ADM:501	289	6040	-0.903,45.970,0.220,47.108	{"entidad_id":583957,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27678	Somme	ADM:497	295	6180	1.380,49.572,3.202,50.366	{"entidad_id":583920,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27679	Tarn	ADM:502	202	5780	1.535,43.383,2.937,44.201	{"entidad_id":583946,"n_hijos":2,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27680	Tarn-et-Garonne	ADM:502	251	3730	0.738,43.768,2.001,44.393	{"entidad_id":583954,"n_hijos":2,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27681	Var	ADM:504	281	5980	5.656,43.029,6.933,43.809	{"entidad_id":583932,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27682	Vaucluse	ADM:504	115	3580	4.650,43.659,5.757,44.432	{"entidad_id":583983,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27683	Vendée	ADM:499	286	6760	-2.401,46.267,-0.538,47.085	{"entidad_id":583893,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27684	Vienne	ADM:501	265	7040	-0.105,46.048,1.213,47.176	{"entidad_id":583974,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27685	Haute-Vienne	ADM:501	276	5560	0.629,45.437,1.911,46.402	{"entidad_id":583953,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27686	Vosges	ADM:498	264	5890	5.394,47.813,7.198,48.514	{"entidad_id":583900,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27687	Yonne	ADM:495	299	7450	2.848,47.311,4.340,48.399	{"entidad_id":583969,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27688	Territoire de Belfort	ADM:495	64	613	6.757,47.434,7.143,47.825	{"entidad_id":583904,"n_hijos":1,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27689	Essonne	ADM:493	145	1820	1.914,48.285,2.586,48.776	{"entidad_id":583985,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27690	Hauts-de-Seine	ADM:493	45	176	2.146,48.729,2.335,48.951	{"entidad_id":583895,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27691	Seine-Saint-Denis	ADM:493	37	234	2.290,48.810,2.603,49.011	{"entidad_id":583967,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27692	Val-de-Marne	ADM:493	46	247	2.309,48.688,2.616,48.861	{"entidad_id":583970,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27693	Val-d'Oise	ADM:493	124	1260	1.609,48.909,2.595,49.241	{"entidad_id":583909,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27694	Finistère	ADM:500	745	6730	-5.141,47.763,-3.387,48.728	{"entidad_id":583897,"n_hijos":4,"nivel_adm":2,"pais_iso3":"FRA"}
+ADM:27695	Morbihan	ADM:500	590	6810	-3.735,47.280,-2.035,48.207	{"entidad_id":583933,"n_hijos":3,"nivel_adm":2,"pais_iso3":"FRA"}

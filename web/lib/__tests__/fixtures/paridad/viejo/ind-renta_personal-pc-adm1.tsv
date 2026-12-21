@@ -1,0 +1,59 @@
+# peticion	ind-renta_personal-pc-adm1
+# ruta	/api/indicadores?dim={"normalizacion":"per_capita"}&indicador=renta_personal&nivel=adm1
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	{"dataset":null,"fuente":null,"indicador":"renta_personal","licencia":{"clasificacion":"inferida","comercial":true,"copyleft":false,"derivable":true,"fuente":"bea_regional","redistribuible":true},"nivel":"adm1","periodo":"2025"}
+## items	51
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+ADM:130						{"codigo_dato":"US-MS","serieId":641312,"valor":54433}
+ADM:131						{"codigo_dato":"US-NC","serieId":641314,"valor":68274}
+ADM:133						{"codigo_dato":"US-OK","serieId":641323,"valor":66055}
+ADM:134						{"codigo_dato":"US-VA","serieId":641332,"valor":80903}
+ADM:138						{"codigo_dato":"US-WV","serieId":641336,"valor":58217}
+ADM:139						{"codigo_dato":"US-LA","serieId":641305,"valor":64103}
+ADM:140						{"codigo_dato":"US-MI","serieId":641309,"valor":67245}
+ADM:141						{"codigo_dato":"US-MA","serieId":641306,"valor":98700}
+ADM:142						{"codigo_dato":"US-ID","serieId":641300,"valor":64200}
+ADM:143						{"codigo_dato":"US-FL","serieId":641296,"valor":78345}
+ADM:144						{"codigo_dato":"US-NE","serieId":641316,"valor":76055}
+ADM:145						{"codigo_dato":"US-WA","serieId":641334,"valor":88944}
+ADM:146						{"codigo_dato":"US-NM","serieId":641319,"valor":62089}
+ADM:149						{"codigo_dato":"US-SD","serieId":641328,"valor":78999}
+ADM:150						{"codigo_dato":"US-TX","serieId":641330,"valor":73156}
+ADM:151						{"codigo_dato":"US-CA","serieId":641291,"valor":90957}
+ADM:152						{"codigo_dato":"US-AL","serieId":641288,"valor":59754}
+ADM:153						{"codigo_dato":"US-GA","serieId":641297,"valor":65111}
+ADM:154						{"codigo_dato":"US-PA","serieId":641325,"valor":75370}
+ADM:156						{"codigo_dato":"US-MO","serieId":641311,"valor":69836}
+ADM:158						{"codigo_dato":"US-TN","serieId":641329,"valor":69274}
+ADM:159						{"codigo_dato":"US-WY","serieId":641337,"valor":91109}
+ADM:160						{"codigo_dato":"US-NY","serieId":641321,"valor":91504}
+ADM:163						{"codigo_dato":"US-NV","serieId":641320,"valor":73767}
+ADM:169						{"codigo_dato":"US-IL","serieId":641301,"valor":78987}
+ADM:175						{"codigo_dato":"US-VT","serieId":641333,"valor":75723}
+ADM:176						{"codigo_dato":"US-MT","serieId":641313,"valor":72066}
+ADM:181						{"codigo_dato":"US-IA","serieId":641299,"valor":67321}
+ADM:182						{"codigo_dato":"US-SC","serieId":641327,"valor":63435}
+ADM:183						{"codigo_dato":"US-NH","serieId":641317,"valor":88145}
+ADM:184						{"codigo_dato":"US-AZ","serieId":641290,"valor":68373}
+ADM:185						{"codigo_dato":"US-DC","serieId":641294,"valor":119772}
+ADM:195						{"codigo_dato":"US-NJ","serieId":641318,"valor":89720}
+ADM:196						{"codigo_dato":"US-MD","serieId":641307,"valor":82387}
+ADM:197						{"codigo_dato":"US-ME","serieId":641308,"valor":71742}
+ADM:198						{"codigo_dato":"US-HI","serieId":641298,"valor":76966}
+ADM:199						{"codigo_dato":"US-DE","serieId":641295,"valor":68630}
+ADM:204						{"codigo_dato":"US-RI","serieId":641326,"valor":75233}
+ADM:210						{"codigo_dato":"US-KY","serieId":641304,"valor":60835}
+ADM:211						{"codigo_dato":"US-OH","serieId":641322,"valor":67584}
+ADM:212						{"codigo_dato":"US-WI","serieId":641335,"valor":71219}
+ADM:213						{"codigo_dato":"US-OR","serieId":641324,"valor":73283}
+ADM:216						{"codigo_dato":"US-ND","serieId":641315,"valor":77438}
+ADM:219						{"codigo_dato":"US-AR","serieId":641289,"valor":61697}
+ADM:221						{"codigo_dato":"US-IN","serieId":641302,"valor":66455}
+ADM:222						{"codigo_dato":"US-MN","serieId":641310,"valor":78197}
+ADM:223						{"codigo_dato":"US-CT","serieId":641293,"valor":102307}
+ADM:60						{"codigo_dato":"US-CO","serieId":641292,"valor":86342}
+ADM:75						{"codigo_dato":"US-UT","serieId":641331,"valor":70323}
+ADM:97						{"codigo_dato":"US-KS","serieId":641303,"valor":69149}
+ADM:98						{"codigo_dato":"US-AK","serieId":641287,"valor":80510}

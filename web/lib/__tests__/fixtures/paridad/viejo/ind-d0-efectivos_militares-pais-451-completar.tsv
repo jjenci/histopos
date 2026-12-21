@@ -1,0 +1,10 @@
+# peticion	ind-d0-efectivos_militares-pais-451-completar
+# ruta	/api/indicadores?completar=1&entidad=1&indicador=efectivos_militares&nivel=pais
+# resumen	dato
+# estado	451
+# content-type	application/json
+# cache-control	no-store
+# dato.error	"licencia"
+# dato.flag	"redistribuible"
+# dato.fuente	"wmeat_state_gov"
+# dato.licencia	{"clasificacion":null,"comercial":null,"copyleft":null,"derivable":null,"fuente":"wmeat_state_gov","redistribuible":null}

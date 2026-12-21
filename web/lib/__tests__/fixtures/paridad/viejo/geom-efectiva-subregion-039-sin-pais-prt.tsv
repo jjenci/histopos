@@ -1,0 +1,9 @@
+# peticion	geom-efectiva-subregion-039-sin-pais-prt
+# ruta	/api/geom/efectiva?codigo=039&nivel=subregion&simplify=0.05&sin=pais:PRT
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+039	Europa Meridional		1698	1210000	-18.160,27.639,28.231,47.092	{"con":0,"efectiva":true,"sin":1}

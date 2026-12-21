@@ -1,0 +1,9 @@
+# peticion	geom-efectiva-general-virtual-con-ccaa-09-10-clave
+# ruta	/api/geom/efectiva?con=id:283089,id:283091&simplify=0.02&ubicacion=VIR:pc
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"cartografia":{"conFecha":false,"id":"ign_es"},"tolerancia":0.02,"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+VIR:pc			3687	55500	-1.522,37.844,3.333,42.855	{"con":2,"efectiva":true,"profundidad":null,"sin":0}

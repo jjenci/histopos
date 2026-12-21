@@ -1,0 +1,9 @@
+# peticion	geom-efectiva-virtual-ccaa-con-provincia-24
+# ruta	/api/geom/efectiva?codigo=VIR:leon&con=provincia:24&nivel=ccaa&simplify=0.01
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+VIR:leon			163	15600	-7.077,42.032,-4.734,43.238	{"con":1,"efectiva":true,"sin":0}

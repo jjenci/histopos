@@ -1,0 +1,2287 @@
+{
+  "cartografias": [
+    {
+      "id": "openhistoricalmap",
+      "interpretacion": null,
+      "esquemas": []
+    },
+    {
+      "id": "cliopatria",
+      "interpretacion": "cliopatria",
+      "esquemas": [
+        "cliopatria"
+      ]
+    },
+    {
+      "id": "cshapes_2_0",
+      "interpretacion": "cshapes_2_0",
+      "esquemas": [
+        "cshapes_gw"
+      ]
+    },
+    {
+      "id": "historical_basemaps",
+      "interpretacion": "historical_basemaps",
+      "esquemas": [
+        "hbm_name"
+      ]
+    }
+  ],
+  "reglasEnBd": true,
+  "indicadores": {
+    "acceso_electricidad": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      },
+      "expresionDefecto": {
+        "normalizacion": "pct_de_poblacion"
+      }
+    },
+    "ahorro_nacional_bruto": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      },
+      "expresionDefecto": {
+        "normalizacion": "pct_del_pib"
+      }
+    },
+    "alfabetizacion": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      },
+      "expresionDefecto": {
+        "grupo_edad": "15_mas",
+        "normalizacion": "pct_de_poblacion"
+      }
+    },
+    "apertura_comercial": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      },
+      "expresionDefecto": {
+        "normalizacion": "pct_del_pib"
+      }
+    },
+    "brecha_produccion": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "cajeros_100k_adultos": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "capacidad_electrica": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "co2": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      },
+      "expresionDefecto": {
+        "normalizacion": "per_capita"
+      }
+    },
+    "comercio_minorista_volumen": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "comercio_mundial_volumen_var": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "competitividad": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "conflictos_activos": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "consumo_electricidad": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "crecimiento_pib_real": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "credito_aapp_osr_bde": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "cuentas_deposito_1000_adultos": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "cuentas_dinero_movil_1000_adultos": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "cuna_fiscal": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "cuota_pib_mundial_ppa": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "cuota_renta_decil_superior": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "defunciones": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "democracia_deliberativa_vdem": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "democracia_electoral_vdem": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "democracia_igualitaria_vdem": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "democracia_liberal_vdem": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "democracia_participativa_vdem": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "depositos_bancarios_pct_pib": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "deuda_empresas_no_financieras": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "deuda_empresas_no_financieras_prestamos_valores": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "deuda_externa": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "deuda_gobierno_central": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "deuda_hogares": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "deuda_hogares_prestamos_valores": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "deuda_pde": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "deuda_pde_pib": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoDimensiones": {
+          "normalizacion": "total",
+          "conversion": "ninguna",
+          "precios": "corrientes",
+          "moneda": "EUR"
+        },
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "deuda_privada": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "deuda_privada_prestamos_valores": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "deuda_publica_bruta": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "deuda_publica_neta": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "deuda_sector_publico": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "deuda_sector_publico_no_financiero": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "deuda_viva_municipal": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "divorcios": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "edad_mediana": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "efectivos_aire": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "efectivos_armada": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "efectivos_ejercito": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "efectivos_militares": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "efectivos_otras_fuerzas": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "efectivos_paramilitares": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "emisiones_ch4": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "empleo": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "epa_tasa_actividad": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "epa_tasa_paro": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "esperanza_vida": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "exportaciones": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      },
+      "expresionDefecto": {
+        "normalizacion": "pct_del_pib"
+      }
+    },
+    "exportaciones_bienes_volumen_var": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "exportaciones_volumen_var": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "fecundidad": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "formacion_bruta_capital": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      },
+      "expresionDefecto": {
+        "normalizacion": "pct_del_pib"
+      }
+    },
+    "gasto_asuntos_economicos_pct_pib": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "gasto_defensa_pct_pib": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "gasto_educacion": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      },
+      "expresionDefecto": {
+        "normalizacion": "pct_del_pib"
+      }
+    },
+    "gasto_medio_ambiente_pct_pib": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "gasto_militar_est": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "gasto_militar_pib_est": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "gasto_ocio_cultura_pct_pib": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "gasto_orden_publico_pct_pib": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "gasto_proteccion_social_pct_pib": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "gasto_publico": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "gasto_publico_primario": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "gasto_salud_publico_pct_pib": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "gasto_sanitario": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      },
+      "expresionDefecto": {
+        "normalizacion": "pct_del_pib"
+      }
+    },
+    "gasto_servicios_generales_pct_pib": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "gasto_vivienda_pct_pib": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "generacion_electricidad": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "gini": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "idh": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "idh_ajustado_desigualdad": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "idh_presion_planetaria": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "importaciones": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      },
+      "expresionDefecto": {
+        "normalizacion": "pct_del_pib"
+      }
+    },
+    "importaciones_bienes_volumen_var": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "importaciones_volumen_var": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "indice_desarrollo_genero": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_desigualdad_genero": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_innovacion_global": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_percepcion_corrupcion": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_aceites_vegetales": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_alimentos": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_alimentos_bebidas": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_azucar": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_bebidas": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_cafe": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_carbon": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_carne": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_cereales": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_energia": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_gas_natural": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_lana": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_madera": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_madera_blanda": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_madera_dura": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_materiales_industriales": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_materias_agricolas": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_materias_primas": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_metales": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_no_combustibles": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_pescado_marisco": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "indice_precios_petroleo": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "inflacion": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "inflacion_fin_periodo": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "ingresos_publicos": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "ingresos_tributarios": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "interes_demora_comercial": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "interes_demora_tributario": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "interes_legal_dinero": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "intereses_deuda_publica": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "ipc": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      },
+      "ordenDestacado": 3
+    },
+    "ipca_variacion_anual": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "ipi": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "ipri": {
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "irph": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "irs": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "matriculaciones_turismos": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "matrimonios": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "mibor_1a": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "migracion_neta": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "migrantes_internacionales": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      },
+      "expresionDefecto": {
+        "normalizacion": "total"
+      }
+    },
+    "mortalidad_bruta": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "muertes_combate": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "muertes_conflicto": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "nacimientos": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "natalidad_bruta": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "oficinas_bancarias_100k_adultos": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "paro_registrado": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "pib": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      },
+      "expresionDefecto": {
+        "moneda": "USD",
+        "precios": "corrientes",
+        "conversion": "mercado",
+        "normalizacion": "total"
+      },
+      "ordenDestacado": 2
+    },
+    "poblacion": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      },
+      "expresionDefecto": {
+        "zona": null,
+        "metodo": null,
+        "grupo_edad": null,
+        "normalizacion": "total"
+      },
+      "ordenDestacado": 1
+    },
+    "precio_aceite_colza": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_aceite_girasol": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_aceite_oliva": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_aceite_palma": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_aceite_soja": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_algodon": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_aluminio": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_arroz": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_azucar_eeuu": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_azucar_mundial": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_cacahuete": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_cacao": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_cafe_arabica": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_cafe_robusta": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_carbon_australia": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_carbon_sudafrica": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_carburante": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      },
+      "expresionDefecto": {
+        "carburante": "gasolina_95"
+      }
+    },
+    "precio_carburante_sin_impuestos": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      },
+      "expresionDefecto": {
+        "carburante": "gasolina_95"
+      }
+    },
+    "precio_caucho": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_cebada": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_cobre": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_cordero": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_electricidad_hogares": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "precio_electricidad_hogares_sin_impuestos": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "precio_estano": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_gamba": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_gas_natural_eeuu": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_gas_natural_europa": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_gnl_asia": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_harina_pescado": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_harina_soja": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_lana_fina": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_lana_gruesa": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_madera_aserrada_blanda": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_madera_aserrada_dura": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_maiz": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_mineral_hierro": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_naranja": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_niquel": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_petroleo_brent": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_petroleo_dubai": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_petroleo_medio": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_petroleo_wti": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_pieles": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_platano": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_plomo": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_pollo": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_porcino": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_salmon": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_soja": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_te": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_trigo": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_troncos_blandos": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_troncos_duros": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_uranio": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_vacuno": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "precio_zinc": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "prestamos_bancarios_pct_pib": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "prestatarios_1000_adultos": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "presupuesto": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "prima_riesgo": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "produccion_crudo": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "remesas_enviadas": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "remesas_recibidas": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "rendimiento_bono_10a": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "rendimiento_deuda_2_6a": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "renta": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "renta_disponible_hogares": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "renta_personal": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      },
+      "expresionDefecto": {
+        "normalizacion": "per_capita"
+      }
+    },
+    "reservas_internacionales": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "reservas_meses_importaciones": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "reservas_metrica_ara": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "reservas_sobre_deuda_corto_plazo": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "reservas_sobre_m2": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "rnb": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      },
+      "expresionDefecto": {
+        "moneda": "USD",
+        "precios": "corrientes",
+        "conversion": "atlas",
+        "normalizacion": "per_capita"
+      }
+    },
+    "salario_minimo": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "saldo_ajustado_ciclo": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "saldo_cuenta_corriente": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      },
+      "expresionDefecto": {
+        "normalizacion": "pct_del_pib"
+      }
+    },
+    "saldo_estructural": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "saldo_exterior": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    "saldo_fiscal": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "saldo_primario": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "saldo_primario_ajustado_ciclo": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "superficie": {
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      },
+      "expresionDefecto": {
+        "normalizacion": "total"
+      }
+    },
+    "tasa_divorcios": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "tasa_nupcialidad": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "tasa_paro": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "tasa_paro_mensual": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "tasa_paro_oit": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "tasa_pobreza": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      },
+      "expresionDefecto": {
+        "normalizacion": "pct_de_poblacion",
+        "umbral_pobreza": "3_00_ppa2021"
+      }
+    },
+    "tasa_riesgo_pobreza": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "tipo_cambio": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "tipo_cambio_eur": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "tipo_cambio_usd": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "tipo_interes": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "tipo_interes_oficial": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    "tipo_interes_real_deuda": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    "uso_internet_pct": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    "valor_anadido": {
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      },
+      "expresionDefecto": {
+        "sector": "industria",
+        "normalizacion": "pct_del_pib"
+      }
+    }
+  },
+  "ejes": [
+    {
+      "eje": "normalizacion",
+      "valor": "indice",
+      "ordenEje": 1,
+      "magnitud": "indice",
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    },
+    {
+      "eje": "normalizacion",
+      "valor": "pct_de_poblacion",
+      "ordenEje": 1,
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion",
+        "pesoDimensiones": {
+          "normalizacion": "total"
+        }
+      }
+    },
+    {
+      "eje": "normalizacion",
+      "valor": "pct_del_pib",
+      "ordenEje": 1,
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoDimensiones": {
+          "normalizacion": "total"
+        },
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    {
+      "eje": "normalizacion",
+      "valor": "per_capita",
+      "ordenEje": 1,
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion"
+      }
+    },
+    {
+      "eje": "normalizacion",
+      "valor": "por_km2",
+      "ordenEje": 1,
+      "magnitud": "intensiva",
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "superficie"
+      }
+    },
+    {
+      "eje": "normalizacion",
+      "valor": "total",
+      "ordenEje": 1,
+      "magnitud": "extensiva",
+      "regla": {
+        "agregacion": "suma"
+      }
+    },
+    {
+      "eje": "moneda",
+      "valor": "LCU",
+      "ordenEje": 5,
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    }
+  ],
+  "expresiones": [
+    {
+      "indicador": "deuda_pde_pib",
+      "cuando": {
+        "normalizacion": "pct_del_pib"
+      },
+      "orden": 2,
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "pib",
+        "pesoDimensiones": {
+          "normalizacion": "total",
+          "conversion": "ninguna",
+          "precios": "corrientes",
+          "moneda": "EUR"
+        },
+        "pesoHereda": [
+          "frecuencia"
+        ]
+      }
+    },
+    {
+      "indicador": "esperanza_vida",
+      "cuando": {
+        "sexo": "mujeres"
+      },
+      "orden": 4,
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion",
+        "pesoDimensiones": {
+          "normalizacion": "total",
+          "sexo": "mujeres"
+        }
+      }
+    },
+    {
+      "indicador": "esperanza_vida",
+      "cuando": {
+        "sexo": "hombres"
+      },
+      "orden": 5,
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion",
+        "pesoDimensiones": {
+          "normalizacion": "total",
+          "sexo": "hombres"
+        }
+      }
+    },
+    {
+      "indicador": "pib",
+      "cuando": {
+        "normalizacion": "per_capita",
+        "conversion": "ppa",
+        "precios": "constantes",
+        "anyo_base": "2011"
+      },
+      "orden": 1,
+      "regla": {
+        "agregacion": "media_ponderada",
+        "pesoIndicador": "poblacion",
+        "pesoDimensiones": {
+          "normalizacion": "total",
+          "metodo": "estimacion_historica"
+        }
+      }
+    },
+    {
+      "indicador": "tasa_pobreza",
+      "cuando": {
+        "umbral_pobreza": "nacional"
+      },
+      "orden": 3,
+      "regla": {
+        "agregacion": "no_agregable"
+      }
+    }
+  ],
+  "alias": {
+    "alfabetizacion_adultos_pct": {
+      "codigo": "alfabetizacion",
+      "dimensiones": {
+        "grupo_edad": "15_mas",
+        "normalizacion": "pct_de_poblacion"
+      }
+    },
+    "alfabetizacion_jovenes_pct": {
+      "codigo": "alfabetizacion",
+      "dimensiones": {
+        "grupo_edad": "15_24",
+        "normalizacion": "pct_de_poblacion"
+      }
+    },
+    "co2_per_capita": {
+      "codigo": "co2",
+      "dimensiones": {
+        "normalizacion": "per_capita"
+      }
+    },
+    "densidad": {
+      "codigo": "poblacion",
+      "dimensiones": {
+        "normalizacion": "por_km2"
+      }
+    },
+    "gasto_educacion_pct_pib": {
+      "codigo": "gasto_educacion",
+      "dimensiones": {
+        "normalizacion": "pct_del_pib"
+      }
+    },
+    "gasto_sanitario_pct_pib": {
+      "codigo": "gasto_sanitario",
+      "dimensiones": {
+        "normalizacion": "pct_del_pib"
+      }
+    },
+    "pib_eur": {
+      "codigo": "pib",
+      "dimensiones": {
+        "moneda": "EUR",
+        "precios": "corrientes",
+        "conversion": "ninguna",
+        "normalizacion": "total"
+      }
+    },
+    "pib_indice": {
+      "codigo": "pib",
+      "dimensiones": {
+        "precios": "encadenados",
+        "frecuencia": "trimestral",
+        "normalizacion": "indice"
+      }
+    },
+    "pib_per_capita": {
+      "codigo": "pib",
+      "dimensiones": {
+        "moneda": "USD",
+        "precios": "corrientes",
+        "conversion": "mercado",
+        "normalizacion": "per_capita"
+      }
+    },
+    "pib_per_capita_eur": {
+      "codigo": "pib",
+      "dimensiones": {
+        "moneda": "EUR",
+        "precios": "corrientes",
+        "conversion": "ninguna",
+        "normalizacion": "per_capita"
+      }
+    },
+    "pib_per_capita_ppa_2011": {
+      "codigo": "pib",
+      "dimensiones": {
+        "moneda": "int$",
+        "precios": "constantes",
+        "anyo_base": "2011",
+        "conversion": "ppa",
+        "normalizacion": "per_capita"
+      }
+    },
+    "pib_ppp": {
+      "codigo": "pib",
+      "dimensiones": {
+        "moneda": "int$",
+        "precios": "corrientes",
+        "conversion": "ppa",
+        "normalizacion": "total"
+      }
+    },
+    "pib_ppp_per_capita": {
+      "codigo": "pib",
+      "dimensiones": {
+        "moneda": "int$",
+        "precios": "corrientes",
+        "conversion": "ppa",
+        "normalizacion": "per_capita"
+      }
+    },
+    "pib_real_2011": {
+      "codigo": "pib",
+      "dimensiones": {
+        "moneda": "int$",
+        "precios": "constantes",
+        "anyo_base": "2011",
+        "conversion": "ppa",
+        "normalizacion": "total"
+      }
+    },
+    "poblacion_0_14_pct": {
+      "codigo": "poblacion",
+      "dimensiones": {
+        "grupo_edad": "0_14",
+        "normalizacion": "pct_de_poblacion"
+      }
+    },
+    "poblacion_15_64_pct": {
+      "codigo": "poblacion",
+      "dimensiones": {
+        "grupo_edad": "15_64",
+        "normalizacion": "pct_de_poblacion"
+      }
+    },
+    "poblacion_65_mas_pct": {
+      "codigo": "poblacion",
+      "dimensiones": {
+        "grupo_edad": "65_mas",
+        "normalizacion": "pct_de_poblacion"
+      }
+    },
+    "poblacion_historica": {
+      "codigo": "poblacion",
+      "dimensiones": {
+        "metodo": "estimacion_historica",
+        "normalizacion": "total"
+      }
+    },
+    "poblacion_urbana_pct": {
+      "codigo": "poblacion",
+      "dimensiones": {
+        "zona": "urbana",
+        "normalizacion": "pct_de_poblacion"
+      }
+    }
+  },
+  "destacadas": [
+    {
+      "id": "migrantes",
+      "indicador": "migrantes_internacionales",
+      "dimensiones": {
+        "normalizacion": "total"
+      },
+      "rotulo": "Migrantes",
+      "ayuda": "Personas nacidas fuera del país en el que residen (stock a mitad de año), en personas.",
+      "orden": 1
+    },
+    {
+      "id": "migrantes_pct",
+      "indicador": "migrantes_internacionales",
+      "dimensiones": {
+        "normalizacion": "pct_de_poblacion"
+      },
+      "rotulo": "% migrantes",
+      "ayuda": "Migrantes internacionales como porcentaje de la población del país de destino.",
+      "orden": 2
+    },
+    {
+      "id": "pib",
+      "indicador": "pib",
+      "dimensiones": {
+        "normalizacion": "total",
+        "conversion": "mercado",
+        "precios": "corrientes",
+        "moneda": "USD"
+      },
+      "rotulo": "PIB",
+      "ayuda": "Producto interior bruto total, a precios corrientes y convertido a dólares por el tipo de cambio de mercado. Mide cuánto vale la economía en los mercados internacionales.",
+      "orden": 1
+    },
+    {
+      "id": "pib_ppa",
+      "indicador": "pib",
+      "dimensiones": {
+        "normalizacion": "total",
+        "conversion": "ppa",
+        "precios": "corrientes",
+        "moneda": "int$"
+      },
+      "rotulo": "PIB PPA",
+      "ayuda": "PIB total en dólares internacionales, convertido por paridad de poder adquisitivo: la misma cesta de bienes cuesta lo mismo en todos los países. Mide poder de compra, no valor de mercado.",
+      "orden": 2
+    },
+    {
+      "id": "pib_pc",
+      "indicador": "pib",
+      "dimensiones": {
+        "normalizacion": "per_capita",
+        "conversion": "mercado",
+        "precios": "corrientes",
+        "moneda": "USD"
+      },
+      "rotulo": "PIB per cápita",
+      "ayuda": "El PIB dividido por la población: cuánto produce cada habitante, en dólares corrientes.",
+      "orden": 3
+    },
+    {
+      "id": "pib_ppa_pc",
+      "indicador": "pib",
+      "dimensiones": {
+        "normalizacion": "per_capita",
+        "conversion": "ppa",
+        "precios": "corrientes",
+        "moneda": "int$"
+      },
+      "rotulo": "PIB PPA per cápita",
+      "ayuda": "PIB per cápita en dólares internacionales. Es la medida habitual para comparar el nivel de vida entre países.",
+      "orden": 4
+    },
+    {
+      "id": "poblacion",
+      "indicador": "poblacion",
+      "dimensiones": {
+        "normalizacion": "total"
+      },
+      "rotulo": "Población",
+      "ayuda": "Población residente total, en personas.",
+      "orden": 1
+    },
+    {
+      "id": "densidad",
+      "indicador": "poblacion",
+      "dimensiones": {
+        "normalizacion": "por_km2"
+      },
+      "rotulo": "Densidad",
+      "ayuda": "Habitantes por km² de superficie terrestre.",
+      "orden": 2
+    },
+    {
+      "id": "poblacion_0_14",
+      "indicador": "poblacion",
+      "dimensiones": {
+        "normalizacion": "pct_de_poblacion",
+        "grupo_edad": "0_14"
+      },
+      "rotulo": "% 0-14 años",
+      "ayuda": "Porcentaje de la población con menos de 15 años.",
+      "orden": 3
+    },
+    {
+      "id": "poblacion_65_mas",
+      "indicador": "poblacion",
+      "dimensiones": {
+        "normalizacion": "pct_de_poblacion",
+        "grupo_edad": "65_mas"
+      },
+      "rotulo": "% 65 años o más",
+      "ayuda": "Porcentaje de la población con 65 años o más.",
+      "orden": 4
+    },
+    {
+      "id": "poblacion_urbana",
+      "indicador": "poblacion",
+      "dimensiones": {
+        "normalizacion": "pct_de_poblacion",
+        "zona": "urbana"
+      },
+      "rotulo": "% urbana",
+      "ayuda": "Porcentaje de la población que vive en zonas urbanas, según la definición de cada país.",
+      "orden": 5
+    },
+    {
+      "id": "rnb_pc",
+      "indicador": "rnb",
+      "dimensiones": {
+        "normalizacion": "per_capita",
+        "conversion": "atlas",
+        "precios": "corrientes",
+        "moneda": "USD"
+      },
+      "rotulo": "RNB per cápita (Atlas)",
+      "ayuda": "Renta nacional bruta dividida por la población, en dólares corrientes convertidos por el método Atlas del Banco Mundial (tipo de cambio suavizado a tres años). Es la medida con la que el Banco Mundial clasifica a los países por nivel de renta.",
+      "orden": 1
+    },
+    {
+      "id": "rnb_ppa_pc",
+      "indicador": "rnb",
+      "dimensiones": {
+        "normalizacion": "per_capita",
+        "conversion": "ppa",
+        "precios": "corrientes",
+        "moneda": "int$"
+      },
+      "rotulo": "RNB PPA per cápita",
+      "ayuda": "Renta nacional bruta per cápita en dólares internacionales, convertida por paridad de poder adquisitivo. Compara el poder de compra de cada habitante entre países.",
+      "orden": 2
+    },
+    {
+      "id": "rnb",
+      "indicador": "rnb",
+      "dimensiones": {
+        "normalizacion": "total",
+        "conversion": "atlas",
+        "precios": "corrientes",
+        "moneda": "USD"
+      },
+      "rotulo": "RNB (Atlas)",
+      "ayuda": "Renta nacional bruta total: el PIB más las rentas netas recibidas del exterior, en dólares corrientes convertidos por el método Atlas.",
+      "orden": 3
+    },
+    {
+      "id": "rnb_ppa",
+      "indicador": "rnb",
+      "dimensiones": {
+        "normalizacion": "total",
+        "conversion": "ppa",
+        "precios": "corrientes",
+        "moneda": "int$"
+      },
+      "rotulo": "RNB PPA",
+      "ayuda": "Renta nacional bruta total en dólares internacionales, convertida por paridad de poder adquisitivo.",
+      "orden": 4
+    }
+  ]
+}

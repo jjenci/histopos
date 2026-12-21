@@ -1,0 +1,33 @@
+# peticion	ind-d0-poblacion-ccaa-sin-dim-sin-completar
+# ruta	/api/indicadores?entidad=1&indicador=poblacion&nivel=ccaa
+# resumen	dato
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# dato.dataset	null
+# dato.fuente	null
+# dato.indicador	"poblacion"
+# dato.licencia	{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"eurostat_dissemination","redistribuible":true}
+# dato.nivel	"ccaa"
+# dato.periodo	"2025"
+## items	19
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+01						{"entidad_id":283082,"serieId":113467,"valor":8676713}
+02						{"entidad_id":283083,"serieId":113432,"valor":1364621}
+03						{"entidad_id":283084,"serieId":113420,"valor":1015128}
+04						{"entidad_id":283086,"serieId":113466,"valor":1249844}
+05						{"entidad_id":283096,"serieId":113482,"valor":2258866}
+06						{"entidad_id":283087,"serieId":113422,"valor":593623}
+07						{"entidad_id":283077,"serieId":113438,"valor":2401221}
+08						{"entidad_id":283093,"serieId":113448,"valor":2126378}
+09						{"entidad_id":283089,"serieId":113457,"valor":8124126}
+10						{"entidad_id":283091,"serieId":113462,"valor":5425182}
+11						{"entidad_id":283092,"serieId":113454,"valor":1053345}
+12						{"entidad_id":283078,"serieId":113415,"valor":2714741}
+13						{"entidad_id":283081,"serieId":113436,"valor":7113886}
+14						{"entidad_id":283085,"serieId":113476,"valor":1586989}
+15						{"entidad_id":283094,"serieId":113428,"valor":683854}
+16						{"entidad_id":283095,"serieId":113424,"valor":2242343}
+17						{"entidad_id":283088,"serieId":113430,"valor":326803}
+18						{"entidad_id":283090,"serieId":113478,"valor":83567}
+19						{"entidad_id":283079,"serieId":113480,"valor":87067}

@@ -1,0 +1,206 @@
+# peticion	geom-general-pais-cgaz
+# ruta	/api/geom?nivel=pais
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"type":"FeatureCollection"}
+## features	198
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+AFG	Afganistán		153	643000	60.521,29.377,74.890,38.491	{"codigo_iso":"AFG","iso_a2":"AF","iso_a3":"AFG"}
+AGO	Angola		154	1250000	11.670,-18.039,24.088,-4.318	{"codigo_iso":"AGO","iso_a2":"AO","iso_a3":"AGO"}
+ALB	Albania		53	28700	19.289,39.644,21.057,42.656	{"codigo_iso":"ALB","iso_a2":"AL","iso_a3":"ALB"}
+AND	Andorra		5	372	1.414,42.429,1.781,42.656	{"codigo_iso":"AND","iso_a2":"AD","iso_a3":"AND"}
+ARE	Emiratos Árabes Unidos		309	70900	51.535,22.632,56.372,26.068	{"codigo_iso":"ARE","iso_a2":"AE","iso_a3":"ARE"}
+ARG	Argentina		608	2780000	-73.560,-55.055,-53.637,-21.781	{"codigo_iso":"ARG","iso_a2":"AR","iso_a3":"ARG"}
+ARM	Armenia		69	30000	43.459,38.845,46.634,41.301	{"codigo_iso":"ARM","iso_a2":"AM","iso_a3":"ARM"}
+ATA	Antártida		3721	12300000	-180.000,-90.000,180.000,-60.514	{"codigo_iso":"ATA","iso_a2":"AQ","iso_a3":"ATA"}
+ATG	Antigua y Barbuda		14	410	-62.353,16.933,-61.674,17.730	{"codigo_iso":"ATG","iso_a2":"AG","iso_a3":"ATG"}
+AUS	Australia		2123	7720000	73.247,-54.762,167.983,-10.063	{"codigo_iso":"AUS","iso_a2":"AU","iso_a3":"AUS"}
+AUT	Austria		119	84100	9.531,46.372,17.161,49.021	{"codigo_iso":"AUT","iso_a2":"AT","iso_a3":"AUT"}
+AZE	Azerbaiyán		126	86300	44.227,38.401,50.622,41.912	{"codigo_iso":"AZE","iso_a2":"AZ","iso_a3":"AZE"}
+BDI	Burundi		40	27000	29.003,-4.469,30.849,-2.318	{"codigo_iso":"BDI","iso_a2":"BI","iso_a3":"BDI"}
+BEL	Bélgica		145	30800	2.543,49.497,6.404,51.504	{"codigo_iso":"BEL","iso_a2":"BE","iso_a3":"BEL"}
+BEN	Benín		52	116000	0.775,6.235,3.843,12.409	{"codigo_iso":"BEN","iso_a2":"BJ","iso_a3":"BEN"}
+BFA	Burquina Faso		108	275000	-5.513,9.412,2.404,15.084	{"codigo_iso":"BFA","iso_a2":"BF","iso_a3":"BFA"}
+BGD	Bangladés		452	137000	88.009,20.726,92.680,26.634	{"codigo_iso":"BGD","iso_a2":"BD","iso_a3":"BGD"}
+BGR	Bulgaria		75	112000	22.357,41.236,28.609,44.209	{"codigo_iso":"BGR","iso_a2":"BG","iso_a3":"BGR"}
+BHR	Baréin		235	714	50.310,25.557,50.824,26.330	{"codigo_iso":"BHR","iso_a2":"BH","iso_a3":"BHR"}
+BHS	Bahamas		357	12100	-79.306,20.932,-72.728,27.239	{"codigo_iso":"BHS","iso_a2":"BS","iso_a3":"BHS"}
+BIH	Bosnia y Herzegovina		53	51500	15.729,42.555,19.623,45.277	{"codigo_iso":"BIH","iso_a2":"BA","iso_a3":"BIH"}
+BLR	Bielorrusia		130	207000	23.178,51.262,32.769,56.170	{"codigo_iso":"BLR","iso_a2":"BY","iso_a3":"BLR"}
+BLZ	Belice		70	22700	-89.223,15.886,-87.767,18.488	{"codigo_iso":"BLZ","iso_a2":"BZ","iso_a3":"BLZ"}
+BOL	Bolivia, Estado plurinacional de		152	1090000	-69.645,-22.898,-57.454,-9.686	{"codigo_iso":"BOL","iso_a2":"BO","iso_a3":"BOL"}
+BRA	Brasil		1284	8520000	-73.983,-33.744,-28.843,5.272	{"codigo_iso":"BRA","iso_a2":"BR","iso_a3":"BRA"}
+BRB	Barbados		5	397	-59.631,13.047,-59.422,13.335	{"codigo_iso":"BRB","iso_a2":"BB","iso_a3":"BRB"}
+BRN	Brunei Darussalam		19	5920	114.076,4.009,115.323,5.048	{"codigo_iso":"BRN","iso_a2":"BN","iso_a3":"BRN"}
+BTN	Bután		42	38700	88.746,26.702,92.123,28.247	{"codigo_iso":"BTN","iso_a2":"BT","iso_a3":"BTN"}
+BWA	Botsuana		77	580000	19.999,-26.908,29.375,-17.788	{"codigo_iso":"BWA","iso_a2":"BW","iso_a3":"BWA"}
+CAF	República Centroafricana		141	625000	14.415,2.223,27.446,11.018	{"codigo_iso":"CAF","iso_a2":"CF","iso_a3":"CAF"}
+CAN	Canadá		9838	9900000	-141.003,41.677,-52.622,83.189	{"codigo_iso":"CAN","iso_a2":"CA","iso_a3":"CAN"}
+CHE	Suiza		89	41200	5.955,45.819,10.489,47.800	{"codigo_iso":"CHE","iso_a2":"CH","iso_a3":"CHE"}
+CHL	Chile		2969	736000	-109.448,-55.914,-66.424,-17.498	{"codigo_iso":"CHL","iso_a2":"CL","iso_a3":"CHL"}
+CHN	China		1738	9360000	73.499,18.160,134.770,53.561	{"codigo_iso":"CHN","iso_a2":"CN","iso_a3":"CHN"}
+CIV	Costa de Marfíl		117	322000	-8.602,4.362,-2.493,10.728	{"codigo_iso":"CIV","iso_a2":"CI","iso_a3":"CIV"}
+CMR	Camerún		169	467000	8.501,1.656,16.194,13.083	{"codigo_iso":"CMR","iso_a2":"CM","iso_a3":"CMR"}
+COD	Congo, República Democrática del		267	2340000	12.202,-13.449,31.315,5.392	{"codigo_iso":"COD","iso_a2":"CD","iso_a3":"COD"}
+COG	Congo		144	346000	11.152,-5.041,18.650,3.708	{"codigo_iso":"COG","iso_a2":"CG","iso_a3":"COG"}
+COL	Colombia		378	1140000	-81.732,-4.227,-66.846,13.368	{"codigo_iso":"COL","iso_a2":"CO","iso_a3":"COL"}
+COM	Comores, Islas		16	1650	43.231,-12.389,44.516,-11.365	{"codigo_iso":"COM","iso_a2":"KM","iso_a3":"COM"}
+CPV	Cabo Verde		63	3510	-25.345,14.807,-22.683,17.195	{"codigo_iso":"CPV","iso_a2":"CV","iso_a3":"CPV"}
+CRI	Costa Rica		79	51800	-87.090,5.501,-82.553,11.220	{"codigo_iso":"CRI","iso_a2":"CR","iso_a3":"CRI"}
+CUB	Cuba		289	110000	-84.952,19.842,-74.137,23.208	{"codigo_iso":"CUB","iso_a2":"CU","iso_a3":"CUB"}
+CYP	Chipre		44	9340	32.276,34.640,34.594,35.697	{"codigo_iso":"CYP","iso_a2":"CY","iso_a3":"CYP"}
+CZE	Chequia		85	78700	12.100,48.552,18.851,51.055	{"codigo_iso":"CZE","iso_a2":"CZ","iso_a3":"CZE"}
+DEU	Alemania		383	356000	5.867,47.271,15.042,55.055	{"codigo_iso":"DEU","iso_a2":"DE","iso_a3":"DEU"}
+DJI	Yibuti		22	21800	41.787,10.926,43.418,12.714	{"codigo_iso":"DJI","iso_a2":"DJ","iso_a3":"DJI"}
+DMA	Dominica		6	685	-61.489,15.205,-61.250,15.636	{"codigo_iso":"DMA","iso_a2":"DM","iso_a3":"DMA"}
+DNK	Dinamarca		382	43600	-7.663,54.558,15.148,62.395	{"codigo_iso":"DNK","iso_a2":"DK","iso_a3":"DNK"}
+DOM	República Dominicana		63	48700	-72.008,17.539,-68.325,19.933	{"codigo_iso":"DOM","iso_a2":"DO","iso_a3":"DOM"}
+DZA	Algeria		171	2320000	-8.668,18.968,11.998,37.090	{"codigo_iso":"DZA","iso_a2":"DZ","iso_a3":"DZA"}
+ECU	Ecuador		190	256000	-91.657,-5.016,-75.187,1.445	{"codigo_iso":"ECU","iso_a2":"EC","iso_a3":"ECU"}
+EGY	Egipto		170	988000	24.697,21.725,35.794,31.655	{"codigo_iso":"EGY","iso_a2":"EG","iso_a3":"EGY"}
+ERI	Eritrea		102	122000	36.433,12.355,43.132,18.021	{"codigo_iso":"ERI","iso_a2":"ER","iso_a3":"ERI"}
+ESH	Sahara Occidental		30	271000	-17.105,20.779,-8.668,27.667	{"codigo_iso":"ESH","iso_a2":"EH","iso_a3":"ESH"}
+ESP	España		304	506000	-18.160,27.639,4.288,43.792	{"codigo_iso":"ESP","iso_a2":"ES","iso_a3":"ESP"}
+EST	Estonia		120	45000	21.831,57.516,28.210,59.676	{"codigo_iso":"EST","iso_a2":"EE","iso_a3":"EST"}
+ETH	Etiopía		103	1140000	33.005,3.405,48.001,14.894	{"codigo_iso":"ETH","iso_a2":"ET","iso_a3":"ETH"}
+FIN	Finlandia		684	333000	19.529,59.808,31.587,70.092	{"codigo_iso":"FIN","iso_a2":"FI","iso_a3":"FIN"}
+FJI	Fiyi		206	18100	-180.000,-20.668,180.000,-12.503	{"codigo_iso":"FJI","iso_a2":"FJ","iso_a3":"FJI"}
+FRA	Francia		1482	666000	-178.175,-49.730,172.058,51.090	{"codigo_iso":"FRA","iso_a2":"FR","iso_a3":"FRA"}
+FSM	Micronesia, Estados Federados de		99	627	138.062,5.265,163.020,9.611	{"codigo_iso":"FSM","iso_a2":"FM","iso_a3":"FSM"}
+GAB	Gabón		143	264000	8.702,-3.962,14.527,2.293	{"codigo_iso":"GAB","iso_a2":"GA","iso_a3":"GAB"}
+GBR	Reino Unido		1213	248000	-130.108,-59.483,72.493,60.847	{"codigo_iso":"GBR","iso_a2":"GB","iso_a3":"GBR"}
+GEO	Georgia		82	69600	40.013,41.055,46.736,43.570	{"codigo_iso":"GEO","iso_a2":"GE","iso_a3":"GEO"}
+GHA	Ghana		72	241000	-3.261,4.740,1.199,11.175	{"codigo_iso":"GHA","iso_a2":"GH","iso_a3":"GHA"}
+GIN	Guinea		229	245000	-15.077,7.191,-7.638,12.675	{"codigo_iso":"GIN","iso_a2":"GN","iso_a3":"GIN"}
+GMB	Gambia		32	10700	-16.814,13.064,-13.792,13.825	{"codigo_iso":"GMB","iso_a2":"GM","iso_a3":"GMB"}
+GNB	Guinea-Bisáu		205	32900	-16.716,10.921,-13.662,12.687	{"codigo_iso":"GNB","iso_a2":"GW","iso_a3":"GNB"}
+GNQ	Guinea Ecuatorial		31	27000	5.618,-1.464,11.333,3.788	{"codigo_iso":"GNQ","iso_a2":"GQ","iso_a3":"GNQ"}
+GRC	Grecia		622	131000	19.386,34.807,28.231,41.749	{"codigo_iso":"GRC","iso_a2":"GR","iso_a3":"GRC"}
+GRD	Granada		14	315	-61.806,12.001,-61.434,12.524	{"codigo_iso":"GRD","iso_a2":"GD","iso_a3":"GRD"}
+GRL	Groenlandia		3225	2130000	-73.062,59.767,-12.142,83.619	{"codigo_iso":"GRL","iso_a2":"GL","iso_a3":"GRL"}
+GTM	Guatemala		53	108000	-92.231,13.740,-88.233,17.816	{"codigo_iso":"GTM","iso_a2":"GT","iso_a3":"GTM"}
+GUY	Guyana		111	211000	-61.415,1.165,-56.500,8.521	{"codigo_iso":"GUY","iso_a2":"GY","iso_a3":"GUY"}
+HND	Honduras		141	113000	-89.356,12.986,-83.150,17.419	{"codigo_iso":"HND","iso_a2":"HN","iso_a3":"HND"}
+HRV	Croacia		241	55300	13.490,42.394,19.447,46.555	{"codigo_iso":"HRV","iso_a2":"HR","iso_a3":"HRV"}
+HTI	Haití		75	26500	-74.450,18.020,-71.627,20.062	{"codigo_iso":"HTI","iso_a2":"HT","iso_a3":"HTI"}
+HUN	Hungría		71	92900	16.114,45.737,22.897,48.585	{"codigo_iso":"HUN","iso_a2":"HU","iso_a3":"HUN"}
+IDN	Indonesia		2747	1880000	95.007,-10.910,141.022,5.903	{"codigo_iso":"IDN","iso_a2":"ID","iso_a3":"IDN"}
+IND	India		1107	3160000	68.164,6.753,97.395,35.511	{"codigo_iso":"IND","iso_a2":"IN","iso_a3":"IND"}
+IRL	Irlanda		234	69000	-10.476,51.448,-5.994,55.380	{"codigo_iso":"IRL","iso_a2":"IE","iso_a3":"IRL"}
+IRN	Irán, República islámica de		318	1630000	44.034,25.060,63.333,39.782	{"codigo_iso":"IRN","iso_a2":"IR","iso_a3":"IRN"}
+IRQ	Irak		96	438000	38.794,29.061,48.612,37.380	{"codigo_iso":"IRQ","iso_a2":"IQ","iso_a3":"IRQ"}
+ISL	Islandia		345	101000	-24.528,63.400,-13.491,66.534	{"codigo_iso":"ISL","iso_a2":"IS","iso_a3":"ISL"}
+ISR	Israel		41	21400	34.267,29.513,35.670,33.291	{"codigo_iso":"ISR","iso_a2":"IL","iso_a3":"ISR"}
+ITA	Italia		391	302000	6.627,36.650,18.516,47.092	{"codigo_iso":"ITA","iso_a2":"IT","iso_a3":"ITA"}
+JAM	Jamaica		22	10900	-78.368,17.705,-76.186,18.525	{"codigo_iso":"JAM","iso_a2":"JM","iso_a3":"JAM"}
+JOR	Jordania		26	89000	34.959,29.185,39.301,33.375	{"codigo_iso":"JOR","iso_a2":"JO","iso_a3":"JOR"}
+JPN	Japón		1009	377000	122.933,24.256,153.987,45.556	{"codigo_iso":"JPN","iso_a2":"JP","iso_a3":"JPN"}
+KAZ	Kazajistán		532	2720000	46.494,40.572,87.315,55.442	{"codigo_iso":"KAZ","iso_a2":"KZ","iso_a3":"KAZ"}
+KEN	Kenia		115	590000	33.911,-4.679,41.907,5.033	{"codigo_iso":"KEN","iso_a2":"KE","iso_a3":"KEN"}
+KGZ	Kirguistán		175	199000	69.264,39.180,80.199,43.265	{"codigo_iso":"KGZ","iso_a2":"KG","iso_a3":"KGZ"}
+KHM	Camboya		117	182000	102.334,10.405,107.617,14.686	{"codigo_iso":"KHM","iso_a2":"KH","iso_a3":"KHM"}
+KIR	Kiribati		190	825	-172.187,-11.423,176.845,4.722	{"codigo_iso":"KIR","iso_a2":"KI","iso_a3":"KIR"}
+KNA	San Cristóbal y Nieves		10	218	-62.848,17.092,-62.544,17.415	{"codigo_iso":"KNA","iso_a2":"KN","iso_a3":"KNA"}
+KOR	Corea, República de		350	98300	124.614,33.195,130.912,38.595	{"codigo_iso":"KOR","iso_a2":"KR","iso_a3":"KOR"}
+KWT	Kuwait		85	17500	46.553,28.524,48.654,30.104	{"codigo_iso":"KWT","iso_a2":"KW","iso_a3":"KWT"}
+LAO	República Democrática Popular de Lao		168	232000	100.084,13.910,107.624,22.503	{"codigo_iso":"LAO","iso_a2":"LA","iso_a3":"LAO"}
+LBN	Líbano		25	10200	35.104,33.066,36.623,34.692	{"codigo_iso":"LBN","iso_a2":"LB","iso_a3":"LBN"}
+LBR	Liberia		71	95800	-11.499,4.362,-7.369,8.552	{"codigo_iso":"LBR","iso_a2":"LR","iso_a3":"LBR"}
+LBY	Libia		107	1630000	9.391,19.500,25.149,33.166	{"codigo_iso":"LBY","iso_a2":"LY","iso_a3":"LBY"}
+LCA	Santa Lucía		5	500	-61.081,13.705,-60.873,14.107	{"codigo_iso":"LCA","iso_a2":"LC","iso_a3":"LCA"}
+LIE	Liechtenstein		5	157	9.484,47.050,9.635,47.271	{"codigo_iso":"LIE","iso_a2":"LI","iso_a3":"LIE"}
+LKA	Sri Lanka		70	66600	79.655,5.915,81.869,9.832	{"codigo_iso":"LKA","iso_a2":"LK","iso_a3":"LKA"}
+LSO	Lesoto		31	30500	27.018,-30.678,29.448,-28.571	{"codigo_iso":"LSO","iso_a2":"LS","iso_a3":"LSO"}
+LTU	Lituania		245	64900	20.976,53.900,26.834,56.450	{"codigo_iso":"LTU","iso_a2":"LT","iso_a3":"LTU"}
+LUX	Luxemburgo		13	2520	5.737,49.452,6.531,50.173	{"codigo_iso":"LUX","iso_a2":"LU","iso_a3":"LUX"}
+LVA	Letonia		56	64600	20.969,55.675,28.241,58.086	{"codigo_iso":"LVA","iso_a2":"LV","iso_a3":"LVA"}
+MAR	Marruecos		97	416000	-13.172,27.667,-0.997,35.922	{"codigo_iso":"MAR","iso_a2":"MA","iso_a3":"MAR"}
+MCO	Mónaco		4	0.717	7.412,43.734,7.440,43.752	{"codigo_iso":"MCO","iso_a2":"MC","iso_a3":"MCO"}
+MDA	Moldavia, República de		68	34100	26.630,45.467,30.164,48.491	{"codigo_iso":"MDA","iso_a2":"MD","iso_a3":"MDA"}
+MDG	Madagascar		234	594000	43.228,-25.602,50.472,-11.953	{"codigo_iso":"MDG","iso_a2":"MG","iso_a3":"MDG"}
+MDV	Islas Maldivas		620	72.5	72.701,-0.702,73.745,7.109	{"codigo_iso":"MDV","iso_a2":"MV","iso_a3":"MDV"}
+MEX	México		740	1970000	-118.368,14.535,-86.710,32.719	{"codigo_iso":"MEX","iso_a2":"MX","iso_a3":"MEX"}
+MHL	Islas Marshall		336	126	160.954,4.572,171.930,14.616	{"codigo_iso":"MHL","iso_a2":"MH","iso_a3":"MHL"}
+MKD	Macedonia del Norte		28	25300	20.452,40.854,23.031,42.374	{"codigo_iso":"MKD","iso_a2":"MK","iso_a3":"MKD"}
+MLI	Malí		166	1260000	-12.240,10.151,4.267,25.001	{"codigo_iso":"MLI","iso_a2":"ML","iso_a3":"MLI"}
+MLT	Malta		13	223	14.186,35.820,14.568,36.059	{"codigo_iso":"MLT","iso_a2":"MT","iso_a3":"MLT"}
+MMR	Birmania		663	667000	92.173,9.786,101.170,28.546	{"codigo_iso":"MMR","iso_a2":"MM","iso_a3":"MMR"}
+MNE	Montenegro		35	13800	18.434,41.869,20.346,43.531	{"codigo_iso":"MNE","iso_a2":"ME","iso_a3":"MNE"}
+MNG	Mongolia		228	1560000	87.734,41.582,119.921,52.148	{"codigo_iso":"MNG","iso_a2":"MN","iso_a3":"MNG"}
+MOZ	Mozambique		317	790000	30.217,-26.860,40.838,-10.481	{"codigo_iso":"MOZ","iso_a2":"MZ","iso_a3":"MOZ"}
+MRT	Mauritania		80	1040000	-17.050,14.721,-4.834,27.316	{"codigo_iso":"MRT","iso_a2":"MR","iso_a3":"MRT"}
+MUS	Mauricio		42	1950	56.587,-20.526,63.469,-10.336	{"codigo_iso":"MUS","iso_a2":"MU","iso_a3":"MUS"}
+MWI	Malaui		136	119000	32.673,-17.128,35.919,-9.401	{"codigo_iso":"MWI","iso_a2":"MW","iso_a3":"MWI"}
+MYS	Malasia		451	330000	99.640,0.854,119.271,7.357	{"codigo_iso":"MYS","iso_a2":"MY","iso_a3":"MYS"}
+NAM	Namibia		93	828000	11.751,-28.963,25.262,-16.963	{"codigo_iso":"NAM","iso_a2":"NA","iso_a3":"NAM"}
+NER	Niger		95	1190000	0.162,11.694,15.999,23.515	{"codigo_iso":"NER","iso_a2":"NE","iso_a3":"NER"}
+NGA	Nigeria		247	914000	2.664,4.271,14.676,13.886	{"codigo_iso":"NGA","iso_a2":"NG","iso_a3":"NGA"}
+NIC	Nicaragua		94	130000	-87.692,10.708,-82.749,15.011	{"codigo_iso":"NIC","iso_a2":"NI","iso_a3":"NIC"}
+NLD	Países Bajos		264	35200	-73.366,9.186,7.218,53.547	{"codigo_iso":"NLD","iso_a2":"NL","iso_a3":"NLD"}
+NOR	Noruega		2790	373000	-9.086,-54.450,33.632,80.753	{"codigo_iso":"NOR","iso_a2":"NO","iso_a3":"NOR"}
+NPL	Nepal		101	148000	80.058,26.347,88.196,30.421	{"codigo_iso":"NPL","iso_a2":"NP","iso_a3":"NPL"}
+NRU	Nauru		4	5.9	166.909,-0.540,166.947,-0.513	{"codigo_iso":"NRU","iso_a2":"NR","iso_a3":"NRU"}
+NZL	Nueva Zelanda		860	269000	-178.928,-52.605,179.069,-8.543	{"codigo_iso":"NZL","iso_a2":"NZ","iso_a3":"NZL"}
+OMN	Omán		107	311000	52.000,16.650,59.808,26.386	{"codigo_iso":"OMN","iso_a2":"OM","iso_a3":"OMN"}
+PAK	Pakistán		311	877000	60.873,23.695,77.013,37.083	{"codigo_iso":"PAK","iso_a2":"PK","iso_a3":"PAK"}
+PAN	Panamá		178	74700	-83.052,7.205,-77.158,9.618	{"codigo_iso":"PAN","iso_a2":"PA","iso_a3":"PAN"}
+PER	Perú		246	1300000	-81.330,-18.352,-68.652,-0.039	{"codigo_iso":"PER","iso_a2":"PE","iso_a3":"PER"}
+PHL	Filipinas		825	293000	116.927,4.647,126.605,21.121	{"codigo_iso":"PHL","iso_a2":"PH","iso_a3":"PHL"}
+PLW	Palaos		47	518	131.120,3.008,134.721,8.092	{"codigo_iso":"PLW","iso_a2":"PW","iso_a3":"PLW"}
+PNG	Papúa Nueva Guinea		534	462000	140.842,-11.658,159.487,-1.120	{"codigo_iso":"PNG","iso_a2":"PG","iso_a3":"PNG"}
+POL	Polonia		122	312000	14.123,49.003,24.145,54.836	{"codigo_iso":"POL","iso_a2":"PL","iso_a3":"POL"}
+PRK	Corea, República Democrática Popular de		172	122000	124.205,37.677,130.699,43.004	{"codigo_iso":"PRK","iso_a2":"KP","iso_a3":"PRK"}
+PRT	Portugal		158	91500	-31.258,32.403,-6.189,42.153	{"codigo_iso":"PRT","iso_a2":"PT","iso_a3":"PRT"}
+PRY	Paraguay		99	402000	-62.629,-27.607,-54.259,-19.288	{"codigo_iso":"PRY","iso_a2":"PY","iso_a3":"PRY"}
+QAT	Catar		90	11500	50.757,24.471,51.647,26.182	{"codigo_iso":"QAT","iso_a2":"QA","iso_a3":"QAT"}
+ROU	Rumanía		116	237000	20.261,43.619,29.715,48.254	{"codigo_iso":"ROU","iso_a2":"RO","iso_a3":"ROU"}
+RUS	Federación Rusa		5568	16900000	-180.000,41.198,180.000,81.855	{"codigo_iso":"RUS","iso_a2":"RU","iso_a3":"RUS"}
+RWA	Ruanda		29	25600	28.868,-2.840,30.899,-1.053	{"codigo_iso":"RWA","iso_a2":"RW","iso_a3":"RWA"}
+SAU	Arabia Saudí		249	1930000	34.574,16.402,55.667,32.154	{"codigo_iso":"SAU","iso_a2":"SA","iso_a3":"SAU"}
+SDN	Sudán		157	1860000	21.815,9.489,38.582,23.146	{"codigo_iso":"SDN","iso_a2":"SD","iso_a3":"SDN"}
+SEN	Senegal		126	197000	-17.530,12.307,-11.351,16.679	{"codigo_iso":"SEN","iso_a2":"SN","iso_a3":"SEN"}
+SGP	Singapur		43	591	103.606,1.215,104.086,1.471	{"codigo_iso":"SGP","iso_a2":"SG","iso_a3":"SGP"}
+SLB	Islas Salomón		288	26800	155.520,-11.823,167.193,-5.435	{"codigo_iso":"SLB","iso_a2":"SB","iso_a3":"SLB"}
+SLE	Sierra Leona		91	72700	-13.300,6.924,-10.272,10.000	{"codigo_iso":"SLE","iso_a2":"SL","iso_a3":"SLE"}
+SLV	El Salvador		44	20500	-90.135,13.153,-87.690,14.417	{"codigo_iso":"SLV","iso_a2":"SV","iso_a3":"SLV"}
+SMR	San Marino		6	35.7	12.408,43.897,12.516,43.985	{"codigo_iso":"SMR","iso_a2":"SM","iso_a3":"SMR"}
+SOM	Somalia		69	638000	40.994,-1.662,51.415,11.989	{"codigo_iso":"SOM","iso_a2":"SO","iso_a3":"SOM"}
+SRB	Serbia		82	77600	18.838,42.232,23.006,46.178	{"codigo_iso":"SRB","iso_a2":"RS","iso_a3":"SRB"}
+SSD	Sudán del Sur		142	646000	23.441,3.502,35.949,12.236	{"codigo_iso":"SSD","iso_a2":"SS","iso_a3":"SSD"}
+STP	Santo Tomé y Príncipe		9	804	6.467,0.021,7.463,1.677	{"codigo_iso":"STP","iso_a2":"ST","iso_a3":"STP"}
+SUR	Surinám		65	146000	-58.070,1.837,-53.981,6.016	{"codigo_iso":"SUR","iso_a2":"SR","iso_a3":"SUR"}
+SVK	Eslovaquia		52	49000	16.833,47.732,22.566,49.614	{"codigo_iso":"SVK","iso_a2":"SK","iso_a3":"SVK"}
+SVN	Eslovenia		53	20100	13.376,45.422,16.606,46.877	{"codigo_iso":"SVN","iso_a2":"SI","iso_a3":"SVN"}
+SWE	Suecia		842	446000	10.982,55.336,24.152,69.047	{"codigo_iso":"SWE","iso_a2":"SE","iso_a3":"SWE"}
+SWZ	Esuatini		17	17700	30.791,-27.317,32.135,-25.718	{"codigo_iso":"SWZ","iso_a2":"SZ","iso_a3":"SWZ"}
+SYC	Seychelles		95	387	46.208,-10.152,56.293,-3.798	{"codigo_iso":"SYC","iso_a2":"SC","iso_a3":"SYC"}
+SYR	República árabe de Siria		63	189000	35.587,32.311,42.372,37.321	{"codigo_iso":"SYR","iso_a2":"SY","iso_a3":"SYR"}
+TCD	Chad		108	1280000	13.471,7.443,24.000,23.452	{"codigo_iso":"TCD","iso_a2":"TD","iso_a3":"TCD"}
+TGO	Togo		50	56800	-0.136,6.112,1.801,11.139	{"codigo_iso":"TGO","iso_a2":"TG","iso_a3":"TGO"}
+THA	Tailandia		396	516000	97.344,5.613,105.635,20.465	{"codigo_iso":"THA","iso_a2":"TH","iso_a3":"THA"}
+TJK	Tayikistán		144	141000	67.342,36.672,75.154,41.043	{"codigo_iso":"TJK","iso_a2":"TJ","iso_a3":"TJK"}
+TKM	Turkmenistán		175	490000	52.446,35.129,66.707,42.798	{"codigo_iso":"TKM","iso_a2":"TM","iso_a3":"TKM"}
+TLS	Timor Oriental		30	15000	124.042,-9.502,127.300,-8.135	{"codigo_iso":"TLS","iso_a2":"TL","iso_a3":"TLS"}
+TON	Tonga		67	485	-175.677,-21.455,-173.904,-15.597	{"codigo_iso":"TON","iso_a2":"TO","iso_a3":"TON"}
+TTO	Trinidad y Tobago		13	4770	-61.932,10.047,-60.531,11.343	{"codigo_iso":"TTO","iso_a2":"TT","iso_a3":"TTO"}
+TUN	Tunez		122	156000	7.525,30.228,11.595,37.542	{"codigo_iso":"TUN","iso_a2":"TN","iso_a3":"TUN"}
+TUR	Turquía		288	782000	25.665,35.812,44.818,42.099	{"codigo_iso":"TUR","iso_a2":"TR","iso_a3":"TUR"}
+TUV	Tuvalu		45	15	176.135,-9.427,179.911,-5.663	{"codigo_iso":"TUV","iso_a2":"TV","iso_a3":"TUV"}
+TWN	Taiwán, Provincia de China		146	36500	116.710,20.698,122.007,26.383	{"codigo_iso":"TWN","iso_a2":"TW","iso_a3":"TWN"}
+TZA	Tanzania, República unida de		228	946000	29.341,-11.738,40.443,-0.984	{"codigo_iso":"TZA","iso_a2":"TZ","iso_a3":"TZA"}
+UGA	Uganda		63	243000	29.582,-1.481,35.033,4.219	{"codigo_iso":"UGA","iso_a2":"UG","iso_a3":"UGA"}
+UKR	Ucrania		455	598000	22.143,44.382,40.220,52.379	{"codigo_iso":"UKR","iso_a2":"UA","iso_a3":"UKR"}
+URY	Uruguay		76	179000	-58.432,-34.977,-53.078,-30.085	{"codigo_iso":"URY","iso_a2":"UY","iso_a3":"URY"}
+USA	Estados Unidos		5082	9480000	-179.143,-14.533,179.776,71.388	{"codigo_iso":"USA","iso_a2":"US","iso_a3":"USA"}
+UZB	Uzbekistán		239	449000	55.998,37.172,73.147,45.590	{"codigo_iso":"UZB","iso_a2":"UZ","iso_a3":"UZB"}
+VAT	Santa Sede (Ciudad Estado del Vaticano)		4	0.269	12.446,41.901,12.458,41.907	{"codigo_iso":"VAT","iso_a2":"VA","iso_a3":"VAT"}
+VCT	San Vicente y las Granadinas		18	274	-61.461,12.590,-61.120,13.380	{"codigo_iso":"VCT","iso_a2":"VC","iso_a3":"VCT"}
+VEN	Venezuela, República Bolivariana de		307	920000	-73.366,0.648,-59.806,12.201	{"codigo_iso":"VEN","iso_a2":"VE","iso_a3":"VEN"}
+VNM	Vietnam		481	328000	102.144,8.592,109.467,23.393	{"codigo_iso":"VNM","iso_a2":"VN","iso_a3":"VNM"}
+VUT	Vanuatu		145	11400	166.522,-20.245,170.236,-13.075	{"codigo_iso":"VUT","iso_a2":"VU","iso_a3":"VUT"}
+WSM	Samoa		12	2930	-172.835,-14.051,-171.452,-13.446	{"codigo_iso":"WSM","iso_a2":"WS","iso_a3":"WSM"}
+YEM	Yemen		435	458000	41.818,12.111,54.543,19.000	{"codigo_iso":"YEM","iso_a2":"YE","iso_a3":"YEM"}
+ZAF	Sudáfrica		204	1220000	16.454,-46.982,38.001,-22.125	{"codigo_iso":"ZAF","iso_a2":"ZA","iso_a3":"ZAF"}
+ZMB	Zambia		142	757000	21.999,-18.077,33.709,-8.203	{"codigo_iso":"ZMB","iso_a2":"ZM","iso_a3":"ZMB"}
+ZWE	Zimbabue		83	392000	25.238,-22.422,33.068,-15.621	{"codigo_iso":"ZWE","iso_a2":"ZW","iso_a3":"ZWE"}

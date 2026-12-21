@@ -1,0 +1,8 @@
+# peticion	ind-d0-error-sin-nivel
+# ruta	/api/indicadores?indicador=poblacion
+# resumen	dato
+# estado	400
+# content-type	application/json
+# cache-control	
+# dato.error	"bad_request"
+# dato.issues	[{"message":"nivel requerido con indicador"}]

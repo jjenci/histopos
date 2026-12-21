@@ -1,0 +1,60 @@
+# peticion	ind-renta-pc-provincia-completar-entidad
+# ruta	/api/indicadores?completar=1&dim={"normalizacion":"per_capita"}&entidad=1&indicador=renta&nivel=provincia
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	{"dataset":null,"fuente":null,"indicador":"renta","licencia":{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"ine_datos_abiertos","redistribuible":true},"nivel":"provincia","periodo":"2023"}
+## items	52
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+01						{"entidad_id":283136,"procedencia":{"nHijos":51,"nHijosTotal":51,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":39940.666666666664}
+02						{"entidad_id":283144,"procedencia":{"nHijos":84,"nHijosTotal":87,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":27186.22619047619}
+03						{"entidad_id":283147,"procedencia":{"nHijos":138,"nHijosTotal":141,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":30703.434782608696}
+04						{"entidad_id":283134,"procedencia":{"nHijos":102,"nHijosTotal":103,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":26423.539215686276}
+05						{"entidad_id":283146,"procedencia":{"nHijos":247,"nHijosTotal":248,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":27491.291497975708}
+06						{"entidad_id":283148,"procedencia":{"nHijos":164,"nHijosTotal":165,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":24684.079268292684}
+07						{"entidad_id":283102,"procedencia":{"nHijos":67,"nHijosTotal":67,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":43882.35820895522}
+08						{"entidad_id":283100,"procedencia":{"nHijos":307,"nHijosTotal":311,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":45030.71009771987}
+09						{"entidad_id":283101,"procedencia":{"nHijos":369,"nHijosTotal":371,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":34407.617886178865}
+10						{"entidad_id":283103,"procedencia":{"nHijos":219,"nHijosTotal":223,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":23972.219178082192}
+11						{"entidad_id":283105,"procedencia":{"nHijos":45,"nHijosTotal":45,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":28892.266666666666}
+12						{"entidad_id":283109,"procedencia":{"nHijos":133,"nHijosTotal":135,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":30588.556390977443}
+13						{"entidad_id":283104,"procedencia":{"nHijos":101,"nHijosTotal":102,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":27034.079207920793}
+14						{"entidad_id":283112,"procedencia":{"nHijos":77,"nHijosTotal":77,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":26783.597402597403}
+15						{"entidad_id":283106,"procedencia":{"nHijos":93,"nHijosTotal":93,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":34707.279569892475}
+16						{"entidad_id":283114,"procedencia":{"nHijos":235,"nHijosTotal":238,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":26480.855319148937}
+17						{"entidad_id":283107,"procedencia":{"nHijos":219,"nHijosTotal":221,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":44677.150684931505}
+18						{"entidad_id":283115,"procedencia":{"nHijos":174,"nHijosTotal":174,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":26239.201149425287}
+19						{"entidad_id":283108,"procedencia":{"nHijos":288,"nHijosTotal":288,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":29370.63888888889}
+20						{"entidad_id":283110,"procedencia":{"nHijos":88,"nHijosTotal":88,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":46479.22727272727}
+21						{"entidad_id":283116,"procedencia":{"nHijos":79,"nHijosTotal":80,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":27687.32911392405}
+22						{"entidad_id":283118,"procedencia":{"nHijos":198,"nHijosTotal":202,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":36888.4494949495}
+23						{"entidad_id":283111,"procedencia":{"nHijos":97,"nHijosTotal":97,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":25009.309278350516}
+24						{"entidad_id":283121,"procedencia":{"nHijos":209,"nHijosTotal":211,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":31012.24880382775}
+25						{"entidad_id":283122,"procedencia":{"nHijos":223,"nHijosTotal":231,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":37796.59641255606}
+26						{"entidad_id":283124,"procedencia":{"nHijos":172,"nHijosTotal":174,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":31205.63953488372}
+27						{"entidad_id":283128,"procedencia":{"nHijos":67,"nHijosTotal":67,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":31467.16417910448}
+28						{"entidad_id":283130,"procedencia":{"nHijos":179,"nHijosTotal":179,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":41747.8156424581}
+29						{"entidad_id":283119,"procedencia":{"nHijos":103,"nHijosTotal":103,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":26585.796116504855}
+30						{"entidad_id":283120,"procedencia":{"nHijos":45,"nHijosTotal":45,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":31265.2}
+31						{"entidad_id":283137,"procedencia":{"nHijos":272,"nHijosTotal":272,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":42562.95955882353}
+32						{"entidad_id":283138,"procedencia":{"nHijos":92,"nHijosTotal":92,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":28372.57608695652}
+33						{"entidad_id":283123,"procedencia":{"nHijos":78,"nHijosTotal":78,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":32317.858974358973}
+34						{"entidad_id":283139,"procedencia":{"nHijos":187,"nHijosTotal":191,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":33108.48663101604}
+35						{"entidad_id":283113,"procedencia":{"nHijos":34,"nHijosTotal":34,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":36543.44117647059}
+36						{"entidad_id":283125,"procedencia":{"nHijos":61,"nHijosTotal":61,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":32742.344262295082}
+37						{"entidad_id":283126,"procedencia":{"nHijos":360,"nHijosTotal":362,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":29050.26111111111}
+38						{"entidad_id":283132,"procedencia":{"nHijos":54,"nHijosTotal":54,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":34356.31481481482}
+39						{"entidad_id":283127,"procedencia":{"nHijos":100,"nHijosTotal":102,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":33563.85}
+40						{"entidad_id":283140,"procedencia":{"nHijos":209,"nHijosTotal":209,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":32763.952153110047}
+41						{"entidad_id":283141,"procedencia":{"nHijos":106,"nHijosTotal":106,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":29367.45283018868}
+42						{"entidad_id":283135,"procedencia":{"nHijos":183,"nHijosTotal":183,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":34422.77595628415}
+43						{"entidad_id":283142,"procedencia":{"nHijos":178,"nHijosTotal":184,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":36005.70224719101}
+44						{"entidad_id":283129,"procedencia":{"nHijos":236,"nHijosTotal":236,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":30770.54661016949}
+45						{"entidad_id":283143,"procedencia":{"nHijos":200,"nHijosTotal":204,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":28791.09}
+46						{"entidad_id":283145,"procedencia":{"nHijos":263,"nHijosTotal":266,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":32935.604562737644}
+47						{"entidad_id":283117,"procedencia":{"nHijos":223,"nHijosTotal":225,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":32965.340807174885}
+48						{"entidad_id":283097,"procedencia":{"nHijos":113,"nHijosTotal":113,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":46839.20353982301}
+49						{"entidad_id":283131,"procedencia":{"nHijos":246,"nHijosTotal":248,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":27318.032520325203}
+50						{"entidad_id":283133,"procedencia":{"nHijos":289,"nHijosTotal":293,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":32359.878892733563}
+51						{"entidad_id":283098,"procedencia":{"nHijos":1,"nHijosTotal":1,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":44907}
+52						{"entidad_id":283099,"procedencia":{"nHijos":1,"nHijosTotal":1,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":45989}

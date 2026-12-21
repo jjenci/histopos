@@ -1,0 +1,11 @@
+# peticion	geom-efectiva-provincia-01-con-municipio-09109
+# ruta	/api/geom/efectiva?codigo=01&con=municipio:09109&nivel=provincia&simplify=0.005
+# estado	400
+# content-type	application/json
+# cache-control	
+# cuerpo	{"error":"bad_request"}
+## issues	3
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+						{"code":"invalid_format","format":"regex","message":"Invalid input","origin":"string","path":["nivel"],"pattern":"/^-?\\d{1,2}$/"}
+						{"code":"invalid_type","expected":"string","message":"Invalid input","path":["ubicacion"]}
+						{"code":"unrecognized_keys","keys":["codigo"],"message":"Invalid input","path":[]}

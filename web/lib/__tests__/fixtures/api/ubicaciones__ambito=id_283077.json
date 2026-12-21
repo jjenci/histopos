@@ -1,0 +1,135 @@
+{
+  "ambito": {
+    "clave": "id:283077",
+    "nombre": "Castilla y León",
+    "codigo": "07",
+    "esquema": "ine_ccaa",
+    "clase": "division",
+    "profundidad": 1,
+    "bbox": [
+      -7.07707,
+      40.08212,
+      -1.77537,
+      43.23817
+    ]
+  },
+  "cartografia": {
+    "id": "ign_es",
+    "conFecha": false
+  },
+  "niveles": [
+    {
+      "clave": "2",
+      "etiqueta": "Provincia",
+      "etiquetaPlural": "Provincias",
+      "nUnidades": 9,
+      "conFrontera": true,
+      "areaKm2": 94135.59783633058,
+      "zoomMin": 5,
+      "nivelDato": "provincia"
+    },
+    {
+      "clave": "3",
+      "etiqueta": "Municipio",
+      "etiquetaPlural": "Municipios",
+      "nUnidades": 2248,
+      "conFrontera": true,
+      "areaKm2": 94135.59783633058,
+      "zoomMin": 7.2,
+      "nivelDato": "municipio"
+    },
+    {
+      "clave": "4",
+      "etiqueta": "Sección censal",
+      "etiquetaPlural": "Secciones censales",
+      "nUnidades": 3523,
+      "conFrontera": true,
+      "areaKm2": 94135.59783633058,
+      "zoomMin": 10,
+      "nivelDato": "seccion"
+    }
+  ],
+  "ubicaciones": [
+    {
+      "clave": "id:283101",
+      "nombre": "Burgos",
+      "codigo": "09",
+      "esquema": "ine_provincia",
+      "padre": "id:283077",
+      "nHijos": 371,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283121",
+      "nombre": "León",
+      "codigo": "24",
+      "esquema": "ine_provincia",
+      "padre": "id:283077",
+      "nHijos": 211,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283139",
+      "nombre": "Palencia",
+      "codigo": "34",
+      "esquema": "ine_provincia",
+      "padre": "id:283077",
+      "nHijos": 191,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283126",
+      "nombre": "Salamanca",
+      "codigo": "37",
+      "esquema": "ine_provincia",
+      "padre": "id:283077",
+      "nHijos": 362,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283140",
+      "nombre": "Segovia",
+      "codigo": "40",
+      "esquema": "ine_provincia",
+      "padre": "id:283077",
+      "nHijos": 209,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283135",
+      "nombre": "Soria",
+      "codigo": "42",
+      "esquema": "ine_provincia",
+      "padre": "id:283077",
+      "nHijos": 183,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283117",
+      "nombre": "Valladolid",
+      "codigo": "47",
+      "esquema": "ine_provincia",
+      "padre": "id:283077",
+      "nHijos": 225,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283131",
+      "nombre": "Zamora",
+      "codigo": "49",
+      "esquema": "ine_provincia",
+      "padre": "id:283077",
+      "nHijos": 248,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283146",
+      "nombre": "Ávila",
+      "codigo": "05",
+      "esquema": "ine_provincia",
+      "padre": "id:283077",
+      "nHijos": 248,
+      "profundidad": 2
+    }
+  ]
+}

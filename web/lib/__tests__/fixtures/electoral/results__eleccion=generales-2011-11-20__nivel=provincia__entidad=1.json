@@ -1,0 +1,5420 @@
+{
+  "eleccion": {
+    "id": "generales-2011-11-20",
+    "tipo": "generales",
+    "fecha": "2011-11-20",
+    "denominacion": "Generales 20N 2011",
+    "jurisdiccion_id": "ES-CD",
+    "pais": "ES",
+    "vueltas": 1,
+    "escanos_totales": 350,
+    "tiers": [
+      1
+    ],
+    "pais_iso3": "ESP",
+    "pais_clave": "id:281531",
+    "sistema": "lista_pr",
+    "camara": "Congreso de los Diputados",
+    "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+    }
+  },
+  "nivel": "provincia",
+  "items": [
+    {
+      "id": 50,
+      "entidad_id": 283136,
+      "clave": "01",
+      "nombre": "Araba/Álava",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 46034,
+        "pct": 0.271707,
+        "escanos": 1
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 46034,
+          "pct": 0.271707,
+          "escanos": 1
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 39698,
+          "pct": 0.23431,
+          "escanos": 1
+        },
+        {
+          "sigla": "EH-BILDU",
+          "color": "#A3C72A",
+          "votos": 32439,
+          "pct": 0.191465,
+          "escanos": 1
+        },
+        {
+          "sigla": "EAJ-PNV",
+          "color": "#4D8C40",
+          "votos": 31931,
+          "pct": 0.188467,
+          "escanos": 1
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 6917,
+          "pct": 0.040826,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 4662,
+          "pct": 0.027517,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 3574,
+          "pct": 0.021095,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 1178,
+          "pct": 0.006953,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 778,
+          "pct": 0.004592,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 290,
+          "pct": 0.001712,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 250743,
+        "votantes": 172154,
+        "validos": 169425,
+        "blancos": 1924,
+        "nulos": 2729,
+        "pct": 0.6865754976210702
+      },
+      "escanos_circunscripcion": 4
+    },
+    {
+      "id": 1,
+      "entidad_id": 283144,
+      "clave": "02",
+      "nombre": "Albacete",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 127995,
+        "pct": 0.550938,
+        "escanos": 3
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 127995,
+          "pct": 0.550938,
+          "escanos": 3
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 69981,
+          "pct": 0.301224,
+          "escanos": 1
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 14324,
+          "pct": 0.061656,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 11614,
+          "pct": 0.049991,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 2077,
+          "pct": 0.00894,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 1153,
+          "pct": 0.004963,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 921,
+          "pct": 0.003964,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 597,
+          "pct": 0.00257,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 386,
+          "pct": 0.001661,
+          "escanos": 0
+        },
+        {
+          "sigla": "CYD",
+          "color": "#888888",
+          "votos": 192,
+          "pct": 0.000826,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 309456,
+        "votantes": 235515,
+        "validos": 232322,
+        "blancos": 3082,
+        "nulos": 3193,
+        "pct": 0.7610613463626493
+      },
+      "escanos_circunscripcion": 4
+    },
+    {
+      "id": 2,
+      "entidad_id": 283147,
+      "clave": "03",
+      "nombre": "Alacant/Alicante",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 489946,
+        "pct": 0.552097,
+        "escanos": 8
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 489946,
+          "pct": 0.552097,
+          "escanos": 8
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 239318,
+          "pct": 0.269676,
+          "escanos": 4
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 57677,
+          "pct": 0.064994,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 49662,
+          "pct": 0.055962,
+          "escanos": 0
+        },
+        {
+          "sigla": "MÉS COMPROM",
+          "color": "#888888",
+          "votos": 27619,
+          "pct": 0.031123,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 4904,
+          "pct": 0.005526,
+          "escanos": 0
+        },
+        {
+          "sigla": "ERC",
+          "color": "#F5C518",
+          "votos": 2301,
+          "pct": 0.002593,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 2122,
+          "pct": 0.002391,
+          "escanos": 0
+        },
+        {
+          "sigla": "PH",
+          "color": "#888888",
+          "votos": 1782,
+          "pct": 0.002008,
+          "escanos": 0
+        },
+        {
+          "sigla": "RPS",
+          "color": "#888888",
+          "votos": 1078,
+          "pct": 0.001215,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 894,
+          "pct": 0.001007,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 1222102,
+        "votantes": 898402,
+        "validos": 887427,
+        "blancos": 10124,
+        "nulos": 10975,
+        "pct": 0.7351284917298229
+      },
+      "escanos_circunscripcion": 12
+    },
+    {
+      "id": 3,
+      "entidad_id": 283134,
+      "clave": "04",
+      "nombre": "Almería",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 180249,
+        "pct": 0.576017,
+        "escanos": 4
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 180249,
+          "pct": 0.576017,
+          "escanos": 4
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 93495,
+          "pct": 0.29878,
+          "escanos": 2
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 16445,
+          "pct": 0.052553,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 12225,
+          "pct": 0.039067,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 2828,
+          "pct": 0.009037,
+          "escanos": 0
+        },
+        {
+          "sigla": "PA",
+          "color": "#888888",
+          "votos": 2659,
+          "pct": 0.008497,
+          "escanos": 0
+        },
+        {
+          "sigla": "DN",
+          "color": "#888888",
+          "votos": 493,
+          "pct": 0.001575,
+          "escanos": 0
+        },
+        {
+          "sigla": "ANTICAPITALISTAS",
+          "color": "#888888",
+          "votos": 338,
+          "pct": 0.00108,
+          "escanos": 0
+        },
+        {
+          "sigla": "DEC",
+          "color": "#888888",
+          "votos": 270,
+          "pct": 0.000863,
+          "escanos": 0
+        },
+        {
+          "sigla": "PRAO",
+          "color": "#888888",
+          "votos": 253,
+          "pct": 0.000809,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 178,
+          "pct": 0.000569,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 469583,
+        "votantes": 315504,
+        "validos": 312923,
+        "blancos": 3490,
+        "nulos": 2581,
+        "pct": 0.6718812222759342
+      },
+      "escanos_circunscripcion": 6
+    },
+    {
+      "id": 4,
+      "entidad_id": 283146,
+      "clave": "05",
+      "nombre": "Ávila",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 65600,
+        "pct": 0.619008,
+        "escanos": 2
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 65600,
+          "pct": 0.619008,
+          "escanos": 2
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 24278,
+          "pct": 0.22909,
+          "escanos": 1
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 8217,
+          "pct": 0.077536,
+          "escanos": 0
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 4803,
+          "pct": 0.045322,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 725,
+          "pct": 0.006841,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 275,
+          "pct": 0.002595,
+          "escanos": 0
+        },
+        {
+          "sigla": "FE DE LAS JONS",
+          "color": "#888888",
+          "votos": 233,
+          "pct": 0.002199,
+          "escanos": 0
+        },
+        {
+          "sigla": "RPS",
+          "color": "#888888",
+          "votos": 200,
+          "pct": 0.001887,
+          "escanos": 0
+        },
+        {
+          "sigla": "HARTOS.ORG",
+          "color": "#888888",
+          "votos": 174,
+          "pct": 0.001642,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 105,
+          "pct": 0.000991,
+          "escanos": 0
+        },
+        {
+          "sigla": "PFYV",
+          "color": "#888888",
+          "votos": 83,
+          "pct": 0.000783,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 50,
+          "pct": 0.000472,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 142576,
+        "votantes": 107457,
+        "validos": 105976,
+        "blancos": 1233,
+        "nulos": 1481,
+        "pct": 0.7536822466614297
+      },
+      "escanos_circunscripcion": 3
+    },
+    {
+      "id": 5,
+      "entidad_id": 283148,
+      "clave": "06",
+      "nombre": "Badajoz",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 207068,
+        "pct": 0.506474,
+        "escanos": 4
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 207068,
+          "pct": 0.506474,
+          "escanos": 4
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 153692,
+          "pct": 0.37592,
+          "escanos": 2
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 24344,
+          "pct": 0.059544,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 14174,
+          "pct": 0.034669,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 1801,
+          "pct": 0.004405,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 1371,
+          "pct": 0.003353,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 986,
+          "pct": 0.002412,
+          "escanos": 0
+        },
+        {
+          "sigla": "CEX",
+          "color": "#888888",
+          "votos": 574,
+          "pct": 0.001404,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 557448,
+        "votantes": 414102,
+        "validos": 408842,
+        "blancos": 4832,
+        "nulos": 5260,
+        "pct": 0.7428531450467128
+      },
+      "escanos_circunscripcion": 6
+    },
+    {
+      "id": 6,
+      "entidad_id": 283102,
+      "clave": "07",
+      "nombre": "Illes Balears",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 217327,
+        "pct": 0.495872,
+        "escanos": 5
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 217327,
+          "pct": 0.495872,
+          "escanos": 5
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 126512,
+          "pct": 0.288661,
+          "escanos": 3
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 31417,
+          "pct": 0.071684,
+          "escanos": 0
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 21668,
+          "pct": 0.04944,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 18525,
+          "pct": 0.042268,
+          "escanos": 0
+        },
+        {
+          "sigla": "ERC",
+          "color": "#F5C518",
+          "votos": 4681,
+          "pct": 0.010681,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 4271,
+          "pct": 0.009745,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 3641,
+          "pct": 0.008308,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 1093,
+          "pct": 0.002494,
+          "escanos": 0
+        },
+        {
+          "sigla": "PFYV",
+          "color": "#888888",
+          "votos": 746,
+          "pct": 0.001702,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 450,
+          "pct": 0.001027,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 730733,
+        "votantes": 445488,
+        "validos": 438272,
+        "blancos": 7941,
+        "nulos": 7216,
+        "pct": 0.6096453834711174
+      },
+      "escanos_circunscripcion": 8
+    },
+    {
+      "id": 7,
+      "entidad_id": 283100,
+      "clave": "08",
+      "nombre": "Barcelona",
+      "ganador": {
+        "sigla": "PSOE",
+        "color": "#E30613",
+        "votos": 727220,
+        "pct": 0.278046,
+        "escanos": 10
+      },
+      "partidos": [
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 727220,
+          "pct": 0.278046,
+          "escanos": 10
+        },
+        {
+          "sigla": "CIU",
+          "color": "#888888",
+          "votos": 710178,
+          "pct": 0.27153,
+          "escanos": 9
+        },
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 547376,
+          "pct": 0.209284,
+          "escanos": 7
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 237327,
+          "pct": 0.09074,
+          "escanos": 3
+        },
+        {
+          "sigla": "ERC",
+          "color": "#F5C518",
+          "votos": 169601,
+          "pct": 0.064845,
+          "escanos": 2
+        },
+        {
+          "sigla": "PXC",
+          "color": "#888888",
+          "votos": 53142,
+          "pct": 0.020318,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 40054,
+          "pct": 0.015314,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 33111,
+          "pct": 0.01266,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 18638,
+          "pct": 0.007126,
+          "escanos": 0
+        },
+        {
+          "sigla": "PIRATA.CAT",
+          "color": "#888888",
+          "votos": 17393,
+          "pct": 0.00665,
+          "escanos": 0
+        },
+        {
+          "sigla": "ANTICAPITALISTAS",
+          "color": "#888888",
+          "votos": 11346,
+          "pct": 0.004338,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 3341,
+          "pct": 0.001277,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 4028099,
+        "votantes": 2654927,
+        "validos": 2615465,
+        "blancos": 46738,
+        "nulos": 39462,
+        "pct": 0.6591017251562089
+      },
+      "escanos_circunscripcion": 31
+    },
+    {
+      "id": 8,
+      "entidad_id": 283101,
+      "clave": "09",
+      "nombre": "Burgos",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 116057,
+        "pct": 0.542087,
+        "escanos": 3
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 116057,
+          "pct": 0.542087,
+          "escanos": 3
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 59878,
+          "pct": 0.279682,
+          "escanos": 1
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 16090,
+          "pct": 0.075154,
+          "escanos": 0
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 11892,
+          "pct": 0.055546,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 1938,
+          "pct": 0.009052,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCAS",
+          "color": "#888888",
+          "votos": 1515,
+          "pct": 0.007076,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 1007,
+          "pct": 0.004704,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 605,
+          "pct": 0.002826,
+          "escanos": 0
+        },
+        {
+          "sigla": "ANTICAPITALISTAS",
+          "color": "#888888",
+          "votos": 502,
+          "pct": 0.002345,
+          "escanos": 0
+        },
+        {
+          "sigla": "SAIN",
+          "color": "#888888",
+          "votos": 454,
+          "pct": 0.002121,
+          "escanos": 0
+        },
+        {
+          "sigla": "CCD",
+          "color": "#888888",
+          "votos": 203,
+          "pct": 0.000948,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 303104,
+        "votantes": 217328,
+        "validos": 214093,
+        "blancos": 3952,
+        "nulos": 3235,
+        "pct": 0.7170080236486487
+      },
+      "escanos_circunscripcion": 4
+    },
+    {
+      "id": 9,
+      "entidad_id": 283103,
+      "clave": "10",
+      "nombre": "Cáceres",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 132169,
+        "pct": 0.520371,
+        "escanos": 2
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 132169,
+          "pct": 0.520371,
+          "escanos": 2
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 92822,
+          "pct": 0.365455,
+          "escanos": 2
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 13422,
+          "pct": 0.052845,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 8739,
+          "pct": 0.034407,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 1695,
+          "pct": 0.006673,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 886,
+          "pct": 0.003488,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 544,
+          "pct": 0.002142,
+          "escanos": 0
+        },
+        {
+          "sigla": "CEX",
+          "color": "#888888",
+          "votos": 516,
+          "pct": 0.002032,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 256,
+          "pct": 0.001008,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 352074,
+        "votantes": 258199,
+        "validos": 253990,
+        "blancos": 2941,
+        "nulos": 4209,
+        "pct": 0.7333657128899038
+      },
+      "escanos_circunscripcion": 4
+    },
+    {
+      "id": 10,
+      "entidad_id": 283105,
+      "clave": "11",
+      "nombre": "Cádiz",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 291897,
+        "pct": 0.47061,
+        "escanos": 5
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 291897,
+          "pct": 0.47061,
+          "escanos": 5
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 203251,
+          "pct": 0.327691,
+          "escanos": 3
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 54262,
+          "pct": 0.087484,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 29761,
+          "pct": 0.047982,
+          "escanos": 0
+        },
+        {
+          "sigla": "PA",
+          "color": "#888888",
+          "votos": 19289,
+          "pct": 0.031099,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 4345,
+          "pct": 0.007005,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 2872,
+          "pct": 0.00463,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 2329,
+          "pct": 0.003755,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 1072,
+          "pct": 0.001728,
+          "escanos": 0
+        },
+        {
+          "sigla": "HARTOS.ORG",
+          "color": "#888888",
+          "votos": 921,
+          "pct": 0.001485,
+          "escanos": 0
+        },
+        {
+          "sigla": "ANTICAPITALISTAS",
+          "color": "#888888",
+          "votos": 874,
+          "pct": 0.001409,
+          "escanos": 0
+        },
+        {
+          "sigla": "INTERNET",
+          "color": "#888888",
+          "votos": 603,
+          "pct": 0.000972,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 265,
+          "pct": 0.000427,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 981058,
+        "votantes": 625791,
+        "validos": 620252,
+        "blancos": 8511,
+        "nulos": 5539,
+        "pct": 0.6378736017646255
+      },
+      "escanos_circunscripcion": 8
+    },
+    {
+      "id": 11,
+      "entidad_id": 283109,
+      "clave": "12",
+      "nombre": "Castelló/Castellón",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 156683,
+        "pct": 0.528415,
+        "escanos": 3
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 156683,
+          "pct": 0.528415,
+          "escanos": 3
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 87657,
+          "pct": 0.295624,
+          "escanos": 2
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 15692,
+          "pct": 0.052921,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 12008,
+          "pct": 0.040497,
+          "escanos": 0
+        },
+        {
+          "sigla": "MÉS COMPROM",
+          "color": "#888888",
+          "votos": 11890,
+          "pct": 0.040099,
+          "escanos": 0
+        },
+        {
+          "sigla": "ESPAÑA 2000",
+          "color": "#888888",
+          "votos": 3687,
+          "pct": 0.012434,
+          "escanos": 0
+        },
+        {
+          "sigla": "ERC",
+          "color": "#F5C518",
+          "votos": 1501,
+          "pct": 0.005062,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 1223,
+          "pct": 0.004125,
+          "escanos": 0
+        },
+        {
+          "sigla": "PIRATA",
+          "color": "#888888",
+          "votos": 1001,
+          "pct": 0.003376,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 563,
+          "pct": 0.001899,
+          "escanos": 0
+        },
+        {
+          "sigla": "POSI",
+          "color": "#888888",
+          "votos": 284,
+          "pct": 0.000958,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 180,
+          "pct": 0.000607,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 414569,
+        "votantes": 301548,
+        "validos": 296515,
+        "blancos": 4146,
+        "nulos": 5033,
+        "pct": 0.7273771073090366
+      },
+      "escanos_circunscripcion": 5
+    },
+    {
+      "id": 12,
+      "entidad_id": 283104,
+      "clave": "13",
+      "nombre": "Ciudad Real",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 164776,
+        "pct": 0.552308,
+        "escanos": 3
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 164776,
+          "pct": 0.552308,
+          "escanos": 3
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 95375,
+          "pct": 0.319685,
+          "escanos": 2
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 16116,
+          "pct": 0.054019,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 13106,
+          "pct": 0.04393,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 1517,
+          "pct": 0.005085,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 1225,
+          "pct": 0.004106,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 836,
+          "pct": 0.002802,
+          "escanos": 0
+        },
+        {
+          "sigla": "CCD",
+          "color": "#888888",
+          "votos": 469,
+          "pct": 0.001572,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 423,
+          "pct": 0.001418,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 381,
+          "pct": 0.001277,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 101,
+          "pct": 0.000339,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 404764,
+        "votantes": 302605,
+        "validos": 298341,
+        "blancos": 4016,
+        "nulos": 4264,
+        "pct": 0.7476084829678529
+      },
+      "escanos_circunscripcion": 5
+    },
+    {
+      "id": 13,
+      "entidad_id": 283112,
+      "clave": "14",
+      "nombre": "Córdoba",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 209067,
+        "pct": 0.44613,
+        "escanos": 3
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 209067,
+          "pct": 0.44613,
+          "escanos": 3
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 170367,
+          "pct": 0.363548,
+          "escanos": 3
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 46066,
+          "pct": 0.098301,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 17998,
+          "pct": 0.038406,
+          "escanos": 0
+        },
+        {
+          "sigla": "PA",
+          "color": "#888888",
+          "votos": 10453,
+          "pct": 0.022306,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 3782,
+          "pct": 0.00807,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 1786,
+          "pct": 0.003811,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 982,
+          "pct": 0.002096,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 701,
+          "pct": 0.001496,
+          "escanos": 0
+        },
+        {
+          "sigla": "FE DE LAS JONS",
+          "color": "#888888",
+          "votos": 502,
+          "pct": 0.001071,
+          "escanos": 0
+        },
+        {
+          "sigla": "SAIN",
+          "color": "#888888",
+          "votos": 241,
+          "pct": 0.000514,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 188,
+          "pct": 0.000401,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 652086,
+        "votantes": 473847,
+        "validos": 468623,
+        "blancos": 6490,
+        "nulos": 5224,
+        "pct": 0.7266633542201488
+      },
+      "escanos_circunscripcion": 6
+    },
+    {
+      "id": 14,
+      "entidad_id": 283106,
+      "clave": "15",
+      "nombre": "A Coruña",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 343270,
+        "pct": 0.515175,
+        "escanos": 5
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 343270,
+          "pct": 0.515175,
+          "escanos": 5
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 182056,
+          "pct": 0.273227,
+          "escanos": 2
+        },
+        {
+          "sigla": "BNG",
+          "color": "#7FB2D9",
+          "votos": 77945,
+          "pct": 0.116979,
+          "escanos": 1
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 30557,
+          "pct": 0.04586,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 8812,
+          "pct": 0.013225,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 4802,
+          "pct": 0.007207,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 2709,
+          "pct": 0.004066,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 1241,
+          "pct": 0.001862,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 776,
+          "pct": 0.001165,
+          "escanos": 0
+        },
+        {
+          "sigla": "PH",
+          "color": "#888888",
+          "votos": 694,
+          "pct": 0.001042,
+          "escanos": 0
+        },
+        {
+          "sigla": "C.XXI",
+          "color": "#888888",
+          "votos": 487,
+          "pct": 0.000731,
+          "escanos": 0
+        },
+        {
+          "sigla": "SAIN",
+          "color": "#888888",
+          "votos": 476,
+          "pct": 0.000714,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 319,
+          "pct": 0.000479,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 1085229,
+        "votantes": 676837,
+        "validos": 666317,
+        "blancos": 12173,
+        "nulos": 10520,
+        "pct": 0.6236812691146293
+      },
+      "escanos_circunscripcion": 8
+    },
+    {
+      "id": 15,
+      "entidad_id": 283114,
+      "clave": "16",
+      "nombre": "Cuenca",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 69939,
+        "pct": 0.559101,
+        "escanos": 2
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 69939,
+          "pct": 0.559101,
+          "escanos": 2
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 41293,
+          "pct": 0.330101,
+          "escanos": 1
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 5968,
+          "pct": 0.047709,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 4468,
+          "pct": 0.035718,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 802,
+          "pct": 0.006411,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 306,
+          "pct": 0.002446,
+          "escanos": 0
+        },
+        {
+          "sigla": "C.D.L.",
+          "color": "#888888",
+          "votos": 178,
+          "pct": 0.001423,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 157,
+          "pct": 0.001255,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCAS",
+          "color": "#888888",
+          "votos": 154,
+          "pct": 0.001231,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 90,
+          "pct": 0.000719,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 163479,
+        "votantes": 126945,
+        "validos": 125092,
+        "blancos": 1737,
+        "nulos": 1853,
+        "pct": 0.7765217550878094
+      },
+      "escanos_circunscripcion": 3
+    },
+    {
+      "id": 16,
+      "entidad_id": 283107,
+      "clave": "17",
+      "nombre": "Girona",
+      "ganador": {
+        "sigla": "CIU",
+        "color": "#888888",
+        "votos": 120156,
+        "pct": 0.392349,
+        "escanos": 3
+      },
+      "partidos": [
+        {
+          "sigla": "CIU",
+          "color": "#888888",
+          "votos": 120156,
+          "pct": 0.392349,
+          "escanos": 3
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 65674,
+          "pct": 0.214447,
+          "escanos": 1
+        },
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 49617,
+          "pct": 0.162016,
+          "escanos": 1
+        },
+        {
+          "sigla": "ERC",
+          "color": "#F5C518",
+          "votos": 33000,
+          "pct": 0.107756,
+          "escanos": 1
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 16777,
+          "pct": 0.054782,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 5206,
+          "pct": 0.016999,
+          "escanos": 0
+        },
+        {
+          "sigla": "PXC",
+          "color": "#888888",
+          "votos": 2636,
+          "pct": 0.008607,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 2163,
+          "pct": 0.007063,
+          "escanos": 0
+        },
+        {
+          "sigla": "PIRATA.CAT",
+          "color": "#888888",
+          "votos": 1865,
+          "pct": 0.00609,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 1798,
+          "pct": 0.005871,
+          "escanos": 0
+        },
+        {
+          "sigla": "ANTICAPITALISTAS",
+          "color": "#888888",
+          "votos": 1099,
+          "pct": 0.003589,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 480,
+          "pct": 0.001567,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 205,
+          "pct": 0.000669,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 499909,
+        "votantes": 312056,
+        "validos": 306248,
+        "blancos": 5572,
+        "nulos": 5808,
+        "pct": 0.6242256090608491
+      },
+      "escanos_circunscripcion": 6
+    },
+    {
+      "id": 17,
+      "entidad_id": 283115,
+      "clave": "18",
+      "nombre": "Granada",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 237785,
+        "pct": 0.467361,
+        "escanos": 4
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 237785,
+          "pct": 0.467361,
+          "escanos": 4
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 185867,
+          "pct": 0.365318,
+          "escanos": 3
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 40360,
+          "pct": 0.079327,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 26255,
+          "pct": 0.051604,
+          "escanos": 0
+        },
+        {
+          "sigla": "PA",
+          "color": "#888888",
+          "votos": 3942,
+          "pct": 0.007748,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 3852,
+          "pct": 0.007571,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 1370,
+          "pct": 0.002693,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 1200,
+          "pct": 0.002359,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 873,
+          "pct": 0.001716,
+          "escanos": 0
+        },
+        {
+          "sigla": "PRAO",
+          "color": "#888888",
+          "votos": 620,
+          "pct": 0.001219,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 544,
+          "pct": 0.001069,
+          "escanos": 0
+        },
+        {
+          "sigla": "ANTICAPITALISTAS",
+          "color": "#888888",
+          "votos": 484,
+          "pct": 0.000951,
+          "escanos": 0
+        },
+        {
+          "sigla": "SAIN",
+          "color": "#888888",
+          "votos": 185,
+          "pct": 0.000364,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 151,
+          "pct": 0.000297,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 735194,
+        "votantes": 514034,
+        "validos": 508782,
+        "blancos": 5294,
+        "nulos": 5252,
+        "pct": 0.6991814405449446
+      },
+      "escanos_circunscripcion": 7
+    },
+    {
+      "id": 18,
+      "entidad_id": 283108,
+      "clave": "19",
+      "nombre": "Guadalajara",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 71362,
+        "pct": 0.539991,
+        "escanos": 2
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 71362,
+          "pct": 0.539991,
+          "escanos": 2
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 36589,
+          "pct": 0.276866,
+          "escanos": 1
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 9947,
+          "pct": 0.075268,
+          "escanos": 0
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 9036,
+          "pct": 0.068375,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 1273,
+          "pct": 0.009633,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 620,
+          "pct": 0.004691,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 498,
+          "pct": 0.003768,
+          "escanos": 0
+        },
+        {
+          "sigla": "DN",
+          "color": "#888888",
+          "votos": 471,
+          "pct": 0.003564,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCAS",
+          "color": "#888888",
+          "votos": 197,
+          "pct": 0.001491,
+          "escanos": 0
+        },
+        {
+          "sigla": "ANTICAPITALISTAS",
+          "color": "#888888",
+          "votos": 194,
+          "pct": 0.001468,
+          "escanos": 0
+        },
+        {
+          "sigla": "CCD",
+          "color": "#888888",
+          "votos": 99,
+          "pct": 0.000749,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 92,
+          "pct": 0.000696,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 179567,
+        "votantes": 134351,
+        "validos": 132154,
+        "blancos": 1776,
+        "nulos": 2197,
+        "pct": 0.7481942673208329
+      },
+      "escanos_circunscripcion": 3
+    },
+    {
+      "id": 19,
+      "entidad_id": 283110,
+      "clave": "20",
+      "nombre": "Gipuzkoa",
+      "ganador": {
+        "sigla": "EH-BILDU",
+        "color": "#A3C72A",
+        "votos": 130055,
+        "pct": 0.347771,
+        "escanos": 3
+      },
+      "partidos": [
+        {
+          "sigla": "EH-BILDU",
+          "color": "#A3C72A",
+          "votos": 130055,
+          "pct": 0.347771,
+          "escanos": 3
+        },
+        {
+          "sigla": "EAJ-PNV",
+          "color": "#4D8C40",
+          "votos": 83703,
+          "pct": 0.223825,
+          "escanos": 1
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 78462,
+          "pct": 0.20981,
+          "escanos": 1
+        },
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 51362,
+          "pct": 0.137344,
+          "escanos": 1
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 12595,
+          "pct": 0.033679,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 5734,
+          "pct": 0.015333,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 4390,
+          "pct": 0.011739,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 1990,
+          "pct": 0.005321,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 1038,
+          "pct": 0.002776,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 399,
+          "pct": 0.001067,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 575332,
+        "votantes": 377119,
+        "validos": 373967,
+        "blancos": 4239,
+        "nulos": 3152,
+        "pct": 0.6554806616006063
+      },
+      "escanos_circunscripcion": 6
+    },
+    {
+      "id": 20,
+      "entidad_id": 283116,
+      "clave": "21",
+      "nombre": "Huelva",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 115651,
+        "pct": 0.438892,
+        "escanos": 3
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 115651,
+          "pct": 0.438892,
+          "escanos": 3
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 106835,
+          "pct": 0.405435,
+          "escanos": 2
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 18532,
+          "pct": 0.070328,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 9048,
+          "pct": 0.034337,
+          "escanos": 0
+        },
+        {
+          "sigla": "PA",
+          "color": "#888888",
+          "votos": 4992,
+          "pct": 0.018944,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 2001,
+          "pct": 0.007594,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 917,
+          "pct": 0.00348,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 821,
+          "pct": 0.003116,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 444,
+          "pct": 0.001685,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 309,
+          "pct": 0.001173,
+          "escanos": 0
+        },
+        {
+          "sigla": "DN",
+          "color": "#888888",
+          "votos": 296,
+          "pct": 0.001123,
+          "escanos": 0
+        },
+        {
+          "sigla": "RPS",
+          "color": "#888888",
+          "votos": 249,
+          "pct": 0.000945,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 392748,
+        "votantes": 266788,
+        "validos": 263507,
+        "blancos": 3412,
+        "nulos": 3281,
+        "pct": 0.6792854451200261
+      },
+      "escanos_circunscripcion": 5
+    },
+    {
+      "id": 21,
+      "entidad_id": 283118,
+      "clave": "22",
+      "nombre": "Huesca",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 58435,
+        "pct": 0.484656,
+        "escanos": 2
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 58435,
+          "pct": 0.484656,
+          "escanos": 2
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 40721,
+          "pct": 0.337737,
+          "escanos": 1
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 9937,
+          "pct": 0.082417,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 5408,
+          "pct": 0.044854,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 1471,
+          "pct": 0.0122,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 558,
+          "pct": 0.004628,
+          "escanos": 0
+        },
+        {
+          "sigla": "PIRATA",
+          "color": "#888888",
+          "votos": 403,
+          "pct": 0.003342,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 354,
+          "pct": 0.002936,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 286,
+          "pct": 0.002372,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 107,
+          "pct": 0.000887,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 175711,
+        "votantes": 122687,
+        "validos": 120570,
+        "blancos": 2890,
+        "nulos": 2117,
+        "pct": 0.6982317555531526
+      },
+      "escanos_circunscripcion": 3
+    },
+    {
+      "id": 22,
+      "entidad_id": 283111,
+      "clave": "23",
+      "nombre": "Jaén",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 183339,
+        "pct": 0.454436,
+        "escanos": 3
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 183339,
+          "pct": 0.454436,
+          "escanos": 3
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 165348,
+          "pct": 0.409842,
+          "escanos": 3
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 28059,
+          "pct": 0.069549,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 13727,
+          "pct": 0.034025,
+          "escanos": 0
+        },
+        {
+          "sigla": "PA",
+          "color": "#888888",
+          "votos": 4920,
+          "pct": 0.012195,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 2149,
+          "pct": 0.005327,
+          "escanos": 0
+        },
+        {
+          "sigla": "PRAO",
+          "color": "#888888",
+          "votos": 911,
+          "pct": 0.002258,
+          "escanos": 0
+        },
+        {
+          "sigla": "SAIN",
+          "color": "#888888",
+          "votos": 454,
+          "pct": 0.001125,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 412,
+          "pct": 0.001021,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 537028,
+        "votantes": 407573,
+        "validos": 403443,
+        "blancos": 4124,
+        "nulos": 4130,
+        "pct": 0.7589418056414191
+      },
+      "escanos_circunscripcion": 6
+    },
+    {
+      "id": 23,
+      "entidad_id": 283121,
+      "clave": "24",
+      "nombre": "León",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 152672,
+        "pct": 0.52055,
+        "escanos": 3
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 152672,
+          "pct": 0.52055,
+          "escanos": 3
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 100210,
+          "pct": 0.341675,
+          "escanos": 2
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 15598,
+          "pct": 0.053183,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 13672,
+          "pct": 0.046616,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 2154,
+          "pct": 0.007344,
+          "escanos": 0
+        },
+        {
+          "sigla": "PREPAL",
+          "color": "#888888",
+          "votos": 1221,
+          "pct": 0.004163,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 1074,
+          "pct": 0.003662,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 565,
+          "pct": 0.001926,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 502,
+          "pct": 0.001712,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 152,
+          "pct": 0.000518,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 447708,
+        "votantes": 297906,
+        "validos": 293290,
+        "blancos": 5470,
+        "nulos": 4616,
+        "pct": 0.6654024498110376
+      },
+      "escanos_circunscripcion": 5
+    },
+    {
+      "id": 24,
+      "entidad_id": 283122,
+      "clave": "25",
+      "nombre": "Lleida",
+      "ganador": {
+        "sigla": "CIU",
+        "color": "#888888",
+        "votos": 79511,
+        "pct": 0.413175,
+        "escanos": 2
+      },
+      "partidos": [
+        {
+          "sigla": "CIU",
+          "color": "#888888",
+          "votos": 79511,
+          "pct": 0.413175,
+          "escanos": 2
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 39157,
+          "pct": 0.203477,
+          "escanos": 1
+        },
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 37401,
+          "pct": 0.194352,
+          "escanos": 1
+        },
+        {
+          "sigla": "ERC",
+          "color": "#F5C518",
+          "votos": 16529,
+          "pct": 0.085892,
+          "escanos": 0
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 7487,
+          "pct": 0.038906,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 2573,
+          "pct": 0.01337,
+          "escanos": 0
+        },
+        {
+          "sigla": "PXC",
+          "color": "#888888",
+          "votos": 1074,
+          "pct": 0.005581,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 1069,
+          "pct": 0.005555,
+          "escanos": 0
+        },
+        {
+          "sigla": "PIRATA.CAT",
+          "color": "#888888",
+          "votos": 915,
+          "pct": 0.004755,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 892,
+          "pct": 0.004635,
+          "escanos": 0
+        },
+        {
+          "sigla": "ANTICAPITALISTAS",
+          "color": "#888888",
+          "votos": 551,
+          "pct": 0.002863,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 366,
+          "pct": 0.001902,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 355,
+          "pct": 0.001845,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 91,
+          "pct": 0.000473,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 313514,
+        "votantes": 196083,
+        "validos": 192439,
+        "blancos": 4468,
+        "nulos": 3644,
+        "pct": 0.6254361846679893
+      },
+      "escanos_circunscripcion": 4
+    },
+    {
+      "id": 25,
+      "entidad_id": 283124,
+      "clave": "26",
+      "nombre": "La Rioja",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 95124,
+        "pct": 0.546973,
+        "escanos": 3
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 95124,
+          "pct": 0.546973,
+          "escanos": 3
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 54066,
+          "pct": 0.310885,
+          "escanos": 1
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 10367,
+          "pct": 0.059611,
+          "escanos": 0
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 7995,
+          "pct": 0.045972,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 1626,
+          "pct": 0.00935,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 779,
+          "pct": 0.004479,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 686,
+          "pct": 0.003945,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 380,
+          "pct": 0.002185,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 94,
+          "pct": 0.000541,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 242796,
+        "votantes": 176707,
+        "validos": 173910,
+        "blancos": 2793,
+        "nulos": 2797,
+        "pct": 0.7278002932503007
+      },
+      "escanos_circunscripcion": 4
+    },
+    {
+      "id": 26,
+      "entidad_id": 283128,
+      "clave": "27",
+      "nombre": "Lugo",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 121422,
+        "pct": 0.561009,
+        "escanos": 3
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 121422,
+          "pct": 0.561009,
+          "escanos": 3
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 61357,
+          "pct": 0.283489,
+          "escanos": 1
+        },
+        {
+          "sigla": "BNG",
+          "color": "#7FB2D9",
+          "votos": 19811,
+          "pct": 0.091533,
+          "escanos": 0
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 6603,
+          "pct": 0.030508,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 2020,
+          "pct": 0.009333,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 1054,
+          "pct": 0.00487,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 293,
+          "pct": 0.001354,
+          "escanos": 0
+        },
+        {
+          "sigla": "C.XXI",
+          "color": "#888888",
+          "votos": 247,
+          "pct": 0.001141,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 350849,
+        "votantes": 220379,
+        "validos": 216435,
+        "blancos": 3628,
+        "nulos": 3944,
+        "pct": 0.6281306202953407
+      },
+      "escanos_circunscripcion": 4
+    },
+    {
+      "id": 27,
+      "entidad_id": 283130,
+      "clave": "28",
+      "nombre": "Madrid",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 1719709,
+        "pct": 0.509724,
+        "escanos": 19
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 1719709,
+          "pct": 0.509724,
+          "escanos": 19
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 878724,
+          "pct": 0.260455,
+          "escanos": 10
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 347354,
+          "pct": 0.102956,
+          "escanos": 4
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 271209,
+          "pct": 0.080387,
+          "escanos": 3
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 65169,
+          "pct": 0.019316,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 13136,
+          "pct": 0.003894,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 12877,
+          "pct": 0.003817,
+          "escanos": 0
+        },
+        {
+          "sigla": "FAC",
+          "color": "#888888",
+          "votos": 6645,
+          "pct": 0.00197,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 5314,
+          "pct": 0.001575,
+          "escanos": 0
+        },
+        {
+          "sigla": "ANTICAPITALISTAS",
+          "color": "#888888",
+          "votos": 4268,
+          "pct": 0.001265,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 3815,
+          "pct": 0.001131,
+          "escanos": 0
+        },
+        {
+          "sigla": "PH",
+          "color": "#888888",
+          "votos": 2706,
+          "pct": 0.000802,
+          "escanos": 0
+        },
+        {
+          "sigla": "RPS",
+          "color": "#888888",
+          "votos": 2183,
+          "pct": 0.000647,
+          "escanos": 0
+        },
+        {
+          "sigla": "POSI",
+          "color": "#888888",
+          "votos": 1723,
+          "pct": 0.000511,
+          "escanos": 0
+        },
+        {
+          "sigla": "P-LIB",
+          "color": "#888888",
+          "votos": 1655,
+          "pct": 0.000491,
+          "escanos": 0
+        },
+        {
+          "sigla": "SAIN",
+          "color": "#888888",
+          "votos": 1350,
+          "pct": 0.0004,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 875,
+          "pct": 0.000259,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 4653782,
+        "votantes": 3409331,
+        "validos": 3373805,
+        "blancos": 35093,
+        "nulos": 35526,
+        "pct": 0.73259361955502
+      },
+      "escanos_circunscripcion": 36
+    },
+    {
+      "id": 28,
+      "entidad_id": 283119,
+      "clave": "29",
+      "nombre": "Málaga",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 357578,
+        "pct": 0.496615,
+        "escanos": 6
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 357578,
+          "pct": 0.496615,
+          "escanos": 6
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 227463,
+          "pct": 0.315907,
+          "escanos": 3
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 64969,
+          "pct": 0.090231,
+          "escanos": 1
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 40407,
+          "pct": 0.056118,
+          "escanos": 0
+        },
+        {
+          "sigla": "PA",
+          "color": "#888888",
+          "votos": 7442,
+          "pct": 0.010336,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 5369,
+          "pct": 0.007457,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 2903,
+          "pct": 0.004032,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 1996,
+          "pct": 0.002772,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 1108,
+          "pct": 0.001539,
+          "escanos": 0
+        },
+        {
+          "sigla": "ACIMA",
+          "color": "#888888",
+          "votos": 966,
+          "pct": 0.001342,
+          "escanos": 0
+        },
+        {
+          "sigla": "PH",
+          "color": "#888888",
+          "votos": 756,
+          "pct": 0.00105,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 383,
+          "pct": 0.000532,
+          "escanos": 0
+        },
+        {
+          "sigla": "SAIN",
+          "color": "#888888",
+          "votos": 341,
+          "pct": 0.000474,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 1116265,
+        "votantes": 726865,
+        "validos": 720031,
+        "blancos": 8350,
+        "nulos": 6834,
+        "pct": 0.6511581031385917
+      },
+      "escanos_circunscripcion": 10
+    },
+    {
+      "id": 29,
+      "entidad_id": 283120,
+      "clave": "30",
+      "nombre": "Murcia",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 471851,
+        "pct": 0.642249,
+        "escanos": 8
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 471851,
+          "pct": 0.642249,
+          "escanos": 8
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 154225,
+          "pct": 0.20992,
+          "escanos": 2
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 45984,
+          "pct": 0.06259,
+          "escanos": 0
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 41896,
+          "pct": 0.057026,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 4464,
+          "pct": 0.006076,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 2629,
+          "pct": 0.003578,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 1745,
+          "pct": 0.002375,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 1130,
+          "pct": 0.001538,
+          "escanos": 0
+        },
+        {
+          "sigla": "C.D.L.",
+          "color": "#888888",
+          "votos": 1127,
+          "pct": 0.001534,
+          "escanos": 0
+        },
+        {
+          "sigla": "+MAS+",
+          "color": "#888888",
+          "votos": 791,
+          "pct": 0.001077,
+          "escanos": 0
+        },
+        {
+          "sigla": "P.R.D.E.",
+          "color": "#888888",
+          "votos": 678,
+          "pct": 0.000923,
+          "escanos": 0
+        },
+        {
+          "sigla": "CYD",
+          "color": "#888888",
+          "votos": 528,
+          "pct": 0.000719,
+          "escanos": 0
+        },
+        {
+          "sigla": "RPS",
+          "color": "#888888",
+          "votos": 485,
+          "pct": 0.00066,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 465,
+          "pct": 0.000633,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 1000619,
+        "votantes": 741554,
+        "validos": 734686,
+        "blancos": 6688,
+        "nulos": 6868,
+        "pct": 0.7410952620328017
+      },
+      "escanos_circunscripcion": 10
+    },
+    {
+      "id": 30,
+      "entidad_id": 283137,
+      "clave": "31",
+      "nombre": "Navarra",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 126516,
+        "pct": 0.382125,
+        "escanos": 2
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 126516,
+          "pct": 0.382125,
+          "escanos": 2
+        },
+        {
+          "sigla": "EH-BILDU",
+          "color": "#A3C72A",
+          "votos": 91623,
+          "pct": 0.276736,
+          "escanos": 2
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 72892,
+          "pct": 0.220161,
+          "escanos": 1
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 18251,
+          "pct": 0.055125,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 6829,
+          "pct": 0.020626,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 3656,
+          "pct": 0.011042,
+          "escanos": 0
+        },
+        {
+          "sigla": "PIRATA",
+          "color": "#888888",
+          "votos": 1804,
+          "pct": 0.005449,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 1393,
+          "pct": 0.004207,
+          "escanos": 0
+        },
+        {
+          "sigla": "SAIN",
+          "color": "#888888",
+          "votos": 1061,
+          "pct": 0.003205,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 353,
+          "pct": 0.001066,
+          "escanos": 0
+        },
+        {
+          "sigla": "DNE",
+          "color": "#888888",
+          "votos": 0,
+          "pct": 0,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 488208,
+        "votantes": 336440,
+        "validos": 331085,
+        "blancos": 6707,
+        "nulos": 5355,
+        "pct": 0.6891325009012552
+      },
+      "escanos_circunscripcion": 5
+    },
+    {
+      "id": 31,
+      "entidad_id": 283138,
+      "clave": "32",
+      "nombre": "Ourense",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 115796,
+        "pct": 0.566833,
+        "escanos": 3
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 115796,
+          "pct": 0.566833,
+          "escanos": 3
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 57340,
+          "pct": 0.280685,
+          "escanos": 1
+        },
+        {
+          "sigla": "BNG",
+          "color": "#7FB2D9",
+          "votos": 19054,
+          "pct": 0.093271,
+          "escanos": 0
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 4757,
+          "pct": 0.023286,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 1677,
+          "pct": 0.008209,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 1125,
+          "pct": 0.005507,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 679,
+          "pct": 0.003324,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 654,
+          "pct": 0.003201,
+          "escanos": 0
+        },
+        {
+          "sigla": "C.XXI",
+          "color": "#888888",
+          "votos": 191,
+          "pct": 0.000935,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 156,
+          "pct": 0.000764,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 362675,
+        "votantes": 207140,
+        "validos": 204286,
+        "blancos": 2857,
+        "nulos": 2854,
+        "pct": 0.5711449644998966
+      },
+      "escanos_circunscripcion": 4
+    },
+    {
+      "id": 32,
+      "entidad_id": 283123,
+      "clave": "33",
+      "nombre": "Asturias",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 223906,
+        "pct": 0.354037,
+        "escanos": 3
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 223906,
+          "pct": 0.354037,
+          "escanos": 3
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 185526,
+          "pct": 0.293351,
+          "escanos": 3
+        },
+        {
+          "sigla": "FAC",
+          "color": "#888888",
+          "votos": 92828,
+          "pct": 0.146778,
+          "escanos": 1
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 83755,
+          "pct": 0.132432,
+          "escanos": 1
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 24721,
+          "pct": 0.039089,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 4033,
+          "pct": 0.006377,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 2532,
+          "pct": 0.004004,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 2125,
+          "pct": 0.00336,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 1202,
+          "pct": 0.001901,
+          "escanos": 0
+        },
+        {
+          "sigla": "ANDECHA",
+          "color": "#888888",
+          "votos": 1087,
+          "pct": 0.001719,
+          "escanos": 0
+        },
+        {
+          "sigla": "HARTOS.ORG",
+          "color": "#888888",
+          "votos": 867,
+          "pct": 0.001371,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 383,
+          "pct": 0.000606,
+          "escanos": 0
+        },
+        {
+          "sigla": "PDYC",
+          "color": "#888888",
+          "votos": 304,
+          "pct": 0.000481,
+          "escanos": 0
+        },
+        {
+          "sigla": "PH",
+          "color": "#888888",
+          "votos": 284,
+          "pct": 0.000449,
+          "escanos": 0
+        },
+        {
+          "sigla": "SAIN",
+          "color": "#888888",
+          "votos": 282,
+          "pct": 0.000446,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 209,
+          "pct": 0.00033,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 989045,
+        "votantes": 638629,
+        "validos": 632436,
+        "blancos": 8392,
+        "nulos": 6193,
+        "pct": 0.6457026727803082
+      },
+      "escanos_circunscripcion": 8
+    },
+    {
+      "id": 33,
+      "entidad_id": 283139,
+      "clave": "34",
+      "nombre": "Palencia",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 58759,
+        "pct": 0.551484,
+        "escanos": 2
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 58759,
+          "pct": 0.551484,
+          "escanos": 2
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 33328,
+          "pct": 0.312801,
+          "escanos": 1
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 6259,
+          "pct": 0.058744,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 4686,
+          "pct": 0.043981,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCAS",
+          "color": "#888888",
+          "votos": 565,
+          "pct": 0.005303,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 352,
+          "pct": 0.003304,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 249,
+          "pct": 0.002337,
+          "escanos": 0
+        },
+        {
+          "sigla": "FE DE LAS JONS",
+          "color": "#888888",
+          "votos": 234,
+          "pct": 0.002196,
+          "escanos": 0
+        },
+        {
+          "sigla": "URCL",
+          "color": "#888888",
+          "votos": 174,
+          "pct": 0.001633,
+          "escanos": 0
+        },
+        {
+          "sigla": "SAIN",
+          "color": "#888888",
+          "votos": 89,
+          "pct": 0.000835,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 77,
+          "pct": 0.000723,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 147779,
+        "votantes": 108191,
+        "validos": 106547,
+        "blancos": 1775,
+        "nulos": 1644,
+        "pct": 0.7321134937981716
+      },
+      "escanos_circunscripcion": 3
+    },
+    {
+      "id": 51,
+      "entidad_id": 283113,
+      "clave": "35",
+      "nombre": "Las Palmas",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 240897,
+        "pct": 0.51028,
+        "escanos": 5
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 240897,
+          "pct": 0.51028,
+          "escanos": 5
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 123486,
+          "pct": 0.261574,
+          "escanos": 2
+        },
+        {
+          "sigla": "CCa",
+          "color": "#FFD700",
+          "votos": 53329,
+          "pct": 0.112964,
+          "escanos": 1
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 19971,
+          "pct": 0.042304,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 13208,
+          "pct": 0.027978,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 5414,
+          "pct": 0.011468,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 2012,
+          "pct": 0.004262,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 1460,
+          "pct": 0.003093,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 1288,
+          "pct": 0.002728,
+          "escanos": 0
+        },
+        {
+          "sigla": "UNIDAD DEL PUEBLO",
+          "color": "#888888",
+          "votos": 1138,
+          "pct": 0.002411,
+          "escanos": 0
+        },
+        {
+          "sigla": "PH",
+          "color": "#888888",
+          "votos": 1051,
+          "pct": 0.002226,
+          "escanos": 0
+        },
+        {
+          "sigla": "ANC",
+          "color": "#888888",
+          "votos": 987,
+          "pct": 0.002091,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 541,
+          "pct": 0.001146,
+          "escanos": 0
+        },
+        {
+          "sigla": "SAIN",
+          "color": "#888888",
+          "votos": 316,
+          "pct": 0.000669,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 794498,
+        "votantes": 480603,
+        "validos": 472088,
+        "blancos": 6990,
+        "nulos": 8515,
+        "pct": 0.6049140463537982
+      },
+      "escanos_circunscripcion": 8
+    },
+    {
+      "id": 34,
+      "entidad_id": 283125,
+      "clave": "36",
+      "nombre": "Pontevedra",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 284079,
+        "pct": 0.508392,
+        "escanos": 4
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 284079,
+          "pct": 0.508392,
+          "escanos": 4
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 156880,
+          "pct": 0.280755,
+          "escanos": 2
+        },
+        {
+          "sigla": "BNG",
+          "color": "#7FB2D9",
+          "votos": 67227,
+          "pct": 0.120311,
+          "escanos": 1
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 25834,
+          "pct": 0.046233,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 7460,
+          "pct": 0.013351,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 4132,
+          "pct": 0.007395,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 2932,
+          "pct": 0.005247,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 809,
+          "pct": 0.001448,
+          "escanos": 0
+        },
+        {
+          "sigla": "C.XXI",
+          "color": "#888888",
+          "votos": 518,
+          "pct": 0.000927,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 432,
+          "pct": 0.000773,
+          "escanos": 0
+        },
+        {
+          "sigla": "SAIN",
+          "color": "#888888",
+          "votos": 408,
+          "pct": 0.00073,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 890049,
+        "votantes": 568485,
+        "validos": 558779,
+        "blancos": 8068,
+        "nulos": 9706,
+        "pct": 0.6387120259671096
+      },
+      "escanos_circunscripcion": 7
+    },
+    {
+      "id": 35,
+      "entidad_id": 283126,
+      "clave": "37",
+      "nombre": "Salamanca",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 128887,
+        "pct": 0.600407,
+        "escanos": 3
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 128887,
+          "pct": 0.600407,
+          "escanos": 3
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 56331,
+          "pct": 0.262412,
+          "escanos": 1
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 13276,
+          "pct": 0.061845,
+          "escanos": 0
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 9256,
+          "pct": 0.043118,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 1648,
+          "pct": 0.007677,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 686,
+          "pct": 0.003196,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 584,
+          "pct": 0.002721,
+          "escanos": 0
+        },
+        {
+          "sigla": "PREPAL",
+          "color": "#888888",
+          "votos": 408,
+          "pct": 0.001901,
+          "escanos": 0
+        },
+        {
+          "sigla": "H.D.",
+          "color": "#888888",
+          "votos": 206,
+          "pct": 0.00096,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 161,
+          "pct": 0.00075,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 311997,
+        "votantes": 217571,
+        "validos": 214666,
+        "blancos": 3223,
+        "nulos": 2905,
+        "pct": 0.6973496540030834
+      },
+      "escanos_circunscripcion": 4
+    },
+    {
+      "id": 52,
+      "entidad_id": 283132,
+      "clave": "38",
+      "nombre": "Santa Cruz de Tenerife",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 205221,
+        "pct": 0.448255,
+        "escanos": 4
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 205221,
+          "pct": 0.448255,
+          "escanos": 4
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 107600,
+          "pct": 0.235026,
+          "escanos": 2
+        },
+        {
+          "sigla": "CCa",
+          "color": "#FFD700",
+          "votos": 90552,
+          "pct": 0.197789,
+          "escanos": 1
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 20152,
+          "pct": 0.044017,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 11316,
+          "pct": 0.024717,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 10173,
+          "pct": 0.02222,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 2894,
+          "pct": 0.006321,
+          "escanos": 0
+        },
+        {
+          "sigla": "ANC",
+          "color": "#888888",
+          "votos": 2193,
+          "pct": 0.00479,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 1384,
+          "pct": 0.003023,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 845,
+          "pct": 0.001846,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 438,
+          "pct": 0.000957,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 792772,
+        "votantes": 465405,
+        "validos": 457822,
+        "blancos": 5054,
+        "nulos": 7583,
+        "pct": 0.5870603401734673
+      },
+      "escanos_circunscripcion": 7
+    },
+    {
+      "id": 36,
+      "entidad_id": 283127,
+      "clave": "39",
+      "nombre": "Cantabria",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 183244,
+        "pct": 0.521693,
+        "escanos": 4
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 183244,
+          "pct": 0.521693,
+          "escanos": 4
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 88624,
+          "pct": 0.252311,
+          "escanos": 1
+        },
+        {
+          "sigla": "PRC",
+          "color": "#888888",
+          "votos": 44010,
+          "pct": 0.125296,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 12614,
+          "pct": 0.035912,
+          "escanos": 0
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 12608,
+          "pct": 0.035895,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 2482,
+          "pct": 0.007066,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 1232,
+          "pct": 0.003507,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 578,
+          "pct": 0.001646,
+          "escanos": 0
+        },
+        {
+          "sigla": "BASTA YA",
+          "color": "#888888",
+          "votos": 380,
+          "pct": 0.001082,
+          "escanos": 0
+        },
+        {
+          "sigla": "ANTICAPITALISTAS",
+          "color": "#888888",
+          "votos": 354,
+          "pct": 0.001008,
+          "escanos": 0
+        },
+        {
+          "sigla": "RPS",
+          "color": "#888888",
+          "votos": 277,
+          "pct": 0.000789,
+          "escanos": 0
+        },
+        {
+          "sigla": "PH",
+          "color": "#888888",
+          "votos": 275,
+          "pct": 0.000783,
+          "escanos": 0
+        },
+        {
+          "sigla": "SAIN",
+          "color": "#888888",
+          "votos": 269,
+          "pct": 0.000766,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 145,
+          "pct": 0.000413,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 496482,
+        "votantes": 355289,
+        "validos": 351249,
+        "blancos": 4157,
+        "nulos": 4040,
+        "pct": 0.7156130534440323
+      },
+      "escanos_circunscripcion": 5
+    },
+    {
+      "id": 37,
+      "entidad_id": 283140,
+      "clave": "40",
+      "nombre": "Segovia",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 52173,
+        "pct": 0.5641,
+        "escanos": 2
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 52173,
+          "pct": 0.5641,
+          "escanos": 2
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 24780,
+          "pct": 0.267924,
+          "escanos": 1
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 6889,
+          "pct": 0.074485,
+          "escanos": 0
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 5237,
+          "pct": 0.056623,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 981,
+          "pct": 0.010607,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 353,
+          "pct": 0.003817,
+          "escanos": 0
+        },
+        {
+          "sigla": "FE DE LAS JONS",
+          "color": "#888888",
+          "votos": 247,
+          "pct": 0.002671,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 237,
+          "pct": 0.002562,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 115,
+          "pct": 0.001243,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 123482,
+        "votantes": 94269,
+        "validos": 92489,
+        "blancos": 1477,
+        "nulos": 1780,
+        "pct": 0.7634230090215578
+      },
+      "escanos_circunscripcion": 3
+    },
+    {
+      "id": 38,
+      "entidad_id": 283141,
+      "clave": "41",
+      "nombre": "Sevilla",
+      "ganador": {
+        "sigla": "PSOE",
+        "color": "#E30613",
+        "votos": 442267,
+        "pct": 0.417161,
+        "escanos": 6
+      },
+      "partidos": [
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 442267,
+          "pct": 0.417161,
+          "escanos": 6
+        },
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 410046,
+          "pct": 0.386769,
+          "escanos": 5
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 91519,
+          "pct": 0.086324,
+          "escanos": 1
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 58502,
+          "pct": 0.055181,
+          "escanos": 0
+        },
+        {
+          "sigla": "PA",
+          "color": "#888888",
+          "votos": 23302,
+          "pct": 0.021979,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 11313,
+          "pct": 0.010671,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 2966,
+          "pct": 0.002798,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 1415,
+          "pct": 0.001335,
+          "escanos": 0
+        },
+        {
+          "sigla": "ANTICAPITALISTAS",
+          "color": "#888888",
+          "votos": 1194,
+          "pct": 0.001126,
+          "escanos": 0
+        },
+        {
+          "sigla": "FE DE LAS JONS",
+          "color": "#888888",
+          "votos": 1160,
+          "pct": 0.001094,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 1077,
+          "pct": 0.001016,
+          "escanos": 0
+        },
+        {
+          "sigla": "PH",
+          "color": "#888888",
+          "votos": 900,
+          "pct": 0.000849,
+          "escanos": 0
+        },
+        {
+          "sigla": "SAIN",
+          "color": "#888888",
+          "votos": 593,
+          "pct": 0.000559,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 332,
+          "pct": 0.000313,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 1506119,
+        "votantes": 1072646,
+        "validos": 1060182,
+        "blancos": 13596,
+        "nulos": 12464,
+        "pct": 0.7121920645048632
+      },
+      "escanos_circunscripcion": 12
+    },
+    {
+      "id": 39,
+      "entidad_id": 283135,
+      "clave": "42",
+      "nombre": "Soria",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 28063,
+        "pct": 0.549275,
+        "escanos": 1
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 28063,
+          "pct": 0.549275,
+          "escanos": 1
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 16066,
+          "pct": 0.314459,
+          "escanos": 1
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 2385,
+          "pct": 0.046681,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 2190,
+          "pct": 0.042865,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 559,
+          "pct": 0.010941,
+          "escanos": 0
+        },
+        {
+          "sigla": "DN",
+          "color": "#888888",
+          "votos": 181,
+          "pct": 0.003543,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 152,
+          "pct": 0.002975,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 127,
+          "pct": 0.002486,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 73,
+          "pct": 0.001429,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 77355,
+        "votantes": 52252,
+        "validos": 51091,
+        "blancos": 1295,
+        "nulos": 1161,
+        "pct": 0.6754831620451167
+      },
+      "escanos_circunscripcion": 2
+    },
+    {
+      "id": 40,
+      "entidad_id": 283142,
+      "clave": "43",
+      "nombre": "Tarragona",
+      "ganador": {
+        "sigla": "CIU",
+        "color": "#888888",
+        "votos": 105846,
+        "pct": 0.305289,
+        "escanos": 2
+      },
+      "partidos": [
+        {
+          "sigla": "CIU",
+          "color": "#888888",
+          "votos": 105846,
+          "pct": 0.305289,
+          "escanos": 2
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 90496,
+          "pct": 0.261015,
+          "escanos": 2
+        },
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 81977,
+          "pct": 0.236444,
+          "escanos": 2
+        },
+        {
+          "sigla": "ERC",
+          "color": "#F5C518",
+          "votos": 25724,
+          "pct": 0.074195,
+          "escanos": 0
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 18561,
+          "pct": 0.053535,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 3672,
+          "pct": 0.010591,
+          "escanos": 0
+        },
+        {
+          "sigla": "PXC",
+          "color": "#888888",
+          "votos": 3097,
+          "pct": 0.008933,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 3046,
+          "pct": 0.008785,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 2133,
+          "pct": 0.006152,
+          "escanos": 0
+        },
+        {
+          "sigla": "PIRATA.CAT",
+          "color": "#888888",
+          "votos": 1703,
+          "pct": 0.004912,
+          "escanos": 0
+        },
+        {
+          "sigla": "HARTOS.ORG",
+          "color": "#888888",
+          "votos": 1069,
+          "pct": 0.003083,
+          "escanos": 0
+        },
+        {
+          "sigla": "ANTICAPITALISTAS",
+          "color": "#888888",
+          "votos": 880,
+          "pct": 0.002538,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 712,
+          "pct": 0.002054,
+          "escanos": 0
+        },
+        {
+          "sigla": "PRE-R",
+          "color": "#888888",
+          "votos": 419,
+          "pct": 0.001209,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 267,
+          "pct": 0.00077,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 554793,
+        "votantes": 353244,
+        "validos": 346708,
+        "blancos": 7106,
+        "nulos": 6536,
+        "pct": 0.6367131524730846
+      },
+      "escanos_circunscripcion": 6
+    },
+    {
+      "id": 41,
+      "entidad_id": 283129,
+      "clave": "44",
+      "nombre": "Teruel",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 39993,
+        "pct": 0.51785,
+        "escanos": 2
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 39993,
+          "pct": 0.51785,
+          "escanos": 2
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 25426,
+          "pct": 0.329229,
+          "escanos": 1
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 6103,
+          "pct": 0.079025,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 2656,
+          "pct": 0.034391,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 466,
+          "pct": 0.006034,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 260,
+          "pct": 0.003367,
+          "escanos": 0
+        },
+        {
+          "sigla": "PIRATA",
+          "color": "#888888",
+          "votos": 218,
+          "pct": 0.002823,
+          "escanos": 0
+        },
+        {
+          "sigla": "SXT",
+          "color": "#888888",
+          "votos": 169,
+          "pct": 0.002188,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 151,
+          "pct": 0.001955,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 93,
+          "pct": 0.001204,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 112300,
+        "votantes": 78929,
+        "validos": 77229,
+        "blancos": 1694,
+        "nulos": 1700,
+        "pct": 0.7028406055209261
+      },
+      "escanos_circunscripcion": 3
+    },
+    {
+      "id": 42,
+      "entidad_id": 283143,
+      "clave": "45",
+      "nombre": "Toledo",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 220474,
+        "pct": 0.572745,
+        "escanos": 4
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 220474,
+          "pct": 0.572745,
+          "escanos": 4
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 112568,
+          "pct": 0.292428,
+          "escanos": 2
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 22373,
+          "pct": 0.05812,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 19089,
+          "pct": 0.049589,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 2178,
+          "pct": 0.005658,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 1473,
+          "pct": 0.003827,
+          "escanos": 0
+        },
+        {
+          "sigla": "HARTOS.ORG",
+          "color": "#888888",
+          "votos": 789,
+          "pct": 0.00205,
+          "escanos": 0
+        },
+        {
+          "sigla": "U.C.I.T.",
+          "color": "#888888",
+          "votos": 785,
+          "pct": 0.002039,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 629,
+          "pct": 0.001634,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 163,
+          "pct": 0.000423,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 514200,
+        "votantes": 391154,
+        "validos": 384943,
+        "blancos": 4422,
+        "nulos": 6211,
+        "pct": 0.7607040062232594
+      },
+      "escanos_circunscripcion": 6
+    },
+    {
+      "id": 43,
+      "entidad_id": 283145,
+      "clave": "46",
+      "nombre": "València/Valencia",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 743604,
+        "pct": 0.522419,
+        "escanos": 9
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 743604,
+          "pct": 0.522419,
+          "escanos": 9
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 370499,
+          "pct": 0.260294,
+          "escanos": 4
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 96417,
+          "pct": 0.067738,
+          "escanos": 1
+        },
+        {
+          "sigla": "MÉS COMPROM",
+          "color": "#888888",
+          "votos": 85797,
+          "pct": 0.060277,
+          "escanos": 1
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 84394,
+          "pct": 0.059291,
+          "escanos": 1
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 6381,
+          "pct": 0.004483,
+          "escanos": 0
+        },
+        {
+          "sigla": "ESPAÑA 2000",
+          "color": "#888888",
+          "votos": 5579,
+          "pct": 0.00392,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 3972,
+          "pct": 0.002791,
+          "escanos": 0
+        },
+        {
+          "sigla": "ERC",
+          "color": "#F5C518",
+          "votos": 3648,
+          "pct": 0.002563,
+          "escanos": 0
+        },
+        {
+          "sigla": "UXV",
+          "color": "#888888",
+          "votos": 2210,
+          "pct": 0.001553,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 1742,
+          "pct": 0.001224,
+          "escanos": 0
+        },
+        {
+          "sigla": "C.D.L.",
+          "color": "#888888",
+          "votos": 1543,
+          "pct": 0.001084,
+          "escanos": 0
+        },
+        {
+          "sigla": "PH",
+          "color": "#888888",
+          "votos": 1221,
+          "pct": 0.000858,
+          "escanos": 0
+        },
+        {
+          "sigla": "RPS",
+          "color": "#888888",
+          "votos": 958,
+          "pct": 0.000673,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 906,
+          "pct": 0.000637,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 1921144,
+        "votantes": 1439140,
+        "validos": 1423386,
+        "blancos": 14515,
+        "nulos": 15754,
+        "pct": 0.7491057411625573
+      },
+      "escanos_circunscripcion": 16
+    },
+    {
+      "id": 44,
+      "entidad_id": 283117,
+      "clave": "47",
+      "nombre": "Valladolid",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 172671,
+        "pct": 0.529125,
+        "escanos": 3
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 172671,
+          "pct": 0.529125,
+          "escanos": 3
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 94521,
+          "pct": 0.289646,
+          "escanos": 2
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 24223,
+          "pct": 0.074228,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 23536,
+          "pct": 0.072123,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 2161,
+          "pct": 0.006622,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 1244,
+          "pct": 0.003812,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 581,
+          "pct": 0.00178,
+          "escanos": 0
+        },
+        {
+          "sigla": "URCL",
+          "color": "#888888",
+          "votos": 535,
+          "pct": 0.001639,
+          "escanos": 0
+        },
+        {
+          "sigla": "FE DE LAS JONS",
+          "color": "#888888",
+          "votos": 522,
+          "pct": 0.0016,
+          "escanos": 0
+        },
+        {
+          "sigla": "DN",
+          "color": "#888888",
+          "votos": 426,
+          "pct": 0.001305,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 380,
+          "pct": 0.001164,
+          "escanos": 0
+        },
+        {
+          "sigla": "SAIN",
+          "color": "#888888",
+          "votos": 344,
+          "pct": 0.001054,
+          "escanos": 0
+        },
+        {
+          "sigla": "CCD",
+          "color": "#888888",
+          "votos": 303,
+          "pct": 0.000928,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 167,
+          "pct": 0.000512,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 434476,
+        "votantes": 330010,
+        "validos": 326333,
+        "blancos": 4719,
+        "nulos": 3677,
+        "pct": 0.7595586407534594
+      },
+      "escanos_circunscripcion": 5
+    },
+    {
+      "id": 45,
+      "entidad_id": 283097,
+      "clave": "48",
+      "nombre": "Bizkaia",
+      "ganador": {
+        "sigla": "EAJ-PNV",
+        "color": "#4D8C40",
+        "votos": 208683,
+        "pct": 0.326128,
+        "escanos": 3
+      },
+      "partidos": [
+        {
+          "sigla": "EAJ-PNV",
+          "color": "#4D8C40",
+          "votos": 208683,
+          "pct": 0.326128,
+          "escanos": 3
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 136853,
+          "pct": 0.213873,
+          "escanos": 2
+        },
+        {
+          "sigla": "EH-BILDU",
+          "color": "#A3C72A",
+          "votos": 122796,
+          "pct": 0.191905,
+          "escanos": 2
+        },
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 113401,
+          "pct": 0.177222,
+          "escanos": 1
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 24205,
+          "pct": 0.037827,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 10886,
+          "pct": 0.017013,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 7387,
+          "pct": 0.011544,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 3278,
+          "pct": 0.005123,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 2886,
+          "pct": 0.00451,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 1670,
+          "pct": 0.00261,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 550,
+          "pct": 0.00086,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 949468,
+        "votantes": 646432,
+        "validos": 639880,
+        "blancos": 7285,
+        "nulos": 6552,
+        "pct": 0.680836005004908
+      },
+      "escanos_circunscripcion": 8
+    },
+    {
+      "id": 46,
+      "entidad_id": 283131,
+      "clave": "49",
+      "nombre": "Zamora",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 68228,
+        "pct": 0.577606,
+        "escanos": 2
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 68228,
+          "pct": 0.577606,
+          "escanos": 2
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 35059,
+          "pct": 0.296803,
+          "escanos": 1
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 6161,
+          "pct": 0.052158,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 4641,
+          "pct": 0.03929,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 649,
+          "pct": 0.005494,
+          "escanos": 0
+        },
+        {
+          "sigla": "PREPAL",
+          "color": "#888888",
+          "votos": 429,
+          "pct": 0.003632,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 395,
+          "pct": 0.003344,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 298,
+          "pct": 0.002523,
+          "escanos": 0
+        },
+        {
+          "sigla": "ANTICAPITALISTAS",
+          "color": "#888888",
+          "votos": 205,
+          "pct": 0.001735,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 178365,
+        "votantes": 119759,
+        "validos": 118122,
+        "blancos": 2057,
+        "nulos": 1637,
+        "pct": 0.6714265691138956
+      },
+      "escanos_circunscripcion": 3
+    },
+    {
+      "id": 47,
+      "entidad_id": 283133,
+      "clave": "50",
+      "nombre": "Zaragoza",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 241074,
+        "pct": 0.469113,
+        "escanos": 4
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 241074,
+          "pct": 0.469113,
+          "escanos": 4
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 158167,
+          "pct": 0.307782,
+          "escanos": 2
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 58904,
+          "pct": 0.114623,
+          "escanos": 1
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 32968,
+          "pct": 0.064153,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 3858,
+          "pct": 0.007507,
+          "escanos": 0
+        },
+        {
+          "sigla": "EB",
+          "color": "#888888",
+          "votos": 2640,
+          "pct": 0.005137,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 2586,
+          "pct": 0.005032,
+          "escanos": 0
+        },
+        {
+          "sigla": "PCPE",
+          "color": "#888888",
+          "votos": 1055,
+          "pct": 0.002053,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 939,
+          "pct": 0.001827,
+          "escanos": 0
+        },
+        {
+          "sigla": "DEC",
+          "color": "#888888",
+          "votos": 508,
+          "pct": 0.000989,
+          "escanos": 0
+        },
+        {
+          "sigla": "PH",
+          "color": "#888888",
+          "votos": 463,
+          "pct": 0.000901,
+          "escanos": 0
+        },
+        {
+          "sigla": "P-LIB",
+          "color": "#888888",
+          "votos": 410,
+          "pct": 0.000798,
+          "escanos": 0
+        },
+        {
+          "sigla": "UCE",
+          "color": "#888888",
+          "votos": 370,
+          "pct": 0.00072,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 730496,
+        "votantes": 521455,
+        "validos": 513893,
+        "blancos": 9951,
+        "nulos": 7562,
+        "pct": 0.7138368998598212
+      },
+      "escanos_circunscripcion": 7
+    },
+    {
+      "id": 48,
+      "entidad_id": 283098,
+      "clave": "51",
+      "nombre": "Ceuta",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 20968,
+        "pct": 0.659288,
+        "escanos": 1
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 20968,
+          "pct": 0.659288,
+          "escanos": 1
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 6445,
+          "pct": 0.202647,
+          "escanos": 0
+        },
+        {
+          "sigla": "CABALLAS",
+          "color": "#888888",
+          "votos": 1712,
+          "pct": 0.05383,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 1061,
+          "pct": 0.033361,
+          "escanos": 0
+        },
+        {
+          "sigla": "IU",
+          "color": "#888888",
+          "votos": 576,
+          "pct": 0.018111,
+          "escanos": 0
+        },
+        {
+          "sigla": "LV-GV",
+          "color": "#888888",
+          "votos": 293,
+          "pct": 0.009213,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 186,
+          "pct": 0.005848,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 65,
+          "pct": 0.002044,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 60724,
+        "votantes": 32282,
+        "validos": 31804,
+        "blancos": 498,
+        "nulos": 478,
+        "pct": 0.5316184704564917
+      },
+      "escanos_circunscripcion": 1
+    },
+    {
+      "id": 49,
+      "entidad_id": 283099,
+      "clave": "52",
+      "nombre": "Melilla",
+      "ganador": {
+        "sigla": "PP",
+        "color": "#1F8FE2",
+        "votos": 17828,
+        "pct": 0.667066,
+        "escanos": 1
+      },
+      "partidos": [
+        {
+          "sigla": "PP",
+          "color": "#1F8FE2",
+          "votos": 17828,
+          "pct": 0.667066,
+          "escanos": 1
+        },
+        {
+          "sigla": "PSOE",
+          "color": "#E30613",
+          "votos": 6766,
+          "pct": 0.253162,
+          "escanos": 0
+        },
+        {
+          "sigla": "UPYD",
+          "color": "#888888",
+          "votos": 992,
+          "pct": 0.037117,
+          "escanos": 0
+        },
+        {
+          "sigla": "EQUO",
+          "color": "#888888",
+          "votos": 427,
+          "pct": 0.015977,
+          "escanos": 0
+        },
+        {
+          "sigla": "PACMA",
+          "color": "#A4D34A",
+          "votos": 137,
+          "pct": 0.005126,
+          "escanos": 0
+        },
+        {
+          "sigla": "PUM+J",
+          "color": "#888888",
+          "votos": 80,
+          "pct": 0.002993,
+          "escanos": 0
+        }
+      ],
+      "participacion": {
+        "censo": 54692,
+        "votantes": 27034,
+        "validos": 26726,
+        "blancos": 496,
+        "nulos": 308,
+        "pct": 0.49429532655598624
+      },
+      "escanos_circunscripcion": 1
+    }
+  ]
+}

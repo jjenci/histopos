@@ -1,0 +1,236 @@
+{
+ "_nota": "Lo que servía la versión vieja del autocompletado (getObservacionesRollup + combinarRollup, fuera en la fase 4 D3), grabado de producción (prod-f3de2ba) el 2026-11-29 con /api/indicadores: el oráculo de datosBd.test.ts.",
+ "renta-ccaa-2023": {
+  "ruta": "/api/indicadores?indicador=renta&nivel=ccaa&dim=%7B%22normalizacion%22%3A%22per_capita%22%7D&periodo=2023&completar=1&entidad=1&fuente=ine_datos_abiertos",
+  "periodo": "2023",
+  "items": [
+   {
+    "clave": "01",
+    "entidad_id": 283082,
+    "valor": 26932.056194125158,
+    "procedencia": {
+     "tipo": "reconstruido",
+     "nivelOrigen": "provincia",
+     "nHijos": 8,
+     "nHijosTotal": 8
+    }
+   },
+   {
+    "clave": "02",
+    "entidad_id": 283083,
+    "valor": 33081.282157676345,
+    "procedencia": {
+     "tipo": "reconstruido",
+     "nivelOrigen": "provincia",
+     "nHijos": 3,
+     "nHijosTotal": 3
+    }
+   },
+   {
+    "clave": "03",
+    "entidad_id": 283084,
+    "valor": 32317.858974358973,
+    "procedencia": {
+     "tipo": "reconstruido",
+     "nivelOrigen": "provincia",
+     "nHijos": 1,
+     "nHijosTotal": 1
+    }
+   },
+   {
+    "clave": "04",
+    "entidad_id": 283086,
+    "valor": 43882.35820895522,
+    "procedencia": {
+     "tipo": "reconstruido",
+     "nivelOrigen": "provincia",
+     "nHijos": 1,
+     "nHijosTotal": 1
+    }
+   },
+   {
+    "clave": "05",
+    "entidad_id": 283096,
+    "valor": 35201.34090909091,
+    "procedencia": {
+     "tipo": "reconstruido",
+     "nivelOrigen": "provincia",
+     "nHijos": 2,
+     "nHijosTotal": 2
+    }
+   },
+   {
+    "clave": "06",
+    "entidad_id": 283087,
+    "valor": 33563.85,
+    "procedencia": {
+     "tipo": "reconstruido",
+     "nivelOrigen": "provincia",
+     "nHijos": 1,
+     "nHijosTotal": 1
+    }
+   },
+   {
+    "clave": "07",
+    "entidad_id": 283077,
+    "valor": 31274.62695924765,
+    "procedencia": {
+     "tipo": "reconstruido",
+     "nivelOrigen": "provincia",
+     "nHijos": 9,
+     "nHijosTotal": 9
+    }
+   },
+   {
+    "clave": "08",
+    "entidad_id": 283093,
+    "valor": 28033.092511013216,
+    "procedencia": {
+     "tipo": "reconstruido",
+     "nivelOrigen": "provincia",
+     "nHijos": 5,
+     "nHijosTotal": 5
+    }
+   },
+   {
+    "clave": "09",
+    "entidad_id": 283089,
+    "valor": 41473.98058252427,
+    "procedencia": {
+     "tipo": "reconstruido",
+     "nivelOrigen": "provincia",
+     "nHijos": 4,
+     "nHijosTotal": 4
+    }
+   },
+   {
+    "clave": "10",
+    "entidad_id": 283091,
+    "valor": 31774.187265917604,
+    "procedencia": {
+     "tipo": "reconstruido",
+     "nivelOrigen": "provincia",
+     "nHijos": 3,
+     "nHijosTotal": 3
+    }
+   },
+   {
+    "clave": "11",
+    "entidad_id": 283092,
+    "valor": 24277.036553524806,
+    "procedencia": {
+     "tipo": "reconstruido",
+     "nivelOrigen": "provincia",
+     "nHijos": 2,
+     "nHijosTotal": 2
+    }
+   },
+   {
+    "clave": "12",
+    "entidad_id": 283078,
+    "valor": 31768.808306709267,
+    "procedencia": {
+     "tipo": "reconstruido",
+     "nivelOrigen": "provincia",
+     "nHijos": 4,
+     "nHijosTotal": 4
+    }
+   },
+   {
+    "clave": "13",
+    "entidad_id": 283081,
+    "valor": 41747.8156424581,
+    "procedencia": {
+     "tipo": "reconstruido",
+     "nivelOrigen": "provincia",
+     "nHijos": 1,
+     "nHijosTotal": 1
+    }
+   },
+   {
+    "clave": "14",
+    "entidad_id": 283085,
+    "valor": 31265.2,
+    "procedencia": {
+     "tipo": "reconstruido",
+     "nivelOrigen": "provincia",
+     "nHijos": 1,
+     "nHijosTotal": 1
+    }
+   },
+   {
+    "clave": "15",
+    "entidad_id": 283094,
+    "valor": 42562.95955882353,
+    "procedencia": {
+     "tipo": "reconstruido",
+     "nivelOrigen": "provincia",
+     "nHijos": 1,
+     "nHijosTotal": 1
+    }
+   },
+   {
+    "clave": "16",
+    "entidad_id": 283095,
+    "valor": 45317.36507936508,
+    "procedencia": {
+     "tipo": "reconstruido",
+     "nivelOrigen": "provincia",
+     "nHijos": 3,
+     "nHijosTotal": 3
+    }
+   },
+   {
+    "clave": "17",
+    "entidad_id": 283088,
+    "valor": 31205.63953488372,
+    "procedencia": {
+     "tipo": "reconstruido",
+     "nivelOrigen": "provincia",
+     "nHijos": 1,
+     "nHijosTotal": 1
+    }
+   },
+   {
+    "clave": "18",
+    "entidad_id": 283090,
+    "valor": 44907,
+    "procedencia": {
+     "tipo": "reconstruido",
+     "nivelOrigen": "provincia",
+     "nHijos": 1,
+     "nHijosTotal": 1
+    }
+   },
+   {
+    "clave": "19",
+    "entidad_id": 283079,
+    "valor": 45989,
+    "procedencia": {
+     "tipo": "reconstruido",
+     "nivelOrigen": "provincia",
+     "nHijos": 1,
+     "nHijosTotal": 1
+    }
+   }
+  ]
+ },
+ "pib-nacion-2022": {
+  "ruta": "/api/indicadores?indicador=pib&nivel=nacion&dim=%7B%22conversion%22%3A%22ninguna%22%2C%22moneda%22%3A%22EUR%22%2C%22normalizacion%22%3A%22per_capita%22%2C%22precios%22%3A%22corrientes%22%7D&periodo=2022&completar=1&entidad=1&fuente=eurostat_dissemination",
+  "periodo": "2022",
+  "items": [
+   {
+    "clave": "ES",
+    "entidad_id": 281531,
+    "valor": 28745.88083482408,
+    "procedencia": {
+     "tipo": "reconstruido",
+     "nivelOrigen": "ccaa",
+     "nHijos": 19,
+     "nHijosTotal": 19,
+     "coberturaPeso": 1
+    }
+   }
+  ]
+ }
+}

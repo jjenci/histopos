@@ -1,0 +1,14 @@
+# peticion	ind-d0-poblacion-seccion
+# ruta	/api/indicadores?completar=1&entidad=1&indicador=poblacion&nivel=seccion
+# resumen	dato
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# dato.dataset	null
+# dato.fuente	null
+# dato.indicador	"poblacion"
+# dato.licencia	{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"ine_datos_abiertos","redistribuible":true}
+# dato.nivel	"seccion"
+# dato.periodo	null
+## items	0
+clave	nombre	padre	n_puntos	area_km2	bbox	resto

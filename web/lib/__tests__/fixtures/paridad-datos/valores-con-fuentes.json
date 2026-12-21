@@ -1,0 +1,106 @@
+{
+ "ruta": "/api/indicadores?completar=1&dim={\"normalizacion\":\"total\"}&entidad=1&indicador=poblacion&nivel=pais&periodo=2020&procedencia=1",
+ "estado": 200,
+ "cabeceras": {
+  "content-type": "application/json",
+  "cache-control": "public, max-age=300, s-maxage=86400"
+ },
+ "cuerpo": {
+  "indicador": "poblacion",
+  "nivel": "pais",
+  "periodo": "2020",
+  "fuente": null,
+  "dataset": null,
+  "items": [
+   {
+    "clave": "ABW",
+    "entidad_id": 281639,
+    "valor": 109098,
+    "serieId": 642170
+   },
+   {
+    "clave": "AFG",
+    "entidad_id": 281611,
+    "valor": 38972231,
+    "serieId": 642171
+   }
+  ],
+  "licencia": {
+   "fuente": "imf_weo_2026_10",
+   "redistribuible": true,
+   "derivable": true,
+   "comercial": false,
+   "copyleft": false,
+   "clasificacion": "evidencia"
+  },
+  "fuentes": [
+   {
+    "sourceId": "imf_weo_2026_10",
+    "nombre": "World Economic Outlook (October 2026)",
+    "proveedor": "International Monetary Fund",
+    "urlOficial": "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026",
+    "estado": "active",
+    "licencia": {
+     "texto": "IMF WEO Database - reutilizacion con atribucion al FMI (World Economic Outlook Database October 2026)",
+     "atribucion": "International Monetary Fund — World Economic Outlook (October 2026)",
+     "requerida": true,
+     "flags": {
+      "redistribuible": true,
+      "derivable": true,
+      "comercial": false,
+      "copyleft": false,
+      "clasificacion": "evidencia"
+     }
+    },
+    "nSeries": 192,
+    "unidad": "personas",
+    "periodo": "2020"
+   }
+  ],
+  "resolucion": {
+   "anio": 2020,
+   "usada": {
+    "sourceId": "imf_weo_2026_10",
+    "dataset": "imf_weo",
+    "nombre": "World Economic Outlook",
+    "vintage": "2026-10",
+    "servible": true
+   },
+   "preferida": {
+    "sourceId": "ine_datos_abiertos",
+    "dataset": "ine_datos_abiertos",
+    "nombre": "INEbase y API datos abiertos",
+    "vintage": "continuo",
+    "servible": true
+   },
+   "explicita": false,
+   "sustitucion": {
+    "de": {
+     "sourceId": "ine_datos_abiertos",
+     "dataset": "ine_datos_abiertos",
+     "nombre": "INEbase y API datos abiertos",
+     "vintage": "continuo",
+     "servible": true
+    },
+    "motivo": "no_cubre_nivel"
+   },
+   "alternativas": [
+    {
+     "sourceId": "wb_wdi_2026_07",
+     "dataset": "wb_wdi",
+     "nombre": "World Development Indicators",
+     "vintage": "2026-07",
+     "servible": true
+    },
+    {
+     "sourceId": "un_wpp_2024",
+     "dataset": "un_wpp",
+     "nombre": "World Population Prospects 2024",
+     "vintage": "2024",
+     "servible": true
+    }
+   ],
+   "sinDato": false
+  }
+ }
+}

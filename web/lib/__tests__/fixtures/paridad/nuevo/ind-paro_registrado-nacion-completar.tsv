@@ -1,0 +1,9 @@
+# peticion	ind-paro_registrado-nacion-completar
+# ruta	/api/indicadores?completar=1&dim={"normalizacion":"total"}&indicador=paro_registrado&nivel=nacion
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	{"dataset":null,"fuente":null,"indicador":"paro_registrado","licencia":{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"sepe_paro_municipios","redistribuible":true},"nivel":"nacion","periodo":"2026-M06"}
+## items	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+ES						{"procedencia":{"nHijos":19,"nHijosTotal":19,"nivelOrigen":"ccaa","tipo":"reconstruido"},"valor":2286993}

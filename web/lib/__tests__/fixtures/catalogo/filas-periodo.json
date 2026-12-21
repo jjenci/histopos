@@ -1,0 +1,652 @@
+[
+ {
+  "id": "generales-2023-07-23",
+  "tipo": "generales",
+  "fecha": "2023-07-23",
+  "denominacion": "Generales 23J 2023",
+  "jurisdiccion_id": "ES-CD",
+  "pais": "ES",
+  "vueltas": 1,
+  "escanos_totales": 350,
+  "tiers": [
+   1
+  ],
+  "pais_iso3": "ESP",
+  "pais_clave": "id:281531",
+  "sistema": "lista_pr",
+  "camara": "Congreso de los Diputados",
+  "regla": {
+   "metodo": "dhondt",
+   "umbral_pct": 0.03,
+   "umbral_ambito": "circunscripcion",
+   "magnitud_origen": "fichero"
+  },
+  "rotulo_camara": "Congreso de los Diputados",
+  "orden": 1,
+  "tiers_rotulo": null,
+  "regla_umbral_base": "validos",
+  "regla_vigente_desde": "1977-06-15",
+  "color_partido": "bd",
+  "fuente": "mir_infoelectoral_resultados",
+  "fuente_indice": null,
+  "niveles": [
+   {
+    "tier": 1,
+    "nivel": "provincia",
+    "origen": "elections.resultado",
+    "esquema": "ine_provincia",
+    "agregada": false,
+    "circunscripcion": true
+   },
+   {
+    "tier": 1,
+    "nivel": "municipio",
+    "origen": "elections.resultado_municipio",
+    "esquema": "ine_municipio",
+    "agregada": false,
+    "circunscripcion": false
+   },
+   {
+    "tier": 1,
+    "nivel": "seccion",
+    "origen": "elections.resultado_mesa",
+    "esquema": "ine_seccion",
+    "agregada": true,
+    "circunscripcion": false
+   },
+   {
+    "tier": 1,
+    "nivel": "mesa",
+    "origen": "elections.resultado_mesa",
+    "esquema": "ine_mesa",
+    "agregada": false,
+    "circunscripcion": false
+   }
+  ]
+ },
+ {
+  "id": "generales-2019-11-10",
+  "tipo": "generales",
+  "fecha": "2019-11-10",
+  "denominacion": "Generales 10N 2019",
+  "jurisdiccion_id": "ES-CD",
+  "pais": "ES",
+  "vueltas": 1,
+  "escanos_totales": 350,
+  "tiers": [
+   1
+  ],
+  "pais_iso3": "ESP",
+  "pais_clave": "id:281531",
+  "sistema": "lista_pr",
+  "camara": "Congreso de los Diputados",
+  "regla": {
+   "metodo": "dhondt",
+   "umbral_pct": 0.03,
+   "umbral_ambito": "circunscripcion",
+   "magnitud_origen": "fichero"
+  },
+  "rotulo_camara": "Congreso de los Diputados",
+  "orden": 1,
+  "tiers_rotulo": null,
+  "regla_umbral_base": "validos",
+  "regla_vigente_desde": "1977-06-15",
+  "color_partido": "bd",
+  "fuente": "mir_infoelectoral_resultados",
+  "fuente_indice": null,
+  "niveles": [
+   {
+    "tier": 1,
+    "nivel": "provincia",
+    "origen": "elections.resultado",
+    "esquema": "ine_provincia",
+    "agregada": false,
+    "circunscripcion": true
+   },
+   {
+    "tier": 1,
+    "nivel": "municipio",
+    "origen": "elections.resultado_municipio",
+    "esquema": "ine_municipio",
+    "agregada": false,
+    "circunscripcion": false
+   },
+   {
+    "tier": 1,
+    "nivel": "seccion",
+    "origen": "elections.resultado_mesa",
+    "esquema": "ine_seccion",
+    "agregada": true,
+    "circunscripcion": false
+   },
+   {
+    "tier": 1,
+    "nivel": "mesa",
+    "origen": "elections.resultado_mesa",
+    "esquema": "ine_mesa",
+    "agregada": false,
+    "circunscripcion": false
+   }
+  ]
+ },
+ {
+  "id": "generales-2019-04-28",
+  "tipo": "generales",
+  "fecha": "2019-04-28",
+  "denominacion": "Generales 28A 2019",
+  "jurisdiccion_id": "ES-CD",
+  "pais": "ES",
+  "vueltas": 1,
+  "escanos_totales": 350,
+  "tiers": [
+   1
+  ],
+  "pais_iso3": "ESP",
+  "pais_clave": "id:281531",
+  "sistema": "lista_pr",
+  "camara": "Congreso de los Diputados",
+  "regla": {
+   "metodo": "dhondt",
+   "umbral_pct": 0.03,
+   "umbral_ambito": "circunscripcion",
+   "magnitud_origen": "fichero"
+  },
+  "rotulo_camara": "Congreso de los Diputados",
+  "orden": 1,
+  "tiers_rotulo": null,
+  "regla_umbral_base": "validos",
+  "regla_vigente_desde": "1977-06-15",
+  "color_partido": "bd",
+  "fuente": "mir_infoelectoral_resultados",
+  "fuente_indice": null,
+  "niveles": [
+   {
+    "tier": 1,
+    "nivel": "provincia",
+    "origen": "elections.resultado",
+    "esquema": "ine_provincia",
+    "agregada": false,
+    "circunscripcion": true
+   },
+   {
+    "tier": 1,
+    "nivel": "municipio",
+    "origen": "elections.resultado_municipio",
+    "esquema": "ine_municipio",
+    "agregada": false,
+    "circunscripcion": false
+   },
+   {
+    "tier": 1,
+    "nivel": "seccion",
+    "origen": "elections.resultado_mesa",
+    "esquema": "ine_seccion",
+    "agregada": true,
+    "circunscripcion": false
+   },
+   {
+    "tier": 1,
+    "nivel": "mesa",
+    "origen": "elections.resultado_mesa",
+    "esquema": "ine_mesa",
+    "agregada": false,
+    "circunscripcion": false
+   }
+  ]
+ },
+ {
+  "id": "generales-2016-06-26",
+  "tipo": "generales",
+  "fecha": "2016-06-26",
+  "denominacion": "Generales 26J 2016",
+  "jurisdiccion_id": "ES-CD",
+  "pais": "ES",
+  "vueltas": 1,
+  "escanos_totales": 350,
+  "tiers": [
+   1
+  ],
+  "pais_iso3": "ESP",
+  "pais_clave": "id:281531",
+  "sistema": "lista_pr",
+  "camara": "Congreso de los Diputados",
+  "regla": {
+   "metodo": "dhondt",
+   "umbral_pct": 0.03,
+   "umbral_ambito": "circunscripcion",
+   "magnitud_origen": "fichero"
+  },
+  "rotulo_camara": "Congreso de los Diputados",
+  "orden": 1,
+  "tiers_rotulo": null,
+  "regla_umbral_base": "validos",
+  "regla_vigente_desde": "1977-06-15",
+  "color_partido": "bd",
+  "fuente": "mir_infoelectoral_resultados",
+  "fuente_indice": null,
+  "niveles": [
+   {
+    "tier": 1,
+    "nivel": "provincia",
+    "origen": "elections.resultado",
+    "esquema": "ine_provincia",
+    "agregada": false,
+    "circunscripcion": true
+   },
+   {
+    "tier": 1,
+    "nivel": "municipio",
+    "origen": "elections.resultado_municipio",
+    "esquema": "ine_municipio",
+    "agregada": false,
+    "circunscripcion": false
+   },
+   {
+    "tier": 1,
+    "nivel": "seccion",
+    "origen": "elections.resultado_mesa",
+    "esquema": "ine_seccion",
+    "agregada": true,
+    "circunscripcion": false
+   },
+   {
+    "tier": 1,
+    "nivel": "mesa",
+    "origen": "elections.resultado_mesa",
+    "esquema": "ine_mesa",
+    "agregada": false,
+    "circunscripcion": false
+   }
+  ]
+ },
+ {
+  "id": "generales-2015-12-20",
+  "tipo": "generales",
+  "fecha": "2015-12-20",
+  "denominacion": "Generales 20D 2015",
+  "jurisdiccion_id": "ES-CD",
+  "pais": "ES",
+  "vueltas": 1,
+  "escanos_totales": 350,
+  "tiers": [
+   1
+  ],
+  "pais_iso3": "ESP",
+  "pais_clave": "id:281531",
+  "sistema": "lista_pr",
+  "camara": "Congreso de los Diputados",
+  "regla": {
+   "metodo": "dhondt",
+   "umbral_pct": 0.03,
+   "umbral_ambito": "circunscripcion",
+   "magnitud_origen": "fichero"
+  },
+  "rotulo_camara": "Congreso de los Diputados",
+  "orden": 1,
+  "tiers_rotulo": null,
+  "regla_umbral_base": "validos",
+  "regla_vigente_desde": "1977-06-15",
+  "color_partido": "bd",
+  "fuente": "mir_infoelectoral_resultados",
+  "fuente_indice": null,
+  "niveles": [
+   {
+    "tier": 1,
+    "nivel": "provincia",
+    "origen": "elections.resultado",
+    "esquema": "ine_provincia",
+    "agregada": false,
+    "circunscripcion": true
+   },
+   {
+    "tier": 1,
+    "nivel": "municipio",
+    "origen": "elections.resultado_municipio",
+    "esquema": "ine_municipio",
+    "agregada": false,
+    "circunscripcion": false
+   },
+   {
+    "tier": 1,
+    "nivel": "seccion",
+    "origen": "elections.resultado_mesa",
+    "esquema": "ine_seccion",
+    "agregada": true,
+    "circunscripcion": false
+   },
+   {
+    "tier": 1,
+    "nivel": "mesa",
+    "origen": "elections.resultado_mesa",
+    "esquema": "ine_mesa",
+    "agregada": false,
+    "circunscripcion": false
+   }
+  ]
+ },
+ {
+  "id": "generales-2011-11-20",
+  "tipo": "generales",
+  "fecha": "2011-11-20",
+  "denominacion": "Generales 20N 2011",
+  "jurisdiccion_id": "ES-CD",
+  "pais": "ES",
+  "vueltas": 1,
+  "escanos_totales": 350,
+  "tiers": [
+   1
+  ],
+  "pais_iso3": "ESP",
+  "pais_clave": "id:281531",
+  "sistema": "lista_pr",
+  "camara": "Congreso de los Diputados",
+  "regla": {
+   "metodo": "dhondt",
+   "umbral_pct": 0.03,
+   "umbral_ambito": "circunscripcion",
+   "magnitud_origen": "fichero"
+  },
+  "rotulo_camara": "Congreso de los Diputados",
+  "orden": 1,
+  "tiers_rotulo": null,
+  "regla_umbral_base": "validos",
+  "regla_vigente_desde": "1977-06-15",
+  "color_partido": "bd",
+  "fuente": "mir_infoelectoral_resultados",
+  "fuente_indice": null,
+  "niveles": [
+   {
+    "tier": 1,
+    "nivel": "provincia",
+    "origen": "elections.resultado",
+    "esquema": "ine_provincia",
+    "agregada": false,
+    "circunscripcion": true
+   },
+   {
+    "tier": 1,
+    "nivel": "municipio",
+    "origen": "elections.resultado_municipio",
+    "esquema": "ine_municipio",
+    "agregada": false,
+    "circunscripcion": false
+   },
+   {
+    "tier": 1,
+    "nivel": "seccion",
+    "origen": "elections.resultado_mesa",
+    "esquema": "ine_seccion",
+    "agregada": true,
+    "circunscripcion": false
+   },
+   {
+    "tier": 1,
+    "nivel": "mesa",
+    "origen": "elections.resultado_mesa",
+    "esquema": "ine_mesa",
+    "agregada": false,
+    "circunscripcion": false
+   }
+  ]
+ },
+ {
+  "id": "generales-2008-03-09",
+  "tipo": "generales",
+  "fecha": "2008-03-09",
+  "denominacion": "Generales 9M 2008",
+  "jurisdiccion_id": "ES-CD",
+  "pais": "ES",
+  "vueltas": 1,
+  "escanos_totales": 350,
+  "tiers": [
+   1
+  ],
+  "pais_iso3": "ESP",
+  "pais_clave": "id:281531",
+  "sistema": "lista_pr",
+  "camara": "Congreso de los Diputados",
+  "regla": {
+   "metodo": "dhondt",
+   "umbral_pct": 0.03,
+   "umbral_ambito": "circunscripcion",
+   "magnitud_origen": "fichero"
+  },
+  "rotulo_camara": "Congreso de los Diputados",
+  "orden": 1,
+  "tiers_rotulo": null,
+  "regla_umbral_base": "validos",
+  "regla_vigente_desde": "1977-06-15",
+  "color_partido": "bd",
+  "fuente": "mir_infoelectoral_resultados",
+  "fuente_indice": null,
+  "niveles": [
+   {
+    "tier": 1,
+    "nivel": "provincia",
+    "origen": "elections.resultado",
+    "esquema": "ine_provincia",
+    "agregada": false,
+    "circunscripcion": true
+   },
+   {
+    "tier": 1,
+    "nivel": "municipio",
+    "origen": "elections.resultado_municipio",
+    "esquema": "ine_municipio",
+    "agregada": false,
+    "circunscripcion": false
+   },
+   {
+    "tier": 1,
+    "nivel": "seccion",
+    "origen": "elections.resultado_mesa",
+    "esquema": "ine_seccion",
+    "agregada": true,
+    "circunscripcion": false
+   },
+   {
+    "tier": 1,
+    "nivel": "mesa",
+    "origen": "elections.resultado_mesa",
+    "esquema": "ine_mesa",
+    "agregada": false,
+    "circunscripcion": false
+   }
+  ]
+ },
+ {
+  "id": "generales-2004-03-14",
+  "tipo": "generales",
+  "fecha": "2004-03-14",
+  "denominacion": "Generales 14M 2004",
+  "jurisdiccion_id": "ES-CD",
+  "pais": "ES",
+  "vueltas": 1,
+  "escanos_totales": 350,
+  "tiers": [
+   1
+  ],
+  "pais_iso3": "ESP",
+  "pais_clave": "id:281531",
+  "sistema": "lista_pr",
+  "camara": "Congreso de los Diputados",
+  "regla": {
+   "metodo": "dhondt",
+   "umbral_pct": 0.03,
+   "umbral_ambito": "circunscripcion",
+   "magnitud_origen": "fichero"
+  },
+  "rotulo_camara": "Congreso de los Diputados",
+  "orden": 1,
+  "tiers_rotulo": null,
+  "regla_umbral_base": "validos",
+  "regla_vigente_desde": "1977-06-15",
+  "color_partido": "bd",
+  "fuente": "mir_infoelectoral_resultados",
+  "fuente_indice": null,
+  "niveles": [
+   {
+    "tier": 1,
+    "nivel": "provincia",
+    "origen": "elections.resultado",
+    "esquema": "ine_provincia",
+    "agregada": false,
+    "circunscripcion": true
+   },
+   {
+    "tier": 1,
+    "nivel": "municipio",
+    "origen": "elections.resultado_municipio",
+    "esquema": "ine_municipio",
+    "agregada": false,
+    "circunscripcion": false
+   },
+   {
+    "tier": 1,
+    "nivel": "seccion",
+    "origen": "elections.resultado_mesa",
+    "esquema": "ine_seccion",
+    "agregada": true,
+    "circunscripcion": false
+   },
+   {
+    "tier": 1,
+    "nivel": "mesa",
+    "origen": "elections.resultado_mesa",
+    "esquema": "ine_mesa",
+    "agregada": false,
+    "circunscripcion": false
+   }
+  ]
+ },
+ {
+  "id": "generales-2000-03-12",
+  "tipo": "generales",
+  "fecha": "2000-03-12",
+  "denominacion": "Generales 12M 2000",
+  "jurisdiccion_id": "ES-CD",
+  "pais": "ES",
+  "vueltas": 1,
+  "escanos_totales": 350,
+  "tiers": [
+   1
+  ],
+  "pais_iso3": "ESP",
+  "pais_clave": "id:281531",
+  "sistema": "lista_pr",
+  "camara": "Congreso de los Diputados",
+  "regla": {
+   "metodo": "dhondt",
+   "umbral_pct": 0.03,
+   "umbral_ambito": "circunscripcion",
+   "magnitud_origen": "fichero"
+  },
+  "rotulo_camara": "Congreso de los Diputados",
+  "orden": 1,
+  "tiers_rotulo": null,
+  "regla_umbral_base": "validos",
+  "regla_vigente_desde": "1977-06-15",
+  "color_partido": "bd",
+  "fuente": "mir_infoelectoral_resultados",
+  "fuente_indice": null,
+  "niveles": [
+   {
+    "tier": 1,
+    "nivel": "provincia",
+    "origen": "elections.resultado",
+    "esquema": "ine_provincia",
+    "agregada": false,
+    "circunscripcion": true
+   },
+   {
+    "tier": 1,
+    "nivel": "municipio",
+    "origen": "elections.resultado_municipio",
+    "esquema": "ine_municipio",
+    "agregada": false,
+    "circunscripcion": false
+   },
+   {
+    "tier": 1,
+    "nivel": "seccion",
+    "origen": "elections.resultado_mesa",
+    "esquema": "ine_seccion",
+    "agregada": true,
+    "circunscripcion": false
+   },
+   {
+    "tier": 1,
+    "nivel": "mesa",
+    "origen": "elections.resultado_mesa",
+    "esquema": "ine_mesa",
+    "agregada": false,
+    "circunscripcion": false
+   }
+  ]
+ },
+ {
+  "id": "generales-1996-03-03",
+  "tipo": "generales",
+  "fecha": "1996-03-03",
+  "denominacion": "Generales 3M 1996",
+  "jurisdiccion_id": "ES-CD",
+  "pais": "ES",
+  "vueltas": 1,
+  "escanos_totales": 350,
+  "tiers": [
+   1
+  ],
+  "pais_iso3": "ESP",
+  "pais_clave": "id:281531",
+  "sistema": "lista_pr",
+  "camara": "Congreso de los Diputados",
+  "regla": {
+   "metodo": "dhondt",
+   "umbral_pct": 0.03,
+   "umbral_ambito": "circunscripcion",
+   "magnitud_origen": "fichero"
+  },
+  "rotulo_camara": "Congreso de los Diputados",
+  "orden": 1,
+  "tiers_rotulo": null,
+  "regla_umbral_base": "validos",
+  "regla_vigente_desde": "1977-06-15",
+  "color_partido": "bd",
+  "fuente": "mir_infoelectoral_resultados",
+  "fuente_indice": null,
+  "niveles": [
+   {
+    "tier": 1,
+    "nivel": "provincia",
+    "origen": "elections.resultado",
+    "esquema": "ine_provincia",
+    "agregada": false,
+    "circunscripcion": true
+   },
+   {
+    "tier": 1,
+    "nivel": "municipio",
+    "origen": "elections.resultado_municipio",
+    "esquema": "ine_municipio",
+    "agregada": false,
+    "circunscripcion": false
+   },
+   {
+    "tier": 1,
+    "nivel": "seccion",
+    "origen": "elections.resultado_mesa",
+    "esquema": "ine_seccion",
+    "agregada": true,
+    "circunscripcion": false
+   },
+   {
+    "tier": 1,
+    "nivel": "mesa",
+    "origen": "elections.resultado_mesa",
+    "esquema": "ine_mesa",
+    "agregada": false,
+    "circunscripcion": false
+   }
+  ]
+ }
+]

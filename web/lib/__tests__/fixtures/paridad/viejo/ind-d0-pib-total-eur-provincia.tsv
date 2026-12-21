@@ -1,0 +1,63 @@
+# peticion	ind-d0-pib-total-eur-provincia
+# ruta	/api/indicadores?completar=1&dim={"normalizacion":"total","conversion":"ninguna","precios":"corrientes","moneda":"EUR"}&entidad=1&indicador=pib&nivel=provincia
+# resumen	dato
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# dato.dataset	null
+# dato.fuente	null
+# dato.indicador	"pib"
+# dato.licencia	{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"eurostat_dissemination","redistribuible":true}
+# dato.nivel	"provincia"
+# dato.periodo	"2023"
+## items	49
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+01						{"entidad_id":283136,"valor":14090.6}
+02						{"entidad_id":283144,"valor":10285.2}
+03						{"entidad_id":283147,"valor":46472.6}
+04						{"entidad_id":283134,"valor":18250.6}
+05						{"entidad_id":283146,"valor":3726.7}
+06						{"entidad_id":283148,"valor":14926.9}
+08						{"entidad_id":283100,"valor":209563.8}
+09						{"entidad_id":283101,"valor":11304}
+10						{"entidad_id":283103,"valor":10265.7}
+11						{"entidad_id":283105,"valor":26783.9}
+12						{"entidad_id":283109,"valor":17662}
+13						{"entidad_id":283104,"valor":12447.2}
+14						{"entidad_id":283112,"valor":17217.2}
+15						{"entidad_id":283106,"valor":33478.1}
+16						{"entidad_id":283114,"valor":5859.9}
+17						{"entidad_id":283107,"valor":29157.4}
+18						{"entidad_id":283115,"valor":20836.9}
+19						{"entidad_id":283108,"valor":6878.5}
+20						{"entidad_id":283110,"valor":28427.5}
+21						{"entidad_id":283116,"valor":13183.6}
+22						{"entidad_id":283118,"valor":8167.7}
+23						{"entidad_id":283111,"valor":13052.1}
+24						{"entidad_id":283121,"valor":12193.5}
+25						{"entidad_id":283122,"valor":15081.5}
+26						{"entidad_id":283124,"valor":10476.5}
+27						{"entidad_id":283128,"valor":9406.5}
+28						{"entidad_id":283130,"valor":295939}
+29						{"entidad_id":283119,"valor":41235.1}
+30						{"entidad_id":283120,"valor":39838.6}
+31						{"entidad_id":283137,"valor":24975.4}
+32						{"entidad_id":283138,"valor":8914.5}
+33						{"entidad_id":283123,"valor":28350.3}
+34						{"entidad_id":283139,"valor":5047.5}
+36						{"entidad_id":283125,"valor":25662.5}
+37						{"entidad_id":283126,"valor":9604.3}
+39						{"entidad_id":283127,"valor":16740.8}
+40						{"entidad_id":283140,"valor":4408.1}
+41						{"entidad_id":283141,"valor":48846.9}
+42						{"entidad_id":283135,"valor":2825.4}
+43						{"entidad_id":283142,"valor":29471.6}
+44						{"entidad_id":283129,"valor":4324.4}
+45						{"entidad_id":283143,"valor":17074.2}
+46						{"entidad_id":283145,"valor":75521.5}
+47						{"entidad_id":283117,"valor":16425.3}
+48						{"entidad_id":283097,"valor":44230.1}
+49						{"entidad_id":283131,"valor":4359.2}
+50						{"entidad_id":283133,"valor":34286.1}
+51						{"entidad_id":283098,"valor":1863.1}
+52						{"entidad_id":283099,"valor":1753.5}

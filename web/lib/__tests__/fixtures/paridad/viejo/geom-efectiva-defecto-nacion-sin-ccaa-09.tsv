@@ -1,0 +1,9 @@
+# peticion	geom-efectiva-defecto-nacion-sin-ccaa-09
+# ruta	/api/geom/efectiva?simplify=0.02&sin=id:283089&ubicacion=id:281531
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"cartografia":{"conFecha":false,"id":"ign_es"},"tolerancia":0.02,"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+id:281531	España		19601	474000	-18.161,27.646,4.328,43.792	{"@id":281531,"con":0,"efectiva":true,"profundidad":0,"sin":1}

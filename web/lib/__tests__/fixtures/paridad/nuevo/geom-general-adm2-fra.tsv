@@ -1,0 +1,104 @@
+# peticion	geom-general-adm2-fra
+# ruta	/api/geom?ambito=iso_3166_1_alpha3:FRA&cartografia=geoboundaries_cgaz&nivel=2
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	sha1:04d8f118011c
+## features	96
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+27600	Ain	id:566721	178	5790	4.728,45.611,6.170,46.520	{"@id":583944,"clave":"id:583944","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27601	Aisne	id:565819	312	7400	2.958,48.838,4.256,50.070	{"@id":583922,"clave":"id:583922","esquema":"world_admin_area","nHijos":5,"profundidad":2}
+27602	Corse-du-Sud	id:567893	271	4010	8.540,41.366,9.406,42.380	{"@id":583976,"clave":"id:583976","esquema":"world_admin_area","nHijos":2,"profundidad":2}
+27603	Haute-Corse	id:567893	174	4700	8.574,41.832,9.560,43.012	{"@id":583965,"clave":"id:583965","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27604	Allier	id:566721	254	7380	2.277,45.931,4.006,46.804	{"@id":583906,"clave":"id:583906","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27605	Alpes-de-Haute-Provence	id:566918	215	7000	5.499,43.668,6.970,44.660	{"@id":583973,"clave":"id:583973","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27606	Hautes-Alpes	id:566918	223	5690	5.418,44.186,7.078,45.127	{"@id":583926,"clave":"id:583926","esquema":"world_admin_area","nHijos":2,"profundidad":2}
+27607	Alpes-Maritimes	id:566918	180	4280	6.636,43.480,7.717,44.363	{"@id":583972,"clave":"id:583972","esquema":"world_admin_area","nHijos":2,"profundidad":2}
+27608	Ardèche	id:566721	190	5560	3.861,44.264,4.886,45.366	{"@id":583941,"clave":"id:583941","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27609	Ardennes	id:568107	200	5240	4.024,49.227,5.393,50.169	{"@id":583907,"clave":"id:583907","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27610	Ariège	id:568424	204	4920	0.826,42.572,2.176,43.316	{"@id":583923,"clave":"id:583923","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27611	Aube	id:568107	215	6020	3.384,47.924,4.865,48.717	{"@id":583890,"clave":"id:583890","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27612	Aude	id:568424	238	6300	1.688,42.649,3.240,43.460	{"@id":583950,"clave":"id:583950","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27613	Aveyron	id:568424	269	8770	1.841,43.691,3.452,44.941	{"@id":583984,"clave":"id:583984","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27614	Bouches-du-Rhône	id:566918	342	4990	4.230,43.161,5.813,43.924	{"@id":583935,"clave":"id:583935","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27615	Calvados	id:561043	238	5580	-1.160,48.752,0.446,49.430	{"@id":583929,"clave":"id:583929","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27616	Cantal	id:566721	246	5770	2.063,44.616,3.370,45.479	{"@id":583912,"clave":"id:583912","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27617	Charente	id:562651	252	5970	-0.463,45.192,0.947,46.141	{"@id":583891,"clave":"id:583891","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27618	Charente-Maritime	id:562651	360	6890	-1.563,45.090,0.005,46.371	{"@id":583966,"clave":"id:583966","esquema":"world_admin_area","nHijos":5,"profundidad":2}
+27619	Cher	id:561447	222	7310	1.774,46.421,3.080,47.629	{"@id":583959,"clave":"id:583959","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27620	Corrèze	id:562651	232	5910	1.227,44.922,2.529,45.765	{"@id":583968,"clave":"id:583968","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27621	Côte-d'Or	id:563726	296	8800	4.065,46.900,5.519,48.031	{"@id":583927,"clave":"id:583927","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27622	Côtes d'Armor	id:564216	439	6960	-3.666,48.033,-1.909,48.881	{"@id":583925,"clave":"id:583925","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27623	Creuse	id:562651	219	5600	1.373,45.664,2.611,46.455	{"@id":583982,"clave":"id:583982","esquema":"world_admin_area","nHijos":2,"profundidad":2}
+27624	Dordogne	id:562651	267	9230	-0.041,44.572,1.448,45.715	{"@id":583937,"clave":"id:583937","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27625	Doubs	id:563726	199	5260	5.699,46.554,7.060,47.580	{"@id":583978,"clave":"id:583978","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27626	Drôme	id:566721	257	6560	4.649,44.116,5.830,45.344	{"@id":583942,"clave":"id:583942","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27627	Eure	id:561043	259	6020	0.297,48.666,1.803,49.485	{"@id":583921,"clave":"id:583921","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27628	Eure-et-Loir	id:561447	250	5930	0.756,47.954,1.995,48.941	{"@id":583964,"clave":"id:583964","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27629	Gard	id:568424	272	5870	3.262,43.463,4.844,44.460	{"@id":583945,"clave":"id:583945","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27630	Haute-Garonne	id:568424	353	6360	0.442,42.691,2.048,43.922	{"@id":583943,"clave":"id:583943","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27631	Gers	id:568424	238	6300	-0.282,43.311,1.202,44.080	{"@id":583903,"clave":"id:583903","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27632	Gironde	id:562651	253	10000	-1.260,44.194,0.315,45.568	{"@id":583910,"clave":"id:583910","esquema":"world_admin_area","nHijos":6,"profundidad":2}
+27633	Hérault	id:568424	230	6230	2.540,43.213,4.194,43.973	{"@id":583977,"clave":"id:583977","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27634	Ille-et-Vilaine	id:564216	270	6840	-2.289,47.632,-1.016,48.712	{"@id":583938,"clave":"id:583938","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27635	Indre	id:561447	207	6900	0.867,46.347,2.204,47.278	{"@id":583901,"clave":"id:583901","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27636	Indre-et-Loire	id:561447	198	6150	0.053,46.737,1.366,47.710	{"@id":583952,"clave":"id:583952","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27637	Isère	id:566721	246	7880	4.742,44.696,6.359,45.883	{"@id":583917,"clave":"id:583917","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27638	Jura	id:563726	227	5050	5.252,46.261,6.207,47.306	{"@id":583914,"clave":"id:583914","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27639	Landes	id:562651	192	9350	-1.522,43.487,0.136,44.532	{"@id":583916,"clave":"id:583916","esquema":"world_admin_area","nHijos":2,"profundidad":2}
+27640	Loir-et-Cher	id:561447	251	6410	0.580,47.186,2.248,48.133	{"@id":583934,"clave":"id:583934","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27641	Loire	id:566721	235	4800	3.688,45.231,4.760,46.276	{"@id":583936,"clave":"id:583936","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27642	Haute-Loire	id:566721	243	5000	3.083,44.744,4.491,45.427	{"@id":583981,"clave":"id:583981","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27643	Loire-Atlantique	id:564244	255	6960	-2.559,46.860,-0.947,47.835	{"@id":583940,"clave":"id:583940","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27644	Loiret	id:561447	264	6810	1.512,47.483,3.129,48.345	{"@id":583918,"clave":"id:583918","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27645	Lot	id:568424	207	5230	0.982,44.203,2.211,45.047	{"@id":583908,"clave":"id:583908","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27646	Lot-et-Garonne	id:562651	214	5380	-0.141,43.973,1.078,44.765	{"@id":583958,"clave":"id:583958","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27647	Lozère	id:568424	185	5180	2.982,44.110,3.998,44.976	{"@id":583961,"clave":"id:583961","esquema":"world_admin_area","nHijos":2,"profundidad":2}
+27648	Maine-et-Loire	id:564244	241	7170	-1.354,46.969,0.235,47.810	{"@id":583902,"clave":"id:583902","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27649	Manche	id:561043	307	5990	-1.947,48.460,-0.735,49.727	{"@id":583971,"clave":"id:583971","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27650	Marne	id:568107	252	8180	3.396,48.517,5.040,49.408	{"@id":583898,"clave":"id:583898","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27651	Haute-Marne	id:568107	250	6260	4.627,47.577,5.891,48.689	{"@id":583899,"clave":"id:583899","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27652	Mayenne	id:564244	202	5210	-1.238,47.733,-0.049,48.568	{"@id":583951,"clave":"id:583951","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27653	Meurthe-et-Moselle	id:568107	381	5280	5.426,48.349,7.123,49.563	{"@id":583894,"clave":"id:583894","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27654	Meuse	id:568107	258	6230	4.888,48.409,5.854,49.617	{"@id":583948,"clave":"id:583948","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27655	Moselle	id:568107	337	6250	5.892,48.527,7.640,49.515	{"@id":583905,"clave":"id:583905","esquema":"world_admin_area","nHijos":5,"profundidad":2}
+27656	Nièvre	id:563726	215	6860	2.845,46.651,4.232,47.588	{"@id":583949,"clave":"id:583949","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27657	Nord	id:565819	295	5740	2.089,49.969,4.228,51.089	{"@id":583924,"clave":"id:583924","esquema":"world_admin_area","nHijos":6,"profundidad":2}
+27658	Oise	id:565819	338	5890	1.689,49.060,3.165,49.764	{"@id":583979,"clave":"id:583979","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27659	Orne	id:561043	255	6140	-0.861,48.180,0.976,48.973	{"@id":583892,"clave":"id:583892","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27660	Pas-de-Calais	id:565819	264	6690	1.557,50.020,3.188,51.003	{"@id":583960,"clave":"id:583960","esquema":"world_admin_area","nHijos":7,"profundidad":2}
+27661	Puy-de-Dôme	id:566721	240	8010	2.388,45.287,3.985,46.256	{"@id":583915,"clave":"id:583915","esquema":"world_admin_area","nHijos":5,"profundidad":2}
+27662	Pyrénées-Atlantiques	id:562651	246	7690	-1.790,42.778,0.030,43.597	{"@id":583980,"clave":"id:583980","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27663	Hautes-Pyrénées	id:568424	208	4520	-0.327,42.674,0.646,43.613	{"@id":583975,"clave":"id:583975","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27664	Pyrénées-Orientales	id:568424	183	4110	1.722,42.332,3.174,42.919	{"@id":583956,"clave":"id:583956","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27665	Bas-Rhin	id:568107	188	4800	6.941,48.120,8.233,49.078	{"@id":583928,"clave":"id:583928","esquema":"world_admin_area","nHijos":5,"profundidad":2}
+27666	Haut-Rhin	id:568107	109	3530	6.841,47.421,7.622,48.310	{"@id":583930,"clave":"id:583930","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27667	Rhône	id:566721	177	3250	4.244,45.454,5.160,46.306	{"@id":583896,"clave":"id:583896","esquema":"world_admin_area","nHijos":2,"profundidad":2}
+27668	Haute-Saône	id:563726	219	5390	5.367,47.253,6.824,48.024	{"@id":583931,"clave":"id:583931","esquema":"world_admin_area","nHijos":2,"profundidad":2}
+27669	Saône-et-Loire	id:563726	342	8610	3.623,46.156,5.465,47.154	{"@id":583911,"clave":"id:583911","esquema":"world_admin_area","nHijos":5,"profundidad":2}
+27670	Sarthe	id:564244	207	6240	-0.448,47.568,0.917,48.485	{"@id":583963,"clave":"id:583963","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27671	Savoie	id:566721	207	6280	5.623,45.052,7.185,45.938	{"@id":583913,"clave":"id:583913","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27672	Haute-Savoie	id:566721	148	4860	5.805,45.682,7.044,46.457	{"@id":583962,"clave":"id:583962","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27673	Paris	id:564274	21	101	2.225,48.816,2.470,48.902	{"@id":583939,"clave":"id:583939","esquema":"world_admin_area","nHijos":1,"profundidad":2}
+27674	Seine-Maritime	id:561043	201	6290	0.066,49.251,1.791,50.072	{"@id":583947,"clave":"id:583947","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27675	Seine-et-Marne	id:564274	251	5930	2.392,48.120,3.559,49.118	{"@id":583919,"clave":"id:583919","esquema":"world_admin_area","nHijos":5,"profundidad":2}
+27676	Yvelines	id:564274	157	2300	1.446,48.439,2.229,49.085	{"@id":583955,"clave":"id:583955","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27677	Deux-Sèvres	id:562651	289	6040	-0.903,45.970,0.220,47.108	{"@id":583957,"clave":"id:583957","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27678	Somme	id:565819	295	6180	1.380,49.572,3.202,50.366	{"@id":583920,"clave":"id:583920","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27679	Tarn	id:568424	202	5780	1.535,43.383,2.937,44.201	{"@id":583946,"clave":"id:583946","esquema":"world_admin_area","nHijos":2,"profundidad":2}
+27680	Tarn-et-Garonne	id:568424	251	3730	0.738,43.768,2.001,44.393	{"@id":583954,"clave":"id:583954","esquema":"world_admin_area","nHijos":2,"profundidad":2}
+27681	Var	id:566918	281	5980	5.656,43.029,6.933,43.809	{"@id":583932,"clave":"id:583932","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27682	Vaucluse	id:566918	115	3580	4.650,43.659,5.757,44.432	{"@id":583983,"clave":"id:583983","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27683	Vendée	id:564244	286	6760	-2.401,46.267,-0.538,47.085	{"@id":583893,"clave":"id:583893","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27684	Vienne	id:562651	265	7040	-0.105,46.048,1.213,47.176	{"@id":583974,"clave":"id:583974","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27685	Haute-Vienne	id:562651	276	5560	0.629,45.437,1.911,46.402	{"@id":583953,"clave":"id:583953","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27686	Vosges	id:568107	264	5890	5.394,47.813,7.198,48.514	{"@id":583900,"clave":"id:583900","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27687	Yonne	id:563726	299	7450	2.848,47.311,4.340,48.399	{"@id":583969,"clave":"id:583969","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27688	Territoire de Belfort	id:563726	64	613	6.757,47.434,7.143,47.825	{"@id":583904,"clave":"id:583904","esquema":"world_admin_area","nHijos":1,"profundidad":2}
+27689	Essonne	id:564274	145	1820	1.914,48.285,2.586,48.776	{"@id":583985,"clave":"id:583985","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27690	Hauts-de-Seine	id:564274	45	176	2.146,48.729,2.335,48.951	{"@id":583895,"clave":"id:583895","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27691	Seine-Saint-Denis	id:564274	37	234	2.290,48.810,2.603,49.011	{"@id":583967,"clave":"id:583967","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27692	Val-de-Marne	id:564274	46	247	2.309,48.688,2.616,48.861	{"@id":583970,"clave":"id:583970","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27693	Val-d'Oise	id:564274	124	1260	1.609,48.909,2.595,49.241	{"@id":583909,"clave":"id:583909","esquema":"world_admin_area","nHijos":3,"profundidad":2}
+27694	Finistère	id:564216	745	6730	-5.141,47.763,-3.387,48.728	{"@id":583897,"clave":"id:583897","esquema":"world_admin_area","nHijos":4,"profundidad":2}
+27695	Morbihan	id:564216	599	6810	-3.735,47.280,-2.035,48.207	{"@id":583933,"clave":"id:583933","esquema":"world_admin_area","nHijos":3,"profundidad":2}

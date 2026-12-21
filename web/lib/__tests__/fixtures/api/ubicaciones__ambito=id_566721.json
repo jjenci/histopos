@@ -1,0 +1,172 @@
+{
+  "ambito": {
+    "clave": "id:566721",
+    "nombre": "Auvergne-Rhône-Alpes",
+    "codigo": "503",
+    "esquema": "world_admin_area",
+    "clase": "division",
+    "profundidad": 1,
+    "bbox": [
+      2.0629,
+      44.1155,
+      7.1851,
+      46.80422
+    ]
+  },
+  "cartografia": {
+    "id": "geoboundaries_cgaz",
+    "conFecha": false
+  },
+  "niveles": [
+    {
+      "clave": "2",
+      "etiqueta": "Departamento",
+      "etiquetaPlural": "Departamentos",
+      "nUnidades": 12,
+      "conFrontera": true,
+      "areaKm2": 71143.89189690488,
+      "zoomMin": null,
+      "nivelDato": "adm2"
+    },
+    {
+      "clave": "3",
+      "etiqueta": "Arrondissement",
+      "etiquetaPlural": "Arrondissement",
+      "nUnidades": 39,
+      "conFrontera": true,
+      "areaKm2": 71143.89189690488,
+      "zoomMin": null,
+      "nivelDato": "adm3"
+    },
+    {
+      "clave": "4",
+      "etiqueta": null,
+      "etiquetaPlural": null,
+      "nUnidades": 242,
+      "conFrontera": true,
+      "areaKm2": 71143.89189690488,
+      "zoomMin": null,
+      "nivelDato": "adm4"
+    },
+    {
+      "clave": "5",
+      "etiqueta": "Arrondissement municipal, Commune simple, Préfecture, Préfecture de région,Sous-préfrecture",
+      "etiquetaPlural": "Arrondissement municipal, Commune simple, Préfecture, Préfecture de région,Sous-préfrecture",
+      "nUnidades": 4001,
+      "conFrontera": true,
+      "areaKm2": 71143.89189690488,
+      "zoomMin": null,
+      "nivelDato": "adm5"
+    }
+  ],
+  "ubicaciones": [
+    {
+      "clave": "id:583944",
+      "nombre": "Ain",
+      "codigo": "27600",
+      "esquema": "world_admin_area",
+      "padre": "id:566721",
+      "nHijos": 4,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:583906",
+      "nombre": "Allier",
+      "codigo": "27604",
+      "esquema": "world_admin_area",
+      "padre": "id:566721",
+      "nHijos": 3,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:583941",
+      "nombre": "Ardèche",
+      "codigo": "27608",
+      "esquema": "world_admin_area",
+      "padre": "id:566721",
+      "nHijos": 3,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:583912",
+      "nombre": "Cantal",
+      "codigo": "27616",
+      "esquema": "world_admin_area",
+      "padre": "id:566721",
+      "nHijos": 3,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:583942",
+      "nombre": "Drôme",
+      "codigo": "27626",
+      "esquema": "world_admin_area",
+      "padre": "id:566721",
+      "nHijos": 3,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:583981",
+      "nombre": "Haute-Loire",
+      "codigo": "27642",
+      "esquema": "world_admin_area",
+      "padre": "id:566721",
+      "nHijos": 3,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:583962",
+      "nombre": "Haute-Savoie",
+      "codigo": "27672",
+      "esquema": "world_admin_area",
+      "padre": "id:566721",
+      "nHijos": 4,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:583917",
+      "nombre": "Isère",
+      "codigo": "27637",
+      "esquema": "world_admin_area",
+      "padre": "id:566721",
+      "nHijos": 3,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:583936",
+      "nombre": "Loire",
+      "codigo": "27641",
+      "esquema": "world_admin_area",
+      "padre": "id:566721",
+      "nHijos": 3,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:583915",
+      "nombre": "Puy-de-Dôme",
+      "codigo": "27661",
+      "esquema": "world_admin_area",
+      "padre": "id:566721",
+      "nHijos": 5,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:583896",
+      "nombre": "Rhône",
+      "codigo": "27667",
+      "esquema": "world_admin_area",
+      "padre": "id:566721",
+      "nHijos": 2,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:583913",
+      "nombre": "Savoie",
+      "codigo": "27671",
+      "esquema": "world_admin_area",
+      "padre": "id:566721",
+      "nHijos": 3,
+      "profundidad": 2
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+# peticion	geom-cartografia-pais-natural_earth
+# ruta	/api/geom?cartografia=natural_earth&nivel=0
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"cartografia":{"conFecha":false,"id":"natural_earth"},"nivel":"0","tolerancia":0.05,"type":"FeatureCollection"}
+## features	238
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+ABW	Aruba	id:281381	5	149	-70.061,12.418,-69.888,12.625	{"@id":281639,"clave":"id:281639","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+AFG	Afganistán	id:281383	154	644000	60.493,29.387,74.892,38.473	{"@id":281611,"clave":"id:281611","esquema":"iso_3166_1_alpha3","nHijos":34,"profundidad":0}
+AGO	Angola	id:281376	126	1250000	11.702,-18.031,24.062,-4.391	{"@id":281436,"clave":"id:281436","esquema":"iso_3166_1_alpha3","nHijos":18,"profundidad":0}
+AIA	Anguila	id:281381	24	57.9	-63.429,18.169,-62.926,18.601	{"@id":281474,"clave":"id:281474","esquema":"iso_3166_1_alpha3","nHijos":15,"profundidad":0}
+ALA	Islas Äland	id:281389	80	840	19.527,59.904,21.088,60.474	{"@id":281620,"clave":"id:281620","esquema":"iso_3166_1_alpha3","nHijos":11,"profundidad":0}
+ALB	Albania	id:281387	48	28300	19.272,39.637,21.037,42.655	{"@id":281528,"clave":"id:281528","esquema":"iso_3166_1_alpha3","nHijos":12,"profundidad":0}
+AND	Andorra	id:281387	6	397	1.406,42.429,1.722,42.649	{"@id":281529,"clave":"id:281529","esquema":"iso_3166_1_alpha3","nHijos":7,"profundidad":0}
+ARE	Emiratos Árabes Unidos	id:281386	91	71100	51.579,22.623,56.383,26.061	{"@id":281512,"clave":"id:281512","esquema":"iso_3166_1_alpha3","nHijos":9,"profundidad":0}
+ARG	Argentina	id:281378	451	2790000	-73.573,-55.052,-53.662,-21.787	{"@id":281450,"clave":"id:281450","esquema":"iso_3166_1_alpha3","nHijos":24,"profundidad":0}
+ARM	Armenia	id:281386	53	30400	43.440,38.864,46.603,41.290	{"@id":281513,"clave":"id:281513","esquema":"iso_3166_1_alpha3","nHijos":11,"profundidad":0}
+ASM	Samoa Estadounidense	id:281394	21	163	-171.086,-14.533,-168.160,-11.051	{"@id":281604,"clave":"id:281604","esquema":"iso_3166_1_alpha3","nHijos":5,"profundidad":0}
+ATA	Antártida	id:281395	3762	12300000	-180.000,-90.000,180.000,-60.525	{"@id":281607,"clave":"id:281607","esquema":"iso_3166_1_alpha3","nHijos":2,"profundidad":0}
+ATF	Territorios Franceses del Sur		140	6570	39.728,-49.710,77.585,-11.551	{"@id":281617,"clave":"id:281617","esquema":"iso_3166_1_alpha3","nHijos":4,"profundidad":0}
+ATG	Antigua y Barbuda	id:281381	15	337	-62.348,16.932,-61.668,17.728	{"@id":281475,"clave":"id:281475","esquema":"iso_3166_1_alpha3","nHijos":8,"profundidad":0}
+AUS	Australia	id:281391	1459	7730000	96.822,-54.746,159.083,-9.240	{"@id":281576,"clave":"id:281576","esquema":"iso_3166_1_alpha3","nHijos":12,"profundidad":0}
+AUT	Austria	id:281390	82	84300	9.521,46.379,17.148,49.008	{"@id":281567,"clave":"id:281567","esquema":"iso_3166_1_alpha3","nHijos":9,"profundidad":0}
+AZE	Azerbaiyán	id:281386	108	86600	44.775,38.396,50.607,41.890	{"@id":281514,"clave":"id:281514","esquema":"iso_3166_1_alpha3","nHijos":78,"profundidad":0}
+BDI	Burundi	id:281374	26	27200	28.987,-4.463,30.825,-2.303	{"@id":281414,"clave":"id:281414","esquema":"iso_3166_1_alpha3","nHijos":17,"profundidad":0}
+BEL	Bélgica	id:281390	50	30800	2.522,49.499,6.375,51.495	{"@id":281568,"clave":"id:281568","esquema":"iso_3166_1_alpha3","nHijos":11,"profundidad":0}
+BEN	Benín	id:281373	47	117000	0.769,6.214,3.837,12.399	{"@id":281400,"clave":"id:281400","esquema":"iso_3166_1_alpha3","nHijos":12,"profundidad":0}
+BFA	Burquina Faso	id:281373	99	274000	-5.523,9.392,2.390,15.080	{"@id":281401,"clave":"id:281401","esquema":"iso_3166_1_alpha3","nHijos":45,"profundidad":0}
+BGD	Bangladés	id:281383	264	136000	88.022,20.739,92.634,26.624	{"@id":281496,"clave":"id:281496","esquema":"iso_3166_1_alpha3","nHijos":7,"profundidad":0}
+BGR	Bulgaria	id:281388	66	113000	22.345,41.241,28.578,44.228	{"@id":281544,"clave":"id:281544","esquema":"iso_3166_1_alpha3","nHijos":28,"profundidad":0}
+BHR	Baréin	id:281386	31	580	50.386,25.580,50.820,26.277	{"@id":281515,"clave":"id:281515","esquema":"iso_3166_1_alpha3","nHijos":5,"profundidad":0}
+BHS	Bahamas	id:281381	246	12200	-79.594,20.914,-72.746,26.928	{"@id":281476,"clave":"id:281476","esquema":"iso_3166_1_alpha3","nHijos":30,"profundidad":0}
+BIH	Bosnia y Herzegovina	id:281387	47	51700	15.728,42.565,19.611,45.285	{"@id":281530,"clave":"id:281530","esquema":"iso_3166_1_alpha3","nHijos":18,"profundidad":0}
+BLM	San Bartolomé	id:281381	4	11.7	-62.866,17.892,-62.792,17.929	{"@id":281628,"clave":"id:281628","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+BLR	Bielorrusia	id:281388	109	207000	23.166,51.237,32.720,56.157	{"@id":281545,"clave":"id:281545","esquema":"iso_3166_1_alpha3","nHijos":7,"profundidad":0}
+BLZ	Belice	id:281379	61	23100	-89.237,15.880,-87.787,18.481	{"@id":281463,"clave":"id:281463","esquema":"iso_3166_1_alpha3","nHijos":6,"profundidad":0}
+BMU	Islas Bermudas	id:281380	13	46	-64.880,32.248,-64.676,32.389	{"@id":281469,"clave":"id:281469","esquema":"iso_3166_1_alpha3","nHijos":11,"profundidad":0}
+BOL	Bolivia, Estado plurinacional de	id:281378	140	1090000	-69.666,-22.889,-57.467,-9.680	{"@id":281451,"clave":"id:281451","esquema":"iso_3166_1_alpha3","nHijos":9,"profundidad":0}
+BRA	Brasil	id:281378	1083	8520000	-74.018,-33.741,-28.877,5.267	{"@id":281452,"clave":"id:281452","esquema":"iso_3166_1_alpha3","nHijos":27,"profundidad":0}
+BRB	Barbados	id:281381	5	367	-59.645,13.057,-59.427,13.324	{"@id":281477,"clave":"id:281477","esquema":"iso_3166_1_alpha3","nHijos":11,"profundidad":0}
+BRN	Brunei Darussalam	id:281384	17	5420	113.999,4.017,115.346,5.050	{"@id":281502,"clave":"id:281502","esquema":"iso_3166_1_alpha3","nHijos":4,"profundidad":0}
+BTN	Bután	id:281383	36	40600	88.754,26.696,92.089,28.358	{"@id":281497,"clave":"id:281497","esquema":"iso_3166_1_alpha3","nHijos":20,"profundidad":0}
+BWA	Botsuana	id:281377	64	582000	19.978,-26.892,29.350,-17.788	{"@id":281445,"clave":"id:281445","esquema":"iso_3166_1_alpha3","nHijos":15,"profundidad":0}
+CAF	República Centroafricana	id:281376	115	622000	14.387,2.247,27.441,10.998	{"@id":281437,"clave":"id:281437","esquema":"iso_3166_1_alpha3","nHijos":17,"profundidad":0}
+CAN	Canadá	id:281380	8144	9890000	-141.006,41.672,-52.629,83.117	{"@id":281470,"clave":"id:281470","esquema":"iso_3166_1_alpha3","nHijos":13,"profundidad":0}
+CHE	Suiza	id:281390	65	41000	5.959,45.821,10.459,47.801	{"@id":281569,"clave":"id:281569","esquema":"iso_3166_1_alpha3","nHijos":26,"profundidad":0}
+CHL	Chile	id:281378	2062	729000	-109.451,-55.919,-66.427,-17.507	{"@id":281453,"clave":"id:281453","esquema":"iso_3166_1_alpha3","nHijos":16,"profundidad":0}
+CHN	China	id:281382	1522	9390000	73.608,15.782,134.773,53.563	{"@id":281492,"clave":"id:281492","esquema":"iso_3166_1_alpha3","nHijos":32,"profundidad":0}
+CIV	Costa de Marfíl	id:281373	124	322000	-8.619,4.344,-2.506,10.726	{"@id":281402,"clave":"id:281402","esquema":"iso_3166_1_alpha3","nHijos":19,"profundidad":0}
+CMR	Camerún	id:281376	130	468000	8.510,1.655,16.208,13.081	{"@id":281438,"clave":"id:281438","esquema":"iso_3166_1_alpha3","nHijos":10,"profundidad":0}
+COD	Congo, República Democrática del	id:281376	221	2340000	12.249,-13.456,31.271,5.375	{"@id":281439,"clave":"id:281439","esquema":"iso_3166_1_alpha3","nHijos":11,"profundidad":0}
+COG	Congo	id:281376	126	348000	11.114,-5.020,18.626,3.708	{"@id":281440,"clave":"id:281440","esquema":"iso_3166_1_alpha3","nHijos":12,"profundidad":0}
+COK	Islas Cook	id:281394	54	86.8	-165.819,-21.926,-157.324,-8.947	{"@id":281588,"clave":"id:281588","esquema":"iso_3166_1_alpha3","nHijos":11,"profundidad":0}
+COL	Colombia	id:281378	304	1140000	-81.717,-4.236,-66.875,13.578	{"@id":281454,"clave":"id:281454","esquema":"iso_3166_1_alpha3","nHijos":34,"profundidad":0}
+COM	Comores, Islas	id:281374	15	1350	43.218,-12.380,44.511,-11.380	{"@id":281415,"clave":"id:281415","esquema":"iso_3166_1_alpha3","nHijos":3,"profundidad":0}
+CPV	Cabo Verde	id:281373	55	3150	-25.360,14.804,-22.682,17.197	{"@id":281403,"clave":"id:281403","esquema":"iso_3166_1_alpha3","nHijos":22,"profundidad":0}
+CRI	Costa Rica	id:281379	76	51600	-87.118,5.515,-82.563,11.210	{"@id":281464,"clave":"id:281464","esquema":"iso_3166_1_alpha3","nHijos":7,"profundidad":0}
+CUB	Cuba	id:281381	308	110000	-84.950,19.830,-74.140,23.266	{"@id":281478,"clave":"id:281478","esquema":"iso_3166_1_alpha3","nHijos":16,"profundidad":0}
+CUW	Curazao	id:281381	4	298	-69.166,12.053,-68.740,12.388	{"@id":281625,"clave":"id:281625","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+CYM	Islas Caimán	id:281381	13	136	-81.417,19.264,-79.727,19.758	{"@id":281479,"clave":"id:281479","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+CYP	Chipre	id:281386	28	5240	32.272,34.625,34.099,35.187	{"@id":281516,"clave":"id:281516","esquema":"iso_3166_1_alpha3","nHijos":5,"profundidad":0}
+CZE	Chequia	id:281388	72	78500	12.076,48.558,18.833,51.037	{"@id":281546,"clave":"id:281546","esquema":"iso_3166_1_alpha3","nHijos":14,"profundidad":0}
+DEU	Alemania	id:281390	331	356000	5.858,47.271,15.022,55.065	{"@id":281570,"clave":"id:281570","esquema":"iso_3166_1_alpha3","nHijos":16,"profundidad":0}
+DJI	Yibuti	id:281374	23	22100	41.761,10.930,43.414,12.708	{"@id":281416,"clave":"id:281416","esquema":"iso_3166_1_alpha3","nHijos":6,"profundidad":0}
+DMA	Dominica	id:281381	7	762	-61.489,15.202,-61.257,15.634	{"@id":281480,"clave":"id:281480","esquema":"iso_3166_1_alpha3","nHijos":10,"profundidad":0}
+DNK	Dinamarca	id:281389	256	42000	8.095,54.569,15.151,57.744	{"@id":281554,"clave":"id:281554","esquema":"iso_3166_1_alpha3","nHijos":5,"profundidad":0}
+DOM	República Dominicana	id:281381	56	48500	-72.010,17.576,-68.334,19.938	{"@id":281481,"clave":"id:281481","esquema":"iso_3166_1_alpha3","nHijos":32,"profundidad":0}
+DZA	Algeria	id:281375	126	2320000	-8.682,18.976,11.969,37.093	{"@id":281430,"clave":"id:281430","esquema":"iso_3166_1_alpha3","nHijos":48,"profundidad":0}
+ECU	Ecuador	id:281378	174	255000	-92.007,-5.011,-75.227,1.664	{"@id":281455,"clave":"id:281455","esquema":"iso_3166_1_alpha3","nHijos":24,"profundidad":0}
+EGY	Egipto	id:281375	156	1010000	24.689,21.994,36.895,31.656	{"@id":281431,"clave":"id:281431","esquema":"iso_3166_1_alpha3","nHijos":27,"profundidad":0}
+ERI	Eritrea	id:281374	88	123000	36.425,12.360,43.118,18.005	{"@id":281626,"clave":"id:281626","esquema":"iso_3166_1_alpha3","nHijos":6,"profundidad":0}
+ESH	Sahara Occidental	id:281375	35	90400	-17.105,20.767,-8.682,27.661	{"@id":281632,"clave":"id:281632","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+ESP	España	id:281387	297	507000	-18.160,27.643,4.337,43.793	{"@id":281531,"clave":"id:281531","esquema":"iso_3166_1_alpha3","nHijos":52,"profundidad":0}
+EST	Estonia	id:281389	111	45300	21.832,57.516,28.186,59.671	{"@id":281555,"clave":"id:281555","esquema":"iso_3166_1_alpha3","nHijos":15,"profundidad":0}
+ETH	Etiopía	id:281374	93	1130000	32.990,3.403,47.979,14.880	{"@id":281612,"clave":"id:281612","esquema":"iso_3166_1_alpha3","nHijos":11,"profundidad":0}
+FIN	Finlandia	id:281389	418	331000	20.623,59.811,31.570,70.075	{"@id":281556,"clave":"id:281556","esquema":"iso_3166_1_alpha3","nHijos":18,"profundidad":0}
+FJI	Fiyi	id:281392	226	18300	-180.000,-21.698,180.000,-12.475	{"@id":281578,"clave":"id:281578","esquema":"iso_3166_1_alpha3","nHijos":5,"profundidad":0}
+FLK	Islas Falkland (Malvinas)	id:281378	161	11200	-61.318,-52.368,-57.734,-51.028	{"@id":281640,"clave":"id:281640","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+FRA	Francia	id:281390	424	636000	-109.228,-21.368,55.855,51.088	{"@id":281571,"clave":"id:281571","esquema":"iso_3166_1_alpha3","nHijos":101,"profundidad":0}
+FRO	Islas Feroe	id:281389	73	1110	-7.644,61.396,-6.277,62.391	{"@id":281613,"clave":"id:281613","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+FSM	Micronesia, Estados Federados de	id:281393	81	436	138.068,0.918,163.019,9.775	{"@id":281583,"clave":"id:281583","esquema":"iso_3166_1_alpha3","nHijos":4,"profundidad":0}
+GAB	Gabón	id:281376	149	262000	8.696,-3.937,14.490,2.314	{"@id":281441,"clave":"id:281441","esquema":"iso_3166_1_alpha3","nHijos":9,"profundidad":0}
+GBR	Reino Unido	id:281389	738	240000	-13.690,49.910,1.771,60.833	{"@id":281557,"clave":"id:281557","esquema":"iso_3166_1_alpha3","nHijos":232,"profundidad":0}
+GEO	Georgia	id:281386	53	69200	39.986,41.044,46.695,43.539	{"@id":281517,"clave":"id:281517","esquema":"iso_3166_1_alpha3","nHijos":12,"profundidad":0}
+GGY	Guernsey	id:281389	16	44.6	-2.673,49.413,-2.188,49.719	{"@id":281558,"clave":"id:281558","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+GHA	Ghana	id:281373	62	241000	-3.263,4.738,1.185,11.163	{"@id":281404,"clave":"id:281404","esquema":"iso_3166_1_alpha3","nHijos":10,"profundidad":0}
+GIB	Gibraltar	id:281387	4	1.4	-5.350,36.111,-5.339,36.141	{"@id":281532,"clave":"id:281532","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+GIN	Guinea	id:281373	141	246000	-15.079,7.190,-7.662,12.673	{"@id":281405,"clave":"id:281405","esquema":"iso_3166_1_alpha3","nHijos":34,"profundidad":0}
+GMB	Gambia	id:281373	38	10200	-16.830,13.065,-13.819,13.820	{"@id":281406,"clave":"id:281406","esquema":"iso_3166_1_alpha3","nHijos":6,"profundidad":0}
+GNB	Guinea-Bisáu	id:281373	117	32000	-16.728,10.928,-13.695,12.679	{"@id":281644,"clave":"id:281644","esquema":"iso_3166_1_alpha3","nHijos":9,"profundidad":0}
+GNQ	Guinea Ecuatorial	id:281376	32	26600	5.619,-1.476,11.336,3.751	{"@id":281442,"clave":"id:281442","esquema":"iso_3166_1_alpha3","nHijos":7,"profundidad":0}
+GRC	Grecia	id:281387	570	131000	19.626,34.815,28.240,41.750	{"@id":281533,"clave":"id:281533","esquema":"iso_3166_1_alpha3","nHijos":14,"profundidad":0}
+GRD	Granada	id:281381	9	266	-61.791,12.008,-61.422,12.530	{"@id":281483,"clave":"id:281483","esquema":"iso_3166_1_alpha3","nHijos":7,"profundidad":0}
+GRL	Groenlandia	id:281380	2758	2130000	-73.057,59.793,-11.377,83.634	{"@id":281471,"clave":"id:281471","esquema":"iso_3166_1_alpha3","nHijos":6,"profundidad":0}
+GTM	Guatemala	id:281379	37	108000	-92.246,13.731,-88.221,17.814	{"@id":281465,"clave":"id:281465","esquema":"iso_3166_1_alpha3","nHijos":22,"profundidad":0}
+GUM	Guam	id:281393	5	585	144.624,13.247,144.952,13.640	{"@id":281629,"clave":"id:281629","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+GUY	Guyana	id:281378	92	212000	-61.397,1.186,-56.482,8.558	{"@id":281457,"clave":"id:281457","esquema":"iso_3166_1_alpha3","nHijos":10,"profundidad":0}
+HKG	Hong Kong	id:281382	25	1040	113.846,22.177,114.400,22.556	{"@id":281631,"clave":"id:281631","esquema":"iso_3166_1_alpha3","nHijos":18,"profundidad":0}
+HMD	Isla Heard e Islas McDonald		4	324	73.236,-53.189,73.812,-52.982	{"@id":281608,"clave":"id:281608","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+HND	Honduras	id:281379	119	114000	-89.362,12.980,-83.130,17.416	{"@id":281627,"clave":"id:281627","esquema":"iso_3166_1_alpha3","nHijos":18,"profundidad":0}
+HRV	Croacia	id:281387	210	53800	13.507,42.416,19.408,46.547	{"@id":281534,"clave":"id:281534","esquema":"iso_3166_1_alpha3","nHijos":21,"profundidad":0}
+HTI	Haití	id:281381	71	26600	-74.489,18.026,-71.644,20.087	{"@id":281484,"clave":"id:281484","esquema":"iso_3166_1_alpha3","nHijos":10,"profundidad":0}
+HUN	Hungría	id:281388	64	93000	16.094,45.742,22.878,48.569	{"@id":281547,"clave":"id:281547","esquema":"iso_3166_1_alpha3","nHijos":43,"profundidad":0}
+IDN	Indonesia	id:281384	2379	1880000	95.015,-10.893,140.977,5.903	{"@id":281503,"clave":"id:281503","esquema":"iso_3166_1_alpha3","nHijos":33,"profundidad":0}
+IMN	Isla de Man	id:281389	6	561	-4.790,54.057,-4.312,54.414	{"@id":281559,"clave":"id:281559","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+IND	India	id:281383	810	3160000	68.143,6.746,97.362,35.495	{"@id":281498,"clave":"id:281498","esquema":"iso_3166_1_alpha3","nHijos":36,"profundidad":0}
+IOT	Territorio Británico del Océano Índico	id:281374	41	36.8	71.261,-7.432,72.495,-5.227	{"@id":281417,"clave":"id:281417","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+IRL	Irlanda	id:281389	202	68700	-10.461,51.446,-5.994,55.386	{"@id":281560,"clave":"id:281560","esquema":"iso_3166_1_alpha3","nHijos":34,"profundidad":0}
+IRN	Irán, República islámica de	id:281383	282	1630000	44.015,25.059,63.320,39.766	{"@id":281499,"clave":"id:281499","esquema":"iso_3166_1_alpha3","nHijos":31,"profundidad":0}
+IRQ	Irak	id:281386	89	438000	38.775,29.096,48.559,37.371	{"@id":281518,"clave":"id:281518","esquema":"iso_3166_1_alpha3","nHijos":18,"profundidad":0}
+ISL	Islandia	id:281389	336	101000	-24.540,63.397,-13.520,66.548	{"@id":281561,"clave":"id:281561","esquema":"iso_3166_1_alpha3","nHijos":9,"profundidad":0}
+ISR	Israel	id:281386	34	22500	34.248,29.490,35.888,33.407	{"@id":281519,"clave":"id:281519","esquema":"iso_3166_1_alpha3","nHijos":6,"profundidad":0}
+ITA	Italia	id:281387	351	303000	6.603,35.489,18.516,47.085	{"@id":281535,"clave":"id:281535","esquema":"iso_3166_1_alpha3","nHijos":110,"profundidad":0}
+JAM	Jamaica	id:281381	21	11000	-78.375,17.704,-76.188,18.519	{"@id":281485,"clave":"id:281485","esquema":"iso_3166_1_alpha3","nHijos":14,"profundidad":0}
+JEY	Jersey	id:281389	5	121	-2.241,49.171,-2.025,49.260	{"@id":281562,"clave":"id:281562","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+JOR	Jordania	id:281386	26	88500	34.949,29.190,39.292,33.372	{"@id":281520,"clave":"id:281520","esquema":"iso_3166_1_alpha3","nHijos":12,"profundidad":0}
+JPN	Japón	id:281382	911	375000	122.939,24.212,153.986,45.516	{"@id":281634,"clave":"id:281634","esquema":"iso_3166_1_alpha3","nHijos":47,"profundidad":0}
+KAZ	Kazajistán	id:281385	467	2720000	46.478,40.585,87.324,55.435	{"@id":281510,"clave":"id:281510","esquema":"iso_3166_1_alpha3","nHijos":16,"profundidad":0}
+KEN	Kenia	id:281374	87	591000	33.894,-4.678,41.885,5.030	{"@id":281418,"clave":"id:281418","esquema":"iso_3166_1_alpha3","nHijos":8,"profundidad":0}
+KGZ	Kirguistán	id:281385	136	200000	69.226,39.189,80.231,43.262	{"@id":281599,"clave":"id:281599","esquema":"iso_3166_1_alpha3","nHijos":8,"profundidad":0}
+KHM	Camboya	id:281384	112	182000	102.313,10.416,107.604,14.705	{"@id":281597,"clave":"id:281597","esquema":"iso_3166_1_alpha3","nHijos":24,"profundidad":0}
+KIR	Kiribati	id:281393	168	823	-174.543,-11.461,176.851,4.723	{"@id":281584,"clave":"id:281584","esquema":"iso_3166_1_alpha3","nHijos":2,"profundidad":0}
+KNA	San Cristóbal y Nieves	id:281381	9	158	-62.853,17.104,-62.546,17.395	{"@id":281486,"clave":"id:281486","esquema":"iso_3166_1_alpha3","nHijos":14,"profundidad":0}
+KOR	Corea, República de	id:281382	387	97700	124.614,33.198,131.863,38.624	{"@id":281493,"clave":"id:281493","esquema":"iso_3166_1_alpha3","nHijos":17,"profundidad":0}
+KWT	Kuwait	id:281386	32	17400	46.532,28.534,48.433,30.098	{"@id":281521,"clave":"id:281521","esquema":"iso_3166_1_alpha3","nHijos":6,"profundidad":0}
+LAO	República Democrática Popular de Lao	id:281384	143	229000	100.100,13.917,107.664,22.492	{"@id":281614,"clave":"id:281614","esquema":"iso_3166_1_alpha3","nHijos":17,"profundidad":0}
+LBN	Líbano	id:281386	21	10300	35.105,33.087,36.604,34.688	{"@id":281522,"clave":"id:281522","esquema":"iso_3166_1_alpha3","nHijos":6,"profundidad":0}
+LBR	Liberia	id:281373	43	95800	-11.476,4.353,-7.390,8.563	{"@id":281407,"clave":"id:281407","esquema":"iso_3166_1_alpha3","nHijos":15,"profundidad":0}
+LBY	Libia	id:281375	78	1630000	9.287,19.496,25.156,33.181	{"@id":281432,"clave":"id:281432","esquema":"iso_3166_1_alpha3","nHijos":22,"profundidad":0}
+LCA	Santa Lucía	id:281381	5	451	-61.079,13.715,-60.892,14.112	{"@id":281487,"clave":"id:281487","esquema":"iso_3166_1_alpha3","nHijos":11,"profundidad":0}
+LIE	Liechtenstein	id:281390	5	131	9.477,47.057,9.616,47.263	{"@id":281572,"clave":"id:281572","esquema":"iso_3166_1_alpha3","nHijos":11,"profundidad":0}
+LKA	Sri Lanka	id:281383	69	66700	79.659,5.924,81.876,9.826	{"@id":281500,"clave":"id:281500","esquema":"iso_3166_1_alpha3","nHijos":25,"profundidad":0}
+LSO	Lesoto	id:281377	22	30100	27.002,-30.659,29.436,-28.571	{"@id":281446,"clave":"id:281446","esquema":"iso_3166_1_alpha3","nHijos":10,"profundidad":0}
+LTU	Lituania	id:281389	58	64800	20.925,53.887,26.801,56.443	{"@id":281563,"clave":"id:281563","esquema":"iso_3166_1_alpha3","nHijos":10,"profundidad":0}
+LUX	Luxemburgo	id:281390	15	2720	5.719,49.441,6.503,50.166	{"@id":281573,"clave":"id:281573","esquema":"iso_3166_1_alpha3","nHijos":3,"profundidad":0}
+LVA	Letonia	id:281389	58	64800	20.973,55.678,28.217,58.073	{"@id":281564,"clave":"id:281564","esquema":"iso_3166_1_alpha3","nHijos":119,"profundidad":0}
+MAC	Macao	id:281382	8	19.9	113.524,22.105,113.587,22.213	{"@id":281602,"clave":"id:281602","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+MAF	San Martín (zona francesa)	id:281381	5	61.4	-63.147,18.033,-63.018,18.122	{"@id":281601,"clave":"id:281601","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+MAR	Marruecos	id:281375	114	595000	-17.014,21.420,-1.032,35.925	{"@id":281433,"clave":"id:281433","esquema":"iso_3166_1_alpha3","nHijos":16,"profundidad":0}
+MCO	Mónaco	id:281390	4	7.92	7.366,43.718,7.407,43.764	{"@id":281574,"clave":"id:281574","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+MDA	Moldavia, República de	id:281388	57	33300	26.618,45.462,30.132,48.484	{"@id":281548,"clave":"id:281548","esquema":"iso_3166_1_alpha3","nHijos":40,"profundidad":0}
+MDG	Madagascar	id:281374	157	596000	43.223,-25.599,50.490,-11.948	{"@id":281419,"clave":"id:281419","esquema":"iso_3166_1_alpha3","nHijos":22,"profundidad":0}
+MDV	Islas Maldivas	id:281383	705	44.6	72.686,-0.689,73.753,7.107	{"@id":281606,"clave":"id:281606","esquema":"iso_3166_1_alpha3","nHijos":21,"profundidad":0}
+MEX	México	id:281379	673	1970000	-118.365,14.549,-86.701,32.713	{"@id":281466,"clave":"id:281466","esquema":"iso_3166_1_alpha3","nHijos":33,"profundidad":0}
+MHL	Islas Marshall	id:281393	96	167	165.282,4.574,172.030,14.611	{"@id":281585,"clave":"id:281585","esquema":"iso_3166_1_alpha3","nHijos":2,"profundidad":0}
+MKD	Macedonia del Norte	id:281387	24	25700	20.444,40.849,23.010,42.370	{"@id":281536,"clave":"id:281536","esquema":"iso_3166_1_alpha3","nHijos":84,"profundidad":0}
+MLI	Malí	id:281373	143	1260000	-12.264,10.141,4.229,24.995	{"@id":281408,"clave":"id:281408","esquema":"iso_3166_1_alpha3","nHijos":9,"profundidad":0}
+MLT	Malta	id:281387	9	188	14.185,35.801,14.548,36.051	{"@id":281537,"clave":"id:281537","esquema":"iso_3166_1_alpha3","nHijos":68,"profundidad":0}
+MMR	Birmania	id:281384	509	663000	92.178,9.795,101.174,28.530	{"@id":281504,"clave":"id:281504","esquema":"iso_3166_1_alpha3","nHijos":14,"profundidad":0}
+MNE	Montenegro	id:281387	33	13700	18.434,41.852,20.354,43.546	{"@id":281538,"clave":"id:281538","esquema":"iso_3166_1_alpha3","nHijos":21,"profundidad":0}
+MNG	Mongolia	id:281382	200	1560000	87.736,41.586,119.896,52.129	{"@id":281643,"clave":"id:281643","esquema":"iso_3166_1_alpha3","nHijos":22,"profundidad":0}
+MNP	Islas Marianas del Norte	id:281393	51	355	144.902,14.130,145.868,20.555	{"@id":281598,"clave":"id:281598","esquema":"iso_3166_1_alpha3","nHijos":4,"profundidad":0}
+MOZ	Mozambique	id:281374	241	791000	30.214,-26.846,40.848,-10.478	{"@id":281420,"clave":"id:281420","esquema":"iso_3166_1_alpha3","nHijos":11,"profundidad":0}
+MRT	Mauritania	id:281373	90	1040000	-17.057,14.734,-4.822,27.285	{"@id":281409,"clave":"id:281409","esquema":"iso_3166_1_alpha3","nHijos":13,"profundidad":0}
+MSR	Montserrat	id:281381	4	21.8	-62.219,16.689,-62.175,16.819	{"@id":281399,"clave":"id:281399","esquema":"iso_3166_1_alpha3","nHijos":3,"profundidad":0}
+MUS	Mauricio	id:281374	17	1950	56.530,-20.507,63.476,-10.324	{"@id":281421,"clave":"id:281421","esquema":"iso_3166_1_alpha3","nHijos":16,"profundidad":0}
+MWI	Malaui	id:281374	85	120000	32.663,-17.135,35.904,-9.392	{"@id":281422,"clave":"id:281422","esquema":"iso_3166_1_alpha3","nHijos":28,"profundidad":0}
+MYS	Malasia	id:281384	286	330000	99.645,0.851,119.278,7.356	{"@id":281624,"clave":"id:281624","esquema":"iso_3166_1_alpha3","nHijos":16,"profundidad":0}
+NAM	Namibia	id:281377	76	826000	11.718,-28.958,25.260,-16.951	{"@id":281447,"clave":"id:281447","esquema":"iso_3166_1_alpha3","nHijos":13,"profundidad":0}
+NCL	Nueva Caledonia	id:281392	93	18800	163.622,-22.645,171.344,-19.624	{"@id":281579,"clave":"id:281579","esquema":"iso_3166_1_alpha3","nHijos":3,"profundidad":0}
+NER	Niger	id:281373	81	1190000	0.153,11.696,15.970,23.517	{"@id":281410,"clave":"id:281410","esquema":"iso_3166_1_alpha3","nHijos":8,"profundidad":0}
+NFK	Isla Norfolk	id:281391	4	15	167.926,-29.080,167.967,-28.997	{"@id":281610,"clave":"id:281610","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+NGA	Nigeria	id:281373	179	913000	2.671,4.272,14.670,13.880	{"@id":281411,"clave":"id:281411","esquema":"iso_3166_1_alpha3","nHijos":37,"profundidad":0}
+NIC	Nicaragua	id:281379	93	129000	-87.671,10.715,-82.733,15.012	{"@id":281618,"clave":"id:281618","esquema":"iso_3166_1_alpha3","nHijos":17,"profundidad":0}
+NIU	Niue	id:281394	5	172	-169.934,-19.130,-169.783,-18.965	{"@id":281589,"clave":"id:281589","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+NLD	Países Bajos	id:281390	115	36900	-68.417,12.024,7.195,53.558	{"@id":281575,"clave":"id:281575","esquema":"iso_3166_1_alpha3","nHijos":15,"profundidad":0}
+NOR	Noruega	id:281389	2095	373000	-9.117,-54.456,33.640,80.769	{"@id":281565,"clave":"id:281565","esquema":"iso_3166_1_alpha3","nHijos":21,"profundidad":0}
+NPL	Nepal	id:281383	89	147000	80.031,26.346,88.168,30.417	{"@id":281501,"clave":"id:281501","esquema":"iso_3166_1_alpha3","nHijos":14,"profundidad":0}
+NRU	Nauru	id:281393	4	9.99	166.907,-0.552,166.958,-0.518	{"@id":281586,"clave":"id:281586","esquema":"iso_3166_1_alpha3","nHijos":14,"profundidad":0}
+NZL	Nueva Zelanda	id:281391	492	269000	-177.958,-52.600,178.839,-8.543	{"@id":281577,"clave":"id:281577","esquema":"iso_3166_1_alpha3","nHijos":23,"profundidad":0}
+OMN	Omán	id:281386	98	314000	51.979,16.642,59.825,26.386	{"@id":281523,"clave":"id:281523","esquema":"iso_3166_1_alpha3","nHijos":11,"profundidad":0}
+PAK	Pakistán	id:281383	241	876000	60.844,23.695,77.049,37.054	{"@id":281642,"clave":"id:281642","esquema":"iso_3166_1_alpha3","nHijos":8,"profundidad":0}
+PAN	Panamá	id:281379	185	75000	-83.052,7.206,-77.163,9.608	{"@id":281467,"clave":"id:281467","esquema":"iso_3166_1_alpha3","nHijos":12,"profundidad":0}
+PCN	Pitcairn	id:281394	16	15.8	-130.753,-25.077,-124.778,-23.928	{"@id":281590,"clave":"id:281590","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+PER	Perú	id:281378	227	1300000	-81.338,-18.338,-68.684,-0.029	{"@id":281458,"clave":"id:281458","esquema":"iso_3166_1_alpha3","nHijos":26,"profundidad":0}
+PHL	Filipinas	id:281384	804	291000	116.962,4.656,126.612,21.118	{"@id":281505,"clave":"id:281505","esquema":"iso_3166_1_alpha3","nHijos":118,"profundidad":0}
+PLW	Palaos	id:281393	39	457	131.138,2.949,134.727,8.083	{"@id":281587,"clave":"id:281587","esquema":"iso_3166_1_alpha3","nHijos":16,"profundidad":0}
+PNG	Papúa Nueva Guinea	id:281392	503	466000	140.849,-11.636,155.933,-1.354	{"@id":281580,"clave":"id:281580","esquema":"iso_3166_1_alpha3","nHijos":20,"profundidad":0}
+POL	Polonia	id:281388	105	313000	14.124,48.994,24.143,54.838	{"@id":281549,"clave":"id:281549","esquema":"iso_3166_1_alpha3","nHijos":16,"profundidad":0}
+PRI	Puerto Rico	id:281381	25	9000	-67.938,17.923,-65.257,18.523	{"@id":281621,"clave":"id:281621","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+PRK	Corea, República Democrática Popular de	id:281382	165	122000	124.223,37.676,130.700,42.996	{"@id":281494,"clave":"id:281494","esquema":"iso_3166_1_alpha3","nHijos":11,"profundidad":0}
+PRT	Portugal	id:281387	163	90700	-31.281,30.029,-6.206,42.154	{"@id":281539,"clave":"id:281539","esquema":"iso_3166_1_alpha3","nHijos":20,"profundidad":0}
+PRY	Paraguay	id:281378	75	402000	-62.650,-27.587,-54.245,-19.291	{"@id":281459,"clave":"id:281459","esquema":"iso_3166_1_alpha3","nHijos":18,"profundidad":0}
+PSE	Palestina, Estado de	id:281386	20	6310	34.200,31.211,35.561,32.543	{"@id":281524,"clave":"id:281524","esquema":"iso_3166_1_alpha3","nHijos":2,"profundidad":0}
+PYF	Polinesia Francesa	id:281394	374	2190	-154.537,-27.634,-134.943,-7.960	{"@id":281591,"clave":"id:281591","esquema":"iso_3166_1_alpha3","nHijos":5,"profundidad":0}
+QAT	Catar	id:281386	24	10800	50.751,24.568,51.611,26.160	{"@id":281525,"clave":"id:281525","esquema":"iso_3166_1_alpha3","nHijos":7,"profundidad":0}
+ROU	Rumanía	id:281388	93	236000	20.243,43.650,29.700,48.275	{"@id":281550,"clave":"id:281550","esquema":"iso_3166_1_alpha3","nHijos":42,"profundidad":0}
+RUS	Federación Rusa	id:281388	4890	16900000	-180.000,41.206,180.000,81.830	{"@id":281551,"clave":"id:281551","esquema":"iso_3166_1_alpha3","nHijos":86,"profundidad":0}
+RWA	Ruanda	id:281374	27	25600	28.859,-2.826,30.888,-1.066	{"@id":281423,"clave":"id:281423","esquema":"iso_3166_1_alpha3","nHijos":5,"profundidad":0}
+SAU	Arabia Saudí	id:281386	198	1930000	34.573,16.371,55.638,32.121	{"@id":281526,"clave":"id:281526","esquema":"iso_3166_1_alpha3","nHijos":13,"profundidad":0}
+SDN	Sudán	id:281375	136	1870000	21.809,8.682,38.604,22.227	{"@id":281434,"clave":"id:281434","esquema":"iso_3166_1_alpha3","nHijos":17,"profundidad":0}
+SEN	Senegal	id:281373	118	198000	-17.536,12.306,-11.388,16.691	{"@id":281412,"clave":"id:281412","esquema":"iso_3166_1_alpha3","nHijos":14,"profundidad":0}
+SGP	Singapur	id:281384	5	379	103.640,1.266,103.961,1.429	{"@id":281506,"clave":"id:281506","esquema":"iso_3166_1_alpha3","nHijos":5,"profundidad":0}
+SGS	Islas Georgias del Sur y Sándwich del Sur		82	3620	-38.066,-59.472,-26.246,-53.983	{"@id":281603,"clave":"id:281603","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+SHN	Santa Elena, Ascensión y Tristán de Acuña	id:281373	17	192	-14.406,-40.398,-5.663,-7.889	{"@id":281413,"clave":"id:281413","esquema":"iso_3166_1_alpha3","nHijos":3,"profundidad":0}
+SLB	Islas Salomón	id:281392	258	25900	155.508,-12.291,168.826,-6.611	{"@id":281581,"clave":"id:281581","esquema":"iso_3166_1_alpha3","nHijos":10,"profundidad":0}
+SLE	Sierra Leona	id:281373	64	71700	-13.301,6.919,-10.282,9.993	{"@id":281396,"clave":"id:281396","esquema":"iso_3166_1_alpha3","nHijos":4,"profundidad":0}
+SLV	El Salvador	id:281379	45	20700	-90.098,13.159,-87.693,14.445	{"@id":281468,"clave":"id:281468","esquema":"iso_3166_1_alpha3","nHijos":14,"profundidad":0}
+SMR	San Marino	id:281387	4	24.7	12.396,43.917,12.482,43.983	{"@id":281540,"clave":"id:281540","esquema":"iso_3166_1_alpha3","nHijos":9,"profundidad":0}
+SOM	Somalia	id:281374	48	474000	40.980,-1.696,51.398,11.989	{"@id":281633,"clave":"id:281633","esquema":"iso_3166_1_alpha3","nHijos":13,"profundidad":0}
+SPM	San Pedro y Miquelon	id:281380	12	181	-56.388,46.757,-56.168,47.140	{"@id":281472,"clave":"id:281472","esquema":"iso_3166_1_alpha3","nHijos":2,"profundidad":0}
+SRB	Serbia	id:281387	71	77600	18.855,42.242,22.985,46.164	{"@id":281541,"clave":"id:281541","esquema":"iso_3166_1_alpha3","nHijos":25,"profundidad":0}
+SSD	Sudán del Sur	id:281374	123	630000	24.137,3.490,35.921,12.216	{"@id":281424,"clave":"id:281424","esquema":"iso_3166_1_alpha3","nHijos":10,"profundidad":0}
+STP	Santo Tomé y Príncipe	id:281376	10	836	6.471,0.024,7.463,1.692	{"@id":281443,"clave":"id:281443","esquema":"iso_3166_1_alpha3","nHijos":2,"profundidad":0}
+SUR	Surinám	id:281378	53	145000	-58.066,1.853,-53.986,6.012	{"@id":281460,"clave":"id:281460","esquema":"iso_3166_1_alpha3","nHijos":10,"profundidad":0}
+SVK	Eslovaquia	id:281388	45	48600	16.844,47.765,22.540,49.602	{"@id":281552,"clave":"id:281552","esquema":"iso_3166_1_alpha3","nHijos":8,"profundidad":0}
+SVN	Eslovenia	id:281387	40	20400	13.365,45.430,16.501,46.863	{"@id":281542,"clave":"id:281542","esquema":"iso_3166_1_alpha3","nHijos":193,"profundidad":0}
+SWE	Suecia	id:281389	556	443000	11.108,55.383,24.163,69.022	{"@id":281566,"clave":"id:281566","esquema":"iso_3166_1_alpha3","nHijos":21,"profundidad":0}
+SWZ	Esuatini	id:281377	14	17200	30.786,-27.316,32.117,-25.736	{"@id":281448,"clave":"id:281448","esquema":"iso_3166_1_alpha3","nHijos":4,"profundidad":0}
+SXM	Isla de San Martín (zona holandesa)	id:281381	4	10.8	-63.098,18.033,-63.018,18.059	{"@id":281600,"clave":"id:281600","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+SYC	Seychelles	id:281374	107	386	46.207,-9.751,56.287,-3.791	{"@id":281425,"clave":"id:281425","esquema":"iso_3166_1_alpha3","nHijos":26,"profundidad":0}
+SYR	República árabe de Siria	id:281386	57	186000	35.723,32.317,42.377,37.325	{"@id":281622,"clave":"id:281622","esquema":"iso_3166_1_alpha3","nHijos":15,"profundidad":0}
+TCA	Islas Turcas y Caicos	id:281381	53	355	-72.481,21.292,-71.129,21.957	{"@id":281488,"clave":"id:281488","esquema":"iso_3166_1_alpha3","nHijos":6,"profundidad":0}
+TCD	Chad	id:281376	85	1270000	13.449,7.488,23.984,23.445	{"@id":281444,"clave":"id:281444","esquema":"iso_3166_1_alpha3","nHijos":22,"profundidad":0}
+TGO	Togo	id:281373	40	57200	-0.166,6.100,1.782,11.135	{"@id":281397,"clave":"id:281397","esquema":"iso_3166_1_alpha3","nHijos":5,"profundidad":0}
+THA	Tailandia	id:281384	327	517000	97.351,5.630,105.641,20.445	{"@id":281507,"clave":"id:281507","esquema":"iso_3166_1_alpha3","nHijos":77,"profundidad":0}
+TJK	Tayikistán	id:281385	125	142000	67.350,36.687,75.164,41.032	{"@id":281641,"clave":"id:281641","esquema":"iso_3166_1_alpha3","nHijos":5,"profundidad":0}
+TKM	Turkmenistán	id:281385	169	472000	52.438,35.141,66.646,42.791	{"@id":281511,"clave":"id:281511","esquema":"iso_3166_1_alpha3","nHijos":5,"profundidad":0}
+TLS	Timor Oriental	id:281384	31	15000	124.030,-9.489,127.313,-8.143	{"@id":281508,"clave":"id:281508","esquema":"iso_3166_1_alpha3","nHijos":13,"profundidad":0}
+TON	Tonga	id:281394	44	411	-176.210,-22.339,-173.915,-15.582	{"@id":281593,"clave":"id:281593","esquema":"iso_3166_1_alpha3","nHijos":5,"profundidad":0}
+TTO	Trinidad y Tobago	id:281381	13	4770	-61.929,10.056,-60.531,11.351	{"@id":281489,"clave":"id:281489","esquema":"iso_3166_1_alpha3","nHijos":16,"profundidad":0}
+TUN	Tunez	id:281375	94	157000	7.485,30.229,11.546,37.345	{"@id":281435,"clave":"id:281435","esquema":"iso_3166_1_alpha3","nHijos":23,"profundidad":0}
+TUR	Turquía	id:281386	276	782000	25.663,35.820,44.807,42.093	{"@id":281527,"clave":"id:281527","esquema":"iso_3166_1_alpha3","nHijos":81,"profundidad":0}
+TUV	Tuvalu	id:281394	36	10	176.125,-9.421,179.906,-5.679	{"@id":281594,"clave":"id:281594","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+TWN	Taiwán, Provincia de China	id:281382	53	35700	118.282,21.905,122.005,25.283	{"@id":281495,"clave":"id:281495","esquema":"iso_3166_1_alpha3","nHijos":21,"profundidad":0}
+TZA	Tanzania, República unida de	id:281374	163	947000	29.324,-11.721,40.437,-0.986	{"@id":281426,"clave":"id:281426","esquema":"iso_3166_1_alpha3","nHijos":30,"profundidad":0}
+UGA	Uganda	id:281374	58	243000	29.555,-1.473,35.006,4.206	{"@id":281427,"clave":"id:281427","esquema":"iso_3166_1_alpha3","nHijos":112,"profundidad":0}
+UKR	Ucrania	id:281388	278	571000	22.133,45.214,40.160,52.367	{"@id":281553,"clave":"id:281553","esquema":"iso_3166_1_alpha3","nHijos":25,"profundidad":0}
+UMI	Islas Ultramarinas Menores de Estados Unidos		52	13.2	-177.390,-0.389,166.652,28.213	{"@id":281616,"clave":"id:281616","esquema":"iso_3166_1_alpha3","nHijos":8,"profundidad":0}
+URY	Uruguay	id:281378	54	179000	-58.439,-34.970,-53.120,-30.102	{"@id":281461,"clave":"id:281461","esquema":"iso_3166_1_alpha3","nHijos":19,"profundidad":0}
+USA	Estados Unidos	id:281380	4243	9460000	-179.119,18.906,179.781,71.413	{"@id":281473,"clave":"id:281473","esquema":"iso_3166_1_alpha3","nHijos":51,"profundidad":0}
+UZB	Uzbekistán	id:281385	177	448000	55.976,37.185,73.143,45.557	{"@id":281638,"clave":"id:281638","esquema":"iso_3166_1_alpha3","nHijos":14,"profundidad":0}
+VAT	Santa Sede (Ciudad Estado del Vaticano)	id:281387	4	0.00486	12.453,41.903,12.454,41.904	{"@id":281543,"clave":"id:281543","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+VCT	San Vicente y las Granadinas	id:281381	21	260	-61.456,12.586,-61.124,13.380	{"@id":281490,"clave":"id:281490","esquema":"iso_3166_1_alpha3","nHijos":6,"profundidad":0}
+VEN	Venezuela, República Bolivariana de	id:281378	383	919000	-73.391,0.649,-59.829,15.701	{"@id":281462,"clave":"id:281462","esquema":"iso_3166_1_alpha3","nHijos":26,"profundidad":0}
+VGB	Islas Vírgenes, Británicas	id:281381	26	133	-64.774,18.335,-64.271,18.746	{"@id":281491,"clave":"id:281491","esquema":"iso_3166_1_alpha3","nHijos":1,"profundidad":0}
+VIR	Islas Vírgenes, de EEUU.	id:281381	14	318	-65.041,17.683,-64.559,18.387	{"@id":281605,"clave":"id:281605","esquema":"iso_3166_1_alpha3","nHijos":3,"profundidad":0}
+VNM	Vietnam	id:281384	400	331000	102.119,8.600,109.465,23.366	{"@id":281509,"clave":"id:281509","esquema":"iso_3166_1_alpha3","nHijos":63,"profundidad":0}
+VUT	Vanuatu	id:281392	143	11500	166.521,-20.239,169.872,-13.065	{"@id":281582,"clave":"id:281582","esquema":"iso_3166_1_alpha3","nHijos":6,"profundidad":0}
+WLF	Wallis y Futuna	id:281394	10	97.3	-178.157,-14.319,-176.126,-13.209	{"@id":281595,"clave":"id:281595","esquema":"iso_3166_1_alpha3","nHijos":3,"profundidad":0}
+WSM	Samoa	id:281394	11	2500	-172.783,-14.052,-171.441,-13.463	{"@id":281596,"clave":"id:281596","esquema":"iso_3166_1_alpha3","nHijos":11,"profundidad":0}
+YEM	Yemen	id:281386	109	456000	42.559,12.111,54.540,18.996	{"@id":281635,"clave":"id:281635","esquema":"iso_3166_1_alpha3","nHijos":21,"profundidad":0}
+ZAF	Sudáfrica	id:281377	176	1220000	16.470,-46.966,37.978,-22.126	{"@id":281449,"clave":"id:281449","esquema":"iso_3166_1_alpha3","nHijos":9,"profundidad":0}
+ZMB	Zambia	id:281374	115	757000	21.980,-18.069,33.674,-8.194	{"@id":281428,"clave":"id:281428","esquema":"iso_3166_1_alpha3","nHijos":10,"profundidad":0}
+ZWE	Zimbabue	id:281374	68	391000	25.255,-22.397,33.043,-15.636	{"@id":281429,"clave":"id:281429","esquema":"iso_3166_1_alpha3","nHijos":10,"profundidad":0}

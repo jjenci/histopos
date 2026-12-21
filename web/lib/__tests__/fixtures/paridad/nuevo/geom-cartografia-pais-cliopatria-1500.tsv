@@ -1,0 +1,138 @@
+# peticion	geom-cartografia-pais-cliopatria-1500
+# ruta	/api/geom?asOf=1500&cartografia=cliopatria&nivel=0
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	sha1:e5cf8900e4a4
+## features	130
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+cliopatria:Adal Sultanate	Adal Sultanate		37	150000	40.315,8.386,45.105,12.950	sha1:233ee898de9d
+cliopatria:Ahmadnagar Sultanate	Ahmadnagar Sultanate		29	74200	72.741,18.158,76.864,20.729	sha1:d5bdf40eb18d
+cliopatria:Alodia	Alodia		25	124000	31.097,15.200,36.054,18.286	sha1:53d3b42fd80d
+cliopatria:Aq Qoyunlu	Aq Qoyunlu		192	1710000	37.958,25.165,61.066,40.874	sha1:ac40bdcef8da
+cliopatria:Ashikaga Shogunate	Ashikaga Shogunate		9	982	135.755,34.937,136.129,35.387	sha1:38b09a870a82
+cliopatria:Astrakhan Khanate	Astrakhan Khanate		57	162000	43.378,43.668,50.302,48.985	sha1:39da9b21e6ad
+cliopatria:Ava Kingdom	Ava Kingdom		26	174000	94.264,17.900,97.751,24.008	sha1:97ff014bdbac
+cliopatria:Ayutthaya Kingdom	Ayutthaya Kingdom		122	396000	97.773,6.264,103.611,19.572	sha1:38189ff67168
+cliopatria:Aztec Triple Alliance	Aztec Triple Alliance		78	178000	-101.717,14.750,-92.102,21.372	sha1:773567f1f092
+cliopatria:Bahrani Dynasty	Bahrani Dynasty		83	70000	47.452,23.686,56.053,29.408	sha1:9d11077814a4
+cliopatria:Berar Sultanate	Berar Sultanate		34	80500	75.698,18.801,80.692,21.758	sha1:15e095ee5eaa
+cliopatria:Beylik of Dulkadir	Beylik of Dulkadir		19	30000	35.622,37.513,39.502,38.739	sha1:0d788407b4c7
+cliopatria:Bidar Sultanate	Bidar Sultanate		27	64000	76.243,17.450,80.436,19.379	sha1:9071a29eaf50
+cliopatria:Bijapur Sultanate	Bijapur Sultanate		40	119000	72.933,14.622,77.915,18.736	sha1:caf14746ec6e
+cliopatria:Bornu Empire	Bornu Empire		37	202000	10.679,11.215,16.750,15.586	sha1:4576236b7420
+cliopatria:Ceylon	Ceylon		19	62800	79.607,5.879,81.917,8.957	sha1:96868f39008f
+cliopatria:Chámpa	Chámpa		12	7930	108.622,11.279,109.320,12.693	sha1:9036e5b86e8c
+cliopatria:Comtat Venaissin	Comtat Venaissin		14	2320	4.631,43.733,5.288,44.516	sha1:1d20da943598
+cliopatria:County of Auvergne	County of Auvergne		7	727	1.433,50.579,1.846,50.912	sha1:ea62cc8550ee
+cliopatria:County of Foix	County of Foix		57	44900	-2.203,41.911,3.301,45.824	sha1:93d8bb59e651
+cliopatria:County of Nevers	County of Nevers		31	13600	2.368,46.546,4.674,49.914	sha1:8c8291d4d2d0
+cliopatria:County of Savoy	County of Savoy		50	35800	4.898,43.538,8.582,46.874	sha1:ffed19a54f01
+cliopatria:County of Urgell	County of Urgell		5	380	1.486,42.431,1.812,42.626	sha1:16eb6ef045d5
+cliopatria:Crimean Khanate	Crimean Khanate		117	137000	31.818,44.647,42.492,49.118	sha1:5f52f50585c2
+cliopatria:Crown of Aragon	Crown of Aragon		125	156000	-2.117,35.773,15.627,43.017	sha1:5a79dba4591d
+cliopatria:Crown of Castile	Crown of Castile		159	413000	-71.293,18.222,-0.433,43.733	sha1:bab4df96da48
+cliopatria:Demak Sultanate	Demak Sultanate		10	7330	110.339,-7.172,111.644,-6.400	sha1:e99fe35c85ac
+cliopatria:Duchy of Bavaria	Duchy of Bavaria		59	36100	10.027,47.269,13.847,49.250	sha1:d7e1cbe1209b
+cliopatria:Duchy of Lorraine	Duchy of Lorraine		87	17600	4.865,47.862,7.530,49.648	sha1:7861cdbae54c
+cliopatria:Duchy of Milan	Duchy of Milan		63	33300	7.230,43.733,10.533,46.612	sha1:089f1d37318f
+cliopatria:Duchy of Styria	Duchy of Styria		12	1960	13.308,45.759,13.888,46.480	sha1:4fbb789d76de
+cliopatria:Eastern Chagatai Khanate	Eastern Chagatai Khanate		84	303000	71.391,38.545,81.144,46.546	sha1:8baf0d1f3399
+cliopatria:Electorate of Brandenburg	Electorate of Brandenburg		67	42100	11.044,51.915,16.477,54.071	sha1:4193ef7dae72
+cliopatria:Electorate of Saxony	Electorate of Saxony		112	34500	9.936,50.046,14.334,52.183	sha1:1450db2dc80f
+cliopatria:Electorate of Trier	Electorate of Trier		37	17000	7.015,48.787,13.030,50.179	sha1:f88d74390898
+cliopatria:Ethiopian Empire	Ethiopian Empire		108	394000	36.479,5.429,42.294,16.936	sha1:4bfd5abff783
+cliopatria:Golden Horde	Golden Horde		128	549000	35.765,45.366,47.801,56.525	sha1:3304b16f2995
+cliopatria:Grand Principality of Moscow	Grand Principality of Moscow		448	2130000	27.880,53.732,68.290,70.565	sha1:3ce814898e5a
+cliopatria:Habsburg Monarchy	Habsburg Monarchy		103	70500	1.854,45.955,6.990,53.192	sha1:f6926f6e2ad8
+cliopatria:Hafsid Dynasty	Hafsid Dynasty		112	225000	4.391,29.987,18.896,37.319	sha1:73a5f78a276c
+cliopatria:Hanthawaddy Kingdom	Hanthawaddy Kingdom		51	78500	94.242,15.458,98.933,18.029	sha1:1c3c66c53479
+cliopatria:Haudenosaunee	Haudenosaunee		44	72300	-78.233,42.106,-73.333,45.431	sha1:f9e5a1fe147f
+cliopatria:Holy Roman Empire Minor States	Holy Roman Empire Minor States		597	343000	3.636,42.366,18.024,54.885	sha1:ceda06ff9dcb
+cliopatria:House of Bourbon	House of Bourbon		47	43400	0.904,44.516,5.070,46.809	sha1:d701f77e6515
+cliopatria:House of Habsburg	House of Habsburg		175	99900	6.891,45.039,16.984,48.985	sha1:738742096aaa
+cliopatria:House of Jagiellon	House of Jagiellon		242	1020000	15.484,47.269,38.150,57.765	sha1:7219563e162b
+cliopatria:Inca Empire	Inca Empire		249	2110000	-81.475,-35.652,-62.528,0.993	sha1:b9b90d8a78ac
+cliopatria:Jaffna kingdom	Jaffna kingdom		13	11900	79.699,8.493,81.255,9.837	sha1:cf8270390067
+cliopatria:Joseon	Joseon		123	233000	124.266,33.200,130.737,43.017	sha1:d7b12c2f0659
+cliopatria:Kalmar Union	Kalmar Union		690	1280000	-24.423,52.654,31.117,71.265	sha1:f2ab9ec1e62b
+cliopatria:Kapisa	Kapisa		53	117000	67.488,32.686,71.656,37.577	sha1:f9e26d67eb3d
+cliopatria:Kashmiri Sultanate	Kashmiri Sultanate		58	152000	73.340,31.593,79.571,35.451	sha1:19b453437123
+cliopatria:Kathmandu	Kathmandu		5	637	85.235,27.608,85.563,27.930	sha1:a6a80440c66f
+cliopatria:Kazakh Khanate	Kazakh Khanate		246	1860000	55.058,37.319,85.638,54.613	sha1:b8cbd1f47f20
+cliopatria:Khanate of Kazan	Khanate of Kazan		81	170000	45.813,52.049,54.422,57.765	sha1:da659481ae67
+cliopatria:Khanate of Sibir	Khanate of Sibir		503	2820000	56.660,50.179,90.480,73.005	sha1:83f781691ede
+cliopatria:Khmer Empire	Khmer Empire		76	289000	102.392,8.514,108.961,14.558	sha1:58a09ef262a0
+cliopatria:Kingdom of Bohemia	Kingdom of Bohemia		74	128000	12.122,48.588,19.238,52.318	sha1:e2c257b801db
+cliopatria:Kingdom of England	Kingdom of England		117	166000	-6.918,49.980,2.091,55.908	sha1:b5405aa2a97e
+cliopatria:Kingdom of France	Kingdom of France		204	366000	-4.912,42.561,7.941,50.779	sha1:1fc72ea34464
+cliopatria:Kingdom of Georgia	Kingdom of Georgia		30	27700	43.205,40.485,45.992,42.821	sha1:b630d9666773
+cliopatria:Kingdom of Hungary	Kingdom of Hungary		94	337000	14.278,43.929,26.478,49.582	sha1:2843f617acb4
+cliopatria:Kingdom of Imereti	Kingdom of Imereti		21	11400	42.385,41.587,43.808,42.951	sha1:f5aac1f161bd
+cliopatria:Kingdom of Kakheti	Kingdom of Kakheti		26	23500	44.504,40.874,47.230,42.756	sha1:55b70ac7b174
+cliopatria:Kingdom of Kongo	Kingdom of Kongo		42	132000	12.222,-8.457,16.593,-4.279	sha1:d9b9fcb516b7
+cliopatria:Kingdom of Mrauk U	Kingdom of Mrauk U		49	84700	92.250,16.808,95.159,23.172	sha1:a0e6e5c7425e
+cliopatria:Kingdom of Naples	Kingdom of Naples		67	68700	12.856,37.964,18.438,42.951	sha1:36c4dd8a728a
+cliopatria:Kingdom of Portugal	Kingdom of Portugal		167	113000	-28.846,0.029,8.899,42.106	sha1:fd445c1076ce
+cliopatria:Kingdom of Scotland	Kingdom of Scotland		140	88700	-7.597,54.681,-0.805,60.840	sha1:ccda6acd5d5e
+cliopatria:Lan Na Kingdom	Lan Na Kingdom		27	52900	97.449,17.965,100.755,20.408	sha1:ca280b334797
+cliopatria:Lan Xang	Lan Xang		86	377000	100.129,13.915,107.693,22.722	sha1:793954c974ed
+cliopatria:Later Mayan City-States	Later Mayan City-States		68	189000	-91.899,15.136,-86.670,21.629	sha1:f8e957417429
+cliopatria:Livonian Conference	Livonian Conference		74	116000	20.867,55.703,28.191,59.715	sha1:5a9d103d2c77
+cliopatria:Lodi Dynasty	Lodi Dynasty		64	444000	72.506,24.779,84.989,32.429	sha1:219a363f1eb0
+cliopatria:Lê Dynasty	Lê Dynasty		96	192000	103.951,12.565,109.512,23.301	sha1:e0ddbfa2e029
+cliopatria:Mahdids	Mahdids		10	4420	58.272,22.915,59.274,23.622	sha1:affbe3a47832
+cliopatria:Majapahit	Majapahit		65	86400	109.241,-8.972,116.653,-6.786	sha1:1bff3291d136
+cliopatria:Makuria Kingdom	Makuria Kingdom		37	214000	30.537,17.900,35.294,23.815	sha1:1f029fa2af66
+cliopatria:Mali Empire	Mali Empire		53	347000	-16.831,9.543,-6.472,13.915	sha1:dbbd72eaf681
+cliopatria:Mamluk Sultanate	Mamluk Sultanate		280	1490000	18.812,17.515,44.531,37.771	sha1:7bb0c3094bb8
+cliopatria:Michoacán	Michoacán		34	74200	-104.098,17.836,-100.298,20.408	sha1:398929b97497
+cliopatria:Ming Dynasty	Ming Dynasty		457	4350000	97.589,18.222,129.888,46.349	sha1:916eea2ed102
+cliopatria:Moghulistan	Moghulistan		116	1080000	73.623,35.387,92.695,45.300	sha1:d2e25bb9a4ab
+cliopatria:Mongol Khanate	Mongol Khanate		333	4550000	81.279,33.779,126.133,55.840	sha1:54b9a3ff417e
+cliopatria:Namayan	Namayan		8	993	120.874,14.300,121.280,14.750	sha1:e56674d3f641
+cliopatria:Nogai Horde	Nogai Horde		153	703000	46.082,41.003,58.638,54.613	sha1:9b7cc6909966
+cliopatria:Ottoman Empire	Ottoman Empire		363	931000	16.264,36.031,41.150,47.466	sha1:98fb3327d61c
+cliopatria:Papal States	Papal States		51	39500	11.182,41.198,14.037,44.908	sha1:c55fdccf7d99
+cliopatria:Principality of Abkhazia	Principality of Abkhazia		14	5970	39.989,42.886,41.736,43.603	sha1:1a6d7d51f643
+cliopatria:Principality of Guria	Principality of Guria		14	4180	41.578,41.457,42.659,42.106	sha1:04bd23b2c081
+cliopatria:Principality of Mingrelia	Principality of Mingrelia		17	13200	41.322,42.041,43.443,43.277	sha1:c5ad13924e82
+cliopatria:Principality of Moldavia	Principality of Moldavia		45	82100	24.881,45.300,29.579,48.919	sha1:97a6513c2acf
+cliopatria:Principality of Orange	Principality of Orange		4	117	4.800,44.124,5.040,44.255	sha1:96836ce216eb
+cliopatria:Principality of Wallachia	Principality of Wallachia		36	74300	22.504,43.603,27.997,45.628	sha1:99bc2dce9478
+cliopatria:Prome Kingdom	Prome Kingdom		12	19100	94.827,17.643,96.645,19.636	sha1:fd77a400bfc7
+cliopatria:Pskov Republic	Pskov Republic		31	21600	27.387,56.869,29.757,59.365	sha1:a7a01cf80259
+cliopatria:Qasim Khanate	Qasim Khanate		21	23700	39.857,53.597,42.234,55.908	sha1:80108325d661
+cliopatria:Rajahnate of Cebu	Rajahnate of Cebu		10	6620	123.259,9.479,124.112,11.279	sha1:be86f9938fb0
+cliopatria:Ramadanid Emirate	Ramadanid Emirate		27	24500	33.610,36.224,37.061,37.900	sha1:a758ea487f72
+cliopatria:Republic of Florence	Republic of Florence		19	12000	10.212,42.951,12.227,44.385	sha1:a89e121a78b5
+cliopatria:Republic of Genoa	Republic of Genoa		116	26100	7.230,37.642,39.526,47.466	sha1:933531178e04
+cliopatria:Republic of Ragusa	Republic of Ragusa		16	1450	17.510,42.561,18.384,43.017	sha1:4299ab275c16
+cliopatria:Republic of Venice	Republic of Venice		203	63800	9.309,34.551,34.542,46.677	sha1:3d5e02df4802
+cliopatria:Ryazan	Ryazan		27	17000	38.540,53.530,40.505,55.703	sha1:10c4d61c715c
+cliopatria:Ryukyu Kingdom	Ryukyu Kingdom		15	2680	125.217,24.715,128.417,26.837	sha1:00ade68d082b
+cliopatria:Samtskhe-Saatabago	Samtskhe-Saatabago		36	42700	40.381,39.708,43.930,41.717	sha1:12d67cf0666e
+cliopatria:Samudera Pasai Sultanate	Samudera Pasai Sultanate		11	8790	95.600,4.722,97.401,5.622	sha1:dc3f575026f5
+cliopatria:Shan States	Shan States		89	275000	93.404,17.900,101.180,28.508	sha1:a7c0d8afde43
+cliopatria:Shaybanids	Shaybanids		75	396000	60.387,38.481,71.352,46.809	sha1:49e0f0046410
+cliopatria:Shirvan	Shirvan		36	47500	45.694,39.320,50.260,41.976	sha1:9f2f2ec9fb3d
+cliopatria:Sind-Samma Dynasty	Sind-Samma Dynasty		41	124000	66.358,23.815,70.285,28.315	sha1:56fa0e8e7d84
+cliopatria:Songhai Empire	Songhai Empire		78	633000	-14.503,12.115,1.720,18.029	sha1:a880de3e2642
+cliopatria:Sultanate of Bengal	Sultanate of Bengal		66	333000	83.907,20.986,90.938,26.837	sha1:6bf705bc0246
+cliopatria:Sultanate of Brunei	Sultanate of Brunei		79	50400	109.106,1.121,121.177,14.686	sha1:2d5a5fae3da2
+cliopatria:Sultanate of Cirebon	Sultanate of Cirebon		13	8020	108.052,-7.236,109.410,-6.272	sha1:05f5e6362188
+cliopatria:Sultanate of Kedah	Sultanate of Kedah		16	13400	99.582,4.979,101.067,6.650	sha1:c702b2eb9041
+cliopatria:Sultanate of Malacca	Sultanate of Malacca		17	7010	102.991,0.929,104.219,1.829	sha1:e9160f7889b5
+cliopatria:Sultanate of Palembang	Sultanate of Palembang		56	77500	103.147,-4.214,108.180,-1.514	sha1:7f7e5b37db4b
+cliopatria:Sultanate of Sulu	Sultanate of Sulu		6	1760	121.756,6.393,122.286,6.779	sha1:711d66e18963
+cliopatria:Sunda Kingdom	Sunda Kingdom		28	54400	105.375,-7.943,110.014,-5.886	sha1:2cbd82b5d657
+cliopatria:Swiss Confederation	Swiss Confederation		55	22700	6.671,45.890,9.624,47.730	sha1:07b567cf38c7
+cliopatria:Tahirid Sultanate	Tahirid Sultanate		54	380000	42.210,12.629,52.380,19.251	sha1:dec22ce490e8
+cliopatria:Teutonic Order	Teutonic Order		47	38600	18.703,53.057,22.813,55.908	sha1:8e58738c9957
+cliopatria:Tibet	Tibet		133	1550000	78.465,27.801,101.874,36.997	sha1:d06f2986812a
+cliopatria:Timurid Empire	Timurid Empire		248	1950000	44.757,25.036,73.953,43.668	sha1:004d1a6c8b4e
+cliopatria:Tondo	Tondo		16	4810	120.188,14.429,121.373,15.072	sha1:e3596fe83e2e
+cliopatria:Vijayanagara Empire	Vijayanagara Empire		64	531000	74.307,8.064,81.914,18.736	sha1:239b15e4786e
+cliopatria:Warring States Japan	Warring States Japan		256	322000	128.568,30.179,142.090,41.976	sha1:5b3695661a4a
+cliopatria:Wattasid dynasty	Wattasid dynasty		74	385000	-11.619,27.930,-1.576,35.580	sha1:56c506e8071d
+cliopatria:Zayyanid dynasty	Zayyanid dynasty		48	126000	-2.121,33.457,4.674,36.933	sha1:59b698ed1fa3

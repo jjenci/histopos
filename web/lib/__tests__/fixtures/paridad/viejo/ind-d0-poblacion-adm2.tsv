@@ -1,0 +1,14 @@
+# peticion	ind-d0-poblacion-adm2
+# ruta	/api/indicadores?completar=1&dim={"normalizacion":"total"}&entidad=1&indicador=poblacion&nivel=adm2
+# resumen	dato
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# dato.dataset	null
+# dato.fuente	null
+# dato.indicador	"poblacion"
+# dato.licencia	{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"ine_datos_abiertos","redistribuible":true}
+# dato.nivel	"adm2"
+# dato.periodo	null
+## items	0
+clave	nombre	padre	n_puntos	area_km2	bbox	resto

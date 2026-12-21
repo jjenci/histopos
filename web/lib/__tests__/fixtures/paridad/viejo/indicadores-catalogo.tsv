@@ -1,0 +1,260 @@
+# peticion	indicadores-catalogo
+# ruta	/api/indicadores
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=600
+# cuerpo	sha1:d791d80a6f47
+## indicadores	235
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+acceso_electricidad	Acceso a la electricidad					sha1:78b705d4f654
+ahorro_nacional_bruto	Ahorro nacional bruto					sha1:f961cb86b503
+alfabetizacion	Tasa de alfabetización					sha1:cd25fdeb0ea4
+apertura_comercial	Apertura comercial					sha1:82c01b52a4a7
+brecha_produccion	Brecha de producción					sha1:12c419545461
+cajeros_100k_adultos	Cajeros automáticos por 100.000 adultos					sha1:af9e7a2a74d0
+capacidad_electrica	Capacidad eléctrica instalada					sha1:ce5211a4518b
+co2	Emisiones de CO2					sha1:57808fffdebe
+comercio_minorista_volumen	Comercio minorista: volumen de ventas					sha1:51b076fee452
+comercio_mundial_volumen_var	Comercio mundial: variación en volumen					sha1:4f564ef5244b
+competitividad	Índices de competitividad					sha1:ab86dc02a758
+conflictos_activos	Conflictos armados activos					sha1:20016ae70067
+consumo_electricidad	Consumo de electricidad					sha1:3c178945419c
+crecimiento_pib_real	Crecimiento del PIB real					sha1:6c1daee67414
+credito_aapp_osr_bde	Crédito a AAPP y OSR (BdE)					sha1:09a47c192a4b
+cuentas_deposito_1000_adultos	Cuentas de depósito en bancos comerciales por 1.000 adultos					sha1:d3e7329853a7
+cuentas_dinero_movil_1000_adultos	Cuentas activas de dinero móvil por 1.000 adultos					sha1:33b5fad69180
+cuna_fiscal	Cuña fiscal media					sha1:5617a4d3b596
+cuota_pib_mundial_ppa	Cuota del PIB mundial (PPA)					sha1:c3167e04b5e7
+cuota_renta_decil_superior	Renta del 10 % más rico					sha1:25ad59d2b68d
+defunciones	Defunciones					sha1:c368e321803c
+democracia_deliberativa_vdem	Democracia deliberativa (V-Dem)					sha1:9ebd290d0956
+democracia_electoral_vdem	Democracia electoral (V-Dem)					sha1:268abafc33b3
+democracia_igualitaria_vdem	Democracia igualitaria (V-Dem)					sha1:6257405f0a91
+democracia_liberal_vdem	Democracia liberal (V-Dem)					sha1:9b03d7d31d34
+democracia_participativa_vdem	Democracia participativa (V-Dem)					sha1:74966d3cc6d6
+depositos_bancarios_pct_pib	Depósitos en bancos comerciales					sha1:02c9348be604
+deuda_empresas_no_financieras	Deuda de empresas no financieras					sha1:0dc778bd7b51
+deuda_empresas_no_financieras_prestamos_valores	Deuda de empresas no financieras (préstamos y valores)					sha1:10fc75cc616e
+deuda_externa	Posición de deuda externa					sha1:c8a137dbb432
+deuda_gobierno_central	Deuda del gobierno central					sha1:a3c1eb63bfdc
+deuda_hogares	Deuda de los hogares					sha1:1a61528cafe8
+deuda_hogares_prestamos_valores	Deuda de los hogares (préstamos y valores)					sha1:02927f1e5ab9
+deuda_pde	Deuda según el Protocolo de Déficit Excesivo					sha1:f56cba09e6f9
+deuda_pde_pib	Deuda PDE en % del PIB					sha1:674dd7f8e7d5
+deuda_privada	Deuda privada					sha1:7f80675f50df
+deuda_privada_prestamos_valores	Deuda privada (préstamos y valores)					sha1:7bf4e570dfc8
+deuda_publica_bruta	Deuda pública bruta					sha1:5aca5a844aa5
+deuda_publica_neta	Deuda pública neta					sha1:852a6a591a4c
+deuda_sector_publico	Deuda del sector público					sha1:427a91396e34
+deuda_sector_publico_no_financiero	Deuda del sector público no financiero					sha1:3a9b234e7734
+deuda_viva_municipal	Deuda viva municipal					sha1:6af7b4e4108a
+divorcios	Divorcios					sha1:b89e0b2dc83e
+edad_mediana	Edad mediana de la población					sha1:7bb89d878461
+efectivos_aire	Efectivos de las fuerzas aéreas					sha1:2976a8bf2877
+efectivos_armada	Efectivos de la armada					sha1:8665763f0317
+efectivos_ejercito	Efectivos del ejército de tierra					sha1:d339163e39bf
+efectivos_militares	Efectivos militares totales					sha1:898d8840d41d
+efectivos_otras_fuerzas	Efectivos de otras fuerzas regulares					sha1:133370929724
+efectivos_paramilitares	Efectivos paramilitares					sha1:24a98c2f0ca1
+emisiones_ch4	Emisiones de metano (CH4)					sha1:7f8ff0174481
+empleo	Personas ocupadas					sha1:f701900fdba5
+epa_tasa_paro	Tasa de paro (EPA)					sha1:eb7b5a465651
+esperanza_vida	Esperanza de vida al nacer					sha1:b2f15f688e46
+exportaciones	Exportaciones de bienes y servicios					sha1:33d2015d1b53
+exportaciones_bienes_volumen_var	Exportaciones de bienes: variación en volumen					sha1:b2840ac33f77
+exportaciones_volumen_var	Exportaciones de bienes y servicios: variación en volumen					sha1:9f815350ccfc
+fecundidad	Tasa de fecundidad total					sha1:bcfd559a3aa3
+formacion_bruta_capital	Formación bruta de capital (inversión)					sha1:b24ac3752474
+gasto_asuntos_economicos_pct_pib	Gasto público en asuntos económicos					sha1:f4444e41074b
+gasto_defensa_pct_pib	Gasto público en defensa					sha1:1964e1938c3e
+gasto_educacion	Gasto público en educación					sha1:5b8831012684
+gasto_medio_ambiente_pct_pib	Gasto público en protección del medio ambiente					sha1:b8d40333b334
+gasto_militar_est	Gasto militar estimado (M US$ SIPRI 2022)					sha1:190cc6c8b346
+gasto_militar_pib_est	Gasto militar estimado (% del PIB)					sha1:b51da775a8a6
+gasto_ocio_cultura_pct_pib	Gasto público en ocio, cultura y religión					sha1:437d6f19a0a9
+gasto_orden_publico_pct_pib	Gasto público en orden público y seguridad					sha1:95bbfe4fbbd6
+gasto_proteccion_social_pct_pib	Gasto público en protección social					sha1:35c4f92946da
+gasto_publico	Gasto público					sha1:80bf7a39a40f
+gasto_publico_primario	Gasto público primario					sha1:063d19490632
+gasto_salud_publico_pct_pib	Gasto público en salud					sha1:f204bfb82af1
+gasto_sanitario	Gasto sanitario corriente					sha1:b0a58a50e607
+gasto_servicios_generales_pct_pib	Gasto público en servicios públicos generales					sha1:2525891f3f4b
+gasto_vivienda_pct_pib	Gasto público en vivienda y servicios comunitarios					sha1:9f535dd97129
+generacion_electricidad	Generación de electricidad					sha1:c675b04b55d3
+gini	Índice de Gini					sha1:566570e8480b
+idh	Índice de Desarrollo Humano (IDH)					sha1:0fc4a0d737f8
+idh_ajustado_desigualdad	IDH ajustado por desigualdad (IDH-D)					sha1:de90d2128475
+idh_presion_planetaria	IDH ajustado por presiones planetarias (PHDI)					sha1:3bfc5e4de4ef
+importaciones	Importaciones de bienes y servicios					sha1:e7a2cafa8338
+importaciones_bienes_volumen_var	Importaciones de bienes: variación en volumen					sha1:6d020d4cfc0d
+importaciones_volumen_var	Importaciones de bienes y servicios: variación en volumen					sha1:caefa8992272
+indice_desarrollo_genero	Índice de Desarrollo de Género (GDI, PNUD)					sha1:1328f00cd5f7
+indice_desigualdad_genero	Índice de Desigualdad de Género (PNUD)					sha1:eb192bff71d5
+indice_innovacion_global	Índice Mundial de Innovación (GII, WIPO)					sha1:f0bf77fd93b8
+indice_percepcion_corrupcion	Índice de Percepción de la Corrupción (CPI)					sha1:fc60439244d5
+indice_precios_aceites_vegetales	Índice de precios: aceites vegetales					sha1:54adbc3ceec9
+indice_precios_alimentos	Índice de precios: alimentos					sha1:46819ee659cd
+indice_precios_alimentos_bebidas	Índice de precios: alimentos y bebidas					sha1:f6783ea62728
+indice_precios_azucar	Índice de precios: azúcar					sha1:6aedbbc7b36b
+indice_precios_bebidas	Índice de precios: bebidas					sha1:f8bfacb09893
+indice_precios_cafe	Índice de precios: café					sha1:3b2ad44a516a
+indice_precios_carbon	Índice de precios: carbón					sha1:d8ec0a39ab7c
+indice_precios_carne	Índice de precios: carne					sha1:5dc5b5563765
+indice_precios_cereales	Índice de precios: cereales					sha1:4a8ee50c16d2
+indice_precios_energia	Índice de precios: energía					sha1:445072dd4dbb
+indice_precios_gas_natural	Índice de precios: gas natural					sha1:95a359341433
+indice_precios_lana	Índice de precios: lana					sha1:7e20bca904cd
+indice_precios_madera	Índice de precios: madera					sha1:06ad5dc040a1
+indice_precios_madera_blanda	Índice de precios: madera blanda					sha1:4762a80353c8
+indice_precios_madera_dura	Índice de precios: madera dura					sha1:bcc1885a928c
+indice_precios_materiales_industriales	Índice de precios: materiales industriales					sha1:9d45beb6622b
+indice_precios_materias_agricolas	Índice de precios: materias primas agrícolas					sha1:fc4eec46e755
+indice_precios_materias_primas	Índice de precios: todas las materias primas					sha1:4babc69d84d2
+indice_precios_metales	Índice de precios: metales					sha1:a810fc5cc9c9
+indice_precios_no_combustibles	Índice de precios: materias primas no combustibles					sha1:3f2d9e8a5381
+indice_precios_pescado_marisco	Índice de precios: pescado y marisco					sha1:b30e8318ee48
+indice_precios_petroleo	Índice de precios: petróleo					sha1:88904eb852bd
+inflacion	Inflación (IPC, media anual)					sha1:663e53b6cbb9
+inflacion_fin_periodo	Inflación (IPC, diciembre sobre diciembre)					sha1:4bd428dc34f4
+ingresos_publicos	Ingresos públicos					sha1:19f765cf995b
+ingresos_tributarios	Ingresos tributarios (% del PIB)					sha1:764f69ad3b04
+interes_demora_comercial	Interés de demora en operaciones comerciales					sha1:e4ee3ce9f2e3
+interes_demora_tributario	Interés de demora tributario					sha1:7dac56a0e880
+interes_legal_dinero	Interés legal del dinero					sha1:bf51dfd592f1
+intereses_deuda_publica	Intereses de la deuda pública					sha1:0a604e8a968e
+ipc	Índice de Precios de Consumo					sha1:cb0b577db4e7
+ipca_variacion_anual	IPCA: variación anual					sha1:495e60ab5ca5
+ipi	Índice de producción industrial					sha1:b8a441d46369
+ipri	Índice de precios industriales					sha1:861c2f5a9b2d
+irph	IRPH					sha1:67f42c04d5de
+irs	IRS					sha1:ead414eba4cd
+matriculaciones_turismos	Matriculaciones de turismos nuevos					sha1:aa3087a128ec
+matrimonios	Matrimonios					sha1:f91ddbab9ed8
+mibor_1a	MIBOR a 1 año					sha1:0574aef106bd
+migracion_neta	Migración neta					sha1:731fc6334d09
+migrantes_internacionales	Migrantes internacionales (stock)					sha1:3ec2c9770f63
+mortalidad_bruta	Tasa bruta de mortalidad					sha1:dacb0e6f54a0
+muertes_combate	Muertes en combate					sha1:34be2f650298
+muertes_conflicto	Muertes por violencia organizada					sha1:a0333084949a
+nacimientos	Nacimientos					sha1:20e06ff4bec9
+natalidad_bruta	Tasa bruta de natalidad					sha1:bc096e1d4115
+oficinas_bancarias_100k_adultos	Oficinas de bancos comerciales por 100.000 adultos					sha1:747c43a1a213
+paro_registrado	Paro registrado					sha1:23a47e3f8180
+pib	PIB					sha1:1175b5ea3b80
+poblacion	Población					sha1:7abcd9fac74a
+precio_aceite_colza	Precio: Aceite de colza					sha1:0b6d226dc7de
+precio_aceite_girasol	Precio: Aceite de girasol					sha1:7d8a72df76ac
+precio_aceite_oliva	Precio: Aceite de oliva					sha1:193fb7b55952
+precio_aceite_palma	Precio: Aceite de palma					sha1:804e596467a7
+precio_aceite_soja	Precio: Aceite de soja					sha1:9bb4a4587520
+precio_algodon	Precio: Algodón					sha1:3a428d18a816
+precio_aluminio	Precio: Aluminio					sha1:38d0f3653c56
+precio_arroz	Precio: Arroz, Tailandia					sha1:62096034a554
+precio_azucar_eeuu	Precio: Azúcar, importación EE. UU.					sha1:f9b81f351164
+precio_azucar_mundial	Precio: Azúcar, mercado mundial					sha1:6f1ffe383a79
+precio_cacahuete	Precio: Cacahuete					sha1:a6a4b1d3e038
+precio_cacao	Precio: Cacao					sha1:81a886627393
+precio_cafe_arabica	Precio: Café arábica					sha1:fcbc2c6c8c38
+precio_cafe_robusta	Precio: Café robusta					sha1:2a61d9847b15
+precio_carbon_australia	Precio: Carbón, Australia					sha1:1d8fa4b2f2aa
+precio_carbon_sudafrica	Precio: Carbón, Sudáfrica					sha1:49aab801fadc
+precio_carburante	Precio de los carburantes					sha1:b8160c40317d
+precio_carburante_sin_impuestos	Precio de los carburantes sin impuestos					sha1:a9547f1af5f7
+precio_caucho	Precio: Caucho					sha1:aa0aceacf132
+precio_cebada	Precio: Cebada					sha1:dfde3caf4c22
+precio_cobre	Precio: Cobre					sha1:196fcfd0c742
+precio_cordero	Precio: Carne de cordero					sha1:b0368b479566
+precio_electricidad_hogares	Precio de la electricidad para hogares					sha1:b5f90a049d73
+precio_electricidad_hogares_sin_impuestos	Precio de la electricidad para hogares sin impuestos					sha1:2d19616ec39c
+precio_estano	Precio: Estaño					sha1:1d1d09c1eec0
+precio_gamba	Precio: Gamba					sha1:ed905454b3cf
+precio_gas_natural_eeuu	Precio: Gas natural, EE. UU. (Henry Hub)					sha1:9813e291622d
+precio_gas_natural_europa	Precio: Gas natural, Europa					sha1:9962309b20ab
+precio_gnl_asia	Precio: Gas natural licuado, Asia					sha1:9d231933961c
+precio_harina_pescado	Precio: Harina de pescado					sha1:56d69e63b65c
+precio_harina_soja	Precio: Harina de soja					sha1:17442bc7b9c6
+precio_lana_fina	Precio: Lana fina					sha1:e473a551016b
+precio_lana_gruesa	Precio: Lana gruesa					sha1:468827d8c9f4
+precio_madera_aserrada_blanda	Precio: Madera aserrada blanda					sha1:71dcf3435e73
+precio_madera_aserrada_dura	Precio: Madera aserrada dura					sha1:010299ae3bcb
+precio_maiz	Precio: Maíz					sha1:feb4231fc57f
+precio_mineral_hierro	Precio: Mineral de hierro					sha1:59c9a7568074
+precio_naranja	Precio: Naranja					sha1:563e8cbb36c6
+precio_niquel	Precio: Níquel					sha1:0c7426aada64
+precio_petroleo_brent	Precio: Petróleo Brent					sha1:d3ddeaf48550
+precio_petroleo_dubai	Precio: Petróleo Dubái					sha1:ada05f00b719
+precio_petroleo_medio	Precio: Petróleo, media de Brent, WTI y Dubái					sha1:c6dd0c30fd50
+precio_petroleo_wti	Precio: Petróleo WTI					sha1:87c9077b3dee
+precio_pieles	Precio: Pieles					sha1:5a4f9c7b8880
+precio_platano	Precio: Plátano					sha1:2e4be344e93d
+precio_plomo	Precio: Plomo					sha1:58820404d0e8
+precio_pollo	Precio: Carne de pollo					sha1:3ec683bc9c35
+precio_porcino	Precio: Carne de porcino					sha1:2356f5dca710
+precio_salmon	Precio: Pescado (salmón)					sha1:f2a72fd47c0d
+precio_soja	Precio: Soja					sha1:8382bae037e8
+precio_te	Precio: Té, Kenia					sha1:6daf827c1c2b
+precio_trigo	Precio: Trigo					sha1:2dd089f4f0c7
+precio_troncos_blandos	Precio: Troncos de madera blanda					sha1:5d68d1c3d0e4
+precio_troncos_duros	Precio: Troncos de madera dura					sha1:a03a3681a217
+precio_uranio	Precio: Uranio					sha1:e7b4cc25ef8e
+precio_vacuno	Precio: Carne de vacuno					sha1:b3dddac272d5
+precio_zinc	Precio: Zinc					sha1:3f5f8dbfcc10
+prestamos_bancarios_pct_pib	Préstamos de bancos comerciales					sha1:832cf37a9d8d
+prestatarios_1000_adultos	Prestatarios de bancos comerciales por 1.000 adultos					sha1:de929f03060d
+presupuesto	Presupuesto / gasto público					sha1:edf85e5ec843
+prima_riesgo	Prima de riesgo					sha1:d0c18595bb82
+produccion_crudo	Producción de crudo					sha1:28940d9d2fa4
+remesas_enviadas	Remesas enviadas					sha1:929ca15725ee
+remesas_recibidas	Remesas recibidas					sha1:b53743ce5aee
+rendimiento_bono_10a	Rendimiento del bono a 10 años					sha1:6607595bf3a5
+rendimiento_deuda_2_6a	Rendimiento de la deuda pública de 2 a 6 años					sha1:c9c5f27753a4
+renta	Renta de los hogares					sha1:086b156f30d8
+renta_disponible_hogares	Renta disponible de los hogares					sha1:98e392757881
+renta_personal	Renta personal					sha1:69077eebb03b
+reservas_internacionales	Reservas internacionales					sha1:bf7ecefdd6ce
+reservas_meses_importaciones	Reservas en meses de importaciones					sha1:b58d02f12913
+reservas_metrica_ara	Reservas sobre la métrica ARA					sha1:ca058420636e
+reservas_sobre_deuda_corto_plazo	Reservas sobre deuda a corto plazo					sha1:7e0342d8481c
+reservas_sobre_m2	Reservas sobre M2					sha1:3d3f3c69a6b9
+rnb	Renta nacional bruta					sha1:c0dfdb039d20
+salario_minimo	Salario mínimo					sha1:20e4be3fae18
+saldo_ajustado_ciclo	Saldo ajustado al ciclo					sha1:58f050af7c12
+saldo_cuenta_corriente	Saldo por cuenta corriente					sha1:404eae2fc7db
+saldo_estructural	Saldo estructural					sha1:4ab0aa77adae
+saldo_exterior	Balanza de pagos					sha1:8895a6e01ba0
+saldo_fiscal	Saldo fiscal					sha1:07cc113da4f0
+saldo_primario	Saldo primario					sha1:479905d7163d
+saldo_primario_ajustado_ciclo	Saldo primario ajustado al ciclo					sha1:c1e498746475
+superficie	Superficie terrestre					sha1:e9761e99ab3f
+tasa_divorcios	Tasa bruta de divorcios					sha1:99d028c43648
+tasa_nupcialidad	Tasa bruta de nupcialidad					sha1:b17f0f60c352
+tasa_paro	Tasa de paro (definición nacional)					sha1:798ac14b80eb
+tasa_paro_mensual	Tasa de paro mensual					sha1:bf10b060cc53
+tasa_paro_oit	Tasa de paro (OIT)					sha1:0c3504b903e4
+tasa_pobreza	Tasa de pobreza					sha1:414767f057e3
+tasa_riesgo_pobreza	Tasa de riesgo de pobreza					sha1:377d9056ff1f
+tipo_cambio	Tipo de cambio del euro					sha1:ad76b56c35bd
+tipo_cambio_eur	Tipo de cambio frente al euro					sha1:232082bddcf4
+tipo_cambio_usd	Tipo de cambio frente al dólar					sha1:78b3b3dcb5b6
+tipo_interes	Tipos de interés de entidades de crédito y EFC					sha1:7a67d3f99c47
+tipo_interes_oficial	Tipo de interés oficial					sha1:d6cf29d1843a
+tipo_interes_real_deuda	Tipo de interés real de la deuda a largo plazo					sha1:25f43a518c20
+uso_internet_pct	Personas que usan internet					sha1:438f9adae7f5
+valor_anadido	Valor añadido por sector					sha1:992d749281fe
+## vocabulario	15
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+anyo_base	Año base					sha1:e2bdbf6dc8a9
+carburante	Carburante					sha1:fc2ead3cc1bd
+conversion	Conversión					sha1:5537bf60e251
+frecuencia	Frecuencia					sha1:532c1f491bf4
+fuente_energia	Fuente de energía					sha1:a992bc133d82
+grupo_edad	Grupo de edad					sha1:f09e1a6d9fbc
+metodo	Método					sha1:70835373e9fc
+moneda	Moneda					sha1:ed1694465aef
+normalizacion	Normalización					sha1:3e18cbd48fc4
+precios	Precios					sha1:b7ceebbd18d4
+referencia	Referencia territorial					sha1:559d272bed72
+sector	Sector					sha1:f3ac3e61d6d3
+sexo	Sexo					sha1:2e1d58db3fd7
+umbral_pobreza	Umbral de pobreza					sha1:6f85dcbd7721
+zona	Zona					sha1:ee12e71e54cf

@@ -1,0 +1,1965 @@
+{
+  "eleccion": {
+    "id": "generales-2004-03-14",
+    "tipo": "generales",
+    "fecha": "2004-03-14",
+    "denominacion": "Generales 14M 2004",
+    "jurisdiccion_id": "ES-CD",
+    "pais": "ES",
+    "vueltas": 1,
+    "escanos_totales": 350,
+    "tiers": [
+      1
+    ],
+    "pais_iso3": "ESP",
+    "pais_clave": "id:281531",
+    "sistema": "lista_pr",
+    "camara": "Congreso de los Diputados",
+    "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+    }
+  },
+  "partidos": [
+    {
+      "sigla": "A",
+      "color": "#888888"
+    },
+    {
+      "sigla": "A-IZ",
+      "color": "#888888"
+    },
+    {
+      "sigla": "AA",
+      "color": "#888888"
+    },
+    {
+      "sigla": "ADN",
+      "color": "#888888"
+    },
+    {
+      "sigla": "AMAGA",
+      "color": "#888888"
+    },
+    {
+      "sigla": "APCA",
+      "color": "#888888"
+    },
+    {
+      "sigla": "ASI",
+      "color": "#888888"
+    },
+    {
+      "sigla": "AU.TO.NO.MO",
+      "color": "#888888"
+    },
+    {
+      "sigla": "AUN",
+      "color": "#888888"
+    },
+    {
+      "sigla": "AXGC",
+      "color": "#888888"
+    },
+    {
+      "sigla": "BLOC-EV",
+      "color": "#888888"
+    },
+    {
+      "sigla": "BNG",
+      "color": "#7FB2D9"
+    },
+    {
+      "sigla": "CCa",
+      "color": "#FFD700"
+    },
+    {
+      "sigla": "CCSE",
+      "color": "#888888"
+    },
+    {
+      "sigla": "CDN",
+      "color": "#888888"
+    },
+    {
+      "sigla": "CDS",
+      "color": "#888888"
+    },
+    {
+      "sigla": "CENB",
+      "color": "#888888"
+    },
+    {
+      "sigla": "CG",
+      "color": "#888888"
+    },
+    {
+      "sigla": "CHA",
+      "color": "#888888"
+    },
+    {
+      "sigla": "CI",
+      "color": "#888888"
+    },
+    {
+      "sigla": "CIU",
+      "color": "#888888"
+    },
+    {
+      "sigla": "CNC",
+      "color": "#888888"
+    },
+    {
+      "sigla": "DN",
+      "color": "#888888"
+    },
+    {
+      "sigla": "EA",
+      "color": "#888888"
+    },
+    {
+      "sigla": "EAJ-PNV",
+      "color": "#4D8C40"
+    },
+    {
+      "sigla": "EH-BILDU",
+      "color": "#A3C72A"
+    },
+    {
+      "sigla": "EI",
+      "color": "#888888"
+    },
+    {
+      "sigla": "ERC",
+      "color": "#F5C518"
+    },
+    {
+      "sigla": "ESPAÑA 2000",
+      "color": "#888888"
+    },
+    {
+      "sigla": "EU",
+      "color": "#888888"
+    },
+    {
+      "sigla": "EV-AE",
+      "color": "#888888"
+    },
+    {
+      "sigla": "EV-AV",
+      "color": "#888888"
+    },
+    {
+      "sigla": "F.A.",
+      "color": "#888888"
+    },
+    {
+      "sigla": "FDE",
+      "color": "#888888"
+    },
+    {
+      "sigla": "FE",
+      "color": "#888888"
+    },
+    {
+      "sigla": "FE DE LAS JONS",
+      "color": "#888888"
+    },
+    {
+      "sigla": "FPG",
+      "color": "#888888"
+    },
+    {
+      "sigla": "GPHAE",
+      "color": "#888888"
+    },
+    {
+      "sigla": "GVE",
+      "color": "#888888"
+    },
+    {
+      "sigla": "I.DE.S.",
+      "color": "#888888"
+    },
+    {
+      "sigla": "IAS",
+      "color": "#888888"
+    },
+    {
+      "sigla": "IR",
+      "color": "#888888"
+    },
+    {
+      "sigla": "IRV",
+      "color": "#888888"
+    },
+    {
+      "sigla": "IU",
+      "color": "#888888"
+    },
+    {
+      "sigla": "LG",
+      "color": "#888888"
+    },
+    {
+      "sigla": "LI (LIT-CI)",
+      "color": "#888888"
+    },
+    {
+      "sigla": "LV",
+      "color": "#888888"
+    },
+    {
+      "sigla": "LV-CM",
+      "color": "#888888"
+    },
+    {
+      "sigla": "LV-GV",
+      "color": "#888888"
+    },
+    {
+      "sigla": "LVE",
+      "color": "#888888"
+    },
+    {
+      "sigla": "LVRM",
+      "color": "#888888"
+    },
+    {
+      "sigla": "MSR",
+      "color": "#888888"
+    },
+    {
+      "sigla": "N",
+      "color": "#888888"
+    },
+    {
+      "sigla": "OTRADEM",
+      "color": "#888888"
+    },
+    {
+      "sigla": "P.CANNABIS",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PA",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PADE",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PAE",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PAR",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PAS",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PC",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PCPE",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PDN",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PFYV",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PH",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PKD",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PMAR",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PNC",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PNCA",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PNT",
+      "color": "#888888"
+    },
+    {
+      "sigla": "POSI",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PP",
+      "color": "#1F8FE2"
+    },
+    {
+      "sigla": "PPCR",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PREPAL",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PRF",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PRGU",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PSA",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PSDA",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PSICV",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PSM-EN,EU,EV,ER",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PSOE",
+      "color": "#E30613"
+    },
+    {
+      "sigla": "PSPC",
+      "color": "#888888"
+    },
+    {
+      "sigla": "PTPRE",
+      "color": "#888888"
+    },
+    {
+      "sigla": "TC-PNC",
+      "color": "#888888"
+    },
+    {
+      "sigla": "TD",
+      "color": "#888888"
+    },
+    {
+      "sigla": "UCL",
+      "color": "#888888"
+    },
+    {
+      "sigla": "UCM",
+      "color": "#888888"
+    },
+    {
+      "sigla": "UD CA",
+      "color": "#888888"
+    },
+    {
+      "sigla": "UM",
+      "color": "#888888"
+    },
+    {
+      "sigla": "UN",
+      "color": "#888888"
+    },
+    {
+      "sigla": "UPB",
+      "color": "#888888"
+    },
+    {
+      "sigla": "UPL",
+      "color": "#888888"
+    },
+    {
+      "sigla": "UPSA",
+      "color": "#888888"
+    },
+    {
+      "sigla": "VERDES",
+      "color": "#888888"
+    },
+    {
+      "sigla": "ZU",
+      "color": "#888888"
+    }
+  ],
+  "circunscripciones": [
+    {
+      "entidad_id": 283136,
+      "clave": "01",
+      "nombre": "Araba/Álava",
+      "escanos": 4,
+      "votos_validos": 182340,
+      "censo": 247350,
+      "votantes": 191049,
+      "blancos": 2626,
+      "nulos": 8709,
+      "votos_por_partido": {
+        "EH-BILDU": 3417,
+        "PH": 1021,
+        "PSOE": 56137,
+        "PP": 48992,
+        "PC": 64,
+        "IU": 14181,
+        "FE": 49,
+        "EA": 7838,
+        "FE DE LAS JONS": 71,
+        "IR": 281,
+        "MSR": 103,
+        "DN": 110,
+        "EAJ-PNV": 47090,
+        "CDS": 360
+      }
+    },
+    {
+      "entidad_id": 283144,
+      "clave": "02",
+      "nombre": "Albacete",
+      "escanos": 4,
+      "votos_validos": 235023,
+      "censo": 298751,
+      "votantes": 236833,
+      "blancos": 4372,
+      "nulos": 1810,
+      "votos_por_partido": {
+        "PSOE": 108715,
+        "PADE": 116,
+        "DN": 223,
+        "PCPE": 212,
+        "CDS": 371,
+        "TC-PNC": 155,
+        "PP": 110338,
+        "MSR": 49,
+        "F.A.": 95,
+        "FE": 160,
+        "CENB": 580,
+        "IU": 9145,
+        "PFYV": 353,
+        "IR": 139
+      }
+    },
+    {
+      "entidad_id": 283147,
+      "clave": "03",
+      "nombre": "Alacant/Alicante",
+      "escanos": 11,
+      "votos_validos": 889522,
+      "censo": 1154642,
+      "votantes": 895123,
+      "blancos": 12342,
+      "nulos": 5601,
+      "votos_por_partido": {
+        "PSOE": 374631,
+        "PRF": 289,
+        "PFYV": 798,
+        "PCPE": 966,
+        "BLOC-EV": 7384,
+        "F.A.": 462,
+        "PH": 674,
+        "CDS": 1694,
+        "ERC": 2791,
+        "FE": 299,
+        "CENB": 1513,
+        "DN": 782,
+        "ESPAÑA 2000": 383,
+        "P.CANNABIS": 5463,
+        "MSR": 164,
+        "IU": 34774,
+        "LVE": 8235,
+        "PP": 434812,
+        "PADE": 341,
+        "UCL": 248,
+        "FE DE LAS JONS": 477
+      }
+    },
+    {
+      "entidad_id": 283134,
+      "clave": "04",
+      "nombre": "Almería",
+      "escanos": 5,
+      "votos_validos": 305836,
+      "censo": 427300,
+      "votantes": 307389,
+      "blancos": 4197,
+      "nulos": 1553,
+      "votos_por_partido": {
+        "PCPE": 0,
+        "PA": 7190,
+        "PH": 205,
+        "A": 126,
+        "CDS": 257,
+        "MSR": 108,
+        "PSA": 773,
+        "PTPRE": 122,
+        "PP": 135434,
+        "FE": 138,
+        "PADE": 135,
+        "PFYV": 172,
+        "PSOE": 145868,
+        "DN": 128,
+        "FE DE LAS JONS": 171,
+        "IR": 116,
+        "A-IZ": 901,
+        "IU": 9522,
+        "CENB": 273
+      }
+    },
+    {
+      "entidad_id": 283146,
+      "clave": "05",
+      "nombre": "Ávila",
+      "escanos": 3,
+      "votos_validos": 113582,
+      "censo": 143633,
+      "votantes": 114712,
+      "blancos": 1997,
+      "nulos": 1130,
+      "votos_por_partido": {
+        "FE DE LAS JONS": 66,
+        "PP": 67622,
+        "PADE": 56,
+        "TC-PNC": 532,
+        "DN": 31,
+        "PMAR": 77,
+        "MSR": 29,
+        "PFYV": 87,
+        "PSOE": 38640,
+        "FE": 71,
+        "IR": 97,
+        "CDS": 327,
+        "IU": 3598,
+        "PCPE": 59,
+        "CENB": 134,
+        "F.A.": 46,
+        "PH": 113
+      }
+    },
+    {
+      "entidad_id": 283148,
+      "clave": "06",
+      "nombre": "Badajoz",
+      "escanos": 6,
+      "votos_validos": 424220,
+      "censo": 538519,
+      "votantes": 427261,
+      "blancos": 5578,
+      "nulos": 3041,
+      "votos_por_partido": {
+        "CENB": 496,
+        "F.A.": 120,
+        "EU": 1508,
+        "LV": 1886,
+        "DN": 173,
+        "PCPE": 617,
+        "MSR": 99,
+        "FE": 77,
+        "PSOE": 219172,
+        "PFYV": 201,
+        "CDS": 423,
+        "IR": 264,
+        "FE DE LAS JONS": 138,
+        "PP": 176699,
+        "PH": 180,
+        "IU": 16589
+      }
+    },
+    {
+      "entidad_id": 283102,
+      "clave": "07",
+      "nombre": "Illes Balears",
+      "escanos": 8,
+      "votos_validos": 470119,
+      "censo": 687769,
+      "votantes": 473481,
+      "blancos": 9073,
+      "nulos": 3362,
+      "votos_por_partido": {
+        "DN": 227,
+        "FE DE LAS JONS": 325,
+        "PP": 215737,
+        "UCM": 751,
+        "IR": 825,
+        "PSOE": 185623,
+        "UM": 10558,
+        "TD": 407,
+        "ASI": 1237,
+        "GVE": 2662,
+        "FE": 272,
+        "PSM-EN,EU,EV,ER": 40289,
+        "UPB": 411,
+        "CENB": 1588,
+        "MSR": 134
+      }
+    },
+    {
+      "entidad_id": 283100,
+      "clave": "08",
+      "nombre": "Barcelona",
+      "escanos": 31,
+      "votos_validos": 3043835,
+      "censo": 4007119,
+      "votantes": 3052310,
+      "blancos": 27979,
+      "nulos": 8475,
+      "votos_por_partido": {
+        "IR": 1889,
+        "LI (LIT-CI)": 324,
+        "N": 410,
+        "PSOE": 1268028,
+        "MSR": 522,
+        "FE DE LAS JONS": 1359,
+        "POSI": 2691,
+        "IU": 198116,
+        "FE": 999,
+        "EV-AE": 26739,
+        "DN": 1029,
+        "EI": 1812,
+        "PADE": 591,
+        "PH": 1141,
+        "FDE": 377,
+        "CDS": 2113,
+        "PCPE": 1534,
+        "CENB": 2686,
+        "PP": 485504,
+        "PNCA": 566,
+        "PFYV": 1586,
+        "CIU": 586854,
+        "ERC": 428986
+      }
+    },
+    {
+      "entidad_id": 283101,
+      "clave": "09",
+      "nombre": "Burgos",
+      "escanos": 4,
+      "votos_validos": 235597,
+      "censo": 303158,
+      "votantes": 237291,
+      "blancos": 6046,
+      "nulos": 1694,
+      "votos_por_partido": {
+        "MSR": 55,
+        "PFYV": 227,
+        "FE": 113,
+        "PH": 179,
+        "LV-GV": 1581,
+        "PADE": 176,
+        "F.A.": 74,
+        "TC-PNC": 3218,
+        "PC": 63,
+        "PCPE": 155,
+        "CDS": 422,
+        "IU": 7703,
+        "IR": 214,
+        "FE DE LAS JONS": 118,
+        "PSOE": 91727,
+        "CENB": 963,
+        "DN": 148,
+        "PP": 122415
+      }
+    },
+    {
+      "entidad_id": 283103,
+      "clave": "10",
+      "nombre": "Cáceres",
+      "escanos": 4,
+      "votos_validos": 272426,
+      "censo": 346699,
+      "votantes": 274549,
+      "blancos": 3311,
+      "nulos": 2123,
+      "votos_por_partido": {
+        "PFYV": 150,
+        "CENB": 273,
+        "CDS": 304,
+        "PH": 114,
+        "FE": 52,
+        "LV": 1247,
+        "PSOE": 137654,
+        "PCPE": 255,
+        "F.A.": 83,
+        "PP": 118627,
+        "MSR": 40,
+        "FE DE LAS JONS": 109,
+        "IU": 7569,
+        "DN": 110,
+        "IR": 120,
+        "EU": 2408
+      }
+    },
+    {
+      "entidad_id": 283105,
+      "clave": "11",
+      "nombre": "Cádiz",
+      "escanos": 9,
+      "votos_validos": 643639,
+      "censo": 927135,
+      "votantes": 648216,
+      "blancos": 11634,
+      "nulos": 4577,
+      "votos_por_partido": {
+        "FE DE LAS JONS": 494,
+        "IR": 670,
+        "MSR": 309,
+        "PPCR": 500,
+        "FE": 377,
+        "IU": 38611,
+        "PH": 713,
+        "A": 739,
+        "PP": 216416,
+        "PSOE": 326152,
+        "CENB": 1089,
+        "PTPRE": 1355,
+        "CDS": 536,
+        "PSA": 9975,
+        "DN": 477,
+        "PCPE": 0,
+        "PA": 33592
+      }
+    },
+    {
+      "entidad_id": 283109,
+      "clave": "12",
+      "nombre": "Castelló/Castellón",
+      "escanos": 5,
+      "votos_validos": 312174,
+      "censo": 401529,
+      "votantes": 314877,
+      "blancos": 5025,
+      "nulos": 2703,
+      "votos_por_partido": {
+        "CDS": 752,
+        "MSR": 60,
+        "PCPE": 255,
+        "ERC": 2210,
+        "ESPAÑA 2000": 694,
+        "PH": 282,
+        "POSI": 266,
+        "PRF": 152,
+        "F.A.": 172,
+        "IU": 10322,
+        "PSOE": 139236,
+        "CENB": 881,
+        "BLOC-EV": 6325,
+        "FE DE LAS JONS": 211,
+        "FE": 121,
+        "PP": 142462,
+        "DN": 205,
+        "LVE": 2153,
+        "PFYV": 390
+      }
+    },
+    {
+      "entidad_id": 283104,
+      "clave": "13",
+      "nombre": "Ciudad Real",
+      "escanos": 5,
+      "votos_validos": 306041,
+      "censo": 393118,
+      "votantes": 308897,
+      "blancos": 4721,
+      "nulos": 2856,
+      "votos_por_partido": {
+        "DN": 128,
+        "PH": 288,
+        "FE": 132,
+        "IR": 108,
+        "TC-PNC": 247,
+        "PCPE": 192,
+        "CENB": 485,
+        "PADE": 140,
+        "UD CA": 601,
+        "CDS": 351,
+        "PP": 142508,
+        "IU": 8581,
+        "MSR": 85,
+        "FE DE LAS JONS": 141,
+        "PSOE": 147271,
+        "F.A.": 62
+      }
+    },
+    {
+      "entidad_id": 283112,
+      "clave": "14",
+      "nombre": "Córdoba",
+      "escanos": 7,
+      "votos_validos": 493991,
+      "censo": 633108,
+      "votantes": 497087,
+      "blancos": 8256,
+      "nulos": 3096,
+      "votos_por_partido": {
+        "FE": 161,
+        "MSR": 134,
+        "PH": 390,
+        "PADE": 227,
+        "A": 456,
+        "IU": 47908,
+        "PP": 166665,
+        "PFYV": 413,
+        "PA": 19648,
+        "DN": 190,
+        "CENB": 736,
+        "CDS": 390,
+        "PCPE": 0,
+        "PSOE": 246324,
+        "PSA": 1558,
+        "FE DE LAS JONS": 179,
+        "IR": 356
+      }
+    },
+    {
+      "entidad_id": 283106,
+      "clave": "15",
+      "nombre": "A Coruña",
+      "escanos": 9,
+      "votos_validos": 738681,
+      "censo": 1053549,
+      "votantes": 743936,
+      "blancos": 13347,
+      "nulos": 5255,
+      "votos_por_partido": {
+        "PP": 329389,
+        "DN": 438,
+        "FE": 234,
+        "PH": 1130,
+        "MSR": 207,
+        "FPG": 775,
+        "CG": 827,
+        "AU.TO.NO.MO": 1659,
+        "FE DE LAS JONS": 243,
+        "PADE": 430,
+        "IR": 1082,
+        "IU": 14125,
+        "CDS": 1012,
+        "BNG": 86459,
+        "PSOE": 287324
+      }
+    },
+    {
+      "entidad_id": 283114,
+      "clave": "16",
+      "nombre": "Cuenca",
+      "escanos": 3,
+      "votos_validos": 133760,
+      "censo": 165560,
+      "votantes": 134862,
+      "blancos": 2091,
+      "nulos": 1102,
+      "votos_por_partido": {
+        "DN": 61,
+        "FE DE LAS JONS": 62,
+        "IU": 3258,
+        "CENB": 171,
+        "F.A.": 46,
+        "PFYV": 129,
+        "FE": 34,
+        "IR": 91,
+        "MSR": 37,
+        "PH": 112,
+        "PSOE": 60697,
+        "PP": 66515,
+        "CDS": 191,
+        "TC-PNC": 181,
+        "PCPE": 84
+      }
+    },
+    {
+      "entidad_id": 283107,
+      "clave": "17",
+      "nombre": "Girona",
+      "escanos": 6,
+      "votos_validos": 357642,
+      "censo": 472424,
+      "votantes": 359194,
+      "blancos": 2672,
+      "nulos": 1552,
+      "votos_por_partido": {
+        "PP": 40959,
+        "PCPE": 299,
+        "CIU": 96928,
+        "DN": 139,
+        "PH": 153,
+        "POSI": 620,
+        "EV-AV": 1836,
+        "FE": 237,
+        "LI (LIT-CI)": 97,
+        "EI": 216,
+        "MSR": 77,
+        "IU": 15070,
+        "PNCA": 87,
+        "IR": 827,
+        "CDS": 238,
+        "PFYV": 201,
+        "ERC": 83482,
+        "PSOE": 113089,
+        "CENB": 415
+      }
+    },
+    {
+      "entidad_id": 283115,
+      "clave": "18",
+      "nombre": "Granada",
+      "escanos": 7,
+      "votos_validos": 522422,
+      "censo": 694244,
+      "votantes": 525722,
+      "blancos": 8276,
+      "nulos": 3300,
+      "votos_por_partido": {
+        "PP": 193484,
+        "PSA": 2490,
+        "IU": 31227,
+        "PA": 14030,
+        "FE DE LAS JONS": 190,
+        "PH": 418,
+        "PFYV": 415,
+        "PSOE": 268870,
+        "PCPE": 372,
+        "PADE": 201,
+        "CENB": 682,
+        "MSR": 113,
+        "FE": 170,
+        "ESPAÑA 2000": 167,
+        "IR": 244,
+        "CDS": 480,
+        "PTPRE": 390,
+        "DN": 203
+      }
+    },
+    {
+      "entidad_id": 283108,
+      "clave": "19",
+      "nombre": "Guadalajara",
+      "escanos": 3,
+      "votos_validos": 119964,
+      "censo": 151073,
+      "votantes": 121104,
+      "blancos": 2544,
+      "nulos": 1140,
+      "votos_por_partido": {
+        "PRGU": 330,
+        "DN": 116,
+        "PADE": 119,
+        "PCPE": 73,
+        "PP": 57078,
+        "PSOE": 52915,
+        "IR": 113,
+        "GPHAE": 35,
+        "TC-PNC": 154,
+        "FE DE LAS JONS": 91,
+        "IU": 5310,
+        "FE": 70,
+        "CDS": 159,
+        "PH": 107,
+        "F.A.": 46,
+        "PFYV": 172,
+        "MSR": 28,
+        "CENB": 504
+      }
+    },
+    {
+      "entidad_id": 283110,
+      "clave": "20",
+      "nombre": "Gipuzkoa",
+      "escanos": 6,
+      "votos_validos": 372792,
+      "censo": 581772,
+      "votantes": 422121,
+      "blancos": 5509,
+      "nulos": 49329,
+      "votos_por_partido": {
+        "FE": 70,
+        "PP": 56904,
+        "EAJ-PNV": 115402,
+        "DN": 249,
+        "PH": 1155,
+        "IR": 505,
+        "EH-BILDU": 22352,
+        "PSOE": 98100,
+        "PC": 208,
+        "EA": 42971,
+        "F.A.": 100,
+        "CDS": 323,
+        "IU": 28668,
+        "FE DE LAS JONS": 115,
+        "MSR": 161
+      }
+    },
+    {
+      "entidad_id": 283116,
+      "clave": "21",
+      "nombre": "Huelva",
+      "escanos": 5,
+      "votos_validos": 275121,
+      "censo": 378388,
+      "votantes": 277028,
+      "blancos": 4009,
+      "nulos": 1907,
+      "votos_por_partido": {
+        "PP": 84173,
+        "IR": 145,
+        "PH": 190,
+        "PSA": 1055,
+        "F.A.": 68,
+        "FE": 93,
+        "CENB": 351,
+        "FE DE LAS JONS": 91,
+        "A": 150,
+        "DN": 116,
+        "CDS": 162,
+        "MSR": 52,
+        "PCPE": 0,
+        "PA": 14542,
+        "PTPRE": 248,
+        "IU": 15097,
+        "PSOE": 154579
+      }
+    },
+    {
+      "entidad_id": 283118,
+      "clave": "22",
+      "nombre": "Huesca",
+      "escanos": 3,
+      "votos_validos": 134687,
+      "censo": 176976,
+      "votantes": 135595,
+      "blancos": 2627,
+      "nulos": 908,
+      "votos_por_partido": {
+        "PFYV": 74,
+        "PP": 50493,
+        "MSR": 49,
+        "PAR": 6782,
+        "CDS": 117,
+        "CHA": 8629,
+        "CENB": 149,
+        "IU": 3650,
+        "IR": 118,
+        "PH": 65,
+        "FE": 34,
+        "FE DE LAS JONS": 48,
+        "DN": 225,
+        "PCPE": 102,
+        "F.A.": 25,
+        "PSOE": 61500
+      }
+    },
+    {
+      "entidad_id": 283111,
+      "clave": "23",
+      "nombre": "Jaén",
+      "escanos": 6,
+      "votos_validos": 420132,
+      "censo": 525882,
+      "votantes": 422857,
+      "blancos": 4951,
+      "nulos": 2725,
+      "votos_por_partido": {
+        "PFYV": 221,
+        "PSA": 1068,
+        "PH": 507,
+        "DN": 134,
+        "PCPE": 0,
+        "CDS": 225,
+        "PP": 143288,
+        "IR": 150,
+        "PA": 15493,
+        "PSOE": 228611,
+        "A": 201,
+        "FE": 105,
+        "MSR": 72,
+        "IU": 24483,
+        "CENB": 380,
+        "ESPAÑA 2000": 109,
+        "FE DE LAS JONS": 134
+      }
+    },
+    {
+      "entidad_id": 283121,
+      "clave": "24",
+      "nombre": "León",
+      "escanos": 5,
+      "votos_validos": 335135,
+      "censo": 450239,
+      "votantes": 336885,
+      "blancos": 5031,
+      "nulos": 1750,
+      "votos_por_partido": {
+        "CENB": 527,
+        "TC-PNC": 108,
+        "UPL": 13406,
+        "PSOE": 156786,
+        "PP": 150688,
+        "CDS": 292,
+        "IR": 187,
+        "FE": 173,
+        "PFYV": 212,
+        "PREPAL": 232,
+        "FE DE LAS JONS": 158,
+        "DN": 110,
+        "MSR": 65,
+        "IU": 7160
+      }
+    },
+    {
+      "entidad_id": 283122,
+      "clave": "25",
+      "nombre": "Lleida",
+      "escanos": 4,
+      "votos_validos": 233283,
+      "censo": 312352,
+      "votantes": 234244,
+      "blancos": 1874,
+      "nulos": 961,
+      "votos_por_partido": {
+        "FE": 52,
+        "IU": 6910,
+        "MSR": 36,
+        "PFYV": 86,
+        "CENB": 190,
+        "IR": 382,
+        "EV-AE": 1171,
+        "LI (LIT-CI)": 33,
+        "PNCA": 46,
+        "CIU": 68735,
+        "DN": 73,
+        "EI": 135,
+        "PCPE": 102,
+        "PSOE": 68971,
+        "FE DE LAS JONS": 86,
+        "ERC": 50104,
+        "PH": 96,
+        "CDS": 85,
+        "PP": 34116
+      }
+    },
+    {
+      "entidad_id": 283124,
+      "clave": "26",
+      "nombre": "La Rioja",
+      "escanos": 4,
+      "votos_validos": 185099,
+      "censo": 234758,
+      "votantes": 186545,
+      "blancos": 3827,
+      "nulos": 1446,
+      "votos_por_partido": {
+        "CENB": 926,
+        "PSOE": 81390,
+        "FE": 154,
+        "CDS": 272,
+        "IR": 253,
+        "DN": 123,
+        "PP": 92441,
+        "PFYV": 434,
+        "MSR": 101,
+        "IU": 5115,
+        "PC": 63
+      }
+    },
+    {
+      "entidad_id": 283128,
+      "clave": "27",
+      "nombre": "Lugo",
+      "escanos": 4,
+      "votos_validos": 249434,
+      "censo": 347409,
+      "votantes": 251243,
+      "blancos": 2935,
+      "nulos": 1809,
+      "votos_por_partido": {
+        "PP": 123986,
+        "FE": 70,
+        "PSOE": 92708,
+        "IR": 122,
+        "CG": 211,
+        "PH": 274,
+        "DN": 150,
+        "FE DE LAS JONS": 81,
+        "MSR": 68,
+        "CDS": 271,
+        "AU.TO.NO.MO": 323,
+        "BNG": 25313,
+        "PADE": 132,
+        "IU": 2570,
+        "FPG": 220
+      }
+    },
+    {
+      "entidad_id": 283130,
+      "clave": "28",
+      "nombre": "Madrid",
+      "escanos": 35,
+      "votos_validos": 3501778,
+      "censo": 4458159,
+      "votantes": 3519243,
+      "blancos": 72038,
+      "nulos": 17465,
+      "votos_por_partido": {
+        "OTRADEM": 1302,
+        "LV-CM": 19600,
+        "CENB": 9990,
+        "FE": 1943,
+        "FE DE LAS JONS": 2676,
+        "F.A.": 909,
+        "MSR": 684,
+        "IR": 1530,
+        "DN": 4036,
+        "PAE": 2082,
+        "LI (LIT-CI)": 181,
+        "PCPE": 1746,
+        "POSI": 892,
+        "IU": 225109,
+        "PH": 1770,
+        "ESPAÑA 2000": 528,
+        "PADE": 1024,
+        "PSOE": 1544676,
+        "TC-PNC": 1029,
+        "PMAR": 1211,
+        "PFYV": 2888,
+        "CDS": 7528,
+        "PP": 1576636,
+        "UCL": 410,
+        "PC": 238,
+        "LVE": 15984,
+        "AUN": 923,
+        "ADN": 2215
+      }
+    },
+    {
+      "entidad_id": 283119,
+      "clave": "29",
+      "nombre": "Málaga",
+      "escanos": 10,
+      "votos_validos": 738976,
+      "censo": 1033244,
+      "votantes": 742996,
+      "blancos": 13022,
+      "nulos": 4020,
+      "votos_por_partido": {
+        "IU": 47182,
+        "DN": 319,
+        "CDS": 586,
+        "PSOE": 367758,
+        "IR": 670,
+        "PA": 32368,
+        "A": 603,
+        "FE DE LAS JONS": 340,
+        "CENB": 905,
+        "PP": 269063,
+        "ESPAÑA 2000": 227,
+        "FE": 270,
+        "PSA": 2793,
+        "MSR": 196,
+        "PFYV": 510,
+        "PCPE": 0,
+        "PADE": 460,
+        "UN": 318,
+        "F.A.": 220,
+        "PPCR": 392,
+        "PH": 774
+      }
+    },
+    {
+      "entidad_id": 283120,
+      "clave": "30",
+      "nombre": "Murcia",
+      "escanos": 9,
+      "votos_validos": 720775,
+      "censo": 941101,
+      "votantes": 725266,
+      "blancos": 10331,
+      "nulos": 4491,
+      "votos_por_partido": {
+        "PDN": 232,
+        "IU": 30787,
+        "MSR": 183,
+        "LVRM": 7074,
+        "DN": 258,
+        "CDS": 1153,
+        "PNT": 379,
+        "PFYV": 657,
+        "PCPE": 419,
+        "CENB": 957,
+        "FE DE LAS JONS": 353,
+        "PSOE": 252246,
+        "CCSE": 308,
+        "IR": 521,
+        "FE": 228,
+        "PP": 413902,
+        "PADE": 426,
+        "F.A.": 361
+      }
+    },
+    {
+      "entidad_id": 283137,
+      "clave": "31",
+      "nombre": "Navarra",
+      "escanos": 5,
+      "votos_validos": 339508,
+      "censo": 466143,
+      "votantes": 355339,
+      "blancos": 6739,
+      "nulos": 15831,
+      "votos_por_partido": {
+        "PC": 620,
+        "CDN": 5573,
+        "PH": 958,
+        "PP": 127653,
+        "EH-BILDU": 61045,
+        "FE": 195,
+        "IU": 19899,
+        "MSR": 173,
+        "PSOE": 113906,
+        "IR": 634,
+        "ESPAÑA 2000": 221,
+        "PFYV": 778,
+        "CDS": 763,
+        "DN": 351
+      }
+    },
+    {
+      "entidad_id": 283138,
+      "clave": "32",
+      "nombre": "Ourense",
+      "escanos": 4,
+      "votos_validos": 239953,
+      "censo": 354892,
+      "votantes": 241498,
+      "blancos": 2559,
+      "nulos": 1545,
+      "votos_por_partido": {
+        "DN": 75,
+        "PADE": 91,
+        "CG": 586,
+        "FE DE LAS JONS": 83,
+        "BNG": 26153,
+        "IR": 87,
+        "CDS": 233,
+        "PP": 132631,
+        "PH": 215,
+        "PSOE": 74636,
+        "FE": 70,
+        "MSR": 53,
+        "FPG": 195,
+        "AU.TO.NO.MO": 231,
+        "IU": 2055
+      }
+    },
+    {
+      "entidad_id": 283123,
+      "clave": "33",
+      "nombre": "Asturias",
+      "escanos": 8,
+      "votos_validos": 703655,
+      "censo": 986307,
+      "votantes": 707557,
+      "blancos": 14453,
+      "nulos": 3902,
+      "votos_por_partido": {
+        "AA": 1970,
+        "FE": 181,
+        "PAS": 4292,
+        "IR": 377,
+        "CENB": 1348,
+        "F.A.": 179,
+        "PCPE": 798,
+        "FE DE LAS JONS": 253,
+        "PP": 307977,
+        "DN": 254,
+        "MSR": 216,
+        "CDS": 582,
+        "PH": 415,
+        "IAS": 854,
+        "IU": 59253,
+        "VERDES": 5013,
+        "PSOE": 305240
+      }
+    },
+    {
+      "entidad_id": 283139,
+      "clave": "34",
+      "nombre": "Palencia",
+      "escanos": 3,
+      "votos_validos": 120307,
+      "censo": 152663,
+      "votantes": 121286,
+      "blancos": 2362,
+      "nulos": 979,
+      "votos_por_partido": {
+        "CENB": 287,
+        "DN": 55,
+        "FE DE LAS JONS": 70,
+        "FE": 41,
+        "PH": 152,
+        "PFYV": 164,
+        "PSOE": 51824,
+        "MSR": 20,
+        "IR": 109,
+        "PP": 60449,
+        "F.A.": 34,
+        "TC-PNC": 804,
+        "IU": 3415,
+        "PCPE": 124,
+        "PADE": 118,
+        "CDS": 279
+      }
+    },
+    {
+      "entidad_id": 283113,
+      "clave": "35",
+      "nombre": "Las Palmas",
+      "escanos": 8,
+      "votos_validos": 495137,
+      "censo": 736100,
+      "votantes": 498492,
+      "blancos": 6049,
+      "nulos": 3355,
+      "votos_por_partido": {
+        "F.A.": 248,
+        "PCPE": 1044,
+        "FE": 220,
+        "CDS": 788,
+        "PP": 208995,
+        "FE DE LAS JONS": 288,
+        "LV-GV": 6301,
+        "AMAGA": 468,
+        "IR": 337,
+        "APCA": 1204,
+        "PSOE": 167926,
+        "PH": 554,
+        "IU": 9876,
+        "CCa": 89420,
+        "DN": 307,
+        "AXGC": 957,
+        "MSR": 155
+      }
+    },
+    {
+      "entidad_id": 283125,
+      "clave": "36",
+      "nombre": "Pontevedra",
+      "escanos": 7,
+      "votos_validos": 607616,
+      "censo": 848580,
+      "votantes": 612137,
+      "blancos": 10009,
+      "nulos": 4521,
+      "votos_por_partido": {
+        "CG": 611,
+        "IU": 13158,
+        "PSOE": 228016,
+        "IR": 378,
+        "MSR": 211,
+        "BNG": 70763,
+        "FPG": 1067,
+        "PP": 279454,
+        "AU.TO.NO.MO": 911,
+        "CDS": 991,
+        "DN": 366,
+        "PH": 1121,
+        "FE DE LAS JONS": 308,
+        "FE": 252
+      }
+    },
+    {
+      "entidad_id": 283126,
+      "clave": "37",
+      "nombre": "Salamanca",
+      "escanos": 4,
+      "votos_validos": 237653,
+      "censo": 312366,
+      "votantes": 239375,
+      "blancos": 4692,
+      "nulos": 1722,
+      "votos_por_partido": {
+        "CENB": 485,
+        "IU": 4713,
+        "PH": 227,
+        "CDS": 447,
+        "F.A.": 53,
+        "TC-PNC": 163,
+        "DN": 101,
+        "UPSA": 1871,
+        "PCPE": 111,
+        "PREPAL": 512,
+        "IR": 140,
+        "PFYV": 281,
+        "PP": 128932,
+        "MSR": 83,
+        "FE": 92,
+        "PSOE": 94655,
+        "FE DE LAS JONS": 95
+      }
+    },
+    {
+      "entidad_id": 283132,
+      "clave": "38",
+      "nombre": "Santa Cruz de Tenerife",
+      "escanos": 7,
+      "votos_validos": 471709,
+      "censo": 721764,
+      "votantes": 473984,
+      "blancos": 4333,
+      "nulos": 2275,
+      "votos_por_partido": {
+        "IU": 8736,
+        "PSOE": 165158,
+        "CDS": 657,
+        "LG": 378,
+        "FE DE LAS JONS": 200,
+        "POSI": 582,
+        "LV-GV": 4732,
+        "FE": 134,
+        "PNC": 4092,
+        "IR": 305,
+        "CCa": 145801,
+        "PP": 133677,
+        "APCA": 1511,
+        "PCPE": 548,
+        "DN": 210,
+        "F.A.": 208,
+        "PH": 341,
+        "MSR": 106
+      }
+    },
+    {
+      "entidad_id": 283127,
+      "clave": "39",
+      "nombre": "Cantabria",
+      "escanos": 5,
+      "votos_validos": 366826,
+      "censo": 479055,
+      "votantes": 370070,
+      "blancos": 8267,
+      "nulos": 3244,
+      "votos_por_partido": {
+        "PC": 126,
+        "PH": 694,
+        "FE": 167,
+        "CDS": 896,
+        "MSR": 500,
+        "IU": 12146,
+        "PSOE": 149906,
+        "CNC": 1431,
+        "DN": 204,
+        "PCPE": 431,
+        "F.A.": 140,
+        "PP": 190383,
+        "FE DE LAS JONS": 209,
+        "CENB": 1326
+      }
+    },
+    {
+      "entidad_id": 283140,
+      "clave": "40",
+      "nombre": "Segovia",
+      "escanos": 3,
+      "votos_validos": 100096,
+      "censo": 124633,
+      "votantes": 101091,
+      "blancos": 2183,
+      "nulos": 995,
+      "votos_por_partido": {
+        "TC-PNC": 464,
+        "F.A.": 34,
+        "MSR": 33,
+        "FE DE LAS JONS": 67,
+        "IU": 3470,
+        "PH": 119,
+        "DN": 49,
+        "FE": 48,
+        "PP": 52500,
+        "PCPE": 89,
+        "CENB": 433,
+        "PSOE": 39976,
+        "IR": 104,
+        "CDS": 241,
+        "PFYV": 191,
+        "PADE": 95
+      }
+    },
+    {
+      "entidad_id": 283141,
+      "clave": "41",
+      "nombre": "Sevilla",
+      "escanos": 12,
+      "votos_validos": 1097156,
+      "censo": 1431672,
+      "votantes": 1103758,
+      "blancos": 19960,
+      "nulos": 6602,
+      "votos_por_partido": {
+        "IR": 1111,
+        "A": 655,
+        "PCPE": 0,
+        "IU": 73344,
+        "CDS": 700,
+        "PSDA": 583,
+        "PA": 45005,
+        "FE DE LAS JONS": 591,
+        "DN": 389,
+        "FE": 394,
+        "PSA": 4415,
+        "PH": 858,
+        "PP": 306464,
+        "CENB": 2237,
+        "PSOE": 639293,
+        "MSR": 292,
+        "PFYV": 865
+      }
+    },
+    {
+      "entidad_id": 283135,
+      "clave": "42",
+      "nombre": "Soria",
+      "escanos": 3,
+      "votos_validos": 57459,
+      "censo": 78533,
+      "votantes": 59071,
+      "blancos": 1255,
+      "nulos": 1612,
+      "votos_por_partido": {
+        "GPHAE": 17,
+        "PADE": 25,
+        "FE": 20,
+        "TC-PNC": 71,
+        "PP": 29187,
+        "PCPE": 28,
+        "MSR": 8,
+        "I.DE.S.": 2934,
+        "DN": 23,
+        "FE DE LAS JONS": 32,
+        "PH": 35,
+        "PSOE": 22287,
+        "IR": 34,
+        "F.A.": 17,
+        "PC": 28,
+        "CDS": 89,
+        "CENB": 100,
+        "PFYV": 39,
+        "IU": 1230
+      }
+    },
+    {
+      "entidad_id": 283142,
+      "clave": "43",
+      "nombre": "Tarragona",
+      "escanos": 6,
+      "votos_validos": 385013,
+      "censo": 516556,
+      "votantes": 386841,
+      "blancos": 3398,
+      "nulos": 1828,
+      "votos_por_partido": {
+        "FE DE LAS JONS": 116,
+        "EI": 169,
+        "FE": 122,
+        "PNCA": 58,
+        "PADE": 83,
+        "PC": 61,
+        "PSOE": 136660,
+        "ESPAÑA 2000": 117,
+        "CIU": 82954,
+        "IU": 14694,
+        "IR": 227,
+        "CENB": 350,
+        "PCPE": 396,
+        "CDS": 200,
+        "POSI": 377,
+        "PH": 160,
+        "ERC": 76330,
+        "PFYV": 155,
+        "EV-AE": 2618,
+        "PP": 65528,
+        "DN": 151,
+        "LI (LIT-CI)": 33,
+        "MSR": 56
+      }
+    },
+    {
+      "entidad_id": 283129,
+      "clave": "44",
+      "nombre": "Teruel",
+      "escanos": 3,
+      "votos_validos": 87982,
+      "censo": 116140,
+      "votantes": 88687,
+      "blancos": 1349,
+      "nulos": 705,
+      "votos_por_partido": {
+        "CDS": 81,
+        "PADE": 23,
+        "PP": 35920,
+        "FE DE LAS JONS": 54,
+        "CHA": 4463,
+        "PFYV": 47,
+        "PAR": 7000,
+        "PH": 40,
+        "CENB": 99,
+        "DN": 30,
+        "PSOE": 36152,
+        "PCPE": 110,
+        "IU": 2514,
+        "IR": 53,
+        "FE": 29,
+        "MSR": 18
+      }
+    },
+    {
+      "entidad_id": 283143,
+      "clave": "45",
+      "nombre": "Toledo",
+      "escanos": 5,
+      "votos_validos": 360904,
+      "censo": 450260,
+      "votantes": 364046,
+      "blancos": 4998,
+      "nulos": 3142,
+      "votos_por_partido": {
+        "CDS": 557,
+        "PSOE": 167807,
+        "PFYV": 725,
+        "IR": 163,
+        "PP": 171325,
+        "F.A.": 114,
+        "PMAR": 273,
+        "POSI": 152,
+        "FE DE LAS JONS": 193,
+        "PH": 322,
+        "PCPE": 208,
+        "PADE": 134,
+        "DN": 159,
+        "IU": 12707,
+        "MSR": 88,
+        "FE": 165,
+        "CENB": 530,
+        "TC-PNC": 284
+      }
+    },
+    {
+      "entidad_id": 283145,
+      "clave": "46",
+      "nombre": "València/Valencia",
+      "escanos": 16,
+      "votos_validos": 1454856,
+      "censo": 1884448,
+      "votantes": 1464020,
+      "blancos": 21438,
+      "nulos": 9164,
+      "votos_por_partido": {
+        "BLOC-EV": 27050,
+        "ERC": 8293,
+        "PSOE": 613833,
+        "ESPAÑA 2000": 1644,
+        "PP": 665526,
+        "FE DE LAS JONS": 563,
+        "PADE": 322,
+        "POSI": 741,
+        "F.A.": 366,
+        "CDS": 2539,
+        "MSR": 261,
+        "PFYV": 1991,
+        "P.CANNABIS": 9604,
+        "IRV": 2111,
+        "FDE": 242,
+        "PRF": 610,
+        "IU": 78515,
+        "DN": 801,
+        "LVE": 11127,
+        "PH": 905,
+        "CENB": 3628,
+        "FE": 539,
+        "PCPE": 1111,
+        "PSICV": 1096
+      }
+    },
+    {
+      "entidad_id": 283117,
+      "clave": "47",
+      "nombre": "Valladolid",
+      "escanos": 5,
+      "votos_validos": 348402,
+      "censo": 431757,
+      "votantes": 350444,
+      "blancos": 7578,
+      "nulos": 2042,
+      "votos_por_partido": {
+        "F.A.": 109,
+        "IR": 157,
+        "PFYV": 367,
+        "FE": 128,
+        "PH": 491,
+        "PSOE": 155401,
+        "CI": 2421,
+        "P.CANNABIS": 1851,
+        "CENB": 562,
+        "ESPAÑA 2000": 119,
+        "IU": 13029,
+        "PP": 163009,
+        "PADE": 152,
+        "DN": 123,
+        "CDS": 1015,
+        "PCPE": 236,
+        "MSR": 77,
+        "TC-PNC": 1364,
+        "FE DE LAS JONS": 213
+      }
+    },
+    {
+      "entidad_id": 283097,
+      "clave": "48",
+      "nombre": "Bizkaia",
+      "escanos": 9,
+      "votos_validos": 693185,
+      "censo": 974689,
+      "votantes": 739164,
+      "blancos": 8754,
+      "nulos": 45979,
+      "votos_por_partido": {
+        "DN": 348,
+        "PSOE": 185514,
+        "POSI": 1682,
+        "EA": 30096,
+        "IR": 407,
+        "EAJ-PNV": 258488,
+        "EH-BILDU": 12791,
+        "FE DE LAS JONS": 134,
+        "PKD": 2300,
+        "CDS": 789,
+        "PP": 129889,
+        "PH": 1846,
+        "MSR": 264,
+        "IU": 59493,
+        "FE": 147,
+        "PC": 243
+      }
+    },
+    {
+      "entidad_id": 283131,
+      "clave": "49",
+      "nombre": "Zamora",
+      "escanos": 3,
+      "votos_validos": 134626,
+      "censo": 182355,
+      "votantes": 135768,
+      "blancos": 2525,
+      "nulos": 1142,
+      "votos_por_partido": {
+        "PP": 71821,
+        "FE": 52,
+        "UCL": 140,
+        "ZU": 754,
+        "TC-PNC": 92,
+        "CENB": 190,
+        "CDS": 194,
+        "PCPE": 55,
+        "DN": 55,
+        "PFYV": 122,
+        "PREPAL": 578,
+        "IU": 3375,
+        "MSR": 38,
+        "FE DE LAS JONS": 62,
+        "UPL": 754,
+        "F.A.": 62,
+        "PSOE": 53757
+      }
+    },
+    {
+      "entidad_id": 283133,
+      "clave": "50",
+      "nombre": "Zaragoza",
+      "escanos": 7,
+      "votos_validos": 558332,
+      "censo": 726777,
+      "votantes": 561450,
+      "blancos": 11703,
+      "nulos": 3118,
+      "votos_por_partido": {
+        "PAR": 22758,
+        "IU": 15672,
+        "CENB": 789,
+        "DN": 326,
+        "IR": 257,
+        "PP": 198480,
+        "PC": 99,
+        "FE DE LAS JONS": 208,
+        "FE": 195,
+        "CDS": 577,
+        "CHA": 81160,
+        "F.A.": 136,
+        "PH": 254,
+        "PFYV": 598,
+        "PCPE": 248,
+        "MSR": 96,
+        "PSOE": 224776
+      }
+    },
+    {
+      "entidad_id": 283098,
+      "clave": "51",
+      "nombre": "Ceuta",
+      "escanos": 1,
+      "votos_validos": 35691,
+      "censo": 56743,
+      "votantes": 36010,
+      "blancos": 515,
+      "nulos": 319,
+      "votos_por_partido": {
+        "DN": 62,
+        "FE": 116,
+        "PADE": 25,
+        "IU": 218,
+        "PSOE": 12769,
+        "PSPC": 807,
+        "IR": 37,
+        "PP": 21142
+      }
+    },
+    {
+      "entidad_id": 283099,
+      "clave": "52",
+      "nombre": "Melilla",
+      "escanos": 1,
+      "votos_validos": 27207,
+      "censo": 49116,
+      "votantes": 27432,
+      "blancos": 435,
+      "nulos": 225,
+      "votos_por_partido": {
+        "CDS": 89,
+        "DN": 30,
+        "PP": 14856,
+        "IR": 57,
+        "IU": 229,
+        "ESPAÑA 2000": 22,
+        "FE": 46,
+        "PSOE": 11273,
+        "PADE": 35,
+        "LV-GV": 135
+      }
+    }
+  ]
+}

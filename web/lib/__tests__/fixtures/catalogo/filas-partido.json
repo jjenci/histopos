@@ -1,0 +1,98 @@
+[
+ {
+  "jurisdiccion": "ES-CD",
+  "id": 532,
+  "sigla": "\"JF\"",
+  "nombre": "PARTIDO DE JUBILADOS POR EL FUTURO. DIGNIDAD Y DEM",
+  "color": "#888888",
+  "origen_color": "bd"
+ },
+ {
+  "jurisdiccion": "ES-CD",
+  "id": 436,
+  "sigla": "+MAS+",
+  "nombre": "MUERTE AL SISTEMA",
+  "color": "#888888",
+  "origen_color": "bd"
+ },
+ {
+  "jurisdiccion": "ES-CD",
+  "id": 172,
+  "sigla": "+RDS+",
+  "nombre": "REFERÉNDUM SISTEMA DINERO",
+  "color": "#888888",
+  "origen_color": "bd"
+ },
+ {
+  "jurisdiccion": "ES-CD",
+  "id": 158,
+  "sigla": "3E",
+  "nombre": "TERCERA EDAD EN ACCIÓN",
+  "color": "#888888",
+  "origen_color": "bd"
+ },
+ {
+  "jurisdiccion": "ES-CD",
+  "id": 239,
+  "sigla": "A",
+  "nombre": "ASAMBLEA DE ANDALUCIA",
+  "color": "#888888",
+  "origen_color": "bd"
+ },
+ {
+  "jurisdiccion": "ES-CD",
+  "id": 299,
+  "sigla": "A-IZ",
+  "nombre": "ASAMBLEA DE IZQUIERDAS-INICIATIVA POR ANDALUCIA",
+  "color": "#888888",
+  "origen_color": "bd"
+ },
+ {
+  "jurisdiccion": "ES-CD",
+  "id": 240,
+  "sigla": "AA",
+  "nombre": "ANDECHA ASTUR",
+  "color": "#888888",
+  "origen_color": "bd"
+ },
+ {
+  "jurisdiccion": "ES-CD",
+  "id": 177,
+  "sigla": "ABA",
+  "nombre": "ALIANCA BALEAR",
+  "color": "#888888",
+  "origen_color": "bd"
+ },
+ {
+  "jurisdiccion": "ES-CD",
+  "id": 351,
+  "sigla": "ABLA",
+  "nombre": "ALTERNATIVA EN BLANCO",
+  "color": "#888888",
+  "origen_color": "bd"
+ },
+ {
+  "jurisdiccion": "ES-CD",
+  "id": 418,
+  "sigla": "ACIMA",
+  "nombre": "ACCION CIUDADANA POR MALAGA",
+  "color": "#888888",
+  "origen_color": "bd"
+ },
+ {
+  "jurisdiccion": "ES-CD",
+  "id": 178,
+  "sigla": "ADEC",
+  "nombre": "ACCION DEMOCRATICA CIUDADANA",
+  "color": "#888888",
+  "origen_color": "bd"
+ },
+ {
+  "jurisdiccion": "ES-CD",
+  "id": 135,
+  "sigla": "ADELANTE ANDALUCÍA",
+  "nombre": "ADELANTE ANDALUCÍA",
+  "color": "#888888",
+  "origen_color": "bd"
+ }
+]

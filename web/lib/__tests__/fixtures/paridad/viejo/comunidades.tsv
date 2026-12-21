@@ -1,0 +1,27 @@
+# peticion	comunidades
+# ruta	/api/ccaa
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	null
+## .	19
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+01	Andalucía					{"provincias":["04","11","14","18","21","23","29","41"]}
+02	Aragón					{"provincias":["22","44","50"]}
+03	Principado de Asturias					{"provincias":["33"]}
+04	Illes Balears					{"provincias":["07"]}
+05	Canarias					{"provincias":["35","38"]}
+06	Cantabria					{"provincias":["39"]}
+07	Castilla y León					{"provincias":["05","09","24","34","37","40","42","47","49"]}
+08	Castilla-La Mancha					{"provincias":["02","13","16","19","45"]}
+09	Cataluña/Catalunya					{"provincias":["08","17","25","43"]}
+10	Comunitat Valenciana					{"provincias":["03","12","46"]}
+11	Extremadura					{"provincias":["06","10"]}
+12	Galicia					{"provincias":["15","27","32","36"]}
+13	Comunidad de Madrid					{"provincias":["28"]}
+14	Región de Murcia					{"provincias":["30"]}
+15	Comunidad Foral de Navarra					{"provincias":["31"]}
+16	País Vasco/Euskadi					{"provincias":["01","20","48"]}
+17	La Rioja					{"provincias":["26"]}
+18	Ciudad Autónoma de Ceuta					{"provincias":["51"]}
+19	Ciudad Autónoma de Melilla					{"provincias":["52"]}

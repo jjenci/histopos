@@ -1,0 +1,9 @@
+# peticion	geom-efectiva-virtual-ccaa-fusion-09-26-42
+# ruta	/api/geom/efectiva?codigo=VIR:fusion&con=provincia:09,provincia:26,provincia:42&nivel=ccaa&simplify=0.01
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+VIR:fusion			293	29700	-4.335,41.057,-1.679,43.199	{"con":3,"efectiva":true,"sin":0}

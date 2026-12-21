@@ -1,0 +1,14 @@
+# peticion	ind-d0-poblacion-municipio
+# ruta	/api/indicadores?completar=1&dim={"normalizacion":"total"}&entidad=1&indicador=poblacion&nivel=municipio
+# resumen	dato
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# dato.dataset	null
+# dato.fuente	null
+# dato.indicador	"poblacion"
+# dato.licencia	{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"ine_datos_abiertos","redistribuible":true}
+# dato.nivel	"municipio"
+# dato.periodo	null
+## items	0
+clave	nombre	padre	n_puntos	area_km2	bbox	resto

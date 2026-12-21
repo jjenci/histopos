@@ -1,0 +1,512 @@
+{
+  "comentario": "Diferencias aprobadas del comparador de dos builds (e2e/comparar.mjs). Cada regla: vista (id de vistas-comparar.json o glob con *), ruta (la de la diferencia en la instantánea de window.__dmVista, glob con *: filas.*.valor, features.*, leyenda…), motivo y, si se fija, huella (sha1: y 12 hex, una o una lista; la de cada diferencia sale en el informe): con ella la regla solo aprueba esa diferencia exacta (e2e/compararDif.mjs). El informe marca las reglas que no se han usado.",
+  "aprobadas": [
+    {
+      "motivo": "fase 3, C2b: las divisiones son niveles servidos y se rotulan con la etiqueta de geo.nivel_local para el país y la cartografía (/api/ubicaciones: «Regiones», «Departamentos», «Estados», «Länder», «commune»…) en vez de la genérica «Divisiones (de nivel k)» que inyectaba el cliente (NIV-09). Sin etiqueta en el catálogo (Francia y EE. UU. en Natural Earth, el nivel 4 de Francia) sigue la genérica. Las mismas unidades: la vista se compara por nombre y las features por grupo (identidad: \"nombre\").",
+      "ruta": "etiquetasFeatures",
+      "vista": "divisiones · *"
+    },
+    {
+      "motivo": "fase 3, C2b: «Volver a …» nombra una división ancestra que no es el ámbito por su código porque su nombre no viaja en el camino (como antes); el código es ahora su clave (`id:566324`) en vez del id de su fila de world.admin_area (`ADM:1971`). Que diga su nombre queda para las fichas del ámbito (C12a).",
+      "ruta": "migas.subir",
+      "vista": "divisiones · comunas de Ambohidratrimo"
+    },
+    {
+      "motivo": "fase 3, C2b: «Volver a …» nombra una división ancestra que no es el ámbito por su código porque su nombre no viaja en el camino (como antes); el código es ahora su clave (`id:566324`) en vez del id de su fila de world.admin_area (`ADM:1971`). Que diga su nombre queda para las fichas del ámbito (C12a).",
+      "ruta": "migas.subir",
+      "vista": "divisiones · fokontany de Mahitsy"
+    },
+    {
+      "motivo": "fase 3, C2b: «Volver a …» nombra una división ancestra que no es el ámbito por su código porque su nombre no viaja en el camino (como antes); el código es ahora su clave (`id:566324`) en vez del id de su fila de world.admin_area (`ADM:1971`). Que diga su nombre queda para las fichas del ámbito (C12a).",
+      "ruta": "migas.subir",
+      "vista": "divisiones · aldeas de Medipalli (India)"
+    },
+    {
+      "huella": [
+        "sha1:6bf0275c91e7"
+      ],
+      "motivo": "fase 3, C7 (NIV-11): en las vistas por municipios, A rotulaba cada municipio como «Secciones censales» («Census sections» en inglés): el nivel de una feature desplegada salía de cortar su código (cinco cifras, padrePorPrefijo) y el municipio pasaba por una sección. B nombra cada municipio por su clave y su nivel lo dice la jerarquía: «Municipios». Las mismas unidades (los mismos números de entidad, traducidos con la tabla de los municipios), solo cambia el rótulo de su capa.",
+      "ruta": "features.Municipalities",
+      "vista": "*"
+    },
+    {
+      "huella": [
+        "sha1:9d15311da003",
+        "sha1:ed783c19bdca",
+        "sha1:e57c825d02b6"
+      ],
+      "motivo": "fase 3, C12b (pendiente de C6b y C8), en las vistas de las secciones de un municipio que no leen el Inspector en pantalla: el Inspector enseña por defecto el MUNICIPIO del drill (su fila, su dato por entidad), no su provincia. Aquí, su ruta: «España › Castilla y León › Burgos › Municipio» (A: «… › Provincia»), lo mismo con Madrid («España › Comunidad de Madrid › Madrid › Municipio») y en inglés («Spain › Castilla y León › Burgos › Municipality»); en el escenario de la sección movida a Abajas, el municipio de Abajas, de la provincia de Burgos.",
+      "ruta": "migas.inspector",
+      "vista": "*"
+    },
+    {
+      "huella": [
+        "sha1:9e4a3c716d9e",
+        "sha1:31e51bcc1462",
+        "sha1:ce74a69dc9cf"
+      ],
+      "motivo": "fase 3, C12b (pendiente de C6b y C8), en las vistas de las secciones de un municipio que no leen el Inspector en pantalla: el Inspector enseña por defecto el MUNICIPIO del drill (su fila, su dato por entidad), no su provincia. Aquí, su cifra: la renta de los hogares del municipio de Burgos, 38.815 € (su dato propio en la BD, 2023; A enseñaba la de la provincia, 34.407,618 € reconstruida), y la población «Sin dato» («No data» en inglés): la BD no publica la población por municipio (/api/indicadores?indicador=poblacion&nivel=municipio no trae ninguna fila); A enseñaba la de la provincia, 356.055.",
+      "ruta": "inspector.franja",
+      "vista": "*"
+    },
+    {
+      "huellaDelConjunto": "sha1:02b3216a31ec",
+      "motivo": "fase 3, C12a (NIV-26, NIV-27, NIV-28, UI-60): la ficha «Ámbito» abierta (`editor`). A tiene siete peldaños fijos («Subregión, País, Subnivel 1…5») y lista cada nivel a su manera (los países que dibuja la cartografía, las comunidades de la raíz, las provincias de la base; el resto, solo dibujándolo). B: un peldaño por nivel de la jerarquía, con el rótulo de su nivel, hasta donde se está y uno más; el valor de cada uno, de la ubicación y sus antepasados (la subregión y el país salen ya elegidos); y las unidades de cada uno, de /api/ubicaciones bajo la elegida en el anterior (también los territorios sin frontera en la cartografía, como Gibraltar). El conjunto entero, con su huella.",
+      "ruta": "editor*",
+      "vista": "C12a · ámbito · el mundo"
+    },
+    {
+      "huellaDelConjunto": "sha1:900e2f04846a",
+      "motivo": "fase 3, C12a (NIV-26, NIV-27, NIV-28, UI-60): la ficha «Ámbito» abierta (`editor`). A tiene siete peldaños fijos («Subregión, País, Subnivel 1…5») y lista cada nivel a su manera (los países que dibuja la cartografía, las comunidades de la raíz, las provincias de la base; el resto, solo dibujándolo). B: un peldaño por nivel de la jerarquía, con el rótulo de su nivel, hasta donde se está y uno más; el valor de cada uno, de la ubicación y sus antepasados (la subregión y el país salen ya elegidos); y las unidades de cada uno, de /api/ubicaciones bajo la elegida en el anterior (también los territorios sin frontera en la cartografía, como Gibraltar). El conjunto entero, con su huella. Ronda 1: un peldaño cuyo padre no eligió quien mira (heredado del sitio) no pierde alcance: con la subregión heredada, los 244 países del mundo, con los de su subregión primero (en su grupo) y luego «En otros sitios»; bajo el país, las de todo el país (las provincias de España).",
+      "ruta": "editor*",
+      "vista": "C12a · ámbito · comunidades de España"
+    },
+    {
+      "huellaDelConjunto": "sha1:900e2f04846a",
+      "motivo": "fase 3, C12a (NIV-26, NIV-27, NIV-28, UI-60): la ficha «Ámbito» abierta (`editor`). A tiene siete peldaños fijos («Subregión, País, Subnivel 1…5») y lista cada nivel a su manera (los países que dibuja la cartografía, las comunidades de la raíz, las provincias de la base; el resto, solo dibujándolo). B: un peldaño por nivel de la jerarquía, con el rótulo de su nivel, hasta donde se está y uno más; el valor de cada uno, de la ubicación y sus antepasados (la subregión y el país salen ya elegidos); y las unidades de cada uno, de /api/ubicaciones bajo la elegida en el anterior (también los territorios sin frontera en la cartografía, como Gibraltar). El conjunto entero, con su huella. Ronda 1: un peldaño cuyo padre no eligió quien mira (heredado del sitio) no pierde alcance: con la subregión heredada, los 244 países del mundo, con los de su subregión primero (en su grupo) y luego «En otros sitios»; bajo el país, las de todo el país (las provincias de España).",
+      "ruta": "editor*",
+      "vista": "C12a · ámbito · provincias de España"
+    },
+    {
+      "huellaDelConjunto": "sha1:5239a05e1202",
+      "motivo": "fase 3, C12a (NIV-26, NIV-27, NIV-28, UI-60): la ficha «Ámbito» abierta (`editor`). A tiene siete peldaños fijos («Subregión, País, Subnivel 1…5») y lista cada nivel a su manera (los países que dibuja la cartografía, las comunidades de la raíz, las provincias de la base; el resto, solo dibujándolo). B: un peldaño por nivel de la jerarquía, con el rótulo de su nivel, hasta donde se está y uno más; el valor de cada uno, de la ubicación y sus antepasados (la subregión y el país salen ya elegidos); y las unidades de cada uno, de /api/ubicaciones bajo la elegida en el anterior (también los territorios sin frontera en la cartografía, como Gibraltar). El conjunto entero, con su huella. Ronda 1: un peldaño cuyo padre no eligió quien mira (heredado del sitio) no pierde alcance: con la subregión heredada, los 244 países del mundo, con los de su subregión primero (en su grupo) y luego «En otros sitios»; bajo el país, las de todo el país (las provincias de España).",
+      "ruta": "editor*",
+      "vista": "C12a · ámbito · provincias de Castilla y León"
+    },
+    {
+      "huellaDelConjunto": "sha1:1c90d759db2a",
+      "motivo": "fase 3, C12a (NIV-26, NIV-27, NIV-28, UI-60): la ficha «Ámbito» abierta (`editor`). A tiene siete peldaños fijos («Subregión, País, Subnivel 1…5») y lista cada nivel a su manera (los países que dibuja la cartografía, las comunidades de la raíz, las provincias de la base; el resto, solo dibujándolo). B: un peldaño por nivel de la jerarquía, con el rótulo de su nivel, hasta donde se está y uno más; el valor de cada uno, de la ubicación y sus antepasados (la subregión y el país salen ya elegidos); y las unidades de cada uno, de /api/ubicaciones bajo la elegida en el anterior (también los territorios sin frontera en la cartografía, como Gibraltar). El conjunto entero, con su huella. Ronda 1: un peldaño cuyo padre no eligió quien mira (heredado del sitio) no pierde alcance: con la subregión heredada, los 244 países del mundo, con los de su subregión primero (en su grupo) y luego «En otros sitios»; bajo el país, las de todo el país (las provincias de España).",
+      "ruta": "editor*",
+      "vista": "C12a · ámbito · municipios de Burgos"
+    },
+    {
+      "huellaDelConjunto": "sha1:9cea724eace5",
+      "motivo": "fase 3, C12a (NIV-26, NIV-27, NIV-28, UI-60): la ficha «Ámbito» abierta (`editor`). A tiene siete peldaños fijos («Subregión, País, Subnivel 1…5») y lista cada nivel a su manera (los países que dibuja la cartografía, las comunidades de la raíz, las provincias de la base; el resto, solo dibujándolo). B: un peldaño por nivel de la jerarquía, con el rótulo de su nivel, hasta donde se está y uno más; el valor de cada uno, de la ubicación y sus antepasados (la subregión y el país salen ya elegidos); y las unidades de cada uno, de /api/ubicaciones bajo la elegida en el anterior (también los territorios sin frontera en la cartografía, como Gibraltar). El conjunto entero, con su huella. Ronda 1: un peldaño cuyo padre no eligió quien mira (heredado del sitio) no pierde alcance: con la subregión heredada, los 244 países del mundo, con los de su subregión primero (en su grupo) y luego «En otros sitios»; bajo el país, las de todo el país (las provincias de España).",
+      "ruta": "editor*",
+      "vista": "C12a · ámbito · secciones de Burgos"
+    },
+    {
+      "huellaDelConjunto": "sha1:a1987f2af4ee",
+      "motivo": "fase 3, C12a (NIV-26, NIV-27, NIV-28, UI-60): la ficha «Ámbito» abierta (`editor`). A tiene siete peldaños fijos («Subregión, País, Subnivel 1…5») y lista cada nivel a su manera (los países que dibuja la cartografía, las comunidades de la raíz, las provincias de la base; el resto, solo dibujándolo). B: un peldaño por nivel de la jerarquía, con el rótulo de su nivel, hasta donde se está y uno más; el valor de cada uno, de la ubicación y sus antepasados (la subregión y el país salen ya elegidos); y las unidades de cada uno, de /api/ubicaciones bajo la elegida en el anterior (también los territorios sin frontera en la cartografía, como Gibraltar). El conjunto entero, con su huella. Ronda 1: un peldaño cuyo padre no eligió quien mira (heredado del sitio) no pierde alcance: con la subregión heredada, los 244 países del mundo, con los de su subregión primero (en su grupo) y luego «En otros sitios»; bajo el país, las de todo el país (las provincias de España).",
+      "ruta": "editor*",
+      "vista": "C12a · ámbito · la nación"
+    },
+    {
+      "huellaDelConjunto": "sha1:7041d5094d6d",
+      "motivo": "fase 3, C12a (NIV-26, NIV-27, NIV-28, UI-60): la ficha «Ámbito» abierta (`editor`). A tiene siete peldaños fijos («Subregión, País, Subnivel 1…5») y lista cada nivel a su manera (los países que dibuja la cartografía, las comunidades de la raíz, las provincias de la base; el resto, solo dibujándolo). B: un peldaño por nivel de la jerarquía, con el rótulo de su nivel, hasta donde se está y uno más; el valor de cada uno, de la ubicación y sus antepasados (la subregión y el país salen ya elegidos); y las unidades de cada uno, de /api/ubicaciones bajo la elegida en el anterior (también los territorios sin frontera en la cartografía, como Gibraltar). El conjunto entero, con su huella. Ronda 1: un peldaño cuyo padre no eligió quien mira (heredado del sitio) no pierde alcance: con la subregión heredada, los 244 países del mundo, con los de su subregión primero (en su grupo) y luego «En otros sitios»; bajo el país, las de todo el país (las provincias de España).",
+      "ruta": "editor*",
+      "vista": "C12a · ámbito · regiones de Francia"
+    },
+    {
+      "huellaDelConjunto": "sha1:40d2635f10f6",
+      "motivo": "fase 3, C12a (NIV-26, NIV-27, NIV-28, UI-60): la ficha «Ámbito» abierta (`editor`). A tiene siete peldaños fijos («Subregión, País, Subnivel 1…5») y lista cada nivel a su manera (los países que dibuja la cartografía, las comunidades de la raíz, las provincias de la base; el resto, solo dibujándolo). B: un peldaño por nivel de la jerarquía, con el rótulo de su nivel, hasta donde se está y uno más; el valor de cada uno, de la ubicación y sus antepasados (la subregión y el país salen ya elegidos); y las unidades de cada uno, de /api/ubicaciones bajo la elegida en el anterior (también los territorios sin frontera en la cartografía, como Gibraltar). El conjunto entero, con su huella. Ronda 1: un peldaño cuyo padre no eligió quien mira (heredado del sitio) no pierde alcance: con la subregión heredada, los 244 países del mundo, con los de su subregión primero (en su grupo) y luego «En otros sitios»; bajo el país, las de todo el país (las provincias de España).",
+      "ruta": "editor*",
+      "vista": "C12a · ámbito · departamentos de Bretaña"
+    },
+    {
+      "huellaDelConjunto": "sha1:95e7ff222f31",
+      "motivo": "fase 3, C12a (NIV-26, NIV-27, NIV-28, UI-60): la ficha «Ámbito» abierta (`editor`). A tiene siete peldaños fijos («Subregión, País, Subnivel 1…5») y lista cada nivel a su manera (los países que dibuja la cartografía, las comunidades de la raíz, las provincias de la base; el resto, solo dibujándolo). B: un peldaño por nivel de la jerarquía, con el rótulo de su nivel, hasta donde se está y uno más; el valor de cada uno, de la ubicación y sus antepasados (la subregión y el país salen ya elegidos); y las unidades de cada uno, de /api/ubicaciones bajo la elegida en el anterior (también los territorios sin frontera en la cartografía, como Gibraltar). El conjunto entero, con su huella. Ronda 1: un peldaño cuyo padre no eligió quien mira (heredado del sitio) no pierde alcance: con la subregión heredada, los 244 países del mundo, con los de su subregión primero (en su grupo) y luego «En otros sitios»; bajo el país, las de todo el país (las provincias de España).",
+      "ruta": "editor*",
+      "vista": "C12a · en inglés · ámbito de las regiones de Francia"
+    },
+    {
+      "huellaDelConjunto": "sha1:9a6c9158182f",
+      "motivo": "fase 3, C12a (NIV-26, NIV-27, NIV-28, UI-60): la ficha «Ámbito» abierta (`editor`). A tiene siete peldaños fijos («Subregión, País, Subnivel 1…5») y lista cada nivel a su manera (los países que dibuja la cartografía, las comunidades de la raíz, las provincias de la base; el resto, solo dibujándolo). B: un peldaño por nivel de la jerarquía, con el rótulo de su nivel, hasta donde se está y uno más; el valor de cada uno, de la ubicación y sus antepasados (la subregión y el país salen ya elegidos); y las unidades de cada uno, de /api/ubicaciones bajo la elegida en el anterior (también los territorios sin frontera en la cartografía, como Gibraltar). El conjunto entero, con su huella. Con Treviño en Álava, el peldaño de los municipios de Álava incluye Treviño. Ronda 1: un peldaño cuyo padre no eligió quien mira (heredado del sitio) no pierde alcance: con la subregión heredada, los 244 países del mundo, con los de su subregión primero (en su grupo) y luego «En otros sitios»; bajo el país, las de todo el país (las provincias de España).",
+      "ruta": "editor*",
+      "vista": "C12a · escenario · Treviño a Álava, ámbito de los municipios de Álava"
+    },
+    {
+      "huellaDelConjunto": "sha1:506e472146a1",
+      "motivo": "fase 3, C12a (UI-59): el eje «otra ubicación» de «Comparar» (`editor[1]`, «Ubicación B»). A ofrece solo comunidades y provincias de España; B, las unidades de cada peldaño de la ficha «Ámbito» (subregiones, países, comunidades o regiones…) agrupadas por nivel y, si el nivel de la vista no es un peldaño, las suyas. La lista de la instantánea se corta en 40: lo que sale «solo en A» son las comunidades, que en B van después de subregiones y países. Ronda 1: los países, los 244 del mundo con los de la subregión heredada primero (la misma lista que la ficha «Ámbito»), y las unidades del nivel de la vista de /api/ubicaciones, no de sus filas (con la comparación hecha se colapsan y la elegida desaparecía).",
+      "ruta": "editor*",
+      "vista": "C12a · comparar · otra ubicación, provincias de España"
+    },
+    {
+      "huellaDelConjunto": "sha1:bca9f20582f3",
+      "motivo": "fase 3, C12a (UI-59): el eje «otra ubicación» de «Comparar» (`editor[1]`, «Ubicación B»). A ofrece solo comunidades y provincias de España; B, las unidades de cada peldaño de la ficha «Ámbito» (subregiones, países, comunidades o regiones…) agrupadas por nivel y, si el nivel de la vista no es un peldaño, las suyas. La lista de la instantánea se corta en 40: lo que sale «solo en A» son las comunidades, que en B van después de subregiones y países. Ronda 1: los países, los 244 del mundo con los de la subregión heredada primero (la misma lista que la ficha «Ámbito»), y las unidades del nivel de la vista de /api/ubicaciones, no de sus filas (con la comparación hecha se colapsan y la elegida desaparecía).",
+      "ruta": "editor*",
+      "vista": "C12a · comparar · otra ubicación, municipios de Burgos"
+    },
+    {
+      "huellaDelConjunto": "sha1:bca9f20582f3",
+      "motivo": "fase 3, C12a (UI-59): el eje «otra ubicación» de «Comparar» (`editor[1]`, «Ubicación B»). A ofrece solo comunidades y provincias de España; B, las unidades de cada peldaño de la ficha «Ámbito» (subregiones, países, comunidades o regiones…) agrupadas por nivel y, si el nivel de la vista no es un peldaño, las suyas. La lista de la instantánea se corta en 40: lo que sale «solo en A» son las comunidades, que en B van después de subregiones y países. Ronda 1: los países, los 244 del mundo con los de la subregión heredada primero (la misma lista que la ficha «Ámbito»), y las unidades del nivel de la vista de /api/ubicaciones, no de sus filas (con la comparación hecha se colapsan y la elegida desaparecía).",
+      "ruta": "editor*",
+      "vista": "C12a · comparar · municipios de Burgos con los de Soria"
+    },
+    {
+      "huella": [
+        "sha1:2343461f1cc1",
+        "sha1:357788ad03a0"
+      ],
+      "motivo": "fase 3, C12a (NIV-41): los motivos del menú contextual se redactan con la etiqueta del nivel y el nombre de la unidad: «Su país, España, ya es lo más alto del mapa: no se agrupa» (antes «El país entero no se agrupa…») y «Solo en las vistas completas: países, comunidades autónomas o provincias» (los niveles en que opera la frontera, por su etiqueta; antes, «comunidades» escrito a mano).",
+      "ruta": "menuUbicacion.entradas",
+      "vista": "C12a · menú · *"
+    },
+    {
+      "huella": "sha1:1d88813615ec",
+      "motivo": "fase 3, C12a (NIV-64): el nombre de una ubicación se busca por su clave en un solo sitio (la caché de /api/ubicaciones, pidiendo lo que falte): la ruta del Inspector de un departamento nombra ya su país y su región («Francia › Bretagne › Departamento»), que A omitía por no tener lista de ese nivel.",
+      "ruta": "migas.inspector",
+      "vista": "explorador · el enlace al mapa de Finistère"
+    },
+    {
+      "huella": "sha1:4aa7f035aee6",
+      "motivo": "fase 3, C12a (nota de la verificación de C7): el enlace por la clave de Treviño con Treviño reasignado a Álava se abre con su provincia EFECTIVA delante (`pasosDeUbicacion`: el padre del escenario antes que el servido); A lo abría sin provincia y con el ámbito «España»: el camino lleva Álava.",
+      "ruta": "camino",
+      "vista": "C12a · escenario · Treviño a Álava, enlace por la clave de Treviño"
+    },
+    {
+      "huella": "sha1:e147e9d6d5c3",
+      "motivo": "fase 3, C12a (nota de la verificación de C7): el enlace por la clave de Treviño con Treviño reasignado a Álava se abre con su provincia EFECTIVA delante (`pasosDeUbicacion`: el padre del escenario antes que el servido); A lo abría sin provincia y con el ámbito «España»: la ficha «Ámbito» nombra Treviño.",
+      "ruta": "fichas.ambito",
+      "vista": "C12a · escenario · Treviño a Álava, enlace por la clave de Treviño"
+    },
+    {
+      "huella": "sha1:f6f6a37d5298",
+      "motivo": "fase 3, C12a (nota de la verificación de C7): el enlace por la clave de Treviño con Treviño reasignado a Álava se abre con su provincia EFECTIVA delante (`pasosDeUbicacion`: el padre del escenario antes que el servido); A lo abría sin provincia y con el ámbito «España»: «Volver a Araba/Álava».",
+      "ruta": "migas.subir",
+      "vista": "C12a · escenario · Treviño a Álava, enlace por la clave de Treviño"
+    },
+    {
+      "huellaDelConjunto": "sha1:6905a9515505",
+      "motivo": "fase 3, C12a (NIV-26, NIV-27, UI-60), con la regla de C12b para las vistas con fecha: la ficha «Ámbito» abierta en el mapa de 1900 con España seleccionada. A: siete peldaños fijos (Subregión, con «Ver subregiones para elegir una»; País; «Subnivel 1…5» vacíos). B: los peldaños de la jerarquía hasta donde se está, «Subregiones» (sin unidades: la cartografía con fecha no las lista) y «Países» (las entidades de 1900 que dibuja la vista); ningún peldaño de comunidades, que la cartografía de 1900 no tiene, y elegir España la selecciona sin entrar en ella (useEntraAlElegir: nivelesValenEnLaVista sobre su /api/ubicaciones con la cartografía y el año del mapa, como el «ver …» del Inspector). El conjunto entero, con su huella.",
+      "ruta": "editor*",
+      "vista": "C12a · ámbito · OHM 1900 con España seleccionada"
+    },
+    {
+      "huella": "sha1:ba57cbe33def",
+      "motivo": "fase 3, C12a (NIV-64): la ruta del Inspector de un departamento nombra su país y su región por su clave («Francia › Île-de-France › Departamento»), como la de Finistère; A los omitía por no tener lista de esos niveles.",
+      "ruta": "migas.inspector",
+      "vista": "C12b · departamentos de Île-de-France, París, población"
+    },
+    {
+      "huellaDelConjunto": "sha1:728d974b5446",
+      "motivo": "fase 3, C12a (NIV-26, UI-60), ronda 1: la ficha «Ámbito» abierta en una vista histórica (con fecha). A: siete peldaños fijos («Subregión» y «País» con su «Ver … para elegir una», «Subnivel 1…5»). B: los peldaños de la jerarquía hasta donde se está: «Subregión» y «País» sin unidades servidas (la cartografía con fecha no las lista; el del nivel de la vista, las que dibuja); la subregión y España, ya elegidas (las da la raíz); las comunidades, las 19 de la rama de la raíz, que la vista histórica conserva (C9c), de la cartografía de la raíz, y elegir una unidad solo entra si sus niveles valen ese año (useEntraAlElegir). El conjunto entero, con su huella.",
+      "ruta": "editor*",
+      "vista": "C12a · ámbito · OHM 1900 por comunidades"
+    },
+    {
+      "huellaDelConjunto": "sha1:728d974b5446",
+      "motivo": "fase 3, C12a (NIV-26, UI-60), ronda 1: la ficha «Ámbito» abierta en una vista histórica (con fecha). A: siete peldaños fijos («Subregión» y «País» con su «Ver … para elegir una», «Subnivel 1…5»). B: los peldaños de la jerarquía hasta donde se está: «Subregión» y «País» sin unidades servidas (la cartografía con fecha no las lista; el del nivel de la vista, las que dibuja); la subregión y España, ya elegidas (las da la raíz); las comunidades, las 19 de la rama de la raíz, que la vista histórica conserva (C9c), de la cartografía de la raíz; sin peldaño de provincias (tras una comunidad sin elegir no se baja), y elegir una unidad solo entra si sus niveles valen ese año (useEntraAlElegir). El conjunto entero, con su huella.",
+      "ruta": "editor*",
+      "vista": "C12a · ámbito · OHM 1900 por provincias"
+    },
+    {
+      "huellaDelConjunto": "sha1:3e0036ef549d",
+      "motivo": "fase 3, C12a (NIV-26, UI-60), ronda 1: la ficha «Ámbito» abierta en una vista histórica (con fecha). A: siete peldaños fijos («Subregión» y «País» con su «Ver … para elegir una», «Subnivel 1…5»). B: los peldaños de la jerarquía hasta donde se está: «Subregión» y «País» sin unidades servidas (la cartografía con fecha no las lista; el del nivel de la vista, las que dibuja); la subregión y Francia, ya elegidas (Francia está en el camino); ningún peldaño de sus regiones, que la cartografía de 1900 no tiene, y elegir una unidad solo entra si sus niveles valen ese año (useEntraAlElegir). El conjunto entero, con su huella.",
+      "ruta": "editor*",
+      "vista": "C12a · ámbito · OHM 1900 con Francia en el drill"
+    },
+    {
+      "huellaDelConjunto": "sha1:6905a9515505",
+      "motivo": "fase 3, C12a (NIV-26, UI-60), ronda 1: la ficha «Ámbito» abierta en una vista histórica (con fecha). A: siete peldaños fijos («Subregión» y «País» con su «Ver … para elegir una», «Subnivel 1…5»). B: los peldaños de la jerarquía hasta donde se está: «Subregión» y «País» sin unidades servidas (la cartografía con fecha no las lista; el del nivel de la vista, las que dibuja); nada elegido: el mundo de 1800, y elegir una unidad solo entra si sus niveles valen ese año (useEntraAlElegir). El conjunto entero, con su huella.",
+      "ruta": "editor*",
+      "vista": "C12a · ámbito · OHM 1800, el mundo"
+    },
+    {
+      "huellaDelConjunto": "sha1:6905a9515505",
+      "motivo": "fase 3, C12a (NIV-26, UI-60), ronda 1: la ficha «Ámbito» abierta en una vista histórica (con fecha). A: siete peldaños fijos («Subregión» y «País» con su «Ver … para elegir una», «Subnivel 1…5»). B: los peldaños de la jerarquía hasta donde se está: «Subregión» y «País» sin unidades servidas (la cartografía con fecha no las lista; el del nivel de la vista, las que dibuja); con España solo seleccionada (no en el camino), nada elegido, y elegir una unidad solo entra si sus niveles valen ese año (useEntraAlElegir). El conjunto entero, con su huella.",
+      "ruta": "editor*",
+      "vista": "C12a · ámbito · Cliopatria 1500 con España seleccionada"
+    },
+    {
+      "huella": [
+        "sha1:0848d4d88cfd",
+        "sha1:67b0fe3fdb69"
+      ],
+      "motivo": "fase 3, C12a (NIV-64), ronda 1: en un mapa con fecha (OHM 1900, Cliopatria 1500), la ficha «Ámbito» nombra el país en el que se está por su clave («España», «Francia»), como en el mapa de hoy; A decía el rótulo de su nivel («País») porque con una cartografía con fecha no tenía cargada la lista que lo nombraba. Solo esas dos diferencias, por su huella.",
+      "ruta": "fichas.ambito",
+      "vista": "*1900*"
+    },
+    {
+      "huella": [
+        "sha1:0848d4d88cfd",
+        "sha1:67b0fe3fdb69"
+      ],
+      "motivo": "fase 3, C12a (NIV-64), ronda 1: en un mapa con fecha (OHM 1900, Cliopatria 1500), la ficha «Ámbito» nombra el país en el que se está por su clave («España», «Francia»), como en el mapa de hoy; A decía el rótulo de su nivel («País») porque con una cartografía con fecha no tenía cargada la lista que lo nombraba. Solo esas dos diferencias, por su huella.",
+      "ruta": "fichas.ambito",
+      "vista": "*1500*"
+    },
+    {
+      "huella": "sha1:3db316271366",
+      "motivo": "fase 3, C12a (NIV-64): en un mapa con fecha, la ruta del Inspector de España nombra su subregión por su clave («Europa Meridional › País»), como en el mapa de hoy; A no la nombraba porque con una cartografía con fecha no tenía cargada la lista de subregiones. Solo esa diferencia, por su huella.",
+      "ruta": "migas.inspector",
+      "vista": "*1900*"
+    },
+    {
+      "huella": "sha1:3db316271366",
+      "motivo": "fase 3, C12a (NIV-64): en un mapa con fecha, la ruta del Inspector de España nombra su subregión por su clave («Europa Meridional › País»), como en el mapa de hoy; A no la nombraba porque con una cartografía con fecha no tenía cargada la lista de subregiones. Solo esa diferencia, por su huella.",
+      "ruta": "migas.inspector",
+      "vista": "*1500*"
+    },
+    {
+      "huella": "sha1:e8453996d2af",
+      "motivo": "fase 3, C13: las circunscripciones son la cartografía que aporta el módulo electoral y se piden por el camino general (`/api/geom?ambito=<país>&nivel=2&cartografia=electoral:<elección>:<tier>`) en vez de por `/api/geom?nivel=circunscripcion&eleccion=`. La elección del enlace (el Bundestag 2025) no está cargada: A y B dan el mismo 404 y el mismo aviso; solo cambia la URL que el mensaje cita.",
+      "ruta": "estado.error",
+      "vista": "circunscripcion DEU Bundestag · null · poblacion total"
+    },
+    {
+      "huellaDelConjunto": "sha1:aaef7cdb2ca3",
+      "motivo": "fase 3, C11: Francia por regiones navega por zoom (antes, solo España por provincias): a +2 las regiones visibles se despliegan en departamentos y los departamentos visibles en distritos (por padres: caben en el tope), con los umbrales del lado de cada nivel (§ B.3: Francia no tiene `zoom_min`). Lo pintado por nivel: huella del conjunto. Huella de la ronda 1: con un solo encuadre al aterrizar, Francia nace ya encuadrada (no vuela desde medio mundo) y lo visible tras las teclas es otro.",
+      "ruta": "features.*",
+      "vista": "divisiones · regiones de Francia, +2"
+    },
+    {
+      "huellaDelConjunto": "sha1:95ad022d23b2",
+      "motivo": "fase 3, C11: Francia por regiones navega por zoom (antes, solo España por provincias): a +2 las regiones visibles se despliegan en departamentos y los departamentos visibles en distritos (por padres: caben en el tope), con los umbrales del lado de cada nivel (§ B.3: Francia no tiene `zoom_min`). Las filas, las de lo pintado: huella del conjunto. Huella de la ronda 1: con un solo encuadre al aterrizar, Francia nace ya encuadrada (no vuela desde medio mundo) y lo visible tras las teclas es otro.",
+      "ruta": "filas.*",
+      "vista": "divisiones · regiones de Francia, +2"
+    },
+    {
+      "huellaDelConjunto": "sha1:e165b2ce0f8a",
+      "motivo": "fase 3, C11: los departamentos de Bretaña navegan por zoom: con el encuadre ya en la banda de los distritos, el ancla corre los umbrales medio zoom por encima del encuadre; a +4 los departamentos visibles se despliegan en distritos y éstos en cantones (nivel 4). Lo pintado por nivel: huella del conjunto.",
+      "ruta": "features.*",
+      "vista": "divisiones · departamentos de Bretaña, +4 al oeste"
+    },
+    {
+      "huellaDelConjunto": "sha1:1cee346d7038",
+      "motivo": "fase 3, C11: los departamentos de Bretaña navegan por zoom: con el encuadre ya en la banda de los distritos, el ancla corre los umbrales medio zoom por encima del encuadre; a +4 los departamentos visibles se despliegan en distritos y éstos en cantones (nivel 4). Las filas, las de lo pintado: huella del conjunto.",
+      "ruta": "filas.*",
+      "vista": "divisiones · departamentos de Bretaña, +4 al oeste"
+    },
+    {
+      "huella": "sha1:00fea4f1020a",
+      "motivo": "fase 3, C11: a +1 las regiones visibles se despliegan en departamentos (z = 5,6, del lado del nivel).",
+      "ruta": "etiquetasFeatures",
+      "vista": "C11 · zoom · regiones de Francia, +1"
+    },
+    {
+      "huellaDelConjunto": "sha1:b24733943e34",
+      "motivo": "fase 3, C11: a +1 las regiones visibles se despliegan en departamentos (z = 5,6, del lado del nivel). Lo pintado por nivel: huella del conjunto.",
+      "ruta": "features.*",
+      "vista": "C11 · zoom · regiones de Francia, +1"
+    },
+    {
+      "huellaDelConjunto": "sha1:e0b0d569db27",
+      "motivo": "fase 3, C11: a +1 las regiones visibles se despliegan en departamentos (z = 5,6, del lado del nivel). Las filas, las de lo pintado: huella del conjunto.",
+      "ruta": "filas.*",
+      "vista": "C11 · zoom · regiones de Francia, +1"
+    },
+    {
+      "huella": "sha1:a55f861b7007",
+      "motivo": "fase 3, C11: a +3 las regiones visibles se despliegan en departamentos y los departamentos visibles en distritos.",
+      "ruta": "etiquetasFeatures",
+      "vista": "C11 · zoom · regiones de Francia, +3 al norte"
+    },
+    {
+      "huellaDelConjunto": "sha1:be71713e277f",
+      "motivo": "fase 3, C11: a +3 las regiones visibles se despliegan en departamentos y los departamentos visibles en distritos. Lo pintado por nivel: huella del conjunto. Huella de la ronda 1: con un solo encuadre al aterrizar, Francia nace ya encuadrada (no vuela desde medio mundo) y lo visible tras las teclas es otro.",
+      "ruta": "features.*",
+      "vista": "C11 · zoom · regiones de Francia, +3 al norte"
+    },
+    {
+      "huellaDelConjunto": "sha1:35e5a00ad2f1",
+      "motivo": "fase 3, C11: a +3 las regiones visibles se despliegan en departamentos y los departamentos visibles en distritos. Las filas, las de lo pintado: huella del conjunto. Huella de la ronda 1: con un solo encuadre al aterrizar, Francia nace ya encuadrada (no vuela desde medio mundo) y lo visible tras las teclas es otro.",
+      "ruta": "filas.*",
+      "vista": "C11 · zoom · regiones de Francia, +3 al norte"
+    },
+    {
+      "huella": "sha1:a55f861b7007",
+      "motivo": "fase 3, C11: a +4 las regiones visibles se despliegan en departamentos y los departamentos visibles en distritos.",
+      "ruta": "etiquetasFeatures",
+      "vista": "C11 · zoom · regiones de Francia, +4 sobre París"
+    },
+    {
+      "huellaDelConjunto": "sha1:2b705f36978c",
+      "motivo": "fase 3, C11: a +4 las regiones visibles se despliegan en departamentos y los departamentos visibles en distritos. Lo pintado por nivel: huella del conjunto. Huella de la ronda 1: con un solo encuadre al aterrizar, Francia nace ya encuadrada (no vuela desde medio mundo) y lo visible tras las teclas es otro.",
+      "ruta": "features.*",
+      "vista": "C11 · zoom · regiones de Francia, +4 sobre París"
+    },
+    {
+      "huellaDelConjunto": "sha1:6bb4dfffef8d",
+      "motivo": "fase 3, C11: a +4 las regiones visibles se despliegan en departamentos y los departamentos visibles en distritos. Las filas, las de lo pintado: huella del conjunto. Huella de la ronda 1: con un solo encuadre al aterrizar, Francia nace ya encuadrada (no vuela desde medio mundo) y lo visible tras las teclas es otro.",
+      "ruta": "filas.*",
+      "vista": "C11 · zoom · regiones de Francia, +4 sobre París"
+    },
+    {
+      "huella": "sha1:7da94362c394",
+      "motivo": "fase 3, C11: España por comunidades navega por zoom: desde 5 (`zoom_min` de las provincias) las comunidades visibles se despliegan en provincias; la leyenda, con lo pintado.",
+      "ruta": "etiquetasFeatures",
+      "vista": "C11 · zoom · comunidades, +2"
+    },
+    {
+      "huellaDelConjunto": "sha1:e3858fbbf9a5",
+      "motivo": "fase 3, C11: España por comunidades navega por zoom: desde 5 (`zoom_min` de las provincias) las comunidades visibles se despliegan en provincias; la leyenda, con lo pintado. Lo pintado por nivel: huella del conjunto.",
+      "ruta": "features.*",
+      "vista": "C11 · zoom · comunidades, +2"
+    },
+    {
+      "huellaDelConjunto": "sha1:1e3bf22702ff",
+      "motivo": "fase 3, C11: España por comunidades navega por zoom: desde 5 (`zoom_min` de las provincias) las comunidades visibles se despliegan en provincias; la leyenda, con lo pintado. Las filas, las de lo pintado: huella del conjunto.",
+      "ruta": "filas.*",
+      "vista": "C11 · zoom · comunidades, +2"
+    },
+    {
+      "huella": "sha1:12a085ba56bc",
+      "motivo": "fase 3, C11: España por comunidades navega por zoom: desde 5 (`zoom_min` de las provincias) las comunidades visibles se despliegan en provincias; la leyenda, con lo pintado.",
+      "ruta": "leyenda",
+      "vista": "C11 · zoom · comunidades, +2"
+    },
+    {
+      "huella": "sha1:5d42d4b6bd61",
+      "motivo": "fase 3, C11: España por comunidades navega por zoom: las comunidades visibles en provincias y, desde 7,2, las provincias visibles en municipios (por padres: caben en el tope); la leyenda, con lo pintado.",
+      "ruta": "etiquetasFeatures",
+      "vista": "C11 · zoom · comunidades, +4"
+    },
+    {
+      "huellaDelConjunto": "sha1:9691fe8f7984",
+      "motivo": "fase 3, C11: España por comunidades navega por zoom: las comunidades visibles en provincias y, desde 7,2, las provincias visibles en municipios (por padres: caben en el tope); la leyenda, con lo pintado. Lo pintado por nivel: huella del conjunto.",
+      "ruta": "features.*",
+      "vista": "C11 · zoom · comunidades, +4"
+    },
+    {
+      "huellaDelConjunto": "sha1:fb7128909a10",
+      "motivo": "fase 3, C11: España por comunidades navega por zoom: las comunidades visibles en provincias y, desde 7,2, las provincias visibles en municipios (por padres: caben en el tope); la leyenda, con lo pintado. Las filas, las de lo pintado: huella del conjunto.",
+      "ruta": "filas.*",
+      "vista": "C11 · zoom · comunidades, +4"
+    },
+    {
+      "huella": "sha1:12a085ba56bc",
+      "motivo": "fase 3, C11: España por comunidades navega por zoom: las comunidades visibles en provincias y, desde 7,2, las provincias visibles en municipios (por padres: caben en el tope); la leyenda, con lo pintado.",
+      "ruta": "leyenda",
+      "vista": "C11 · zoom · comunidades, +4"
+    },
+    {
+      "huellaDelConjunto": "sha1:e25a63102d61",
+      "motivo": "fase 3, C11: la vista de municipios navega por zoom: desde 10 (`zoom_min` de las secciones) las secciones de la pantalla, por bbox (pasan del tope), sustituyen a sus municipios. Lo pintado por nivel: huella del conjunto.",
+      "ruta": "features.*",
+      "vista": "C11 · zoom · municipios de España hasta las secciones de Madrid"
+    },
+    {
+      "huellaDelConjunto": "sha1:1e78230c16fb",
+      "motivo": "fase 3, C11: la vista de municipios navega por zoom: desde 10 (`zoom_min` de las secciones) las secciones de la pantalla, por bbox (pasan del tope), sustituyen a sus municipios. Las filas, las de lo pintado: huella del conjunto.",
+      "ruta": "filas.*",
+      "vista": "C11 · zoom · municipios de España hasta las secciones de Madrid"
+    },
+    {
+      "huellaDelConjunto": "sha1:3edc0e7382c1",
+      "motivo": "fase 3, C11: la vista de municipios de una provincia navega por zoom: desde 10 las secciones de la pantalla, por bbox, sustituyen a sus municipios. Lo pintado por nivel: huella del conjunto.",
+      "ruta": "features.*",
+      "vista": "C11 · zoom · municipios de Burgos, +3"
+    },
+    {
+      "huellaDelConjunto": "sha1:146f311f8508",
+      "motivo": "fase 3, C11: la vista de municipios de una provincia navega por zoom: desde 10 las secciones de la pantalla, por bbox, sustituyen a sus municipios. Las filas, las de lo pintado: huella del conjunto.",
+      "ruta": "filas.*",
+      "vista": "C11 · zoom · municipios de Burgos, +3"
+    },
+    {
+      "huella": "sha1:4e501bb795c2",
+      "motivo": "fase 3, C11: la frontera de detalle opera dentro de una comunidad (NIV-47): Burgos (`ex=`) se despliega en sus municipios; A la ignoraba. La leyenda, con lo pintado.",
+      "ruta": "etiquetasFeatures",
+      "vista": "C11 · frontera · provincias de Castilla y León con Burgos desplegada"
+    },
+    {
+      "huellaDelConjunto": "sha1:c0b52806298f",
+      "motivo": "fase 3, C11: la frontera de detalle opera dentro de una comunidad (NIV-47): Burgos (`ex=`) se despliega en sus municipios; A la ignoraba. La leyenda, con lo pintado. Lo pintado por nivel: huella del conjunto.",
+      "ruta": "features.*",
+      "vista": "C11 · frontera · provincias de Castilla y León con Burgos desplegada"
+    },
+    {
+      "huellaDelConjunto": "sha1:25ced50bd059",
+      "motivo": "fase 3, C11: la frontera de detalle opera dentro de una comunidad (NIV-47): Burgos (`ex=`) se despliega en sus municipios; A la ignoraba. La leyenda, con lo pintado. Las filas, las de lo pintado: huella del conjunto.",
+      "ruta": "filas.*",
+      "vista": "C11 · frontera · provincias de Castilla y León con Burgos desplegada"
+    },
+    {
+      "huella": "sha1:ebb42c252692",
+      "motivo": "fase 3, C11: la frontera de detalle opera dentro de una comunidad (NIV-47): Burgos (`ex=`) se despliega en sus municipios; A la ignoraba. La leyenda, con lo pintado.",
+      "ruta": "leyenda",
+      "vista": "C11 · frontera · provincias de Castilla y León con Burgos desplegada"
+    },
+    {
+      "huellaDelConjunto": "sha1:718b045dd52c",
+      "motivo": "fase 3, C11: la frontera de detalle opera en la vista de municipios (NIV-47): Burgos (`ex=`) se despliega en sus secciones; A la ignoraba. Lo pintado por nivel: huella del conjunto.",
+      "ruta": "features.*",
+      "vista": "C11 · frontera · municipios de Burgos con Burgos desplegado"
+    },
+    {
+      "huellaDelConjunto": "sha1:d3eac2fbade5",
+      "motivo": "fase 3, C11: la frontera de detalle opera en la vista de municipios (NIV-47): Burgos (`ex=`) se despliega en sus secciones; A la ignoraba. Las filas, las de lo pintado: huella del conjunto.",
+      "ruta": "filas.*",
+      "vista": "C11 · frontera · municipios de Burgos con Burgos desplegado"
+    },
+    {
+      "huellaDelConjunto": "sha1:718b045dd52c",
+      "motivo": "fase 3, C11: la frontera de detalle opera en la vista de municipios (NIV-47): Burgos (`ex=`) se despliega en sus secciones, con el resultado de cada una; A la ignoraba. Lo pintado por nivel: huella del conjunto.",
+      "ruta": "features.*",
+      "vista": "C11 · frontera · municipios de Burgos con Burgos desplegado, resultado"
+    },
+    {
+      "huellaDelConjunto": "sha1:a8bbdd432b90",
+      "motivo": "fase 3, C11: la frontera de detalle opera en la vista de municipios (NIV-47): Burgos (`ex=`) se despliega en sus secciones, con el resultado de cada una; A la ignoraba. Las filas, las de lo pintado: huella del conjunto.",
+      "ruta": "filas.*",
+      "vista": "C11 · frontera · municipios de Burgos con Burgos desplegado, resultado"
+    },
+    {
+      "huellaDelConjunto": "sha1:2e01f1c002ce",
+      "motivo": "fase 3, C11: el modo libre opera en cualquier nivel (NIV-33; A, solo en las provincias): se ven solo las dos regiones del grupo. Lo pintado por nivel: huella del conjunto.",
+      "ruta": "features.*",
+      "vista": "C11 · modo libre · dos regiones de Francia aisladas"
+    },
+    {
+      "huellaDelConjunto": "sha1:8adf77fc6938",
+      "motivo": "fase 3, C11: el modo libre opera en cualquier nivel (NIV-33; A, solo en las provincias): se ven solo las dos regiones del grupo. Las filas, las de lo pintado: huella del conjunto.",
+      "ruta": "filas.*",
+      "vista": "C11 · modo libre · dos regiones de Francia aisladas"
+    },
+    {
+      "huellaDelConjunto": "sha1:d874893336fc",
+      "motivo": "fase 3, C11: el modo libre opera en cualquier nivel (NIV-33; A, solo en las provincias): se ven solo los dos municipios del grupo. Lo pintado por nivel: huella del conjunto.",
+      "ruta": "features.*",
+      "vista": "C11 · modo libre · dos municipios de Burgos aislados"
+    },
+    {
+      "huellaDelConjunto": "sha1:df7ebea6f919",
+      "motivo": "fase 3, C11: el modo libre opera en cualquier nivel (NIV-33; A, solo en las provincias): se ven solo los dos municipios del grupo. Las filas, las de lo pintado: huella del conjunto.",
+      "ruta": "filas.*",
+      "vista": "C11 · modo libre · dos municipios de Burgos aislados"
+    },
+    {
+      "huellaDelConjunto": "sha1:a5f6d26745c4",
+      "motivo": "fase 3, C11: el modo libre opera en cualquier nivel (NIV-33; A, solo en las provincias): se ven solo los dos países del grupo; la leyenda, con lo pintado. Lo pintado por nivel: huella del conjunto.",
+      "ruta": "features.*",
+      "vista": "C11 · modo libre · dos países aislados"
+    },
+    {
+      "huellaDelConjunto": "sha1:180f117dd8e3",
+      "motivo": "fase 3, C11: el modo libre opera en cualquier nivel (NIV-33; A, solo en las provincias): se ven solo los dos países del grupo; la leyenda, con lo pintado. Las filas, las de lo pintado: huella del conjunto.",
+      "ruta": "filas.*",
+      "vista": "C11 · modo libre · dos países aislados"
+    },
+    {
+      "huella": "sha1:85d25df82557",
+      "motivo": "fase 3, C11: el modo libre opera en cualquier nivel (NIV-33; A, solo en las provincias): se ven solo los dos países del grupo; la leyenda, con lo pintado.",
+      "ruta": "leyenda",
+      "vista": "C11 · modo libre · dos países aislados"
+    },
+    {
+      "vista": "divisiones · comunas de Francia (nivel 5, por padres)",
+      "ruta": "features.*",
+      "motivo": "fase 3, C11b: las 177 comunas de Francia que no cuelgan de ninguna región (las de ultramar y las de 59 cantones sin región) se piden aparte (`/api/geom?…&fuera=1`, `consultaGeomSueltas`) y entran en la vista: 35.010 comunas, todas las del nivel; A dibujaba 34.833 (solo las de las 13 regiones).",
+      "huellaDelConjunto": "sha1:3b58a04f4389"
+    },
+    {
+      "vista": "divisiones · comunas de Francia (nivel 5, por padres)",
+      "ruta": "filas.*",
+      "motivo": "fase 3, C11b: las 177 comunas de Francia que no cuelgan de ninguna región (las de ultramar y las de 59 cantones sin región) se piden aparte (`/api/geom?…&fuera=1`, `consultaGeomSueltas`) y entran en la vista: 35.010 comunas, todas las del nivel; A dibujaba 34.833 (solo las de las 13 regiones).",
+      "huellaDelConjunto": "sha1:e69ec67c6576"
+    },
+    {
+      "vista": "divisiones · aldeas de la India (nivel 5, por el encuadre)",
+      "ruta": "features.*",
+      "motivo": "fase 3, C9g: las 649.707 aldeas de la India (nivel 5) no caben ni por padres y ahora se pintan por el encuadre: al aterrizar (por debajo del zoom del nivel, ~10,8) el mapa se queda montado con el contorno de la India (una feature, sin fila) y el aviso encima; antes, solo el aviso, sin mapa al que acercarse. Con el mapa, su leyenda.",
+      "huella": "sha1:f1c0dc3cc1e1"
+    },
+    {
+      "vista": "divisiones · aldeas de la India (nivel 5, por el encuadre)",
+      "ruta": "leyenda",
+      "motivo": "fase 3, C9g: las 649.707 aldeas de la India (nivel 5) no caben ni por padres y ahora se pintan por el encuadre: al aterrizar (por debajo del zoom del nivel, ~10,8) el mapa se queda montado con el contorno de la India (una feature, sin fila) y el aviso encima; antes, solo el aviso, sin mapa al que acercarse. Con el mapa, su leyenda.",
+      "huella": "sha1:0eef15439645"
+    }
+  ]
+}

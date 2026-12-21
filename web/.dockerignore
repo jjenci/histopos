@@ -1,0 +1,11 @@
+node_modules
+.next
+*.tsbuildinfo
+next-env.d.ts
+.env*
+# Los tests no van en la imagen: algunos importan scripts de fuera de web/
+**/__tests__
+**/*.test.ts
+**/*.test.tsx
+# La preparación de vitest importa fixtures de __tests__, que tampoco van en la imagen
+vitest.setup.ts

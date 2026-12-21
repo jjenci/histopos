@@ -1,0 +1,76 @@
+# CI de la app. Ejecuta lo mismo que se ejecuta a mano en el contenedor `web`
+# (ver docs/guia.md § 4): comprobación de tipos, linter, trinquete y la suite de tests.
+#
+# OJO: no corre `next build`. Es la comprobación más lenta con diferencia y necesita
+# el entorno de la app; `tsc --noEmit` ya caza los errores de tipos. Si algún día un
+# fallo se cuela hasta el build, ese es el momento de añadirlo, no antes.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# Un push nuevo sobre la misma rama cancela el anterior, salvo en `main`: allí cada push
+# tiene que pasar entero, porque el paso del trinquete compara con la punta anterior y un
+# crecimiento de la lista en un push cancelado no lo vería nadie.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+
+      # pnpm ANTES que setup-node: `cache: pnpm` necesita que el binario ya exista.
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: web/pnpm-lock.yaml
+
+      # --frozen-lockfile: si el lockfile no cuadra con package.json, falla en vez de
+      # resolver por su cuenta. Es la mitad del valor de tener lockfile.
+      - run: pnpm install --frozen-lockfile
+
+      - name: Tipos
+        run: npx tsc --noEmit
+
+      - name: Linter
+        run: pnpm lint
+
+      # «Nada nuevo a medida» (docs/nucleo.md § 9): la lista de main solo encoge. No hay
+      # etiqueta de excepción. En un push se compara `trinquete/a-medida.json` con el de la punta
+      # de main antes del push (`github.event.before`): una sola regla para pushes de varios
+      # commits y para merges. Si no hay punta anterior (rama nueva: todo ceros) o no se puede
+      # traer, se avisa y no se compara. En un pull_request, con la base del PR. Si la base aún
+      # no tiene la lista (el primer push del trinquete), pasa.
+      # Que la lista cuadre con el código lo comprueba lib/__tests__/inventarioAMedida.test.ts.
+      - name: Trinquete
+        env:
+          EVENTO: ${{ github.event_name }}
+          BASE_PR: ${{ github.event.pull_request.base.sha }}
+          ANTES: ${{ github.event.before }}
+        run: |
+          if [ "$EVENTO" = pull_request ]; then
+            git fetch --no-tags --depth=1 origin "$BASE_PR"
+            node scripts/nucleo/trinquete.mjs --comprobar-base "$BASE_PR"
+          elif [ -z "$ANTES" ] || [ "$ANTES" = 0000000000000000000000000000000000000000 ]; then
+            echo "::warning title=Trinquete::Push sin punta anterior de main (rama nueva): no se compara la lista."
+          elif ! git fetch --no-tags --depth=1 origin "$ANTES"; then
+            echo "::warning title=Trinquete::No se pudo traer $ANTES (¿push forzado?): no se compara la lista."
+          else
+            node scripts/nucleo/trinquete.mjs --comprobar-base FETCH_HEAD
+          fi
+
+      - name: Tests
+        run: pnpm test

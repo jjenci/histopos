@@ -1,0 +1,240 @@
+{
+  "ambito": {
+    "clave": "id:281531",
+    "nombre": "España",
+    "codigo": "ESP",
+    "esquema": "iso_3166_1_alpha3",
+    "clase": "pais",
+    "profundidad": 0,
+    "padre": "id:281387",
+    "bbox": [
+      -18.16103,
+      27.63885,
+      4.32778,
+      43.79238
+    ]
+  },
+  "cartografia": {
+    "id": "ign_es",
+    "conFecha": false
+  },
+  "niveles": [
+    {
+      "clave": "1",
+      "etiqueta": "Comunidad autónoma",
+      "etiquetaPlural": "Comunidades autónomas",
+      "nUnidades": 19,
+      "conFrontera": true,
+      "areaKm2": 505553.2107010709,
+      "zoomMin": null,
+      "nivelDato": "ccaa",
+      "esquema": "ine_ccaa"
+    },
+    {
+      "clave": "2",
+      "etiqueta": "Provincia",
+      "etiquetaPlural": "Provincias",
+      "nUnidades": 52,
+      "conFrontera": true,
+      "areaKm2": 506115.1099074661,
+      "zoomMin": 5,
+      "nivelDato": "provincia",
+      "esquema": "ine_provincia"
+    },
+    {
+      "clave": "3",
+      "etiqueta": "Municipio",
+      "etiquetaPlural": "Municipios",
+      "nUnidades": 8132,
+      "conFrontera": true,
+      "areaKm2": 504622.4949812013,
+      "zoomMin": 7.2,
+      "nivelDato": "municipio",
+      "esquema": "ine_municipio"
+    },
+    {
+      "clave": "4",
+      "etiqueta": "Sección censal",
+      "etiquetaPlural": "Secciones censales",
+      "nUnidades": 36446,
+      "conFrontera": true,
+      "areaKm2": 504467.72556179273,
+      "zoomMin": 10,
+      "nivelDato": "seccion",
+      "esquema": "ine_seccion"
+    }
+  ],
+  "ubicaciones": [
+    {
+      "clave": "id:283082",
+      "nombre": "Andalucía",
+      "codigo": "01",
+      "esquema": "ine_ccaa",
+      "padre": "id:281531",
+      "nHijos": 8,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:283083",
+      "nombre": "Aragón",
+      "codigo": "02",
+      "esquema": "ine_ccaa",
+      "padre": "id:281531",
+      "nHijos": 3,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:283096",
+      "nombre": "Canarias",
+      "codigo": "05",
+      "esquema": "ine_ccaa",
+      "padre": "id:281531",
+      "nHijos": 2,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:283087",
+      "nombre": "Cantabria",
+      "codigo": "06",
+      "esquema": "ine_ccaa",
+      "padre": "id:281531",
+      "nHijos": 1,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:283077",
+      "nombre": "Castilla y León",
+      "codigo": "07",
+      "esquema": "ine_ccaa",
+      "padre": "id:281531",
+      "nHijos": 9,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:283093",
+      "nombre": "Castilla-La Mancha",
+      "codigo": "08",
+      "esquema": "ine_ccaa",
+      "padre": "id:281531",
+      "nHijos": 5,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:283089",
+      "nombre": "Cataluña/Catalunya",
+      "codigo": "09",
+      "esquema": "ine_ccaa",
+      "padre": "id:281531",
+      "nHijos": 4,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:283090",
+      "nombre": "Ciudad Autónoma de Ceuta",
+      "codigo": "18",
+      "esquema": "ine_ccaa",
+      "padre": "id:281531",
+      "nHijos": 1,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:283079",
+      "nombre": "Ciudad Autónoma de Melilla",
+      "codigo": "19",
+      "esquema": "ine_ccaa",
+      "padre": "id:281531",
+      "nHijos": 1,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:283094",
+      "nombre": "Comunidad Foral de Navarra",
+      "codigo": "15",
+      "esquema": "ine_ccaa",
+      "padre": "id:281531",
+      "nHijos": 1,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:283081",
+      "nombre": "Comunidad de Madrid",
+      "codigo": "13",
+      "esquema": "ine_ccaa",
+      "padre": "id:281531",
+      "nHijos": 1,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:283091",
+      "nombre": "Comunitat Valenciana",
+      "codigo": "10",
+      "esquema": "ine_ccaa",
+      "padre": "id:281531",
+      "nHijos": 3,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:283092",
+      "nombre": "Extremadura",
+      "codigo": "11",
+      "esquema": "ine_ccaa",
+      "padre": "id:281531",
+      "nHijos": 2,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:283078",
+      "nombre": "Galicia",
+      "codigo": "12",
+      "esquema": "ine_ccaa",
+      "padre": "id:281531",
+      "nHijos": 4,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:283086",
+      "nombre": "Illes Balears",
+      "codigo": "04",
+      "esquema": "ine_ccaa",
+      "padre": "id:281531",
+      "nHijos": 1,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:283088",
+      "nombre": "La Rioja",
+      "codigo": "17",
+      "esquema": "ine_ccaa",
+      "padre": "id:281531",
+      "nHijos": 1,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:283095",
+      "nombre": "País Vasco/Euskadi",
+      "codigo": "16",
+      "esquema": "ine_ccaa",
+      "padre": "id:281531",
+      "nHijos": 3,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:283084",
+      "nombre": "Principado de Asturias",
+      "codigo": "03",
+      "esquema": "ine_ccaa",
+      "padre": "id:281531",
+      "nHijos": 1,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:283085",
+      "nombre": "Región de Murcia",
+      "codigo": "14",
+      "esquema": "ine_ccaa",
+      "padre": "id:281531",
+      "nHijos": 1,
+      "profundidad": 1
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "ambito": {
+    "clave": "id:281390",
+    "nombre": "Europa Occidental",
+    "codigo": "155",
+    "esquema": "un_m49",
+    "clase": "region_estadistica",
+    "profundidad": -1,
+    "padre": "id:281370",
+    "bbox": [
+      -178.17504,
+      -49.72999,
+      172.05794,
+      55.05536
+    ]
+  },
+  "cartografia": {
+    "id": "geoboundaries_cgaz",
+    "conFecha": false
+  },
+  "niveles": [
+    {
+      "clave": "0",
+      "etiqueta": "País",
+      "etiquetaPlural": "Países",
+      "nUnidades": 9,
+      "conFrontera": true,
+      "areaKm2": 1216343.832113369,
+      "zoomMin": null,
+      "nivelDato": "pais"
+    },
+    {
+      "clave": "1",
+      "etiqueta": null,
+      "etiquetaPlural": null,
+      "nUnidades": 103,
+      "conFrontera": true,
+      "areaKm2": 1098772.1965531278,
+      "zoomMin": null,
+      "nivelDato": "adm1"
+    },
+    {
+      "clave": "2",
+      "etiqueta": null,
+      "etiquetaPlural": null,
+      "nUnidades": 866,
+      "conFrontera": true,
+      "areaKm2": 1099269.3502117654,
+      "zoomMin": null,
+      "nivelDato": "adm2"
+    },
+    {
+      "clave": "3",
+      "etiqueta": null,
+      "etiquetaPlural": null,
+      "nUnidades": 5276,
+      "conFrontera": true,
+      "areaKm2": 1065499.7993486216,
+      "zoomMin": null,
+      "nivelDato": "adm3"
+    },
+    {
+      "clave": "4",
+      "etiqueta": null,
+      "etiquetaPlural": null,
+      "nUnidades": 10493,
+      "conFrontera": true,
+      "areaKm2": 667455.7081656542,
+      "zoomMin": null,
+      "nivelDato": "adm4"
+    },
+    {
+      "clave": "5",
+      "etiqueta": null,
+      "etiquetaPlural": null,
+      "nUnidades": 35010,
+      "conFrontera": true,
+      "areaKm2": 638294.8458271755,
+      "zoomMin": null,
+      "nivelDato": "adm5"
+    }
+  ],
+  "ubicaciones": [
+    {
+      "clave": "id:281570",
+      "nombre": "Alemania",
+      "codigo": "DEU",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281390",
+      "nHijos": 16,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281567",
+      "nombre": "Austria",
+      "codigo": "AUT",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281390",
+      "nHijos": 9,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281568",
+      "nombre": "Bélgica",
+      "codigo": "BEL",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281390",
+      "nHijos": 3,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281571",
+      "nombre": "Francia",
+      "codigo": "FRA",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281390",
+      "nHijos": 176,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281572",
+      "nombre": "Liechtenstein",
+      "codigo": "LIE",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281390",
+      "nHijos": 11,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281573",
+      "nombre": "Luxemburgo",
+      "codigo": "LUX",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281390",
+      "nHijos": 12,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281574",
+      "nombre": "Mónaco",
+      "codigo": "MCO",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281390",
+      "nHijos": 1,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281575",
+      "nombre": "Países Bajos",
+      "codigo": "NLD",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281390",
+      "nHijos": 12,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281569",
+      "nombre": "Suiza",
+      "codigo": "CHE",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281390",
+      "nHijos": 48,
+      "profundidad": 0
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# peticion	indicadores-meta-js
+# ruta	/api/indicadores?meta=js
+# estado	200
+# content-type	text/javascript; charset=utf-8
+# cache-control	public, max-age=60, s-maxage=60
+# cuerpo	sha1:aba0248132cb

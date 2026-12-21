@@ -1,0 +1,9 @@
+# peticion	ind-ipc-nacion-entidad
+# ruta	/api/indicadores?indicador=ipc&nivel=nacion
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	{"dataset":null,"fuente":null,"indicador":"ipc","licencia":{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"ine_datos_abiertos","redistribuible":true},"nivel":"nacion","periodo":"2025-M12"}
+## items	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+ES						{"valor":119.942}

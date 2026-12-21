@@ -1,0 +1,9 @@
+# peticion	geom-efectiva-municipio-09059-sin-seccion-0905901001
+# ruta	/api/geom/efectiva?codigo=09059&nivel=municipio&simplify=0.0008&sin=seccion:0905901001
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+09059	Burgos		58	108	-3.794,42.286,-3.585,42.403	{"con":0,"efectiva":true,"sin":1}

@@ -1,0 +1,27 @@
+# peticion	ind-poblacion-ccaa-completar
+# ruta	/api/indicadores?completar=1&dim={"normalizacion":"total"}&indicador=poblacion&nivel=ccaa
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	{"dataset":null,"fuente":null,"indicador":"poblacion","licencia":{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"ine_datos_abiertos","redistribuible":true},"nivel":"ccaa","periodo":"2021"}
+## items	19
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+01						{"procedencia":{"nHijos":8,"nHijosTotal":8,"nivelOrigen":"provincia","tipo":"reconstruido"},"valor":8472407}
+02						{"procedencia":{"nHijos":3,"nHijosTotal":3,"nivelOrigen":"provincia","tipo":"reconstruido"},"valor":1326261}
+03						{"procedencia":{"nHijos":1,"nHijosTotal":1,"nivelOrigen":"provincia","tipo":"reconstruido"},"valor":1011792}
+04						{"procedencia":{"nHijos":1,"nHijosTotal":1,"nivelOrigen":"provincia","tipo":"reconstruido"},"valor":1173008}
+05						{"procedencia":{"nHijos":2,"nHijosTotal":2,"nivelOrigen":"provincia","tipo":"reconstruido"},"valor":2172944}
+06						{"procedencia":{"nHijos":1,"nHijosTotal":1,"nivelOrigen":"provincia","tipo":"reconstruido"},"valor":584507}
+07						{"procedencia":{"nHijos":9,"nHijosTotal":9,"nivelOrigen":"provincia","tipo":"reconstruido"},"valor":2383139}
+08						{"procedencia":{"nHijos":5,"nHijosTotal":5,"nivelOrigen":"provincia","tipo":"reconstruido"},"valor":2049562}
+09						{"procedencia":{"nHijos":4,"nHijosTotal":4,"nivelOrigen":"provincia","tipo":"reconstruido"},"valor":7763362}
+10						{"procedencia":{"nHijos":3,"nHijosTotal":3,"nivelOrigen":"provincia","tipo":"reconstruido"},"valor":5058138}
+11						{"procedencia":{"nHijos":2,"nHijosTotal":2,"nivelOrigen":"provincia","tipo":"reconstruido"},"valor":1059501}
+12						{"procedencia":{"nHijos":4,"nHijosTotal":4,"nivelOrigen":"provincia","tipo":"reconstruido"},"valor":2695645}
+13						{"procedencia":{"nHijos":1,"nHijosTotal":1,"nivelOrigen":"provincia","tipo":"reconstruido"},"valor":6751251}
+14						{"procedencia":{"nHijos":1,"nHijosTotal":1,"nivelOrigen":"provincia","tipo":"reconstruido"},"valor":1518486}
+15						{"procedencia":{"nHijos":1,"nHijosTotal":1,"nivelOrigen":"provincia","tipo":"reconstruido"},"valor":661537}
+16						{"procedencia":{"nHijos":3,"nHijosTotal":3,"nivelOrigen":"provincia","tipo":"reconstruido"},"valor":2213993}
+17						{"procedencia":{"nHijos":1,"nHijosTotal":1,"nivelOrigen":"provincia","tipo":"reconstruido"},"valor":319796}
+18						{"procedencia":{"nHijos":1,"nHijosTotal":1,"nivelOrigen":"provincia","tipo":"reconstruido"},"valor":83517}
+19						{"procedencia":{"nHijos":1,"nHijosTotal":1,"nivelOrigen":"provincia","tipo":"reconstruido"},"valor":86261}

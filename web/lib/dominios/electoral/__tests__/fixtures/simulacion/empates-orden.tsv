@@ -1,0 +1,326 @@
+# Los casos del diferencial de P7b cuya huella EXACTA cambia frente al camino viejo, aunque no cambie
+# ninguna cifra (ver simulacionOperacion.test.ts): el orden de partidos con exactamente el mismo valor
+# (votos en una circunscripción, escaños en Reparto y Pactos) o el ruido de sumar en otro orden.
+# Regenerar: DM_REGENERAR_EMPATES=1 vitest run lib/dominios/electoral/__tests__/simulacionOperacion.test.ts
+generales-1996-03-03	Sainte-Laguë y 5 %	editor
+generales-1996-03-03	Sainte-Laguë y 5 %	provincias
+generales-1996-03-03	Sainte-Laguë y 5 % con reasignación	editor
+generales-1996-03-03	Sainte-Laguë y 5 % con reasignación	provincias
+generales-1996-03-03	cadena de tres que hereda y pisa	editor
+generales-1996-03-03	cadena de tres que hereda y pisa	provincias
+generales-1996-03-03	cadena de tres que hereda y pisa con reasignación	editor
+generales-1996-03-03	cadena de tres que hereda y pisa con reasignación	provincias
+generales-1996-03-03	censo	editor
+generales-1996-03-03	censo	provincias
+generales-1996-03-03	censo con reasignación	editor
+generales-1996-03-03	censo con reasignación	provincias
+generales-1996-03-03	escaños editados y partido oculto	editor
+generales-1996-03-03	escaños editados y partido oculto	provincias
+generales-1996-03-03	escaños editados y partido oculto con reasignación	editor
+generales-1996-03-03	escaños editados y partido oculto con reasignación	provincias
+generales-1996-03-03	fusión	editor
+generales-1996-03-03	fusión	provincias
+generales-1996-03-03	fusión con reasignación	editor
+generales-1996-03-03	fusión con reasignación	provincias
+generales-1996-03-03	hija sin operaciones de una con swing	editor
+generales-1996-03-03	hija sin operaciones de una con swing	provincias
+generales-1996-03-03	hija sin operaciones de una con swing con reasignación	editor
+generales-1996-03-03	hija sin operaciones de una con swing con reasignación	provincias
+generales-1996-03-03	participación	editor
+generales-1996-03-03	participación	provincias
+generales-1996-03-03	participación con reasignación	editor
+generales-1996-03-03	participación con reasignación	provincias
+generales-1996-03-03	real	editor
+generales-1996-03-03	real con reasignación	editor
+generales-1996-03-03	sin cambios	editor
+generales-1996-03-03	sin cambios	provincias
+generales-1996-03-03	sin cambios con reasignación	editor
+generales-1996-03-03	sin cambios con reasignación	provincias
+generales-1996-03-03	swing nacional	editor
+generales-1996-03-03	swing nacional	provincias
+generales-1996-03-03	swing nacional con reasignación	editor
+generales-1996-03-03	swing nacional con reasignación	provincias
+generales-1996-03-03	trasvase	editor
+generales-1996-03-03	trasvase	provincias
+generales-1996-03-03	trasvase con reasignación	editor
+generales-1996-03-03	trasvase con reasignación	provincias
+generales-1996-03-03	votos en una provincia	editor
+generales-1996-03-03	votos en una provincia	provincias
+generales-1996-03-03	votos en una provincia con reasignación	editor
+generales-1996-03-03	votos en una provincia con reasignación	provincias
+generales-2000-03-12	Sainte-Laguë y 5 %	editor
+generales-2000-03-12	Sainte-Laguë y 5 %	provincias
+generales-2000-03-12	Sainte-Laguë y 5 % con reasignación	editor
+generales-2000-03-12	Sainte-Laguë y 5 % con reasignación	provincias
+generales-2000-03-12	cadena de tres que hereda y pisa	editor
+generales-2000-03-12	cadena de tres que hereda y pisa	paneles
+generales-2000-03-12	cadena de tres que hereda y pisa	provincias
+generales-2000-03-12	cadena de tres que hereda y pisa con reasignación	editor
+generales-2000-03-12	cadena de tres que hereda y pisa con reasignación	paneles
+generales-2000-03-12	cadena de tres que hereda y pisa con reasignación	provincias
+generales-2000-03-12	censo	editor
+generales-2000-03-12	censo	paneles
+generales-2000-03-12	censo	provincias
+generales-2000-03-12	censo con reasignación	editor
+generales-2000-03-12	censo con reasignación	paneles
+generales-2000-03-12	censo con reasignación	provincias
+generales-2000-03-12	escaños editados y partido oculto	editor
+generales-2000-03-12	escaños editados y partido oculto	paneles
+generales-2000-03-12	escaños editados y partido oculto	provincias
+generales-2000-03-12	escaños editados y partido oculto con reasignación	editor
+generales-2000-03-12	escaños editados y partido oculto con reasignación	paneles
+generales-2000-03-12	escaños editados y partido oculto con reasignación	provincias
+generales-2000-03-12	fusión	editor
+generales-2000-03-12	fusión	paneles
+generales-2000-03-12	fusión	provincias
+generales-2000-03-12	fusión con reasignación	editor
+generales-2000-03-12	fusión con reasignación	paneles
+generales-2000-03-12	fusión con reasignación	provincias
+generales-2000-03-12	hija sin operaciones de una con swing	editor
+generales-2000-03-12	hija sin operaciones de una con swing	paneles
+generales-2000-03-12	hija sin operaciones de una con swing	provincias
+generales-2000-03-12	hija sin operaciones de una con swing con reasignación	editor
+generales-2000-03-12	hija sin operaciones de una con swing con reasignación	paneles
+generales-2000-03-12	hija sin operaciones de una con swing con reasignación	provincias
+generales-2000-03-12	participación	editor
+generales-2000-03-12	participación	paneles
+generales-2000-03-12	participación	provincias
+generales-2000-03-12	participación con reasignación	editor
+generales-2000-03-12	participación con reasignación	paneles
+generales-2000-03-12	participación con reasignación	provincias
+generales-2000-03-12	real	editor
+generales-2000-03-12	real	paneles
+generales-2000-03-12	real con reasignación	editor
+generales-2000-03-12	real con reasignación	paneles
+generales-2000-03-12	sin cambios	editor
+generales-2000-03-12	sin cambios	paneles
+generales-2000-03-12	sin cambios	provincias
+generales-2000-03-12	sin cambios con reasignación	editor
+generales-2000-03-12	sin cambios con reasignación	paneles
+generales-2000-03-12	sin cambios con reasignación	provincias
+generales-2000-03-12	swing nacional	editor
+generales-2000-03-12	swing nacional	paneles
+generales-2000-03-12	swing nacional	provincias
+generales-2000-03-12	swing nacional con reasignación	editor
+generales-2000-03-12	swing nacional con reasignación	paneles
+generales-2000-03-12	swing nacional con reasignación	provincias
+generales-2000-03-12	trasvase	editor
+generales-2000-03-12	trasvase	paneles
+generales-2000-03-12	trasvase	provincias
+generales-2000-03-12	trasvase con reasignación	editor
+generales-2000-03-12	trasvase con reasignación	paneles
+generales-2000-03-12	trasvase con reasignación	provincias
+generales-2000-03-12	votos en una provincia	editor
+generales-2000-03-12	votos en una provincia	paneles
+generales-2000-03-12	votos en una provincia	provincias
+generales-2000-03-12	votos en una provincia con reasignación	editor
+generales-2000-03-12	votos en una provincia con reasignación	paneles
+generales-2000-03-12	votos en una provincia con reasignación	provincias
+generales-2004-03-14	Sainte-Laguë y 5 %	editor
+generales-2004-03-14	Sainte-Laguë y 5 %	paneles
+generales-2004-03-14	Sainte-Laguë y 5 %	provincias
+generales-2004-03-14	Sainte-Laguë y 5 % con reasignación	editor
+generales-2004-03-14	Sainte-Laguë y 5 % con reasignación	paneles
+generales-2004-03-14	Sainte-Laguë y 5 % con reasignación	provincias
+generales-2004-03-14	cadena de tres que hereda y pisa	editor
+generales-2004-03-14	cadena de tres que hereda y pisa	provincias
+generales-2004-03-14	cadena de tres que hereda y pisa con reasignación	editor
+generales-2004-03-14	cadena de tres que hereda y pisa con reasignación	provincias
+generales-2004-03-14	censo	editor
+generales-2004-03-14	censo	provincias
+generales-2004-03-14	censo con reasignación	editor
+generales-2004-03-14	censo con reasignación	provincias
+generales-2004-03-14	escaños editados y partido oculto	editor
+generales-2004-03-14	escaños editados y partido oculto	provincias
+generales-2004-03-14	escaños editados y partido oculto con reasignación	editor
+generales-2004-03-14	escaños editados y partido oculto con reasignación	provincias
+generales-2004-03-14	fusión	editor
+generales-2004-03-14	fusión	provincias
+generales-2004-03-14	fusión con reasignación	editor
+generales-2004-03-14	fusión con reasignación	provincias
+generales-2004-03-14	hija sin operaciones de una con swing	editor
+generales-2004-03-14	hija sin operaciones de una con swing	provincias
+generales-2004-03-14	hija sin operaciones de una con swing con reasignación	editor
+generales-2004-03-14	hija sin operaciones de una con swing con reasignación	provincias
+generales-2004-03-14	participación	editor
+generales-2004-03-14	participación	provincias
+generales-2004-03-14	participación con reasignación	editor
+generales-2004-03-14	participación con reasignación	provincias
+generales-2004-03-14	real	editor
+generales-2004-03-14	real con reasignación	editor
+generales-2004-03-14	sin cambios	editor
+generales-2004-03-14	sin cambios	provincias
+generales-2004-03-14	sin cambios con reasignación	editor
+generales-2004-03-14	sin cambios con reasignación	provincias
+generales-2004-03-14	swing nacional	editor
+generales-2004-03-14	swing nacional	provincias
+generales-2004-03-14	swing nacional con reasignación	editor
+generales-2004-03-14	swing nacional con reasignación	provincias
+generales-2004-03-14	trasvase	editor
+generales-2004-03-14	trasvase	provincias
+generales-2004-03-14	trasvase con reasignación	editor
+generales-2004-03-14	trasvase con reasignación	provincias
+generales-2004-03-14	votos en una provincia	editor
+generales-2004-03-14	votos en una provincia	provincias
+generales-2004-03-14	votos en una provincia con reasignación	editor
+generales-2004-03-14	votos en una provincia con reasignación	provincias
+generales-2008-03-09	Sainte-Laguë y 5 %	editor
+generales-2008-03-09	Sainte-Laguë y 5 %	paneles
+generales-2008-03-09	Sainte-Laguë y 5 %	provincias
+generales-2008-03-09	Sainte-Laguë y 5 % con reasignación	editor
+generales-2008-03-09	Sainte-Laguë y 5 % con reasignación	paneles
+generales-2008-03-09	Sainte-Laguë y 5 % con reasignación	provincias
+generales-2008-03-09	cadena de tres que hereda y pisa	editor
+generales-2008-03-09	cadena de tres que hereda y pisa	provincias
+generales-2008-03-09	cadena de tres que hereda y pisa con reasignación	editor
+generales-2008-03-09	cadena de tres que hereda y pisa con reasignación	provincias
+generales-2008-03-09	censo	editor
+generales-2008-03-09	censo	provincias
+generales-2008-03-09	censo con reasignación	editor
+generales-2008-03-09	censo con reasignación	provincias
+generales-2008-03-09	escaños editados y partido oculto	editor
+generales-2008-03-09	escaños editados y partido oculto	provincias
+generales-2008-03-09	escaños editados y partido oculto con reasignación	editor
+generales-2008-03-09	escaños editados y partido oculto con reasignación	provincias
+generales-2008-03-09	fusión	editor
+generales-2008-03-09	fusión	provincias
+generales-2008-03-09	fusión con reasignación	editor
+generales-2008-03-09	fusión con reasignación	provincias
+generales-2008-03-09	hija sin operaciones de una con swing	editor
+generales-2008-03-09	hija sin operaciones de una con swing	provincias
+generales-2008-03-09	hija sin operaciones de una con swing con reasignación	editor
+generales-2008-03-09	hija sin operaciones de una con swing con reasignación	provincias
+generales-2008-03-09	participación	editor
+generales-2008-03-09	participación	provincias
+generales-2008-03-09	participación con reasignación	editor
+generales-2008-03-09	participación con reasignación	provincias
+generales-2008-03-09	real	editor
+generales-2008-03-09	real con reasignación	editor
+generales-2008-03-09	sin cambios	editor
+generales-2008-03-09	sin cambios	provincias
+generales-2008-03-09	sin cambios con reasignación	editor
+generales-2008-03-09	sin cambios con reasignación	provincias
+generales-2008-03-09	swing nacional	editor
+generales-2008-03-09	swing nacional	provincias
+generales-2008-03-09	swing nacional con reasignación	editor
+generales-2008-03-09	swing nacional con reasignación	provincias
+generales-2008-03-09	trasvase	editor
+generales-2008-03-09	trasvase	provincias
+generales-2008-03-09	trasvase con reasignación	editor
+generales-2008-03-09	trasvase con reasignación	provincias
+generales-2008-03-09	votos en una provincia	editor
+generales-2008-03-09	votos en una provincia	provincias
+generales-2008-03-09	votos en una provincia con reasignación	editor
+generales-2008-03-09	votos en una provincia con reasignación	provincias
+generales-2011-11-20	cadena de tres que hereda y pisa	editor
+generales-2011-11-20	cadena de tres que hereda y pisa	provincias
+generales-2011-11-20	cadena de tres que hereda y pisa con reasignación	editor
+generales-2011-11-20	cadena de tres que hereda y pisa con reasignación	provincias
+generales-2011-11-20	hija sin operaciones de una con swing	editor
+generales-2011-11-20	hija sin operaciones de una con swing	provincias
+generales-2011-11-20	hija sin operaciones de una con swing con reasignación	editor
+generales-2011-11-20	hija sin operaciones de una con swing con reasignación	provincias
+generales-2015-12-20	cadena de tres que hereda y pisa	editor
+generales-2015-12-20	cadena de tres que hereda y pisa	paneles
+generales-2015-12-20	cadena de tres que hereda y pisa	provincias
+generales-2015-12-20	cadena de tres que hereda y pisa con reasignación	editor
+generales-2015-12-20	cadena de tres que hereda y pisa con reasignación	paneles
+generales-2015-12-20	cadena de tres que hereda y pisa con reasignación	provincias
+generales-2015-12-20	hija sin operaciones de una con swing	editor
+generales-2015-12-20	hija sin operaciones de una con swing	provincias
+generales-2015-12-20	hija sin operaciones de una con swing con reasignación	editor
+generales-2015-12-20	hija sin operaciones de una con swing con reasignación	provincias
+generales-2015-12-20	trasvase	paneles
+generales-2015-12-20	trasvase con reasignación	paneles
+generales-2016-06-26	cadena de tres que hereda y pisa	editor
+generales-2016-06-26	cadena de tres que hereda y pisa	paneles
+generales-2016-06-26	cadena de tres que hereda y pisa	provincias
+generales-2016-06-26	cadena de tres que hereda y pisa con reasignación	editor
+generales-2016-06-26	cadena de tres que hereda y pisa con reasignación	paneles
+generales-2016-06-26	cadena de tres que hereda y pisa con reasignación	provincias
+generales-2016-06-26	hija sin operaciones de una con swing	editor
+generales-2016-06-26	hija sin operaciones de una con swing	provincias
+generales-2016-06-26	hija sin operaciones de una con swing con reasignación	editor
+generales-2016-06-26	hija sin operaciones de una con swing con reasignación	provincias
+generales-2019-04-28	Sainte-Laguë y 5 %	paneles
+generales-2019-04-28	Sainte-Laguë y 5 % con reasignación	paneles
+generales-2019-04-28	cadena de tres que hereda y pisa	editor
+generales-2019-04-28	cadena de tres que hereda y pisa	paneles
+generales-2019-04-28	cadena de tres que hereda y pisa	provincias
+generales-2019-04-28	cadena de tres que hereda y pisa con reasignación	editor
+generales-2019-04-28	cadena de tres que hereda y pisa con reasignación	paneles
+generales-2019-04-28	cadena de tres que hereda y pisa con reasignación	provincias
+generales-2019-04-28	hija sin operaciones de una con swing	editor
+generales-2019-04-28	hija sin operaciones de una con swing	provincias
+generales-2019-04-28	hija sin operaciones de una con swing con reasignación	editor
+generales-2019-04-28	hija sin operaciones de una con swing con reasignación	provincias
+generales-2019-11-10	Sainte-Laguë y 5 %	editor
+generales-2019-11-10	Sainte-Laguë y 5 %	provincias
+generales-2019-11-10	Sainte-Laguë y 5 % con reasignación	editor
+generales-2019-11-10	Sainte-Laguë y 5 % con reasignación	provincias
+generales-2019-11-10	cadena de tres que hereda y pisa	editor
+generales-2019-11-10	cadena de tres que hereda y pisa	paneles
+generales-2019-11-10	cadena de tres que hereda y pisa	provincias
+generales-2019-11-10	cadena de tres que hereda y pisa con reasignación	editor
+generales-2019-11-10	cadena de tres que hereda y pisa con reasignación	paneles
+generales-2019-11-10	cadena de tres que hereda y pisa con reasignación	provincias
+generales-2019-11-10	censo	editor
+generales-2019-11-10	censo	provincias
+generales-2019-11-10	censo con reasignación	editor
+generales-2019-11-10	censo con reasignación	provincias
+generales-2019-11-10	escaños editados y partido oculto	editor
+generales-2019-11-10	escaños editados y partido oculto	provincias
+generales-2019-11-10	escaños editados y partido oculto con reasignación	editor
+generales-2019-11-10	escaños editados y partido oculto con reasignación	provincias
+generales-2019-11-10	fusión	editor
+generales-2019-11-10	fusión	provincias
+generales-2019-11-10	fusión con reasignación	editor
+generales-2019-11-10	fusión con reasignación	provincias
+generales-2019-11-10	hija sin operaciones de una con swing	editor
+generales-2019-11-10	hija sin operaciones de una con swing	provincias
+generales-2019-11-10	hija sin operaciones de una con swing con reasignación	editor
+generales-2019-11-10	hija sin operaciones de una con swing con reasignación	provincias
+generales-2019-11-10	participación	editor
+generales-2019-11-10	participación	provincias
+generales-2019-11-10	participación con reasignación	editor
+generales-2019-11-10	participación con reasignación	provincias
+generales-2019-11-10	real	editor
+generales-2019-11-10	real con reasignación	editor
+generales-2019-11-10	sin cambios	editor
+generales-2019-11-10	sin cambios	provincias
+generales-2019-11-10	sin cambios con reasignación	editor
+generales-2019-11-10	sin cambios con reasignación	provincias
+generales-2019-11-10	swing nacional	editor
+generales-2019-11-10	swing nacional	provincias
+generales-2019-11-10	swing nacional con reasignación	editor
+generales-2019-11-10	swing nacional con reasignación	provincias
+generales-2019-11-10	trasvase	editor
+generales-2019-11-10	trasvase	provincias
+generales-2019-11-10	trasvase con reasignación	editor
+generales-2019-11-10	trasvase con reasignación	provincias
+generales-2019-11-10	votos en una provincia	editor
+generales-2019-11-10	votos en una provincia	provincias
+generales-2019-11-10	votos en una provincia con reasignación	editor
+generales-2019-11-10	votos en una provincia con reasignación	provincias
+generales-2023-07-23	cadena de tres que hereda y pisa	editor
+generales-2023-07-23	cadena de tres que hereda y pisa	provincias
+generales-2023-07-23	cadena de tres que hereda y pisa con reasignación	editor
+generales-2023-07-23	cadena de tres que hereda y pisa con reasignación	provincias
+generales-2023-07-23	censo	paneles
+generales-2023-07-23	censo con reasignación	paneles
+generales-2023-07-23	hija sin operaciones de una con swing	editor
+generales-2023-07-23	hija sin operaciones de una con swing	provincias
+generales-2023-07-23	hija sin operaciones de una con swing con reasignación	editor
+generales-2023-07-23	hija sin operaciones de una con swing con reasignación	provincias
+generales-2023-07-23	participación	paneles
+generales-2023-07-23	participación con reasignación	paneles
+generales-2023-07-23	real	paneles
+generales-2023-07-23	real con reasignación	paneles
+generales-2023-07-23	sin cambios	paneles
+generales-2023-07-23	sin cambios con reasignación	paneles
+generales-2023-07-23	swing nacional	paneles
+generales-2023-07-23	swing nacional con reasignación	paneles
+generales-2023-07-23	trasvase	paneles
+generales-2023-07-23	trasvase con reasignación	paneles
+generales-2023-07-23	votos en una provincia	paneles
+generales-2023-07-23	votos en una provincia con reasignación	paneles

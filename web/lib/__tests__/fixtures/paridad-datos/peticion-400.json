@@ -1,0 +1,15 @@
+{
+ "ruta": "/api/indicadores?dim={normalizacion:total}&entidad=1&indicador=poblacion&nivel=pais",
+ "estado": 400,
+ "cabeceras": {
+  "content-type": "application/json"
+ },
+ "cuerpo": {
+  "error": "bad_request",
+  "issues": [
+   {
+    "message": "dim debe ser un objeto JSON con valores de texto"
+   }
+  ]
+ }
+}

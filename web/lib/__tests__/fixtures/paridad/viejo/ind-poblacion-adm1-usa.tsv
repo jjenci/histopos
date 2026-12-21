@@ -1,0 +1,59 @@
+# peticion	ind-poblacion-adm1-usa
+# ruta	/api/indicadores?dim={"normalizacion":"total"}&indicador=poblacion&nivel=adm1&pais=USA
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	{"dataset":null,"fuente":null,"indicador":"poblacion","licencia":{"clasificacion":"inferida","comercial":true,"copyleft":false,"derivable":true,"fuente":"bea_regional","redistribuible":true},"nivel":"adm1","periodo":"2025"}
+## items	51
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+ADM:130						{"codigo_dato":"US-MS","serieId":641210,"valor":2954160}
+ADM:131						{"codigo_dato":"US-NC","serieId":641212,"valor":11197968}
+ADM:133						{"codigo_dato":"US-OK","serieId":641221,"valor":4123288}
+ADM:134						{"codigo_dato":"US-VA","serieId":641230,"valor":8880107}
+ADM:138						{"codigo_dato":"US-WV","serieId":641234,"valor":1766147}
+ADM:139						{"codigo_dato":"US-LA","serieId":641203,"valor":4618189}
+ADM:140						{"codigo_dato":"US-MI","serieId":641207,"valor":10127884}
+ADM:141						{"codigo_dato":"US-MA","serieId":641204,"valor":7154084}
+ADM:142						{"codigo_dato":"US-ID","serieId":641198,"valor":2029733}
+ADM:143						{"codigo_dato":"US-FL","serieId":641194,"valor":23462518}
+ADM:144						{"codigo_dato":"US-NE","serieId":641214,"valor":2018006}
+ADM:145						{"codigo_dato":"US-WA","serieId":641232,"valor":8001020}
+ADM:146						{"codigo_dato":"US-NM","serieId":641217,"valor":2125498}
+ADM:149						{"codigo_dato":"US-SD","serieId":641226,"valor":935094}
+ADM:150						{"codigo_dato":"US-TX","serieId":641228,"valor":31709821}
+ADM:151						{"codigo_dato":"US-CA","serieId":641189,"valor":39355309}
+ADM:152						{"codigo_dato":"US-AL","serieId":641186,"valor":5193088}
+ADM:153						{"codigo_dato":"US-GA","serieId":641195,"valor":11302748}
+ADM:154						{"codigo_dato":"US-PA","serieId":641223,"valor":13059432}
+ADM:156						{"codigo_dato":"US-MO","serieId":641209,"valor":6270541}
+ADM:158						{"codigo_dato":"US-TN","serieId":641227,"valor":7315076}
+ADM:159						{"codigo_dato":"US-WY","serieId":641235,"valor":588753}
+ADM:160						{"codigo_dato":"US-NY","serieId":641219,"valor":20002427}
+ADM:163						{"codigo_dato":"US-NV","serieId":641218,"valor":3282188}
+ADM:169						{"codigo_dato":"US-IL","serieId":641199,"valor":12719141}
+ADM:175						{"codigo_dato":"US-VT","serieId":641231,"valor":644663}
+ADM:176						{"codigo_dato":"US-MT","serieId":641211,"valor":1144694}
+ADM:181						{"codigo_dato":"US-IA","serieId":641197,"valor":3238387}
+ADM:182						{"codigo_dato":"US-SC","serieId":641225,"valor":5570274}
+ADM:183						{"codigo_dato":"US-NH","serieId":641215,"valor":1415342}
+ADM:184						{"codigo_dato":"US-AZ","serieId":641188,"valor":7623818}
+ADM:185						{"codigo_dato":"US-DC","serieId":641192,"valor":693645}
+ADM:195						{"codigo_dato":"US-NJ","serieId":641216,"valor":9548215}
+ADM:196						{"codigo_dato":"US-MD","serieId":641205,"valor":6265347}
+ADM:197						{"codigo_dato":"US-ME","serieId":641206,"valor":1414874}
+ADM:198						{"codigo_dato":"US-HI","serieId":641196,"valor":1432820}
+ADM:199						{"codigo_dato":"US-DE","serieId":641193,"valor":1059952}
+ADM:204						{"codigo_dato":"US-RI","serieId":641224,"valor":1114521}
+ADM:210						{"codigo_dato":"US-KY","serieId":641202,"valor":4606864}
+ADM:211						{"codigo_dato":"US-OH","serieId":641220,"valor":11900510}
+ADM:212						{"codigo_dato":"US-WI","serieId":641233,"valor":5972787}
+ADM:213						{"codigo_dato":"US-OR","serieId":641222,"valor":4273586}
+ADM:216						{"codigo_dato":"US-ND","serieId":641213,"valor":799358}
+ADM:219						{"codigo_dato":"US-AR","serieId":641187,"valor":3114791}
+ADM:221						{"codigo_dato":"US-IN","serieId":641200,"valor":6973333}
+ADM:222						{"codigo_dato":"US-MN","serieId":641208,"valor":5830405}
+ADM:223						{"codigo_dato":"US-CT","serieId":641191,"valor":3688496}
+ADM:60						{"codigo_dato":"US-CO","serieId":641190,"valor":6012561}
+ADM:75						{"codigo_dato":"US-UT","serieId":641229,"valor":3538904}
+ADM:97						{"codigo_dato":"US-KS","serieId":641201,"valor":2977220}
+ADM:98						{"codigo_dato":"US-AK","serieId":641185,"valor":737270}

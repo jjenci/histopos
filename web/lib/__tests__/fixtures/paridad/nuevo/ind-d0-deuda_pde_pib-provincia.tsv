@@ -1,0 +1,14 @@
+# peticion	ind-d0-deuda_pde_pib-provincia
+# ruta	/api/indicadores?completar=1&entidad=1&indicador=deuda_pde_pib&nivel=provincia
+# resumen	dato
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# dato.dataset	null
+# dato.fuente	null
+# dato.indicador	"deuda_pde_pib"
+# dato.licencia	{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"bde_estadisticas","redistribuible":true}
+# dato.nivel	"provincia"
+# dato.periodo	null
+## items	0
+clave	nombre	padre	n_puntos	area_km2	bbox	resto

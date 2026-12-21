@@ -1,0 +1,2275 @@
+{
+  "cabecera": {
+    "fecha": "2026-11-08",
+    "migracion": 160,
+    "regenerar": "docker run --rm --user 1001:1001 -e HOME=/tmp --network datamaps_net --env-file <repo>/.env --env-file <repo>/.env.web-prod -v <checkout>:/repo -w /repo/web node:22-alpine node scripts/nucleo/foto-catalogo.mjs"
+  },
+  "alias": {
+    "alfabetizacion_adultos_pct": {
+      "codigo": "alfabetizacion",
+      "dimensiones": {
+        "grupo_edad": "15_mas",
+        "normalizacion": "pct_de_poblacion"
+      }
+    },
+    "alfabetizacion_jovenes_pct": {
+      "codigo": "alfabetizacion",
+      "dimensiones": {
+        "grupo_edad": "15_24",
+        "normalizacion": "pct_de_poblacion"
+      }
+    },
+    "co2_per_capita": {
+      "codigo": "co2",
+      "dimensiones": {
+        "normalizacion": "per_capita"
+      }
+    },
+    "densidad": {
+      "codigo": "poblacion",
+      "dimensiones": {
+        "normalizacion": "por_km2"
+      }
+    },
+    "gasto_educacion_pct_pib": {
+      "codigo": "gasto_educacion",
+      "dimensiones": {
+        "normalizacion": "pct_del_pib"
+      }
+    },
+    "gasto_sanitario_pct_pib": {
+      "codigo": "gasto_sanitario",
+      "dimensiones": {
+        "normalizacion": "pct_del_pib"
+      }
+    },
+    "pib_eur": {
+      "codigo": "pib",
+      "dimensiones": {
+        "conversion": "ninguna",
+        "moneda": "EUR",
+        "normalizacion": "total",
+        "precios": "corrientes"
+      }
+    },
+    "pib_indice": {
+      "codigo": "pib",
+      "dimensiones": {
+        "frecuencia": "trimestral",
+        "normalizacion": "indice",
+        "precios": "encadenados"
+      }
+    },
+    "pib_per_capita": {
+      "codigo": "pib",
+      "dimensiones": {
+        "conversion": "mercado",
+        "moneda": "USD",
+        "normalizacion": "per_capita",
+        "precios": "corrientes"
+      }
+    },
+    "pib_per_capita_eur": {
+      "codigo": "pib",
+      "dimensiones": {
+        "conversion": "ninguna",
+        "moneda": "EUR",
+        "normalizacion": "per_capita",
+        "precios": "corrientes"
+      }
+    },
+    "pib_per_capita_ppa_2011": {
+      "codigo": "pib",
+      "dimensiones": {
+        "anyo_base": "2011",
+        "conversion": "ppa",
+        "moneda": "int$",
+        "normalizacion": "per_capita",
+        "precios": "constantes"
+      }
+    },
+    "pib_ppp": {
+      "codigo": "pib",
+      "dimensiones": {
+        "conversion": "ppa",
+        "moneda": "int$",
+        "normalizacion": "total",
+        "precios": "corrientes"
+      }
+    },
+    "pib_ppp_per_capita": {
+      "codigo": "pib",
+      "dimensiones": {
+        "conversion": "ppa",
+        "moneda": "int$",
+        "normalizacion": "per_capita",
+        "precios": "corrientes"
+      }
+    },
+    "pib_real_2011": {
+      "codigo": "pib",
+      "dimensiones": {
+        "anyo_base": "2011",
+        "conversion": "ppa",
+        "moneda": "int$",
+        "normalizacion": "total",
+        "precios": "constantes"
+      }
+    },
+    "poblacion_0_14_pct": {
+      "codigo": "poblacion",
+      "dimensiones": {
+        "grupo_edad": "0_14",
+        "normalizacion": "pct_de_poblacion"
+      }
+    },
+    "poblacion_15_64_pct": {
+      "codigo": "poblacion",
+      "dimensiones": {
+        "grupo_edad": "15_64",
+        "normalizacion": "pct_de_poblacion"
+      }
+    },
+    "poblacion_65_mas_pct": {
+      "codigo": "poblacion",
+      "dimensiones": {
+        "grupo_edad": "65_mas",
+        "normalizacion": "pct_de_poblacion"
+      }
+    },
+    "poblacion_historica": {
+      "codigo": "poblacion",
+      "dimensiones": {
+        "metodo": "estimacion_historica",
+        "normalizacion": "total"
+      }
+    },
+    "poblacion_urbana_pct": {
+      "codigo": "poblacion",
+      "dimensiones": {
+        "normalizacion": "pct_de_poblacion",
+        "zona": "urbana"
+      }
+    }
+  },
+  "indicadores": {
+    "acceso_electricidad": {
+      "expresion_defecto": {
+        "normalizacion": "pct_de_poblacion"
+      },
+      "expresiones": [
+        {
+          "normalizacion": "pct_de_poblacion"
+        }
+      ]
+    },
+    "ahorro_nacional_bruto": {
+      "expresion_defecto": {
+        "normalizacion": "pct_del_pib"
+      },
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "alfabetizacion": {
+      "expresion_defecto": {
+        "grupo_edad": "15_mas",
+        "normalizacion": "pct_de_poblacion"
+      },
+      "expresiones": [
+        {
+          "grupo_edad": "15_24",
+          "normalizacion": "pct_de_poblacion"
+        },
+        {
+          "grupo_edad": "15_mas",
+          "normalizacion": "pct_de_poblacion"
+        }
+      ]
+    },
+    "apertura_comercial": {
+      "expresion_defecto": {
+        "normalizacion": "pct_del_pib"
+      },
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "brecha_produccion": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "cajeros_100k_adultos": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "capacidad_electrica": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "fuente_energia": "bioenergia"
+        },
+        {
+          "fuente_energia": "eolica"
+        },
+        {
+          "fuente_energia": "fosil"
+        },
+        {
+          "fuente_energia": "geotermica"
+        },
+        {
+          "fuente_energia": "hidroelectrica"
+        },
+        {
+          "fuente_energia": "nuclear"
+        },
+        {
+          "fuente_energia": "renovable"
+        },
+        {
+          "fuente_energia": "solar"
+        },
+        {}
+      ]
+    },
+    "co2": {
+      "expresion_defecto": {
+        "normalizacion": "per_capita"
+      },
+      "expresiones": [
+        {
+          "normalizacion": "per_capita"
+        }
+      ]
+    },
+    "comercio_minorista_volumen": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "comercio_mundial_volumen_var": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "competitividad": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "conflictos_activos": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "consumo_electricidad": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "frecuencia": "mensual"
+        },
+        {}
+      ]
+    },
+    "crecimiento_pib_real": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "credito_aapp_osr_bde": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "cuentas_deposito_1000_adultos": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "cuentas_dinero_movil_1000_adultos": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "cuna_fiscal": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "cuota_pib_mundial_ppa": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "cuota_renta_decil_superior": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "defunciones": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "democracia_deliberativa_vdem": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "democracia_electoral_vdem": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "democracia_igualitaria_vdem": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "democracia_liberal_vdem": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "democracia_participativa_vdem": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "depositos_bancarios_pct_pib": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "deuda_empresas_no_financieras": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "deuda_empresas_no_financieras_prestamos_valores": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "deuda_externa": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "deuda_gobierno_central": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "deuda_hogares": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "deuda_hogares_prestamos_valores": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "deuda_pde": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "deuda_pde_pib": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "deuda_privada": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "deuda_privada_prestamos_valores": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "deuda_publica_bruta": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "frecuencia": "trimestral",
+          "normalizacion": "pct_del_pib"
+        },
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "deuda_publica_neta": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "deuda_sector_publico": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "deuda_sector_publico_no_financiero": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "deuda_viva_municipal": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "divorcios": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        },
+        {}
+      ]
+    },
+    "edad_mediana": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "efectivos_aire": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "efectivos_armada": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "efectivos_ejercito": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "efectivos_militares": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "efectivos_otras_fuerzas": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "efectivos_paramilitares": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "emisiones_ch4": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "empleo": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "epa_tasa_actividad": {
+      "expresion_defecto": {},
+      "expresiones": []
+    },
+    "epa_tasa_paro": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "esperanza_vida": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "sexo": "hombres"
+        },
+        {
+          "sexo": "mujeres"
+        },
+        {}
+      ]
+    },
+    "exportaciones": {
+      "expresion_defecto": {
+        "normalizacion": "pct_del_pib"
+      },
+      "expresiones": [
+        {
+          "conversion": "mercado",
+          "moneda": "USD",
+          "normalizacion": "total",
+          "precios": "corrientes"
+        },
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "exportaciones_bienes_volumen_var": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "exportaciones_volumen_var": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "fecundidad": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "formacion_bruta_capital": {
+      "expresion_defecto": {
+        "normalizacion": "pct_del_pib"
+      },
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "gasto_asuntos_economicos_pct_pib": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "gasto_defensa_pct_pib": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "gasto_educacion": {
+      "expresion_defecto": {
+        "normalizacion": "pct_del_pib"
+      },
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "gasto_medio_ambiente_pct_pib": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "gasto_militar_est": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "gasto_militar_pib_est": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "gasto_ocio_cultura_pct_pib": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "gasto_orden_publico_pct_pib": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "gasto_proteccion_social_pct_pib": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "gasto_publico": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "gasto_publico_primario": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "gasto_salud_publico_pct_pib": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "gasto_sanitario": {
+      "expresion_defecto": {
+        "normalizacion": "pct_del_pib"
+      },
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "gasto_servicios_generales_pct_pib": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "gasto_vivienda_pct_pib": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "generacion_electricidad": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "frecuencia": "mensual",
+          "fuente_energia": "bioenergia"
+        },
+        {
+          "frecuencia": "mensual",
+          "fuente_energia": "carbon"
+        },
+        {
+          "frecuencia": "mensual",
+          "fuente_energia": "eolica"
+        },
+        {
+          "frecuencia": "mensual",
+          "fuente_energia": "fosil"
+        },
+        {
+          "frecuencia": "mensual",
+          "fuente_energia": "gas"
+        },
+        {
+          "frecuencia": "mensual",
+          "fuente_energia": "hidroelectrica"
+        },
+        {
+          "frecuencia": "mensual",
+          "fuente_energia": "limpia"
+        },
+        {
+          "frecuencia": "mensual",
+          "fuente_energia": "nuclear"
+        },
+        {
+          "frecuencia": "mensual",
+          "fuente_energia": "otras_renovables"
+        },
+        {
+          "frecuencia": "mensual",
+          "fuente_energia": "otros_fosiles"
+        },
+        {
+          "frecuencia": "mensual",
+          "fuente_energia": "renovable"
+        },
+        {
+          "frecuencia": "mensual",
+          "fuente_energia": "solar"
+        },
+        {
+          "frecuencia": "mensual"
+        },
+        {
+          "fuente_energia": "bioenergia"
+        },
+        {
+          "fuente_energia": "carbon"
+        },
+        {
+          "fuente_energia": "eolica"
+        },
+        {
+          "fuente_energia": "fosil"
+        },
+        {
+          "fuente_energia": "gas"
+        },
+        {
+          "fuente_energia": "geotermica"
+        },
+        {
+          "fuente_energia": "hidroelectrica"
+        },
+        {
+          "fuente_energia": "nuclear"
+        },
+        {
+          "fuente_energia": "petroleo"
+        },
+        {
+          "fuente_energia": "renovable"
+        },
+        {
+          "fuente_energia": "solar"
+        },
+        {}
+      ]
+    },
+    "gini": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "idh": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "sexo": "hombres"
+        },
+        {
+          "sexo": "mujeres"
+        },
+        {}
+      ]
+    },
+    "idh_ajustado_desigualdad": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "idh_presion_planetaria": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "importaciones": {
+      "expresion_defecto": {
+        "normalizacion": "pct_del_pib"
+      },
+      "expresiones": [
+        {
+          "conversion": "mercado",
+          "moneda": "USD",
+          "normalizacion": "total",
+          "precios": "corrientes"
+        },
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "importaciones_bienes_volumen_var": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "importaciones_volumen_var": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_desarrollo_genero": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_desigualdad_genero": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_innovacion_global": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_percepcion_corrupcion": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_aceites_vegetales": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_alimentos": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_alimentos_bebidas": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_azucar": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_bebidas": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_cafe": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_carbon": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_carne": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_cereales": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_energia": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_gas_natural": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_lana": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_madera": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_madera_blanda": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_madera_dura": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_materiales_industriales": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_materias_agricolas": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_materias_primas": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_metales": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_no_combustibles": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_pescado_marisco": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "indice_precios_petroleo": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "inflacion": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "inflacion_fin_periodo": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "ingresos_publicos": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "ingresos_tributarios": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "interes_demora_comercial": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "interes_demora_tributario": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "interes_legal_dinero": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "intereses_deuda_publica": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "ipc": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "ipca_variacion_anual": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "ipi": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "ipri": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "irph": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "irs": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "matriculaciones_turismos": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "matrimonios": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "mibor_1a": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "migracion_neta": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "migrantes_internacionales": {
+      "expresion_defecto": {
+        "normalizacion": "total"
+      },
+      "expresiones": [
+        {
+          "normalizacion": "pct_de_poblacion",
+          "sexo": "hombres"
+        },
+        {
+          "normalizacion": "pct_de_poblacion",
+          "sexo": "mujeres"
+        },
+        {
+          "normalizacion": "pct_de_poblacion"
+        },
+        {
+          "normalizacion": "total",
+          "sexo": "hombres"
+        },
+        {
+          "normalizacion": "total",
+          "sexo": "mujeres"
+        },
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "mortalidad_bruta": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "muertes_combate": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "muertes_conflicto": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "nacimientos": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "natalidad_bruta": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "oficinas_bancarias_100k_adultos": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "paro_registrado": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "pib": {
+      "expresion_defecto": {
+        "conversion": "mercado",
+        "moneda": "USD",
+        "normalizacion": "total",
+        "precios": "corrientes"
+      },
+      "expresiones": [
+        {
+          "anyo_base": "2011",
+          "conversion": "ppa",
+          "moneda": "int$",
+          "normalizacion": "per_capita",
+          "precios": "constantes",
+          "referencia": "epoca"
+        },
+        {
+          "anyo_base": "2011",
+          "conversion": "ppa",
+          "moneda": "int$",
+          "normalizacion": "per_capita",
+          "precios": "constantes"
+        },
+        {
+          "anyo_base": "2011",
+          "conversion": "ppa",
+          "moneda": "int$",
+          "normalizacion": "total",
+          "precios": "constantes",
+          "referencia": "epoca"
+        },
+        {
+          "anyo_base": "2011",
+          "conversion": "ppa",
+          "moneda": "int$",
+          "normalizacion": "total",
+          "precios": "constantes"
+        },
+        {
+          "anyo_base": "2015",
+          "conversion": "mercado",
+          "moneda": "USD",
+          "normalizacion": "per_capita",
+          "precios": "constantes"
+        },
+        {
+          "anyo_base": "2015",
+          "conversion": "mercado",
+          "moneda": "USD",
+          "normalizacion": "total",
+          "precios": "constantes"
+        },
+        {
+          "anyo_base": "2017",
+          "conversion": "mercado",
+          "moneda": "USD",
+          "normalizacion": "total",
+          "precios": "constantes"
+        },
+        {
+          "anyo_base": "2021",
+          "conversion": "ppa",
+          "moneda": "int$",
+          "normalizacion": "per_capita",
+          "precios": "constantes"
+        },
+        {
+          "anyo_base": "2021",
+          "conversion": "ppa",
+          "moneda": "int$",
+          "normalizacion": "total",
+          "precios": "constantes"
+        },
+        {
+          "anyo_base": "por_pais",
+          "conversion": "ninguna",
+          "moneda": "LCU",
+          "normalizacion": "per_capita",
+          "precios": "constantes"
+        },
+        {
+          "anyo_base": "por_pais",
+          "conversion": "ninguna",
+          "moneda": "LCU",
+          "normalizacion": "total",
+          "precios": "constantes"
+        },
+        {
+          "conversion": "mercado",
+          "moneda": "USD",
+          "normalizacion": "per_capita",
+          "precios": "corrientes"
+        },
+        {
+          "conversion": "mercado",
+          "moneda": "USD",
+          "normalizacion": "total",
+          "precios": "corrientes"
+        },
+        {
+          "conversion": "ninguna",
+          "frecuencia": "trimestral",
+          "moneda": "EUR",
+          "normalizacion": "total",
+          "precios": "corrientes"
+        },
+        {
+          "conversion": "ninguna",
+          "moneda": "EUR",
+          "normalizacion": "per_capita",
+          "precios": "corrientes"
+        },
+        {
+          "conversion": "ninguna",
+          "moneda": "EUR",
+          "normalizacion": "total",
+          "precios": "corrientes"
+        },
+        {
+          "conversion": "ninguna",
+          "moneda": "LCU",
+          "normalizacion": "per_capita",
+          "precios": "corrientes"
+        },
+        {
+          "conversion": "ninguna",
+          "moneda": "LCU",
+          "normalizacion": "total",
+          "precios": "corrientes"
+        },
+        {
+          "conversion": "ppa",
+          "moneda": "int$",
+          "normalizacion": "per_capita",
+          "precios": "corrientes"
+        },
+        {
+          "conversion": "ppa",
+          "moneda": "int$",
+          "normalizacion": "total",
+          "precios": "corrientes"
+        },
+        {
+          "frecuencia": "trimestral",
+          "normalizacion": "indice",
+          "precios": "encadenados"
+        }
+      ]
+    },
+    "poblacion": {
+      "expresion_defecto": {
+        "grupo_edad": null,
+        "metodo": null,
+        "normalizacion": "total",
+        "zona": null
+      },
+      "expresiones": [
+        {
+          "grupo_edad": "0_14",
+          "normalizacion": "pct_de_poblacion"
+        },
+        {
+          "grupo_edad": "0_14",
+          "normalizacion": "total"
+        },
+        {
+          "grupo_edad": "15_64",
+          "normalizacion": "pct_de_poblacion"
+        },
+        {
+          "grupo_edad": "15_64",
+          "normalizacion": "total"
+        },
+        {
+          "grupo_edad": "65_mas",
+          "normalizacion": "pct_de_poblacion"
+        },
+        {
+          "grupo_edad": "65_mas",
+          "normalizacion": "total"
+        },
+        {
+          "metodo": "estimacion_historica",
+          "normalizacion": "total",
+          "referencia": "epoca"
+        },
+        {
+          "metodo": "estimacion_historica",
+          "normalizacion": "total"
+        },
+        {
+          "normalizacion": "pct_de_poblacion",
+          "zona": "urbana"
+        },
+        {
+          "normalizacion": "por_km2"
+        },
+        {
+          "normalizacion": "total",
+          "sexo": "hombres"
+        },
+        {
+          "normalizacion": "total",
+          "sexo": "mujeres"
+        },
+        {
+          "normalizacion": "total",
+          "zona": "urbana"
+        },
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "precio_aceite_colza": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_aceite_girasol": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_aceite_oliva": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_aceite_palma": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_aceite_soja": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_algodon": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_aluminio": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_arroz": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_azucar_eeuu": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_azucar_mundial": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_cacahuete": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_cacao": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_cafe_arabica": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_cafe_robusta": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_carbon_australia": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_carbon_sudafrica": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_carburante": {
+      "expresion_defecto": {
+        "carburante": "gasolina_95"
+      },
+      "expresiones": [
+        {
+          "carburante": "gasoleo_auto"
+        },
+        {
+          "carburante": "gasoleo_calefaccion"
+        },
+        {
+          "carburante": "gasolina_95"
+        }
+      ]
+    },
+    "precio_carburante_sin_impuestos": {
+      "expresion_defecto": {
+        "carburante": "gasolina_95"
+      },
+      "expresiones": [
+        {
+          "carburante": "gasoleo_auto"
+        },
+        {
+          "carburante": "gasoleo_calefaccion"
+        },
+        {
+          "carburante": "gasolina_95"
+        }
+      ]
+    },
+    "precio_caucho": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_cebada": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_cobre": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_cordero": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_electricidad_hogares": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_electricidad_hogares_sin_impuestos": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_estano": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_gamba": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_gas_natural_eeuu": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_gas_natural_europa": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_gnl_asia": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_harina_pescado": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_harina_soja": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_lana_fina": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_lana_gruesa": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_madera_aserrada_blanda": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_madera_aserrada_dura": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_maiz": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_mineral_hierro": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_naranja": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_niquel": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_petroleo_brent": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_petroleo_dubai": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_petroleo_medio": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_petroleo_wti": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_pieles": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_platano": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_plomo": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_pollo": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_porcino": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_salmon": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_soja": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_te": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_trigo": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_troncos_blandos": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_troncos_duros": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_uranio": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_vacuno": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "precio_zinc": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "prestamos_bancarios_pct_pib": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "prestatarios_1000_adultos": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "presupuesto": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "prima_riesgo": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "produccion_crudo": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "frecuencia": "mensual"
+        },
+        {}
+      ]
+    },
+    "remesas_enviadas": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "conversion": "mercado",
+          "moneda": "USD",
+          "normalizacion": "total",
+          "precios": "corrientes"
+        }
+      ]
+    },
+    "remesas_recibidas": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "conversion": "mercado",
+          "moneda": "USD",
+          "normalizacion": "total",
+          "precios": "corrientes"
+        }
+      ]
+    },
+    "rendimiento_bono_10a": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "rendimiento_deuda_2_6a": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "renta": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "per_capita"
+        }
+      ]
+    },
+    "renta_disponible_hogares": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "per_capita"
+        }
+      ]
+    },
+    "renta_personal": {
+      "expresion_defecto": {
+        "normalizacion": "per_capita"
+      },
+      "expresiones": [
+        {
+          "normalizacion": "per_capita"
+        },
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "reservas_internacionales": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "reservas_meses_importaciones": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "reservas_metrica_ara": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "reservas_sobre_deuda_corto_plazo": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "reservas_sobre_m2": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "rnb": {
+      "expresion_defecto": {
+        "conversion": "atlas",
+        "moneda": "USD",
+        "normalizacion": "per_capita",
+        "precios": "corrientes"
+      },
+      "expresiones": [
+        {
+          "conversion": "atlas",
+          "moneda": "USD",
+          "normalizacion": "per_capita",
+          "precios": "corrientes"
+        },
+        {
+          "conversion": "atlas",
+          "moneda": "USD",
+          "normalizacion": "total",
+          "precios": "corrientes"
+        },
+        {
+          "conversion": "ppa",
+          "moneda": "int$",
+          "normalizacion": "per_capita",
+          "precios": "corrientes"
+        },
+        {
+          "conversion": "ppa",
+          "moneda": "int$",
+          "normalizacion": "total",
+          "precios": "corrientes"
+        }
+      ]
+    },
+    "salario_minimo": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "frecuencia": "anual",
+          "moneda": "LCU"
+        },
+        {
+          "frecuencia": "anual",
+          "moneda": "USD"
+        },
+        {
+          "frecuencia": "anual",
+          "moneda": "int$"
+        },
+        {}
+      ]
+    },
+    "saldo_ajustado_ciclo": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "saldo_cuenta_corriente": {
+      "expresion_defecto": {
+        "normalizacion": "pct_del_pib"
+      },
+      "expresiones": [
+        {
+          "moneda": "USD",
+          "normalizacion": "total"
+        },
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "saldo_estructural": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "saldo_exterior": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "saldo_fiscal": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "frecuencia": "trimestral",
+          "normalizacion": "pct_del_pib"
+        },
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "saldo_primario": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "saldo_primario_ajustado_ciclo": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib"
+        }
+      ]
+    },
+    "superficie": {
+      "expresion_defecto": {
+        "normalizacion": "total"
+      },
+      "expresiones": [
+        {
+          "normalizacion": "total"
+        }
+      ]
+    },
+    "tasa_divorcios": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "tasa_nupcialidad": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "tasa_paro": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "tasa_paro_mensual": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "sexo": "hombres"
+        },
+        {
+          "sexo": "mujeres"
+        },
+        {}
+      ]
+    },
+    "tasa_paro_oit": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "frecuencia": "trimestral",
+          "grupo_edad": "15_24",
+          "sexo": "hombres"
+        },
+        {
+          "frecuencia": "trimestral",
+          "grupo_edad": "15_24",
+          "sexo": "mujeres"
+        },
+        {
+          "frecuencia": "trimestral",
+          "grupo_edad": "15_24"
+        },
+        {
+          "frecuencia": "trimestral",
+          "sexo": "hombres"
+        },
+        {
+          "frecuencia": "trimestral",
+          "sexo": "mujeres"
+        },
+        {
+          "frecuencia": "trimestral"
+        },
+        {}
+      ]
+    },
+    "tasa_pobreza": {
+      "expresion_defecto": {
+        "normalizacion": "pct_de_poblacion",
+        "umbral_pobreza": "3_00_ppa2021"
+      },
+      "expresiones": [
+        {
+          "normalizacion": "pct_de_poblacion",
+          "umbral_pobreza": "3_00_ppa2021"
+        },
+        {
+          "normalizacion": "pct_de_poblacion",
+          "umbral_pobreza": "4_20_ppa2021"
+        },
+        {
+          "normalizacion": "pct_de_poblacion",
+          "umbral_pobreza": "8_30_ppa2021"
+        },
+        {
+          "normalizacion": "pct_de_poblacion",
+          "umbral_pobreza": "nacional"
+        }
+      ]
+    },
+    "tasa_riesgo_pobreza": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {
+          "sexo": "hombres"
+        },
+        {
+          "sexo": "mujeres"
+        },
+        {}
+      ]
+    },
+    "tipo_cambio": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "tipo_cambio_eur": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "tipo_cambio_usd": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "tipo_interes": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "tipo_interes_oficial": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "tipo_interes_real_deuda": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "uso_internet_pct": {
+      "expresion_defecto": {},
+      "expresiones": [
+        {}
+      ]
+    },
+    "valor_anadido": {
+      "expresion_defecto": {
+        "normalizacion": "pct_del_pib",
+        "sector": "industria"
+      },
+      "expresiones": [
+        {
+          "normalizacion": "pct_del_pib",
+          "sector": "agricultura"
+        },
+        {
+          "normalizacion": "pct_del_pib",
+          "sector": "industria"
+        },
+        {
+          "normalizacion": "pct_del_pib",
+          "sector": "manufactura"
+        },
+        {
+          "normalizacion": "pct_del_pib",
+          "sector": "servicios"
+        }
+      ]
+    }
+  },
+  "normalizacion": [
+    "indice",
+    "pct_de_poblacion",
+    "pct_del_pib",
+    "per_capita",
+    "por_km2",
+    "total"
+  ]
+}

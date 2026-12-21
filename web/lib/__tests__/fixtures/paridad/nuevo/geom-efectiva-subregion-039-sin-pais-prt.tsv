@@ -1,0 +1,11 @@
+# peticion	geom-efectiva-subregion-039-sin-pais-prt
+# ruta	/api/geom/efectiva?codigo=039&nivel=subregion&simplify=0.05&sin=pais:PRT
+# estado	400
+# content-type	application/json
+# cache-control	
+# cuerpo	{"error":"bad_request"}
+## issues	3
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+						{"code":"invalid_format","format":"regex","message":"Invalid input","origin":"string","path":["nivel"],"pattern":"/^-?\\d{1,2}$/"}
+						{"code":"invalid_type","expected":"string","message":"Invalid input","path":["ubicacion"]}
+						{"code":"unrecognized_keys","keys":["codigo"],"message":"Invalid input","path":[]}

@@ -1,0 +1,8 @@
+# peticion	ind-d0-error-dim-lista
+# ruta	/api/indicadores?dim=["total"]&entidad=1&indicador=poblacion&nivel=pais
+# resumen	dato
+# estado	400
+# content-type	application/json
+# cache-control	
+# dato.error	"bad_request"
+# dato.issues	[{"message":"dim debe ser un objeto JSON con valores de texto"}]

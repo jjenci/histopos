@@ -1,0 +1,44 @@
+{
+  "ambito": {
+    "clave": "id:283977",
+    "nombre": "Condado de Treviño",
+    "codigo": "09109",
+    "esquema": "ine_municipio",
+    "clase": "division",
+    "profundidad": 3,
+    "padre": "id:283101",
+    "bbox": [
+      -2.86886,
+      42.63738,
+      -2.5174,
+      42.79449
+    ]
+  },
+  "cartografia": {
+    "id": "ign_es",
+    "conFecha": false
+  },
+  "niveles": [
+    {
+      "clave": "4",
+      "etiqueta": "Sección censal",
+      "etiquetaPlural": "Secciones censales",
+      "nUnidades": 1,
+      "conFrontera": true,
+      "areaKm2": 260.5782361109853,
+      "zoomMin": 10,
+      "nivelDato": "seccion"
+    }
+  ],
+  "ubicaciones": [
+    {
+      "clave": "id:298791",
+      "nombre": "Condado de Treviño — distrito 01 sección 001",
+      "codigo": "0910901001",
+      "esquema": "ine_seccion",
+      "padre": "id:283977",
+      "nHijos": 0,
+      "profundidad": 4
+    }
+  ]
+}

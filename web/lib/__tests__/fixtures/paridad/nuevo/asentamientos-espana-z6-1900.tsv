@@ -1,0 +1,935 @@
+# peticion	asentamientos-espana-z6-1900
+# ruta	/api/asentamientos?bbox=-11.25,33.75,5.625,45&zoom=6&asOf=1900
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"meta":{"limite":4000,"truncado":false},"type":"FeatureCollection"}
+## features	925
+#= n_puntos	1
+#= area_km2	0
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+ine_entidad_poblacion:01036000101	Laudio/Llodio				-2.963,43.143,-2.963,43.143	sha1:ea887b04bbcd
+ine_entidad_poblacion:01059006301	Vitoria				-2.672,42.847,-2.672,42.847	sha1:2fa4c1ac1d52
+ine_entidad_poblacion:02003000201	Albacete				-1.856,38.996,-1.856,38.996	sha1:644d931a2e68
+ine_entidad_poblacion:02009000101	Almansa				-1.094,38.870,-1.094,38.870	sha1:60863efe20c2
+ine_entidad_poblacion:02037000501	Hellín				-1.702,38.512,-1.702,38.512	sha1:bc988e2a6027
+ine_entidad_poblacion:02069000101	La Roda				-2.157,39.208,-2.157,39.208	sha1:b510fee49a94
+ine_entidad_poblacion:02081000301	Villarrobledo				-2.604,39.264,-2.604,39.264	sha1:c0f1b1d78a31
+ine_entidad_poblacion:03005000101	Albatera				-0.869,38.178,-0.869,38.178	sha1:7dec93ed6335
+ine_entidad_poblacion:03009000101	Alcoi/Alcoy				-0.473,38.698,-0.473,38.698	sha1:46ade2cec87f
+ine_entidad_poblacion:03014000201	Alicante				-0.481,38.345,-0.481,38.345	sha1:413b346a0a1d
+ine_entidad_poblacion:03015000101	Almoradí				-0.792,38.110,-0.792,38.110	sha1:2c6aa9dbde6f
+ine_entidad_poblacion:03018000102	Altea				-0.047,38.602,-0.047,38.602	sha1:026a5703af89
+ine_entidad_poblacion:03019000101	Aspe				-0.769,38.346,-0.769,38.346	sha1:249faa100572
+ine_entidad_poblacion:03031000102	Benidorm				-0.129,38.539,-0.129,38.539	sha1:0a12013d5ac1
+ine_entidad_poblacion:03047000101	Calp				0.045,38.645,0.045,38.645	sha1:d0627292a7ea
+ine_entidad_poblacion:03049000101	Callosa de Segura				-0.879,38.122,-0.879,38.122	sha1:f06f303be4b4
+ine_entidad_poblacion:03050000204	el Campello				-0.398,38.426,-0.398,38.426	sha1:23d21cf41d46
+ine_entidad_poblacion:03059000202	Crevillent				-0.810,38.249,-0.810,38.249	sha1:eb2febb3735f
+ine_entidad_poblacion:03063000101	Dénia				0.106,38.841,0.106,38.841	sha1:5edc76a366ea
+ine_entidad_poblacion:03065001101	Elx/Elche				-0.699,38.265,-0.699,38.265	sha1:4916d1b3e14b
+ine_entidad_poblacion:03066000101	Elda				-0.797,38.480,-0.797,38.480	sha1:ba42854aeaf6
+ine_entidad_poblacion:03076000103	Guardamar del Segura				-0.654,38.090,-0.654,38.090	sha1:d22d52d295f8
+ine_entidad_poblacion:03079000101	Ibi				-0.573,38.627,-0.573,38.627	sha1:cdaf3455e5b3
+ine_entidad_poblacion:03082000214	Xàbia/Jávea				0.164,38.789,0.164,38.789	sha1:3666434d4860
+ine_entidad_poblacion:03089000401	Monòver/Monóvar				-0.839,38.437,-0.839,38.437	sha1:2dde9ac2673b
+ine_entidad_poblacion:03090000114	Mutxamel				-0.444,38.415,-0.444,38.415	sha1:6d78b403db66
+ine_entidad_poblacion:03093000202	Novelda				-0.765,38.386,-0.765,38.386	sha1:f9f26b01330a
+ine_entidad_poblacion:03099002102	Orihuela				-0.950,38.086,-0.950,38.086	sha1:788007995f43
+ine_entidad_poblacion:03104000103	Petrer				-0.771,38.485,-0.771,38.485	sha1:dbac4a5eb185
+ine_entidad_poblacion:03113000101	Urbanización Ciudad Quesada				-0.716,38.061,-0.716,38.061	sha1:cd1370581b18
+ine_entidad_poblacion:03119000108	Sant Joan d'Alacant				-0.436,38.401,-0.436,38.401	sha1:1c00b2ec0b9e
+ine_entidad_poblacion:03121000101	Urbanització El Gran Alacant				-0.541,38.235,-0.541,38.235	sha1:23d94a81ce5c
+ine_entidad_poblacion:03121000106	Santa Pola				-0.556,38.190,-0.556,38.190	sha1:dc1163b78fe4
+ine_entidad_poblacion:03122000605	Sant Vicent del Raspeig/San Vicente del Raspeig				-0.522,38.396,-0.522,38.396	sha1:fd88f83fd12a
+ine_entidad_poblacion:03133000206	Torrevieja				-0.683,37.978,-0.683,37.978	sha1:3df9dafca012
+ine_entidad_poblacion:03139000399	Torres				-0.203,38.519,-0.203,38.519	sha1:d14e14d15b0e
+ine_entidad_poblacion:03139000401	la Vila Joiosa/Villajoyosa				-0.233,38.505,-0.233,38.505	sha1:781ca6c59275
+ine_entidad_poblacion:03140000510	Villena				-0.863,38.631,-0.863,38.631	sha1:7581cb53dc3a
+ine_entidad_poblacion:03902000103	Pilar de la Horadada				-0.793,37.864,-0.793,37.864	sha1:cb7614dbca93
+ine_entidad_poblacion:04003000101	Adra				-3.015,36.749,-3.015,36.749	sha1:faefa87b0907
+ine_entidad_poblacion:04013000101	Almería				-2.468,36.840,-2.468,36.840	sha1:3c0af868e9fd
+ine_entidad_poblacion:04013001501	Retamar				-2.313,36.832,-2.313,36.832	sha1:b58027efa735
+ine_entidad_poblacion:04049000101	Garrucha				-1.822,37.179,-1.822,37.179	sha1:007d9bbdbc04
+ine_entidad_poblacion:04053100201	Huércal-Overa				-1.944,37.391,-1.944,37.391	sha1:2d92cabe5b46
+ine_entidad_poblacion:04079000101	Aguadulce				-2.571,36.815,-2.571,36.815	sha1:39f62ccf4a20
+ine_entidad_poblacion:04079000301	Campillo del Moro				-2.587,36.809,-2.587,36.809	sha1:39ce20d149af
+ine_entidad_poblacion:04079000601	El Parador de las Hortichuelas				-2.599,36.804,-2.599,36.804	sha1:a972975582c3
+ine_entidad_poblacion:04079001001	Roquetas de Mar				-2.615,36.764,-2.615,36.764	sha1:3ed8632ed551
+ine_entidad_poblacion:04100000302	Vera				-1.868,37.247,-1.868,37.247	sha1:3f7654583e6f
+ine_entidad_poblacion:04102000601	La Gangosa				-2.618,36.805,-2.618,36.805	sha1:4fde07922310
+ine_entidad_poblacion:04902000101	Almerimar				-2.786,36.697,-2.786,36.697	sha1:409b5c8ec468
+ine_entidad_poblacion:04902000301	El Ejido				-2.813,36.775,-2.813,36.775	sha1:566fb0ca2eb8
+ine_entidad_poblacion:05019000301	Ávila				-4.700,40.657,-4.700,40.657	sha1:8bb318c5d886
+ine_entidad_poblacion:06015000402	Badajoz				-6.970,38.879,-6.970,38.879	sha1:5cb5f74a2e00
+ine_entidad_poblacion:06044000201	Don Benito				-5.862,38.954,-5.862,38.954	sha1:f5067582d7a3
+ine_entidad_poblacion:06083001201	Mérida				-6.346,38.917,-6.346,38.917	sha1:878992a852c2
+ine_entidad_poblacion:06088000301	Montijo				-6.617,38.908,-6.617,38.908	sha1:5b3c8518f51f
+ine_entidad_poblacion:06149000301	Villafranca de los Barros				-6.339,38.562,-6.339,38.562	sha1:d87a3b9f2b36
+ine_entidad_poblacion:06153000501	Villanueva de la Serena				-5.801,38.974,-5.801,38.974	sha1:692435b3e012
+ine_entidad_poblacion:06158000501	Zafra				-6.419,38.426,-6.419,38.426	sha1:6cadb1ef1569
+ine_entidad_poblacion:07011001201	Santa Ponça				2.467,39.506,2.467,39.506	sha1:997d9ca39b18
+ine_entidad_poblacion:07015000301	Ciutadella				3.835,40.001,3.835,40.001	sha1:cd11f345dc87
+ine_entidad_poblacion:07022000301	Felanitx				3.149,39.469,3.149,39.469	sha1:b975da90fd37
+ine_entidad_poblacion:07026000101	Ibiza				1.438,38.907,1.438,38.907	sha1:ffbaf644d0c8
+ine_entidad_poblacion:07027000101	Inca				2.910,39.721,2.910,39.721	sha1:3bd2d51e1eb8
+ine_entidad_poblacion:07031000101	s'Arenal				2.756,39.500,2.756,39.500	sha1:a4fb8fbb54de
+ine_entidad_poblacion:07031000301	Llucmajor				2.892,39.491,2.892,39.491	sha1:ac737761a230
+ine_entidad_poblacion:07032001001	Maó				4.264,39.890,4.264,39.890	sha1:bbf53230fe93
+ine_entidad_poblacion:07033000601	Manacor				3.208,39.569,3.208,39.569	sha1:3d4f4563dc6b
+ine_entidad_poblacion:07040000601	es Coll d'en Rabassa				2.697,39.551,2.697,39.551	sha1:41750e12fe95
+ine_entidad_poblacion:07040001401	Sant Agustí				2.598,39.553,2.598,39.553	sha1:82a88df9d804
+ine_entidad_poblacion:07040001904	Son Rapinya				2.618,39.587,2.618,39.587	sha1:950b07781179
+ine_entidad_poblacion:07044000101	Sa Pobla				3.025,39.770,3.025,39.770	sha1:ebe15a7d42d9
+ine_entidad_poblacion:07046000201	Sant Antoni de Portmany				1.300,38.979,1.300,38.979	sha1:4636c63a4829
+ine_entidad_poblacion:07054000415	Santa Eulària des Riu				1.533,38.985,1.533,38.985	sha1:c242b2f5033b
+ine_entidad_poblacion:08015000101	Badalona				2.248,41.450,2.248,41.450	sha1:74fdc4526646
+ine_entidad_poblacion:08019000101	Barcelona				2.177,41.382,2.177,41.382	sha1:d07b8ef3bf2f
+ine_entidad_poblacion:08022000101	Berga				1.846,42.104,1.846,42.104	sha1:3cd08fe3b053
+ine_entidad_poblacion:08041000201	Barriada Nova				2.281,41.619,2.281,41.619	sha1:3e77b836cf85
+ine_entidad_poblacion:08056000101	Castelldefels				1.977,41.280,1.977,41.280	sha1:7219ce999556
+ine_entidad_poblacion:08073000301	Cornellà de Llobregat				2.070,41.355,2.070,41.355	sha1:6957e746cb23
+ine_entidad_poblacion:08077000101	Esplugues de Llobregat				2.089,41.378,2.089,41.378	sha1:5cebe97ad6d7
+ine_entidad_poblacion:08089000401	Gavà				1.999,41.304,1.999,41.304	sha1:5992cf08c167
+ine_entidad_poblacion:08101000101	L'Hospitalet de Llobregat				2.100,41.359,2.100,41.359	sha1:2e4bfc579bb0
+ine_entidad_poblacion:08123000101	Molins de Rei				2.016,41.414,2.016,41.414	sha1:a7249618df48
+ine_entidad_poblacion:08125000201	Montcada				2.187,41.480,2.187,41.480	sha1:6a7cb44d97be
+ine_entidad_poblacion:08125000301	Mas Rampinyo				2.185,41.493,2.185,41.493	sha1:31670ef166b1
+ine_entidad_poblacion:08159000801	L'Eixample				2.224,41.562,2.224,41.562	sha1:d0b61126652e
+ine_entidad_poblacion:08169000101	El Prat de Llobregat				2.093,41.331,2.093,41.331	sha1:457c65123dd4
+ine_entidad_poblacion:08187000301	Sabadell				2.109,41.546,2.109,41.546	sha1:d0ffa1f22b4c
+ine_entidad_poblacion:08200000101	Sant Boi de Llobregat				2.043,41.348,2.043,41.348	sha1:2e8c14669781
+ine_entidad_poblacion:08205000201	Mira-Sol				2.053,41.468,2.053,41.468	sha1:2869e6b23d85
+ine_entidad_poblacion:08211000101	Sant Feliu de Llobregat				2.045,41.381,2.045,41.381	sha1:08b7491430e9
+ine_entidad_poblacion:08217000101	Sant Joan Despí				2.055,41.368,2.055,41.368	sha1:364d1f72ca4b
+ine_entidad_poblacion:08221000101	Sant Just Desvern				2.076,41.386,2.076,41.386	sha1:6136f3de1555
+ine_entidad_poblacion:08231000401	Les Roquetes				1.746,41.228,1.746,41.228	sha1:3501eb9b9359
+ine_entidad_poblacion:08270000301	Sitges				1.812,41.235,1.812,41.235	sha1:3cba6b978561
+ine_entidad_poblacion:08298000101	Vich				2.255,41.930,2.255,41.930	sha1:4e323837fa4f
+ine_entidad_poblacion:08301000101	Viladecans				2.020,41.316,2.020,41.316	sha1:a4c4fb9b1693
+ine_entidad_poblacion:08307000101	Vilanova i la Geltrú				1.726,41.224,1.726,41.224	sha1:9c6af69ebe41
+ine_entidad_poblacion:09018000201	Aranda de Duero				-3.690,41.670,-3.690,41.670	sha1:ffcb5b742552
+ine_entidad_poblacion:09059000101	Burgos				-3.702,42.341,-3.702,42.341	sha1:bbe78f0c21b1
+ine_entidad_poblacion:09219001101	Miranda de Ebro				-2.952,42.683,-2.952,42.683	sha1:10ca1743bb25
+ine_entidad_poblacion:10037000101	Cáceres				-6.372,39.475,-6.372,39.475	sha1:f9c11bb06074
+ine_entidad_poblacion:10067000101	Coria				-6.535,39.983,-6.535,39.983	sha1:91e41e9f8a88
+ine_entidad_poblacion:10131000101	Navalmoral de la Mata				-5.541,39.892,-5.541,39.892	sha1:c2cdd96136c0
+ine_entidad_poblacion:10148000101	Plasencia				-6.090,40.030,-6.090,40.030	sha1:61cefbf35dab
+ine_entidad_poblacion:11004000101	Algeciras				-5.448,36.132,-5.448,36.132	sha1:3da0a279d089
+ine_entidad_poblacion:11007000101	Barbate				-5.919,36.193,-5.919,36.193	sha1:8b8d103b07a5
+ine_entidad_poblacion:11008000101	Los Barrios				-5.493,36.186,-5.493,36.186	sha1:0705c990f691
+ine_entidad_poblacion:11012000101	Cádiz				-6.293,36.530,-6.293,36.530	sha1:e35f38ab1e16
+ine_entidad_poblacion:11014000301	Conil de la Frontera				-6.088,36.277,-6.088,36.277	sha1:f303ccf29261
+ine_entidad_poblacion:11015000401	Chiclana de la Frontera				-6.149,36.420,-6.149,36.420	sha1:7fc0e1ef179c
+ine_entidad_poblacion:11015000499	Chiclana de la Frontera				-6.149,36.420,-6.149,36.420	sha1:9c5441623e57
+ine_entidad_poblacion:11016000101	Chipiona				-6.436,36.741,-6.436,36.741	sha1:c477e9bc3dff
+ine_entidad_poblacion:11020001401	Jerez de la Frontera				-6.138,36.683,-6.138,36.683	sha1:dd72653be810
+ine_entidad_poblacion:11022000101	La Línea de la Concepción				-5.351,36.160,-5.351,36.160	sha1:03594b227f61
+ine_entidad_poblacion:11023000901	Medina Sidonia				-5.928,36.456,-5.928,36.456	sha1:0c7e5bfe8fae
+ine_entidad_poblacion:11027001401	El Puerto de Santa María				-6.225,36.600,-6.225,36.600	sha1:55fcd29d88d0
+ine_entidad_poblacion:11027002716	Costa Oeste				-6.261,36.596,-6.261,36.596	sha1:853764d89ffe
+ine_entidad_poblacion:11028000301	Puerto Real				-6.192,36.529,-6.192,36.529	sha1:726d2ecff8fa
+ine_entidad_poblacion:11030000401	Rota				-6.358,36.617,-6.358,36.617	sha1:d1db101aa68f
+ine_entidad_poblacion:11031000201	San Fernando				-6.199,36.465,-6.199,36.465	sha1:ce0a3b3f7f72
+ine_entidad_poblacion:11032000701	Sanlúcar de Barrameda				-6.355,36.776,-6.355,36.776	sha1:a7eadade93aa
+ine_entidad_poblacion:11033000701	San Roque				-5.392,36.210,-5.392,36.210	sha1:ae5d3674d9d0
+ine_entidad_poblacion:11035001801	Tarifa				-5.602,36.012,-5.602,36.012	sha1:45f6d695a52d
+ine_entidad_poblacion:11038000101	Ubrique				-5.443,36.677,-5.443,36.677	sha1:cde27498a775
+ine_entidad_poblacion:11041000301	Villamartín				-5.641,36.861,-5.641,36.861	sha1:b037de4522d2
+ine_entidad_poblacion:12009000101	Almassora				-0.063,39.945,-0.063,39.945	sha1:0e0cc5231326
+ine_entidad_poblacion:12027000101	Benicarló				0.423,40.418,0.423,40.418	sha1:d5f37ac4659f
+ine_entidad_poblacion:12032000301	Borriana/Burriana				-0.084,39.890,-0.084,39.890	sha1:1fba8a703ebc
+ine_entidad_poblacion:12040000101	Castellón de la Plana				-0.038,39.986,-0.038,39.986	sha1:c9f842de496a
+ine_entidad_poblacion:12040000102	el Grau de Castelló				0.014,39.976,0.014,39.976	sha1:bbf0b1da03cd
+ine_entidad_poblacion:12040000199	Castelló de la Plana				-0.038,39.986,-0.038,39.986	sha1:743970ae4667
+ine_entidad_poblacion:12082000201	Nules				-0.155,39.853,-0.155,39.853	sha1:e342842cbf78
+ine_entidad_poblacion:12084000901	Onda				-0.264,39.963,-0.264,39.963	sha1:f5abceb7cd4e
+ine_entidad_poblacion:12126000201	la Vall d'Uixó				-0.232,39.824,-0.232,39.824	sha1:8a14072cf5f8
+ine_entidad_poblacion:12135000501	Villarreal				-0.101,39.937,-0.101,39.937	sha1:e0cff909e4bd
+ine_entidad_poblacion:12138000101	Vinaròs				0.475,40.471,0.475,40.471	sha1:e6452457b2a8
+ine_entidad_poblacion:13005000201	Alcázar de San Juan				-3.211,39.389,-3.211,39.389	sha1:5b56038b404f
+ine_entidad_poblacion:13023000101	Bolaños de Calatrava				-3.667,38.906,-3.667,38.906	sha1:351d54780044
+ine_entidad_poblacion:13028000201	Campo de Criptana				-3.125,39.405,-3.125,39.405	sha1:034107ec589a
+ine_entidad_poblacion:13039000101	Daimiel				-3.612,39.069,-3.612,39.069	sha1:99238b3e872c
+ine_entidad_poblacion:13053000301	Manzanares				-3.372,38.996,-3.372,38.996	sha1:bb26cb73c2da
+ine_entidad_poblacion:13056000101	Miguelturra				-3.889,38.965,-3.889,38.965	sha1:9dbe389b651b
+ine_entidad_poblacion:13071000401	Puertollano				-4.111,38.687,-4.111,38.687	sha1:370a48f3b269
+ine_entidad_poblacion:13078000101	Socuéllamos				-2.793,39.286,-2.793,39.286	sha1:6de2ee952562
+ine_entidad_poblacion:13079000101	La Solana				-3.239,38.942,-3.239,38.942	sha1:c5572cc46ae4
+ine_entidad_poblacion:13082000201	Tomelloso				-3.022,39.159,-3.022,39.159	sha1:47341b327162
+ine_entidad_poblacion:13087000102	Valdepeñas				-3.385,38.760,-3.385,38.760	sha1:473f0379946a
+ine_entidad_poblacion:14002000101	Aguilar de la Frontera				-4.656,37.515,-4.656,37.515	sha1:aaf93c95bfe7
+ine_entidad_poblacion:14007000301	Baena				-4.326,37.614,-4.326,37.614	sha1:f00c15b68e24
+ine_entidad_poblacion:14013000501	Cabra				-4.442,37.473,-4.442,37.473	sha1:6a20ce2f905e
+ine_entidad_poblacion:14038000901	Lucena				-4.486,37.409,-4.486,37.409	sha1:383663816230
+ine_entidad_poblacion:14049000901	Palma del Río				-5.284,37.702,-5.284,37.702	sha1:74f30c325d3a
+ine_entidad_poblacion:14052000301	Peñarroya-Pueblonuevo				-5.269,38.300,-5.269,38.300	sha1:c029f29aae5a
+ine_entidad_poblacion:14054000101	Pozoblanco				-4.848,38.377,-4.848,38.377	sha1:7867026a8aa4
+ine_entidad_poblacion:14055002001	Priego de Córdoba				-4.195,37.439,-4.195,37.439	sha1:5dea78a6c21d
+ine_entidad_poblacion:14056001201	Puente Genil				-4.779,37.388,-4.779,37.388	sha1:af8cc2620692
+ine_entidad_poblacion:15002041101	O Milladoiro				-8.577,42.845,-8.577,42.845	sha1:d0cd1a56daf7
+ine_entidad_poblacion:15005020101	A Baiuca				-8.505,43.305,-8.505,43.305	sha1:9df3a6193e4b
+ine_entidad_poblacion:15009000101	Betanzos				-8.212,43.281,-8.212,43.281	sha1:af5c5dafa691
+ine_entidad_poblacion:15019070301	Carballo				-8.689,43.213,-8.689,43.213	sha1:53f8464c0c78
+ine_entidad_poblacion:15030000101	La Coruña				-8.396,43.371,-8.396,43.371	sha1:9a160c976f49
+ine_entidad_poblacion:15036000101	Ferrol				-8.233,43.485,-8.233,43.485	sha1:efd751290c6a
+ine_entidad_poblacion:15054000101	Narón				-8.192,43.501,-8.192,43.501	sha1:340fc90a65d8
+ine_entidad_poblacion:15073090801	Santa Uxía de Ribeira				-8.993,42.555,-8.993,42.555	sha1:bfe0c1ab6d4f
+ine_entidad_poblacion:15078000101	Santiago de Compostela				-8.546,42.880,-8.546,42.880	sha1:a85ce21c7318
+ine_entidad_poblacion:16078000301	Cuenca				-2.130,40.078,-2.130,40.078	sha1:8658511e314d
+ine_entidad_poblacion:16203000101	Tarancón				-3.004,40.013,-3.004,40.013	sha1:4ec2eba5d1d6
+ine_entidad_poblacion:17079000501	Gerona				2.825,41.983,2.825,41.983	sha1:f09219aa7223
+ine_entidad_poblacion:17152000801	Roses				3.175,42.263,3.175,42.263	sha1:85dcb810c9a3
+ine_entidad_poblacion:18003000101	Albolote				-3.657,37.231,-3.657,37.231	sha1:30e82f18ac81
+ine_entidad_poblacion:18017000101	Almuñécar				-3.691,36.734,-3.691,36.734	sha1:acf2212ff62a
+ine_entidad_poblacion:18021000101	Armilla				-3.628,37.143,-3.628,37.143	sha1:32e1f93fef2a
+ine_entidad_poblacion:18022000101	Atarfe				-3.687,37.223,-3.687,37.223	sha1:862535c51c14
+ine_entidad_poblacion:18023000301	Baza				-2.774,37.491,-2.774,37.491	sha1:164aec7c691f
+ine_entidad_poblacion:18062000101	Churriana de la Vega				-3.646,37.148,-3.646,37.148	sha1:e655f214fa5b
+ine_entidad_poblacion:18087000401	Granada				-3.599,37.174,-3.599,37.174	sha1:74a065372e27
+ine_entidad_poblacion:18089000501	Guadix				-3.135,37.301,-3.135,37.301	sha1:0dc04a560a1e
+ine_entidad_poblacion:18101000101	Huétor Vega				-3.570,37.146,-3.570,37.146	sha1:fad1535c80b7
+ine_entidad_poblacion:18122000501	Loja				-4.150,37.166,-4.150,37.166	sha1:5824375e3418
+ine_entidad_poblacion:18127000101	Maracena				-3.633,37.208,-3.633,37.208	sha1:b9e6f59ec593
+ine_entidad_poblacion:18140000301	Motril				-3.520,36.745,-3.520,36.745	sha1:af379a39c1b5
+ine_entidad_poblacion:18145000101	Ogíjares				-3.607,37.120,-3.607,37.120	sha1:c6132b938960
+ine_entidad_poblacion:18153000101	Peligros				-3.629,37.231,-3.629,37.231	sha1:ccdf4592ce9a
+ine_entidad_poblacion:18175000301	Santa Fe				-3.718,37.190,-3.718,37.190	sha1:d73befa3bb53
+ine_entidad_poblacion:18193000301	La Zubia				-3.585,37.121,-3.585,37.121	sha1:0dd1549afa6c
+ine_entidad_poblacion:19024000101	Alovera				-3.248,40.595,-3.248,40.595	sha1:f244c835f4eb
+ine_entidad_poblacion:19046000101	Azuqueca de Henares				-3.268,40.565,-3.268,40.565	sha1:9a352b709b0b
+ine_entidad_poblacion:19058000101	Cabanillas del Campo				-3.233,40.636,-3.233,40.636	sha1:86d3c73d5184
+ine_entidad_poblacion:19130000101	Guadalajara				-3.167,40.634,-3.167,40.634	sha1:d69d96dea14b
+ine_entidad_poblacion:20009000101	Andoain				-2.020,43.219,-2.020,43.219	sha1:82f87e91a795
+ine_entidad_poblacion:20017000201	Azkoitia				-2.312,43.178,-2.312,43.178	sha1:d64418212543
+ine_entidad_poblacion:20018000101	Azpeitia				-2.266,43.184,-2.266,43.184	sha1:0a46200c14af
+ine_entidad_poblacion:20019000401	Beasain				-2.196,43.047,-2.196,43.047	sha1:96f890610a62
+ine_entidad_poblacion:20030000301	Éibar				-2.473,43.185,-2.473,43.185	sha1:2036352d4a32
+ine_entidad_poblacion:20032000201	Elgoibar				-2.417,43.214,-2.417,43.214	sha1:a8582379b5d6
+ine_entidad_poblacion:20040000502	Hernani				-1.976,43.265,-1.976,43.265	sha1:2dc16120b526
+ine_entidad_poblacion:20045000201	Irun				-1.789,43.338,-1.789,43.338	sha1:6cc0dd24234e
+ine_entidad_poblacion:20055000401	Arrasate/Mondragón				-2.490,43.066,-2.490,43.066	sha1:98d83a711553
+ine_entidad_poblacion:20067000101	Rentería				-1.899,43.313,-1.899,43.313	sha1:5421e89d40d3
+ine_entidad_poblacion:20069000501	Donostia/San Sebastián				-1.986,43.322,-1.986,43.322	sha1:e8b12f7993f3
+ine_entidad_poblacion:20071000801	Tolosa				-2.072,43.138,-2.072,43.138	sha1:f82e64917ab4
+ine_entidad_poblacion:20074000701	Bergara				-2.413,43.117,-2.413,43.117	sha1:0a828c2fbcb0
+ine_entidad_poblacion:20076000101	Ordizia				-2.179,43.054,-2.179,43.054	sha1:83f3ef1355bc
+ine_entidad_poblacion:20079000401	Zarauz				-2.175,43.285,-2.175,43.285	sha1:13429d300e00
+ine_entidad_poblacion:20902000101	Lasarte-Oria				-2.020,43.268,-2.020,43.268	sha1:33ba01a4983f
+ine_entidad_poblacion:21002000101	Aljaraque				-7.022,37.271,-7.022,37.271	sha1:baf7df734f7b
+ine_entidad_poblacion:21005000101	Almonte				-6.518,37.262,-6.518,37.262	sha1:71e5a8dc0ca2
+ine_entidad_poblacion:21010000101	Ayamonte				-7.409,37.214,-7.409,37.214	sha1:df21836548ad
+ine_entidad_poblacion:21013000101	Bollullos Par del Condado				-6.535,37.336,-6.535,37.336	sha1:007d01b50aaf
+ine_entidad_poblacion:21021000101	Cartaya				-7.155,37.283,-7.155,37.283	sha1:718fba57239c
+ine_entidad_poblacion:21035000101	Gibraleón				-6.970,37.375,-6.970,37.375	sha1:0b3b6c92cba7
+ine_entidad_poblacion:21041000101	Huelva				-6.950,37.257,-6.950,37.257	sha1:ed21e72a4303
+ine_entidad_poblacion:21042000301	Isla Cristina				-7.325,37.199,-7.325,37.199	sha1:c037fe8eade5
+ine_entidad_poblacion:21044000401	Lepe				-7.203,37.254,-7.203,37.254	sha1:1eac6fa63a68
+ine_entidad_poblacion:21050000301	Moguer				-6.839,37.275,-6.839,37.275	sha1:58700a966372
+ine_entidad_poblacion:21054000101	La Palma del Condado				-6.553,37.388,-6.553,37.388	sha1:18142f6ef291
+ine_entidad_poblacion:21060000201	Punta Umbría				-6.967,37.182,-6.967,37.182	sha1:e41d7b9da327
+ine_entidad_poblacion:21072000101	Valverde del Camino				-6.753,37.573,-6.753,37.573	sha1:da9b617e7f9f
+ine_entidad_poblacion:22048000101	Barbastro				0.123,42.037,0.123,42.037	sha1:c682f538b5e3
+ine_entidad_poblacion:22112000101	Fraga				0.352,41.521,0.352,41.521	sha1:b76f6fea4928
+ine_entidad_poblacion:22125000801	Huesca				-0.409,42.141,-0.409,42.141	sha1:5d37c4d3047a
+ine_entidad_poblacion:22130002101	Jaca				-0.550,42.569,-0.550,42.569	sha1:cf5bf5291216
+ine_entidad_poblacion:22158000301	Monzón				0.192,41.911,0.192,41.911	sha1:0857e8d114a4
+ine_entidad_poblacion:23002000101	Alcalá la Real				-3.925,37.463,-3.925,37.463	sha1:60e18f017bc4
+ine_entidad_poblacion:23005000101	Andújar				-4.054,38.037,-4.054,38.037	sha1:fc30e2a6fe8e
+ine_entidad_poblacion:23009000201	Baeza				-3.470,37.994,-3.470,37.994	sha1:59d2dc1b2924
+ine_entidad_poblacion:23010000101	Bailén				-3.775,38.096,-3.775,38.096	sha1:415a4e433a53
+ine_entidad_poblacion:23024000101	La Carolina				-3.615,38.274,-3.615,38.274	sha1:496a972beb56
+ine_entidad_poblacion:23050000901	Ciudad de Jaén				-3.791,37.765,-3.791,37.765	sha1:28788966b68b
+ine_entidad_poblacion:23053000101	Jódar				-3.353,37.844,-3.353,37.844	sha1:cc5679852468
+ine_entidad_poblacion:23055000501	Linares				-3.636,38.094,-3.636,38.094	sha1:c6abccc9288a
+ine_entidad_poblacion:23058000101	Mancha Real				-3.613,37.786,-3.613,37.786	sha1:1cd812087e1f
+ine_entidad_poblacion:23060000501	Martos				-3.966,37.723,-3.966,37.723	sha1:e9e9dc3fa5b9
+ine_entidad_poblacion:23061000301	Mengíbar				-3.809,37.968,-3.809,37.968	sha1:d91245ff83db
+ine_entidad_poblacion:23086000701	Torredelcampo				-3.897,37.770,-3.897,37.770	sha1:a3acde17087f
+ine_entidad_poblacion:23087000401	Torredonjimeno				-3.959,37.766,-3.959,37.766	sha1:d093ba2d9b20
+ine_entidad_poblacion:23092000501	Úbeda				-3.368,38.008,-3.368,38.008	sha1:331f20dae9f7
+ine_entidad_poblacion:24089000201	León				-5.574,42.598,-5.574,42.598	sha1:f2ea76c84737
+ine_entidad_poblacion:24115002102	Ponferrada				-6.591,42.545,-6.591,42.545	sha1:3a41386022e7
+ine_entidad_poblacion:24142000801	Trobajo del Camino				-5.608,42.596,-5.608,42.596	sha1:9e57e0289ef8
+ine_entidad_poblacion:25011000101	Alcarràs				0.524,41.563,0.524,41.563	sha1:ea8dd4134024
+ine_entidad_poblacion:25040000101	Balaguer				0.805,41.790,0.805,41.790	sha1:b0c75f81e113
+ine_entidad_poblacion:25120000601	Lérida				0.627,41.615,0.627,41.615	sha1:1db494e8d8d4
+ine_entidad_poblacion:25203000801	la Seu d'Urgell				1.462,42.358,1.462,42.358	sha1:c4bafaadbc73
+ine_entidad_poblacion:26018000101	Arnedo				-2.100,42.228,-2.100,42.228	sha1:b13d9d5cc43e
+ine_entidad_poblacion:26036000101	Calahorra				-1.965,42.304,-1.965,42.304	sha1:9da7d8a90999
+ine_entidad_poblacion:26071000101	Haro				-2.846,42.577,-2.846,42.577	sha1:a807ed541dde
+ine_entidad_poblacion:26084000101	Lardero				-2.463,42.428,-2.463,42.428	sha1:5b36bbb30803
+ine_entidad_poblacion:26089000201	Logroño				-2.439,42.466,-2.439,42.466	sha1:a269c9f5ebaa
+ine_entidad_poblacion:27028000101	Lugo				-7.556,43.010,-7.556,43.010	sha1:d85a40d5b016
+ine_entidad_poblacion:27031000101	Monforte de Lemos				-7.517,42.523,-7.517,42.523	sha1:b81eaab53332
+ine_entidad_poblacion:28004000101	El Álamo				-3.991,40.230,-3.991,40.230	sha1:0c0fe3f8a710
+ine_entidad_poblacion:28005000101	Alcalá de Henares				-3.365,40.482,-3.365,40.482	sha1:fc167b960a52
+ine_entidad_poblacion:28006000101	Alcobendas				-3.642,40.547,-3.642,40.547	sha1:712c7589c034
+ine_entidad_poblacion:28009000101	Algete				-3.498,40.596,-3.498,40.596	sha1:74436a72bf52
+ine_entidad_poblacion:28010000101	Alpedrete				-4.023,40.659,-4.023,40.659	sha1:98710268c32f
+ine_entidad_poblacion:28013000201	Aranjuez				-3.604,40.032,-3.604,40.032	sha1:2d4993340433
+ine_entidad_poblacion:28014000101	Arganda del Rey				-3.437,40.301,-3.437,40.301	sha1:ebfe748de608
+ine_entidad_poblacion:28015000201	Castañeras				-3.920,40.281,-3.920,40.281	sha1:150e1c7b18d4
+ine_entidad_poblacion:28022001701	Urbanizaciones Noroeste				-3.894,40.431,-3.894,40.431	sha1:59b22293f25c
+ine_entidad_poblacion:28040000101	Ciempozuelos				-3.618,40.159,-3.618,40.159	sha1:d55da7efe119
+ine_entidad_poblacion:28045000101	Colmenar Viejo				-3.766,40.659,-3.766,40.659	sha1:a972e49a91bf
+ine_entidad_poblacion:28047000101	Collado Villalba				-3.992,40.646,-3.992,40.646	sha1:e787ca4b4aa2
+ine_entidad_poblacion:28047000501	La Estación				-4.010,40.627,-4.010,40.627	sha1:317e745f3689
+ine_entidad_poblacion:28049000101	Coslada				-3.566,40.426,-3.566,40.426	sha1:93ecdfcddd3d
+ine_entidad_poblacion:28053000101	Daganzo de Arriba				-3.458,40.545,-3.458,40.545	sha1:004c3587408e
+ine_entidad_poblacion:28058000501	Loranca				-3.835,40.299,-3.835,40.299	sha1:73f7df666db5
+ine_entidad_poblacion:28061000801	Galapagar				-4.006,40.581,-4.006,40.581	sha1:fc96d20d7fd9
+ine_entidad_poblacion:28065000301	Getafe				-3.732,40.306,-3.732,40.306	sha1:3f7bcc1e2dca
+ine_entidad_poblacion:28065000701	El Bercial				-3.735,40.326,-3.735,40.326	sha1:f748e0969cc8
+ine_entidad_poblacion:28068000201	Guadarrama				-4.089,40.673,-4.089,40.673	sha1:dc909a607dc0
+ine_entidad_poblacion:28073000101	Humanes de Madrid				-3.829,40.251,-3.829,40.251	sha1:732ae6ff6970
+ine_entidad_poblacion:28074000101	Fortuna				-3.780,40.358,-3.780,40.358	sha1:1916f756f8d2
+ine_entidad_poblacion:28074000201	Leganés				-3.758,40.327,-3.758,40.327	sha1:4aa8d5ee7313
+ine_entidad_poblacion:28079000101	Madrid				-3.692,40.419,-3.692,40.419	sha1:56394fab0f0a
+ine_entidad_poblacion:28083000201	Meco				-3.324,40.553,-3.324,40.553	sha1:6e8e16b13251
+ine_entidad_poblacion:28084000101	Mejorada del Campo				-3.485,40.396,-3.485,40.396	sha1:cb822d62b4a5
+ine_entidad_poblacion:28090000101	Moralzarzal				-3.972,40.679,-3.972,40.679	sha1:0aeae3966a8a
+ine_entidad_poblacion:28092000101	Móstoles				-3.865,40.323,-3.865,40.323	sha1:5e9cb3647697
+ine_entidad_poblacion:28092000201	Parque Coimbra				-3.928,40.308,-3.928,40.308	sha1:b5acd5330e50
+ine_entidad_poblacion:28096000301	Navalcarnero				-4.015,40.291,-4.015,40.291	sha1:9645aaa0bda8
+ine_entidad_poblacion:28104000201	Paracuellos de Jarama				-3.532,40.505,-3.532,40.505	sha1:21e65753dad5
+ine_entidad_poblacion:28113000102	Pinto				-3.700,40.241,-3.700,40.241	sha1:ee9be9da27d4
+ine_entidad_poblacion:28115002301	Húmera-Somosaguas-Prado del Rey				-3.787,40.422,-3.787,40.422	sha1:60cf97d6a451
+ine_entidad_poblacion:28123000701	Vaciamadrid				-3.548,40.355,-3.548,40.355	sha1:ea3206712cf5
+ine_entidad_poblacion:28123001801	La Partija-Santa Mónica				-3.538,40.363,-3.538,40.363	sha1:c0a57eab9881
+ine_entidad_poblacion:28127001501	Las Matas-Pinar-Monte Rozas				-3.896,40.548,-3.896,40.548	sha1:9f4cf1d170bc
+ine_entidad_poblacion:28129000101	San Agustín del Guadalix				-3.616,40.678,-3.616,40.678	sha1:6a3fda0018cd
+ine_entidad_poblacion:28130000201	San Fernando de Henares				-3.535,40.425,-3.535,40.425	sha1:a5df98d941b1
+ine_entidad_poblacion:28131000201	San Lorenzo de El Escorial				-4.149,40.591,-4.149,40.591	sha1:dfe3638460e1
+ine_entidad_poblacion:28134000501	San Sebastián de los Reyes				-3.626,40.548,-3.626,40.548	sha1:a78acde20070
+ine_entidad_poblacion:28148000101	Torrejón de Ardoz				-3.480,40.459,-3.480,40.459	sha1:bfcd24c79d2a
+ine_entidad_poblacion:28167000101	Velilla de San Antonio				-3.488,40.367,-3.488,40.367	sha1:dd7efabdf718
+ine_entidad_poblacion:28176000401	Villanueva de la Cañada				-4.005,40.447,-4.005,40.447	sha1:b1d214f4a165
+ine_entidad_poblacion:28177000101	Villanueva del Pardillo				-3.964,40.491,-3.964,40.491	sha1:a267a178eb90
+ine_entidad_poblacion:29007000201	Alhaurín de la Torre				-4.566,36.662,-4.566,36.662	sha1:24466ef0be8e
+ine_entidad_poblacion:29007000701	Los Tomillares				-4.554,36.657,-4.554,36.657	sha1:4b7dd0f0b50f
+ine_entidad_poblacion:29008000101	Alhaurín el Grande				-4.692,36.642,-4.692,36.642	sha1:0eacaa652a5d
+ine_entidad_poblacion:29015000101	Antequera				-4.562,37.019,-4.562,37.019	sha1:4ab028932b53
+ine_entidad_poblacion:29025000101	Arroyo de la Miel-Benalmadena Costa				-4.538,36.588,-4.538,36.588	sha1:9b1536cdf737
+ine_entidad_poblacion:29038000502	Estación de Cártama				-4.611,36.736,-4.611,36.736	sha1:15dadeab6da5
+ine_entidad_poblacion:29042000101	Coín				-4.761,36.658,-4.761,36.658	sha1:9bbc94c94d30
+ine_entidad_poblacion:29054000101	Fuengirola				-4.627,36.537,-4.627,36.537	sha1:9a6a9fe692d3
+ine_entidad_poblacion:29067000201	Churriana				-4.510,36.669,-4.510,36.669	sha1:f312d408e058
+ine_entidad_poblacion:29067000502	Málaga				-4.415,36.720,-4.415,36.720	sha1:4665a7a6ba02
+ine_entidad_poblacion:29069000901	Marbella				-4.885,36.511,-4.885,36.511	sha1:c737b8eb457b
+ine_entidad_poblacion:29069001001	Nueva Andalucía				-4.975,36.501,-4.975,36.501	sha1:160d77be0f9c
+ine_entidad_poblacion:29069001307	San Pedro de Alcántara				-4.991,36.487,-4.991,36.487	sha1:1e277fdba73b
+ine_entidad_poblacion:29070000703	Las Lagunas				-4.640,36.542,-4.640,36.542	sha1:a831b0c562ee
+ine_entidad_poblacion:29070001604	Sitio de Calahonda				-4.711,36.495,-4.711,36.495	sha1:a529fb410cc4
+ine_entidad_poblacion:29075000303	Nerja				-3.877,36.745,-3.877,36.745	sha1:b1b123a06c35
+ine_entidad_poblacion:29082000201	La Cala del Moral				-4.304,36.717,-4.304,36.717	sha1:93dbe0ab70e7
+ine_entidad_poblacion:29082000301	Rincón de la Victoria				-4.285,36.716,-4.285,36.716	sha1:faf638a783dd
+ine_entidad_poblacion:29082000401	Torre de Benagalbón				-4.245,36.716,-4.245,36.716	sha1:b08b2682375f
+ine_entidad_poblacion:29084001301	Ronda				-5.165,36.737,-5.165,36.737	sha1:096906268c17
+ine_entidad_poblacion:29094000902	Torre del Mar				-4.096,36.740,-4.096,36.740	sha1:da4ffe8f3bbd
+ine_entidad_poblacion:29094001201	Vélez-Málaga				-4.104,36.781,-4.104,36.781	sha1:f12b42a3b266
+ine_entidad_poblacion:29901000106	Torremolinos				-4.508,36.621,-4.508,36.621	sha1:a97b12f13d45
+ine_entidad_poblacion:30005000101	Alcantarilla				-1.210,37.972,-1.210,37.972	sha1:10ee0b0c1887
+ine_entidad_poblacion:30008000101	Alhama de Murcia				-1.426,37.852,-1.426,37.852	sha1:63f79716bf8e
+ine_entidad_poblacion:30012000101	Bullas				-1.671,38.050,-1.671,38.050	sha1:af0654c32b30
+ine_entidad_poblacion:30015000401	Caravaca de la Cruz				-1.860,38.108,-1.860,38.108	sha1:f3c981ec36ce
+ine_entidad_poblacion:30016000103	Cartagena				-0.985,37.601,-0.985,37.601	sha1:95661eb7897e
+ine_entidad_poblacion:30016200201	Barrio de Peral				-0.988,37.627,-0.988,37.627	sha1:6ddc300ea037
+ine_entidad_poblacion:30016200301	San Antonio Abad				-0.997,37.617,-0.997,37.617	sha1:a1833aef16d8
+ine_entidad_poblacion:30017000801	Cehegín				-1.799,38.096,-1.799,38.096	sha1:c99f3e30fbdf
+ine_entidad_poblacion:30018000301	Ceutí				-1.274,38.078,-1.274,38.078	sha1:e048aeb1d260
+ine_entidad_poblacion:30019000601	Cieza				-1.428,38.237,-1.428,38.237	sha1:d47bbca089ce
+ine_entidad_poblacion:30022000801	Jumilla				-1.329,38.475,-1.329,38.475	sha1:6ae5f3d9578c
+ine_entidad_poblacion:30024000400	Lorca				-1.700,37.676,-1.700,37.676	sha1:3816345f0e3b
+ine_entidad_poblacion:30024000406	San Cristobal				-1.695,37.681,-1.695,37.681	sha1:05f88298cd79
+ine_entidad_poblacion:30024000407	San José				-1.704,37.668,-1.704,37.668	sha1:952befcdff7e
+ine_entidad_poblacion:30024000408	San Mateo				-1.700,37.673,-1.700,37.673	sha1:eae09867fd49
+ine_entidad_poblacion:30026001001	Mazarrón				-1.316,37.597,-1.316,37.597	sha1:04563ca683d3
+ine_entidad_poblacion:30026001301	Puerto de Mazarrón				-1.259,37.566,-1.259,37.566	sha1:f3a322c53a8e
+ine_entidad_poblacion:30027001101	Molina de Segura				-1.213,38.055,-1.213,38.055	sha1:6af77b2a8b05
+ine_entidad_poblacion:30029000901	Mula				-1.491,38.042,-1.491,38.042	sha1:be3ab00b963e
+ine_entidad_poblacion:30030000100	Murcia				-1.130,37.983,-1.130,37.983	sha1:9c1c4f003bcc
+ine_entidad_poblacion:30030000103	El Carmen				-1.131,37.978,-1.131,37.978	sha1:26c3c4e41527
+ine_entidad_poblacion:30030000105	Espinardo				-1.156,38.011,-1.156,38.011	sha1:b49859b205f9
+ine_entidad_poblacion:30030000108	Infante Juan Manuel				-1.124,37.979,-1.124,37.979	sha1:f27f79d07e27
+ine_entidad_poblacion:30030000124	Barrio de Santa María de Gracia				-1.140,37.996,-1.140,37.996	sha1:16ddaadd821b
+ine_entidad_poblacion:30030000125	Santiago el Mayor				-1.120,37.972,-1.120,37.972	sha1:4a3be1910dcd
+ine_entidad_poblacion:30030000126	Vista Alegre				-1.131,37.996,-1.131,37.996	sha1:d5f046c241e5
+ine_entidad_poblacion:30030001301	Sangonera la Verde o Ermita Nueva				-1.210,37.929,-1.210,37.929	sha1:fae3c174cca0
+ine_entidad_poblacion:30030001704	El Palmar				-1.163,37.935,-1.163,37.935	sha1:631fa14a3106
+ine_entidad_poblacion:30030020101	Alberca de las Torres				-1.141,37.940,-1.141,37.940	sha1:c6f9f4c87540
+ine_entidad_poblacion:30030100101	Cabezo de Torres				-1.121,38.025,-1.121,38.025	sha1:f355a035b0bd
+ine_entidad_poblacion:30030350703	Puente Tocinos				-1.105,37.992,-1.105,37.992	sha1:b5afd7536d57
+ine_entidad_poblacion:30033030201	Puerto Lumbreras				-1.809,37.561,-1.809,37.561	sha1:5b9cb68c7440
+ine_entidad_poblacion:30035000901	San Javier				-0.835,37.806,-0.835,37.806	sha1:819900e3019f
+ine_entidad_poblacion:30035001001	Santiago de la Ribera				-0.806,37.806,-0.806,37.806	sha1:e488532e16d8
+ine_entidad_poblacion:30036002501	San Pedro del Pinatar				-0.792,37.836,-0.792,37.836	sha1:2873f13cb0b9
+ine_entidad_poblacion:30037001301	Torre-Pacheco				-0.954,37.741,-0.954,37.741	sha1:71c93e60c76d
+ine_entidad_poblacion:30038001801	Las Torres de Cotillas				-1.240,38.028,-1.240,38.028	sha1:a23ad0d78c13
+ine_entidad_poblacion:30041030501	La Unión				-0.878,37.617,-0.878,37.617	sha1:0d41dd5a7794
+ine_entidad_poblacion:30043000401	Yecla				-1.117,38.613,-1.117,38.613	sha1:f64166a03222
+ine_entidad_poblacion:30901000301	Santomera				-1.049,38.062,-1.049,38.062	sha1:35d7b94f6693
+ine_entidad_poblacion:30902000101	Los Alcázares				-0.852,37.739,-0.852,37.739	sha1:9b52bf40ba14
+ine_entidad_poblacion:31016000201	Ansoáin/Antsoain				-1.639,42.834,-1.639,42.834	sha1:00de5e041cf4
+ine_entidad_poblacion:31023001001	Mutilva/Mutiloa				-1.618,42.789,-1.618,42.789	sha1:93d110e5b95a
+ine_entidad_poblacion:31060000101	Burlada/Burlata				-1.614,42.823,-1.614,42.823	sha1:bac69cd4215b
+ine_entidad_poblacion:31097000101	Estella-Lizarra				-2.031,42.670,-2.031,42.670	sha1:300bd75f70f1
+ine_entidad_poblacion:31201000201	Pamplona/Iruña				-1.644,42.819,-1.644,42.819	sha1:94885ce49546
+ine_entidad_poblacion:31227000101	Tafalla				-1.675,42.528,-1.675,42.528	sha1:a20adee20c33
+ine_entidad_poblacion:31232000101	Tudela				-1.606,42.064,-1.606,42.064	sha1:30e201c35323
+ine_entidad_poblacion:31901000101	Barañáin/Barañain				-1.684,42.805,-1.684,42.805	sha1:59882e22b92d
+ine_entidad_poblacion:31907000101	Zizur Mayor/Zizur Nagusia				-1.692,42.787,-1.692,42.787	sha1:ad9c6b7ae2bd
+ine_entidad_poblacion:32009020101	O Barco				-6.985,42.416,-6.985,42.416	sha1:8dd3a830d476
+ine_entidad_poblacion:32019050101	O Carballiño				-8.078,42.430,-8.078,42.430	sha1:4cb7e1fb4e8c
+ine_entidad_poblacion:32054000101	Ourense				-7.864,42.336,-7.864,42.336	sha1:780191088726
+ine_entidad_poblacion:32085140101	Verín				-7.437,41.938,-7.437,41.938	sha1:a318f628a06e
+ine_entidad_poblacion:33004010101	Avilés				-5.922,43.556,-5.922,43.556	sha1:cc8557332f50
+ine_entidad_poblacion:33024090101	Gijón/Xixón				-5.662,43.545,-5.662,43.545	sha1:e900cf9078e5
+ine_entidad_poblacion:33031000101	Llangréu/Langreo				-5.684,43.295,-5.684,43.295	sha1:7a0eec87ea63
+ine_entidad_poblacion:33037050101	Mieres del Camín				-5.773,43.249,-5.773,43.249	sha1:745c0b305bec
+ine_entidad_poblacion:33044190101	Oviedo/Uviéu				-5.845,43.361,-5.845,43.361	sha1:62870fbd9d71
+ine_entidad_poblacion:33044190601	La Corredoria				-5.824,43.385,-5.824,43.385	sha1:0f05367e57ec
+ine_entidad_poblacion:33066180301	Lugones/Llugones				-5.809,43.402,-5.809,43.402	sha1:998ddf7f0f2e
+ine_entidad_poblacion:33066220601	La Pola Siero				-5.661,43.393,-5.661,43.393	sha1:b758c846e25d
+ine_entidad_poblacion:34120000101	Palencia				-4.533,42.011,-4.533,42.011	sha1:fbc7a2b1a86b
+ine_entidad_poblacion:36024270701	Lalín				-8.117,42.661,-8.117,42.661	sha1:383019d90d87
+ine_entidad_poblacion:36026040101	Marín				-8.699,42.393,-8.699,42.393	sha1:2be473a7f952
+ine_entidad_poblacion:36038000101	Pontevedra				-8.647,42.432,-8.647,42.432	sha1:be9634a5a4d2
+ine_entidad_poblacion:36042230101	Ponteareas				-8.503,42.174,-8.503,42.174	sha1:66454b360080
+ine_entidad_poblacion:36057000201	Vigo				-8.727,42.236,-8.727,42.236	sha1:e121caec64a0
+ine_entidad_poblacion:36060120101	Vilagarcía				-8.764,42.597,-8.764,42.597	sha1:ac6bd414b1dc
+ine_entidad_poblacion:37046000101	Béjar				-5.773,40.388,-5.773,40.388	sha1:771b8c732ea1
+ine_entidad_poblacion:37107000301	Ciudad Rodrigo				-6.533,40.597,-6.533,40.597	sha1:147620244a92
+ine_entidad_poblacion:37274000201	Salamanca				-5.664,40.965,-5.664,40.965	sha1:52f491f24595
+ine_entidad_poblacion:37294000201	Santa Marta de Tormes				-5.631,40.949,-5.631,40.949	sha1:248a1b533b59
+ine_entidad_poblacion:39008000101	El Astillero				-3.819,43.400,-3.819,43.400	sha1:65ec0bd39d9a
+ine_entidad_poblacion:39016000701	Muriedas				-3.855,43.424,-3.855,43.424	sha1:07bb5a1b19fe
+ine_entidad_poblacion:39020000301	Castro-Urdiales				-3.218,43.384,-3.218,43.384	sha1:5895ec736941
+ine_entidad_poblacion:39035000501	Laredo				-3.414,43.410,-3.414,43.410	sha1:33b87a3a17a3
+ine_entidad_poblacion:39075000301	Peñacastillo				-3.864,43.448,-3.864,43.448	sha1:8e01456d7baf
+ine_entidad_poblacion:39075000401	San Román				-3.859,43.467,-3.859,43.467	sha1:df1596a8f061
+ine_entidad_poblacion:39075000501	Santander				-3.810,43.462,-3.810,43.462	sha1:644df888c964
+ine_entidad_poblacion:39079000301	Santoña				-3.456,43.445,-3.456,43.445	sha1:7c7378d6b41a
+ine_entidad_poblacion:39087000201	Campuzano				-4.060,43.339,-4.060,43.339	sha1:6c5e8de9e733
+ine_entidad_poblacion:39087000801	Torrelavega				-4.051,43.349,-4.051,43.349	sha1:8d6609763951
+ine_entidad_poblacion:41004000201	Alcalá de Guadaíra				-5.849,37.334,-5.849,37.334	sha1:0ef4f5f9266b
+ine_entidad_poblacion:41007000101	La Algaba				-6.014,37.462,-6.014,37.462	sha1:5d5862502ba3
+ine_entidad_poblacion:41011000101	Arahal				-5.545,37.262,-5.545,37.262	sha1:9d1fe4dfd559
+ine_entidad_poblacion:41016000101	Bollullos de la Mitación				-6.139,37.341,-6.139,37.341	sha1:74b0a01b15a9
+ine_entidad_poblacion:41017000101	Bormujos				-6.071,37.372,-6.071,37.372	sha1:43da9ecbf002
+ine_entidad_poblacion:41018000101	Brenes				-5.873,37.551,-5.873,37.551	sha1:115beb09cadf
+ine_entidad_poblacion:41020000101	Las Cabezas de San Juan				-5.940,36.982,-5.940,36.982	sha1:67a64797fb19
+ine_entidad_poblacion:41021000101	Camas				-6.033,37.401,-6.033,37.401	sha1:74fe2dd297fb
+ine_entidad_poblacion:41023000101	Cantillana				-5.826,37.609,-5.826,37.609	sha1:12b7a27dfddd
+ine_entidad_poblacion:41024000101	Carmona				-5.638,37.472,-5.638,37.472	sha1:1f2f41a306be
+ine_entidad_poblacion:41034000201	Coria del Río				-6.052,37.285,-6.052,37.285	sha1:eae07146bd6b
+ine_entidad_poblacion:41038000101	Dos Hermanas				-5.922,37.284,-5.922,37.284	sha1:32797cf3f5a5
+ine_entidad_poblacion:41038000501	Quinto				-5.934,37.339,-5.934,37.339	sha1:48f1592d8e28
+ine_entidad_poblacion:41039000401	Écija				-5.080,37.542,-5.080,37.542	sha1:cf248627e87a
+ine_entidad_poblacion:41047000101	Gines				-6.078,37.387,-6.078,37.387	sha1:48c3321f5fd1
+ine_entidad_poblacion:41053000501	Lebrija				-6.079,36.920,-6.079,36.920	sha1:7d86763879e4
+ine_entidad_poblacion:41055000301	Lora del Río				-5.531,37.655,-5.531,37.655	sha1:d919ae537d8b
+ine_entidad_poblacion:41058000301	Mairena del Alcor				-5.748,37.373,-5.748,37.373	sha1:fd8976411eb4
+ine_entidad_poblacion:41059000503	Mairena del Aljarafe				-6.065,37.345,-6.065,37.345	sha1:d869046d124a
+ine_entidad_poblacion:41060000501	Marchena				-5.416,37.330,-5.416,37.330	sha1:cf7c1062edd6
+ine_entidad_poblacion:41065000401	Morón de la Frontera				-5.452,37.122,-5.452,37.122	sha1:ef506d69441d
+ine_entidad_poblacion:41068000101	Osuna				-5.103,37.237,-5.103,37.237	sha1:cf9ca84c2e08
+ine_entidad_poblacion:41069000301	Los Palacios y Villafranca				-5.925,37.158,-5.925,37.158	sha1:8056b0236df2
+ine_entidad_poblacion:41075000101	Pilas				-6.302,37.301,-6.302,37.301	sha1:613713ccd60b
+ine_entidad_poblacion:41077000101	La Puebla de Cazalla				-5.311,37.222,-5.311,37.222	sha1:ca8d260ed821
+ine_entidad_poblacion:41079000401	La Puebla del Río				-6.063,37.268,-6.063,37.268	sha1:0d279ba7c0bb
+ine_entidad_poblacion:41081000601	La Rinconada				-5.979,37.488,-5.979,37.488	sha1:b4708e9c0053
+ine_entidad_poblacion:41081000701	San José de la Rinconada				-5.942,37.483,-5.942,37.483	sha1:7699e9a459a6
+ine_entidad_poblacion:41086000101	San Juan de Aznalfarache				-6.028,37.360,-6.028,37.360	sha1:7c9e0d6744ce
+ine_entidad_poblacion:41091000201	Sevilla				-5.994,37.389,-5.994,37.389	sha1:eadbe4067252
+ine_entidad_poblacion:41093000101	Tomares				-6.045,37.374,-6.045,37.374	sha1:3168ed65d2d5
+ine_entidad_poblacion:41095000602	Utrera				-5.781,37.183,-5.781,37.183	sha1:dce1a2cf5550
+ine_entidad_poblacion:41102000101	El Viso del Alcor				-5.719,37.388,-5.719,37.388	sha1:e518b3612366
+ine_entidad_poblacion:42173000401	Soria				-2.464,41.763,-2.464,41.763	sha1:a562ec1def00
+ine_entidad_poblacion:43037000401	Segur de Calafell				1.608,41.194,1.608,41.194	sha1:5233487783a2
+ine_entidad_poblacion:43148001007	Sant Pere I Sant Pau				1.253,41.139,1.253,41.139	sha1:0ec0d4091166
+ine_entidad_poblacion:44013000101	Alcañiz				-0.133,41.050,-0.133,41.050	sha1:0afe9d300650
+ine_entidad_poblacion:44216000801	Teruel				-1.108,40.344,-1.108,40.344	sha1:56fac4529675
+ine_entidad_poblacion:45066000101	Fuensalida				-4.209,40.053,-4.209,40.053	sha1:ee0363d64641
+ine_entidad_poblacion:45081000101	Illescas				-3.850,40.124,-3.850,40.124	sha1:5a49ff610ae0
+ine_entidad_poblacion:45081000801	El Señorío de Illescas				-3.827,40.154,-3.827,40.154	sha1:7f6de01d5174
+ine_entidad_poblacion:45087000101	Madridejos				-3.535,39.470,-3.535,39.470	sha1:ec45cf629b3f
+ine_entidad_poblacion:45106000101	Mora				-3.773,39.685,-3.773,39.685	sha1:19a7b540e24e
+ine_entidad_poblacion:45121000101	Ocaña				-3.501,39.958,-3.501,39.958	sha1:023b86bf9f77
+ine_entidad_poblacion:45142000101	Quintanar de la Orden				-3.044,39.591,-3.044,39.591	sha1:e33b6852b437
+ine_entidad_poblacion:45161000301	Seseña				-3.697,40.105,-3.697,40.105	sha1:4817674983c6
+ine_entidad_poblacion:45161000302	Urbanización el Quiñón				-3.670,40.128,-3.670,40.128	sha1:3d54210bf07f
+ine_entidad_poblacion:45163000201	Sonseca				-3.975,39.676,-3.975,39.676	sha1:36df332a2283
+ine_entidad_poblacion:45165000601	Talavera de la Reina				-4.833,39.958,-4.833,39.958	sha1:7898af987997
+ine_entidad_poblacion:45168000102	Polígono Santa María de Benquerencia				-3.948,39.867,-3.948,39.867	sha1:2ee0d773b079
+ine_entidad_poblacion:45168000103	Toledo				-4.025,39.856,-4.025,39.856	sha1:2ee0f01d0e28
+ine_entidad_poblacion:45173000101	Torrijos				-4.288,39.983,-4.288,39.983	sha1:8f9ca35370a3
+ine_entidad_poblacion:46005000101	Alaquàs				-0.461,39.457,-0.461,39.457	sha1:6cfdcf37ef0c
+ine_entidad_poblacion:46007000101	Albal				-0.413,39.397,-0.413,39.397	sha1:5ceba188b7c2
+ine_entidad_poblacion:46013000101	Alboraia/Alboraya				-0.350,39.501,-0.350,39.501	sha1:19e0f9535de4
+ine_entidad_poblacion:46015000101	Alcàsser				-0.445,39.370,-0.445,39.370	sha1:1b8ab86ca977
+ine_entidad_poblacion:46017000101	Alzira				-0.441,39.152,-0.441,39.152	sha1:e095b50a8bb6
+ine_entidad_poblacion:46019000101	l'Alcúdia				-0.507,39.194,-0.507,39.194	sha1:eb95db680027
+ine_entidad_poblacion:46021000101	Aldaia				-0.461,39.465,-0.461,39.465	sha1:8bba0895d575
+ine_entidad_poblacion:46022000101	Alfafar				-0.390,39.423,-0.390,39.423	sha1:d703bc015bea
+ine_entidad_poblacion:46029000101	Algemesí				-0.437,39.189,-0.437,39.189	sha1:63595c992668
+ine_entidad_poblacion:46031000101	Alginet				-0.470,39.262,-0.470,39.262	sha1:cecbaef1fdb2
+ine_entidad_poblacion:46051000101	Benaguasil				-0.585,39.593,-0.585,39.593	sha1:7b67549d5435
+ine_entidad_poblacion:46054000101	Benetússer				-0.398,39.424,-0.398,39.424	sha1:2c46903c7f05
+ine_entidad_poblacion:46060000101	Benifaió				-0.427,39.285,-0.427,39.285	sha1:f0aed7673a00
+ine_entidad_poblacion:46070000201	Bétera				-0.462,39.592,-0.462,39.592	sha1:aae2044d7de1
+ine_entidad_poblacion:46078000101	Burjassot				-0.411,39.509,-0.411,39.509	sha1:f4313860a434
+ine_entidad_poblacion:46081000201	Canals				-0.584,38.961,-0.584,38.961	sha1:3ba6e2b906f9
+ine_entidad_poblacion:46083000201	Carcaixent				-0.451,39.123,-0.451,39.123	sha1:1c0edf586725
+ine_entidad_poblacion:46085000101	Carlet				-0.520,39.226,-0.520,39.226	sha1:d608c96d362f
+ine_entidad_poblacion:46094000101	Catarroja				-0.404,39.403,-0.404,39.403	sha1:dc84656920f9
+ine_entidad_poblacion:46102000101	Quart de Poblet				-0.442,39.483,-0.442,39.483	sha1:006030f5429b
+ine_entidad_poblacion:46105000201	Cullera				-0.256,39.166,-0.256,39.166	sha1:5f13fe9f628d
+ine_entidad_poblacion:46110000101	Xirivella				-0.429,39.463,-0.429,39.463	sha1:09b14787539c
+ine_entidad_poblacion:46116000101	l'Eliana				-0.530,39.567,-0.530,39.567	sha1:77dfc89bb68f
+ine_entidad_poblacion:46131000101	Gandia				-0.180,38.967,-0.180,38.967	sha1:edb2d35b0f36
+ine_entidad_poblacion:46131000201	Grau i Platja				-0.163,38.999,-0.163,38.999	sha1:857d4bde54fb
+ine_entidad_poblacion:46145000601	Xàtiva				-0.520,38.990,-0.520,38.990	sha1:daa50508b219
+ine_entidad_poblacion:46147000109	Llíria				-0.595,39.625,-0.595,39.625	sha1:de8c945c3248
+ine_entidad_poblacion:46159000103	Manises				-0.457,39.493,-0.457,39.493	sha1:7b34c4554089
+ine_entidad_poblacion:46164000101	Massamagrell				-0.330,39.570,-0.330,39.570	sha1:bc852603a4be
+ine_entidad_poblacion:46165000101	Massanassa				-0.398,39.411,-0.398,39.411	sha1:af156f94394e
+ine_entidad_poblacion:46166000102	Meliana				-0.349,39.527,-0.349,39.527	sha1:438592d2e8c2
+ine_entidad_poblacion:46169000101	Mislata				-0.418,39.475,-0.418,39.475	sha1:9723b60f9786
+ine_entidad_poblacion:46171000202	Montcada/Moncada				-0.394,39.545,-0.394,39.545	sha1:8f37ce75e725
+ine_entidad_poblacion:46181000201	Oliva				-0.119,38.920,-0.119,38.920	sha1:9794abfad2b8
+ine_entidad_poblacion:46184000101	Ontinyent				-0.610,38.821,-0.610,38.821	sha1:516a4242b9bc
+ine_entidad_poblacion:46186000101	Paiporta				-0.418,39.429,-0.418,39.429	sha1:74b6cce4e439
+ine_entidad_poblacion:46190000101	Urbanització La Canyada				-0.488,39.525,-0.488,39.525	sha1:f3931a7e1d6e
+ine_entidad_poblacion:46190000201	La Coma				-0.432,39.524,-0.432,39.524	sha1:a4611167a2cb
+ine_entidad_poblacion:46190000301	Paterna				-0.439,39.501,-0.439,39.501	sha1:16385aba5903
+ine_entidad_poblacion:46193000101	Picanya				-0.433,39.435,-0.433,39.435	sha1:5bdcfaa3572e
+ine_entidad_poblacion:46194000109	Picassent				-0.458,39.363,-0.458,39.363	sha1:78a0e5c3d5ef
+ine_entidad_poblacion:46202000101	la Pobla de Vallbona				-0.555,39.591,-0.555,39.591	sha1:ea87e55c8983
+ine_entidad_poblacion:46205000301	Puçol				-0.300,39.616,-0.300,39.616	sha1:2afab27fd34b
+ine_entidad_poblacion:46213003101	Requena				-1.098,39.487,-1.098,39.487	sha1:2bda6703c621
+ine_entidad_poblacion:46214000201	Riba-roja de Túria				-0.567,39.547,-0.567,39.547	sha1:ba218f360d8c
+ine_entidad_poblacion:46220000501	el Port de Sagunt				-0.215,39.661,-0.215,39.661	sha1:fe69e94425ee
+ine_entidad_poblacion:46220000603	Sagunt/Sagunto				-0.279,39.680,-0.279,39.680	sha1:e9a24aa3d76e
+ine_entidad_poblacion:46223000101	Sedaví				-0.386,39.425,-0.386,39.425	sha1:8b40c63503cb
+ine_entidad_poblacion:46230000101	Silla				-0.412,39.362,-0.412,39.362	sha1:4bb26b320740
+ine_entidad_poblacion:46235000801	Sueca				-0.311,39.203,-0.311,39.203	sha1:1ba448d5eb9d
+ine_entidad_poblacion:46238000101	Tavernes de la Valldigna				-0.268,39.072,-0.268,39.072	sha1:a1d742d25d91
+ine_entidad_poblacion:46244000301	el Vedat				-0.487,39.418,-0.487,39.418	sha1:d6d96f57c266
+ine_entidad_poblacion:46244000401	Torrente				-0.466,39.437,-0.466,39.437	sha1:a844ea1a331d
+ine_entidad_poblacion:46249000701	Utiel				-1.206,39.567,-1.206,39.567	sha1:146ebf7330e7
+ine_entidad_poblacion:46250000201	Benimàmet-Beniferri				-0.405,39.496,-0.405,39.496	sha1:b3ccc9c52aad
+ine_entidad_poblacion:46250001401	Valencia				-0.377,39.470,-0.377,39.470	sha1:abe1eb9ee670
+ine_entidad_poblacion:47010000101	Arroyo de la Encomienda				-4.773,41.626,-4.773,41.626	sha1:784c6aa0f6d8
+ine_entidad_poblacion:47076000301	Laguna de Duero				-4.721,41.582,-4.721,41.582	sha1:470970095fcb
+ine_entidad_poblacion:47085000201	Medina del Campo				-4.916,41.308,-4.916,41.308	sha1:e12872b59d41
+ine_entidad_poblacion:47186000501	Valladolid				-4.729,41.653,-4.729,41.653	sha1:8de73bb19a1e
+ine_entidad_poblacion:48003000201	Amorebieta				-2.732,43.220,-2.732,43.220	sha1:f3c8c8e3baf3
+ine_entidad_poblacion:48013000401	Baracaldo				-2.986,43.298,-2.986,43.298	sha1:19c98544225b
+ine_entidad_poblacion:48015000101	Arizgoiti				-2.892,43.235,-2.892,43.235	sha1:3b3050cd620d
+ine_entidad_poblacion:48017000601	Bermeo				-2.723,43.420,-2.723,43.420	sha1:4e94b9c7a85c
+ine_entidad_poblacion:48020000101	Bilbao				-2.923,43.264,-2.923,43.264	sha1:8eefa8e64deb
+ine_entidad_poblacion:48027000101	Durango				-2.632,43.167,-2.632,43.167	sha1:bb70bf77bca1
+ine_entidad_poblacion:48034000101	Ermua				-2.502,43.186,-2.502,43.186	sha1:aaca22fe9fd4
+ine_entidad_poblacion:48036000301	Kurtzea				-2.840,43.231,-2.840,43.231	sha1:a78b3999045f
+ine_entidad_poblacion:48044000101	Algorta				-3.008,43.343,-3.008,43.343	sha1:5cd6f23f144f
+ine_entidad_poblacion:48044000201	Areeta/Las Arenas				-3.014,43.324,-3.014,43.324	sha1:a5e6ad890bb8
+ine_entidad_poblacion:48044000301	Andra Mari				-3.018,43.364,-3.018,43.364	sha1:0f39d3ac986d
+ine_entidad_poblacion:48046050301	Gernika-Lumo				-2.679,43.315,-2.679,43.315	sha1:211268343315
+ine_entidad_poblacion:48054000202	Leioa				-2.986,43.328,-2.986,43.328	sha1:f26106066ea2
+ine_entidad_poblacion:48069010301	Munguía				-2.847,43.355,-2.847,43.355	sha1:78a42aa1d5e2
+ine_entidad_poblacion:48078000101	Portugalete				-3.017,43.321,-3.017,43.321	sha1:b6135c5c6b9a
+ine_entidad_poblacion:48082000201	Santurce				-3.033,43.329,-3.033,43.329	sha1:2595bcc260cc
+ine_entidad_poblacion:48084000101	Sestao				-3.008,43.310,-3.008,43.310	sha1:cc4df8f6f57e
+ine_entidad_poblacion:48902000101	Altzaga				-2.975,43.303,-2.975,43.303	sha1:645e30ce9051
+ine_entidad_poblacion:48902000301	Astrabudua				-2.983,43.316,-2.983,43.316	sha1:bd5e44c8dfb4
+ine_entidad_poblacion:49021000101	Benavente				-5.678,42.003,-5.678,42.003	sha1:4a2a0067719c
+ine_entidad_poblacion:49275000201	Zamora				-5.747,41.504,-5.747,41.504	sha1:82683fb1e89f
+ine_entidad_poblacion:50067000101	Calatayud				-1.642,41.353,-1.642,41.353	sha1:c30db6537009
+ine_entidad_poblacion:50089000101	Cuarte de Huerva				-0.932,41.592,-0.932,41.592	sha1:a95efdc6db4c
+ine_entidad_poblacion:50095000301	Ejea de los Caballeros				-1.139,42.127,-1.139,42.127	sha1:5e05ca2ea834
+ine_entidad_poblacion:50251000101	Tarazona				-1.727,41.905,-1.727,41.905	sha1:19fe5a926aea
+ine_entidad_poblacion:50272000101	Utebo				-0.998,41.710,-0.998,41.710	sha1:d886f26bd318
+ine_entidad_poblacion:50297001701	Zaragoza				-0.877,41.656,-0.877,41.656	sha1:2f051e49996f
+ine_entidad_poblacion:51001000201	Ceuta				-5.307,35.888,-5.307,35.888	sha1:25631f53c737
+ine_entidad_poblacion:52001000301	Melilla				-2.937,35.292,-2.937,35.292	sha1:fdbad1685b5f
+ohm_node:2095437736	Iliberri				-3.594,37.181,-3.594,37.181	sha1:bb4f9d8c87d7
+ohm_node:2108272595	Portimão				-8.536,37.137,-8.536,37.137	sha1:3bd127d51f31
+ohm_node:2108272603	Faro				-7.933,37.017,-7.933,37.017	sha1:11b84e100372
+ohm_node:2108276731	Albufeira				-8.246,37.088,-8.246,37.088	sha1:645504f2ce63
+ohm_node:2119502361	Santarém				-8.676,39.235,-8.676,39.235	sha1:b5d9728d5225
+ohm_node:2119502363	Póvoa de Varzim				-8.760,41.379,-8.760,41.379	sha1:8417beef3039
+ohm_node:2127871855	Sainte-Marie				-0.612,43.192,-0.612,43.192	sha1:f90c8c3c77f4
+ohm_node:2144505528	Pamplona				-1.644,42.819,-1.644,42.819	sha1:b6996dd73bfc
+pleiades:127288246	Gallo-Roman fanum at Lapanouse-de-Cernon				3.098,43.996,3.098,43.996	sha1:9f0637f500ff
+pleiades:143028854	Doublet: Oppidum Bochoritanum				3.080,39.911,3.080,39.911	sha1:b9409824eb73
+pleiades:147982	Ad Ermum				3.399,43.575,3.399,43.575	sha1:b6aac70b88eb
+pleiades:147983	Ad Fines				5.245,43.868,5.245,43.868	sha1:901e0266a87c
+pleiades:15156277	Caztalliella				-3.882,37.984,-3.882,37.984	sha1:8c7dfda066c0
+pleiades:160600948	Torre del Campo				-3.897,37.770,-3.897,37.770	sha1:28b5775aa985
+pleiades:165170193	Saint-Sernin-sur-Rance				2.603,43.885,2.603,43.885	sha1:88f688c38ad3
+pleiades:167120129	Roman villa at Híjar en Las Gabias				-3.677,37.150,-3.677,37.150	sha1:9ea4c6716561
+pleiades:167722	Condate				3.746,44.821,3.746,44.821	sha1:7fb29f39db0a
+pleiades:195955354	Spera				-5.806,36.872,-5.806,36.872	sha1:bd138d69148c
+pleiades:195955355	Aloquaz				-5.863,37.007,-5.863,37.007	sha1:770a4fc325b5
+pleiades:236373	Bletisa(ma)				-5.999,41.091,-5.999,41.091	sha1:b47a830483b3
+pleiades:236454	Dumium				-8.435,41.570,-8.435,41.570	sha1:1baac0417507
+pleiades:236488	Interamnium Flavium				-6.520,42.618,-6.520,42.618	sha1:d94c9caffee5
+pleiades:236508	Langobriga				-8.529,40.993,-8.529,40.993	sha1:1d94fb4729ec
+pleiades:236596	Paredes de los Mercados				-3.680,41.285,-3.680,41.285	sha1:a671e14525e3
+pleiades:237834	Unnamed bridge over the River Burbia				-6.776,42.542,-6.776,42.542	sha1:6379d902c4d6
+pleiades:237844	Untitled				-6.076,41.985,-6.076,41.985	sha1:39c815fe7eee
+pleiades:238855421	Lobera				-4.214,37.946,-4.214,37.946	sha1:997d82335806
+pleiades:244926838	Gallo-Roman settlement, locality of Courac				4.587,44.107,4.587,44.107	sha1:e8de9605f4ae
+pleiades:246134	Ad Centenarium				2.834,42.526,2.834,42.526	sha1:097ccb2a775e
+pleiades:246139	Ad Pyrenaeum/Summus Pyrenaeus				2.863,42.465,2.863,42.465	sha1:4a9636f00ccc
+pleiades:246147	Aeso				1.044,42.118,1.044,42.118	sha1:04942394164a
+pleiades:246304	Los Castellazos				-0.707,41.467,-0.707,41.467	sha1:423d573228f5
+pleiades:246379	Elimberrum				0.585,43.646,0.585,43.646	sha1:58419b092c90
+pleiades:246422	Iac(c)a				-0.550,42.569,-0.550,42.569	sha1:bc245a4fbb48
+pleiades:246562	Petregontio				2.196,43.701,2.196,43.701	sha1:fb9565529910
+pleiades:246576	Praetorium?				2.326,41.587,2.326,41.587	sha1:5fb628d5bbbb
+pleiades:247650	Aluenda Roman Bridge				-1.519,41.396,-1.519,41.396	sha1:88aeef494f81
+pleiades:249935	Bon-Encontre Roman villa				0.668,44.186,0.668,44.186	sha1:a110077bdfa2
+pleiades:249939	Unnamed Villa in Castelferrus				1.093,44.007,1.093,44.007	sha1:8dfd5b8cf1c2
+pleiades:249986	Untitled				0.584,43.719,0.584,43.719	sha1:27bc28b2cfbd
+pleiades:250007	Olivet d’en Pujol				3.058,42.122,3.058,42.122	sha1:70aa82e28b2e
+pleiades:250026	Rienda Roman Villa				-1.033,42.574,-1.033,42.574	sha1:c24af92e875c
+pleiades:250034	Ucero Roman Villa				-3.051,41.717,-3.051,41.717	sha1:bb6123cc1666
+pleiades:250043	Untitled				-2.633,40.750,-2.633,40.750	sha1:680f4b25ed7b
+pleiades:250045	Corduente Roman Villa				-1.978,40.843,-1.978,40.843	sha1:4b100e7d801a
+pleiades:255947	Abelterium				-7.659,39.200,-7.659,39.200	sha1:582074271c86
+pleiades:255951	Ad Aras				-4.933,37.675,-4.933,37.675	sha1:e3a6a695a624
+pleiades:255958	Ad Sorores				-6.291,39.236,-6.291,39.236	sha1:8ae26c9add01
+pleiades:255983	Aritium Praetorium				-8.277,39.332,-8.277,39.332	sha1:ea5b7597c5a9
+pleiades:255991	Arucci				-6.981,37.954,-6.981,37.954	sha1:7b99d362e806
+pleiades:256163	Estremoz				-7.587,38.843,-7.587,38.843	sha1:f66d7cfa3511
+pleiades:256234	(Iulia) Myrtilis				-7.663,37.638,-7.663,37.638	sha1:efa9301b2d96
+pleiades:256275	Lucurgentum				-5.454,37.122,-5.454,37.122	sha1:a34484d988da
+pleiades:256302	Mirobriga				-5.084,38.820,-5.084,38.820	sha1:ebe9e475efb0
+pleiades:256327	Norba/Col. Norbensis Caesarina				-6.372,39.474,-6.372,39.474	sha1:d23440e9fc64
+pleiades:256352	Paisoula				-6.112,37.418,-6.112,37.418	sha1:ed7e55c3caa3
+pleiades:256363	Phosphoros/Lux Dubia (sanctuary)				-6.353,36.776,-6.353,36.776	sha1:4a9d28ccc7ac
+pleiades:265839	Cantigi				-3.862,38.022,-3.862,38.022	sha1:17e2b8f9a4b2
+pleiades:265841	Caput fluminis Anae				-2.767,38.968,-2.767,38.968	sha1:b1185b8e9e07
+pleiades:265917	(I)Aspis				-0.769,38.346,-0.769,38.346	sha1:0dfc1061f9d1
+pleiades:265960	Mago				4.265,39.889,4.265,39.889	sha1:66a49147a36e
+pleiades:266100902	Pilias/Torre del Rey				-6.303,37.301,-6.303,37.301	sha1:e7992964a0d8
+pleiades:267375511	Capdenac				2.069,44.581,2.069,44.581	sha1:adc629c861da
+pleiades:268622655	La Bastide-l'Eveque				2.134,44.341,2.134,44.341	sha1:ff29e09e15ab
+pleiades:270340	Lobeton				-1.444,40.407,-1.444,40.407	sha1:bfdf5a1287da
+pleiades:271056	Ilerda				0.395,40.202,0.395,40.202	sha1:ba9b111b116b
+pleiades:275580	Ad Novas				-5.932,35.694,-5.932,35.694	sha1:15ca96606e2f
+pleiades:275606	Bou Hellou				-4.399,34.150,-4.399,34.150	sha1:7d622736e293
+pleiades:275712	Sidi el Mekki				-5.955,34.148,-5.955,34.148	sha1:c1735821345a
+pleiades:282704730	Moger				-6.837,37.275,-6.837,37.275	sha1:1d588c5e3db4
+pleiades:285529	Tasaccora				-0.191,35.531,-0.191,35.531	sha1:422c5c0348f0
+pleiades:288404432	Sidi Moussa				2.336,36.568,2.336,36.568	sha1:6913515e1659
+pleiades:295244	Castellum Elephantaria?				2.688,36.467,2.688,36.467	sha1:022ebb2fe964
+pleiades:295308	Merachiche				1.332,36.482,1.332,36.482	sha1:fc8ba28fb7b3
+pleiades:295320	Oued Krerza				3.292,36.026,3.292,36.026	sha1:9764516180a5
+pleiades:295345	Souk el Khemis				3.632,36.391,3.632,36.391	sha1:83cecca913ba
+pleiades:295362	Timici				0.932,36.230,0.932,36.230	sha1:b91204b822f4
+pleiades:295374	Zucchabar				2.226,36.305,2.226,36.305	sha1:61e851796d2f
+pleiades:329205587	Albufera				-8.246,37.090,-8.246,37.090	sha1:cb1b6e071700
+pleiades:334543	Ouled Agla				4.701,35.965,4.701,35.965	sha1:fab9b6e9f68f
+pleiades:346856951	Cajarc				1.842,44.486,1.842,44.486	sha1:704b3355c371
+pleiades:38259712	Torres de Auençala				-3.951,37.761,-3.951,37.761	sha1:424d7adb1930
+pleiades:434022175	Aymont				-7.373,37.288,-7.373,37.288	sha1:ea279c6a9601
+pleiades:434022176	Andeualo				-7.217,37.354,-7.217,37.354	sha1:5c689ee28c58
+pleiades:478511534	Umbret				-6.157,37.369,-6.157,37.369	sha1:cd0ef4e24f5b
+pleiades:490669578	Dos Barrios				-3.482,39.883,-3.482,39.883	sha1:6589cfa1a082
+pleiades:493070521	Mora				-7.450,38.141,-7.450,38.141	sha1:c88efe69d0f5
+pleiades:523363492	Gallo-Roman settlement at Ceilhes-et-Rocozels				3.111,43.804,3.111,43.804	sha1:bb415ba84094
+pleiades:535332999	Gimilena				-3.912,37.747,-3.912,37.747	sha1:eb2eebeba41c
+pleiades:59593308	Gallo-Roman fanum at Recoules-Prévinquières				2.969,44.341,2.969,44.341	sha1:14e3ea5853f8
+pleiades:631720472	Saintes-Marie-de-la-Mer Roman Port				4.431,43.448,4.431,43.448	sha1:68b3acfb2623
+pleiades:677362888	Talauera				-4.830,39.961,-4.830,39.961	sha1:911e0e1b5b84
+pleiades:67953593	Valencihuela				-4.220,37.775,-4.220,37.775	sha1:c33ebf76ebd6
+pleiades:693160474	Moron				-5.456,37.122,-5.456,37.122	sha1:3f8d187bad0a
+pleiades:698464019	Teiada				-7.352,37.536,-7.352,37.536	sha1:c19d59929d2d
+pleiades:704285537	Murgaual (castle)				-4.677,38.474,-4.677,38.474	sha1:17852d4bad75
+pleiades:711379240	Heznalcaçar				-6.259,37.314,-6.259,37.314	sha1:c4f3244239f5
+pleiades:716077481	Villar de don Pardo				-4.002,37.838,-4.002,37.838	sha1:f2f3754623c9
+pleiades:730442927	Vebar				-6.278,37.356,-6.278,37.356	sha1:628aadc2ea24
+pleiades:768485974	Segouiola				-6.197,37.353,-6.197,37.353	sha1:1abd613ce1c9
+pleiades:814405065	Palma				-5.280,37.695,-5.280,37.695	sha1:7cb5a0aff6e3
+pleiades:868181684	Arquiellos				-3.427,38.181,-3.427,38.181	sha1:08cb711cb1ca
+pleiades:90993556	Benalúa				-0.496,38.341,-0.496,38.341	sha1:b8cc76b9c11f
+pleiades:965147384	Alcala de Guadayra				-5.841,37.340,-5.841,37.340	sha1:d1edbc7bbb61
+pleiades:985628029	Saint-Plancard				0.576,43.172,0.576,43.172	sha1:8a8d01643e9a
+wikidata:Q100422615	Hispalis				-5.996,37.383,-5.996,37.383	sha1:b01395813587
+wikidata:Q1004716	Cabo de Agua				-2.423,35.137,-2.423,35.137	sha1:593c26cbc50f
+wikidata:Q1009308	Sefrú				-4.830,33.830,-4.830,33.830	sha1:cde82874f718
+wikidata:Q1021018	Maison-Carrée				3.137,36.721,3.137,36.721	sha1:a42a0e5918a3
+wikidata:Q1046653	Jemisset				-6.060,33.810,-6.060,33.810	sha1:743c110be81a
+wikidata:Q104713805	La Loma del Prado				-1.328,40.871,-1.328,40.871	sha1:98cd948e8e11
+wikidata:Q104811691	Cerro de San Esteban (yacimiento arqueológico)				-1.341,40.881,-1.341,40.881	sha1:048a63f9357d
+wikidata:Q109789473	Kolounioku				-3.365,41.784,-3.365,41.784	sha1:378193d2a762
+wikidata:Q1113995	Ruscino				2.946,42.708,2.946,42.708	sha1:4340fd631c82
+wikidata:Q111536309	Irippo				-5.391,37.001,-5.391,37.001	sha1:02cfcd6b63c1
+wikidata:Q111820670	Auca Patricia				-3.136,42.491,-3.136,42.491	sha1:d00959dc69da
+wikidata:Q112795541	ciudad de Almería				-2.471,36.838,-2.471,36.838	sha1:60a513347b10
+wikidata:Q113493056	Tamaniu				1.783,41.567,1.783,41.567	sha1:104823abd9a5
+wikidata:Q115410980	Q115410980				-0.930,41.652,-0.930,41.652	sha1:9cd7d22842e9
+wikidata:Q117591	Lamego				-7.811,41.099,-7.811,41.099	sha1:a41d899f0e7c
+wikidata:Q117676	Viseu				-7.914,40.657,-7.914,40.657	sha1:d29bb22ac033
+wikidata:Q11906421	Ardena				2.142,41.367,2.142,41.367	sha1:f2a5ed6d1a3b
+wikidata:Q11907034	Astapa				-4.656,38.232,-4.656,38.232	sha1:eb78c37d681e
+wikidata:Q11907308	Ausa (ciudad romana)				2.257,41.929,2.257,41.929	sha1:09b75c9e1a75
+wikidata:Q11907358	Auzia				3.691,36.147,3.691,36.147	sha1:2986fe762a76
+wikidata:Q11921515	Q11921515				-0.089,35.213,-0.089,35.213	sha1:ab1baa3b423f
+wikidata:Q11931146	Q11931146				-5.209,42.596,-5.209,42.596	sha1:cc5d96d38779
+wikidata:Q11931246	Q11931246				-6.545,37.608,-6.545,37.608	sha1:89c3755e0d93
+wikidata:Q11934572	Q11934572				-9.498,38.781,-9.498,38.781	sha1:bac0eb4816a2
+wikidata:Q11936454	Mendiculea				0.179,41.906,0.179,41.906	sha1:12fd0c6a289b
+wikidata:Q11936456	Q11936456				-7.649,39.634,-7.649,39.634	sha1:41a4c291e273
+wikidata:Q11936483	Q11936483				-3.735,37.650,-3.735,37.650	sha1:e634cd0cfe7d
+wikidata:Q11937880	Q11937880				-4.633,37.583,-4.633,37.583	sha1:70de8b472b70
+wikidata:Q11946622	Q11946622				-5.834,36.552,-5.834,36.552	sha1:0a1c82d15936
+wikidata:Q12205208	Jrawa				-2.211,34.938,-2.211,34.938	sha1:3d288c4daaf5
+wikidata:Q125421752	Rusguniae				3.238,36.799,3.238,36.799	sha1:bd6ee10c79a1
+wikidata:Q126148	Tánger				-5.804,35.769,-5.804,35.769	sha1:479dfd7529b5
+wikidata:Q12894605	Moreira				-8.647,41.247,-8.647,41.247	sha1:c34f67c1b894
+wikidata:Q1309531	Cesarea en Mauritania				2.192,36.607,2.192,36.607	sha1:ce34a99e1ac3
+wikidata:Q131818	Orán				-0.633,35.697,-0.633,35.697	sha1:0d71641147a6
+wikidata:Q132671	Pau				-0.370,43.301,-0.370,43.301	sha1:06af586c69cb
+wikidata:Q133310656	Consabura				-3.607,39.460,-3.607,39.460	sha1:3d536925e5be
+wikidata:Q133571217	Tude				-8.644,42.046,-8.644,42.046	sha1:381c3eefebfa
+wikidata:Q134720066	Iamo				3.835,40.000,3.835,40.000	sha1:969f8f7d8ea3
+wikidata:Q134876105	Seixal				-9.098,38.641,-9.098,38.641	sha1:aa31b3620dd0
+wikidata:Q136405205	Bayyasa				-3.471,37.995,-3.471,37.995	sha1:cb956477bc86
+wikidata:Q136799845	Turoqua				-8.645,42.435,-8.645,42.435	sha1:63b30fad5f00
+wikidata:Q137822381	Q137822381				0.622,41.617,0.622,41.617	sha1:57cb9501c730
+wikidata:Q138336424	Q138336424				-0.606,43.195,-0.606,43.195	sha1:e61223afdbdd
+wikidata:Q139863884	Q139863884				-1.791,41.577,-1.791,41.577	sha1:c11da5057375
+wikidata:Q139891119	Belikio				-1.517,41.301,-1.517,41.301	sha1:2484c225c1cb
+wikidata:Q1410	Gibraltar				-5.350,36.140,-5.350,36.140	sha1:6db7bc9dbadb
+wikidata:Q141214444	Vindomagus				3.607,43.992,3.607,43.992	sha1:193b40a739a2
+wikidata:Q144416	Zaio				-2.734,34.942,-2.734,34.942	sha1:9b417b990df8
+wikidata:Q1479	Burdeos				-0.579,44.838,-0.579,44.838	sha1:e35018a16a6a
+wikidata:Q1526659	Teatro romano de Cádiz				-6.294,36.528,-6.294,36.528	sha1:b8d6d29f0f7e
+wikidata:Q1555291	Segodunum				2.575,44.351,2.575,44.351	sha1:3f6fbd6de6bf
+wikidata:Q1583842	Emerita Augusta				-6.344,38.917,-6.344,38.917	sha1:df9d4376a2df
+wikidata:Q16489411	Amadora				-9.236,38.760,-9.236,38.760	sha1:efcbdb836ae3
+wikidata:Q1649134	Oued Taria				0.089,35.118,0.089,35.118	sha1:692b3409ef89
+wikidata:Q1649907	Tablat				3.310,36.413,3.310,36.413	sha1:664966604761
+wikidata:Q1649935	Reghaia				3.342,36.739,3.342,36.739	sha1:fa968b2b9159
+wikidata:Q16518905	Segisamonculum				-3.124,42.493,-3.124,42.493	sha1:a072985ec78b
+wikidata:Q16519082	Tullonium				-2.500,42.850,-2.500,42.850	sha1:495b08f5b193
+wikidata:Q16647402	Vía del Pòrtic				-0.273,39.680,-0.273,39.680	sha1:f666c4be698a
+wikidata:Q168846	Duperré				1.970,36.266,1.970,36.266	sha1:73ee74fabccc
+wikidata:Q170903	Guimarães				-8.296,41.442,-8.296,41.442	sha1:343a63e72f06
+wikidata:Q173699	Setúbal				-8.893,38.524,-8.893,38.524	sha1:89db33a2e8eb
+wikidata:Q174019	Béziers				3.216,43.343,3.216,43.343	sha1:03f6fbfeb867
+wikidata:Q17488862	Maia				-8.622,41.233,-8.622,41.233	sha1:d920293856eb
+wikidata:Q1759993	Segóbriga				-2.811,39.886,-2.811,39.886	sha1:81eca0b11e3b
+wikidata:Q178663	Mequinez				-5.550,33.883,-5.550,33.883	sha1:458cc84a62e0
+wikidata:Q179948	Évora				-7.909,38.571,-7.909,38.571	sha1:a168cfb11424
+wikidata:Q18005825	Poblado Ibérico de la Moleta del Remei				0.482,40.558,0.482,40.558	sha1:66b775ff61e0
+wikidata:Q184459	Segangán				-3.005,35.155,-3.005,35.155	sha1:e33ab6809ddf
+wikidata:Q185134	Tremecén				-1.317,34.883,-1.317,34.883	sha1:04930afda0be
+wikidata:Q1863	Andorra la Vieja				1.522,42.507,1.522,42.507	sha1:72336c6ec69d
+wikidata:Q19368099	Ciudad Amurallada Iberorromana "moleta Dels Frares"				-0.228,40.658,-0.228,40.658	sha1:46c542f0053a
+wikidata:Q193802	Uchda				-1.911,34.687,-1.911,34.687	sha1:f050462985d2
+wikidata:Q1982137	Médéa				2.750,36.267,2.750,36.267	sha1:a235ba894527
+wikidata:Q198650	Lodève				3.319,43.732,3.319,43.732	sha1:621f5bc58790
+wikidata:Q20108391	Q20108391				-9.392,38.783,-9.392,38.783	sha1:8030e5ce238a
+wikidata:Q20584179	Cataluña				1.575,41.852,1.575,41.852	sha1:90e4b9ab1cb9
+wikidata:Q206933	Leiria				-8.807,39.744,-8.807,39.744	sha1:abf45d5ebfa9
+wikidata:Q208158	Viana do Castelo				-8.831,41.695,-8.831,41.695	sha1:1f0004390091
+wikidata:Q2084446	Arzew				-0.317,35.850,-0.317,35.850	sha1:dad5ee8fd808
+wikidata:Q2089594	Sidi Kacem				-5.717,34.227,-5.717,34.227	sha1:881789ee7e5b
+wikidata:Q20995230	Conjunto Arqueológico de Carmona				-5.650,37.469,-5.650,37.469	sha1:1f96be3f07f3
+wikidata:Q21095804	Ashir				1.994,36.205,1.994,36.205	sha1:38623e99557b
+wikidata:Q21099418	Qastíliya				-3.712,37.234,-3.712,37.234	sha1:520208da303e
+wikidata:Q2110236	Lamoricière				-1.028,34.905,-1.028,34.905	sha1:5fae055f2db5
+wikidata:Q211252	Madinat Al-Zahra				-4.868,37.886,-4.868,37.886	sha1:0711cab4ee87
+wikidata:Q213242	Barcelos				-8.619,41.531,-8.619,41.531	sha1:0bef7c79fa74
+wikidata:Q213251	Beja				-7.865,38.015,-7.865,38.015	sha1:b08f84a379f1
+wikidata:Q21414421	Oviedo				-5.842,43.363,-5.842,43.363	sha1:2d6c2a0eed05
+wikidata:Q216990	Blida				2.833,36.472,2.833,36.472	sha1:43b19fa1b17d
+wikidata:Q2214777	Perrégaux				0.067,35.589,0.067,35.589	sha1:97b7bf55592a
+wikidata:Q2215859	Kherrata				5.277,36.494,5.277,36.494	sha1:a030bc1112db
+wikidata:Q2215980	Rouiba				3.283,36.737,3.283,36.737	sha1:3f9d0c67b009
+wikidata:Q2225013	Ménerville				3.557,36.725,3.557,36.725	sha1:16ac93eeec5a
+wikidata:Q2287316	Yerada				-2.160,34.310,-2.160,34.310	sha1:64eda2a622e9
+wikidata:Q22928906	Ras El Ma				5.530,36.118,5.530,36.118	sha1:26d6c4a9f1ff
+wikidata:Q2329701	Taurirt				-2.890,34.410,-2.890,34.410	sha1:d5a119104f01
+wikidata:Q2330467	Guercif				-3.360,34.230,-3.360,34.230	sha1:f00ad71fe6f5
+wikidata:Q2344308	Boufarik				2.911,36.574,2.911,36.574	sha1:3f334d8c3e1a
+wikidata:Q23482	Marsella				5.367,43.299,5.367,43.299	sha1:f5cc2f11c4c1
+wikidata:Q2359952	Sidi Slimane				-5.930,34.260,-5.930,34.260	sha1:2d391d667f8f
+wikidata:Q2383366	Alcazarseguir				-5.557,35.843,-5.557,35.843	sha1:3158d56548a4
+wikidata:Q23835648	BABOR - VILLE				5.539,36.490,5.539,36.490	sha1:af4e1bd8f06a
+wikidata:Q2392504	Barreiro				-9.077,38.664,-9.077,38.664	sha1:5d2cb47e156b
+wikidata:Q23979008	Ciudad de Trujillo				-5.882,39.458,-5.882,39.458	sha1:208ab70f54e4
+wikidata:Q23984786	ciudad de Huelva				-6.940,37.266,-6.940,37.266	sha1:8ff84f875da2
+wikidata:Q24008386	Ciudad de Albacete				-1.856,38.996,-1.856,38.996	sha1:a6647c357a59
+wikidata:Q24012279	Cangas de Onís				-5.129,43.351,-5.129,43.351	sha1:0e6e8f436744
+wikidata:Q24012386	Ciudad de Pamplona				-1.642,42.819,-1.642,42.819	sha1:53823b04df16
+wikidata:Q24013331	Sabiñánigo (localidad)				-0.366,42.519,-0.366,42.519	sha1:1b6c8fee2fcb
+wikidata:Q24013418	Ciudad de Barbastro				0.122,42.037,0.122,42.037	sha1:4847acd35121
+wikidata:Q24013530	San Sebastián				-1.989,43.292,-1.989,43.292	sha1:3c0923a0580f
+wikidata:Q24019772	Ciudad de Murcia				-1.130,37.987,-1.130,37.987	sha1:e871db6eb05f
+wikidata:Q244004	Sétif				5.410,36.190,5.410,36.190	sha1:d8c8005157e6
+wikidata:Q249906	Águeda				-8.444,40.578,-8.444,40.578	sha1:207b3dd0b26c
+wikidata:Q2501764	Rincón del Medik				-5.323,35.683,-5.323,35.683	sha1:5eec34cbd598
+wikidata:Q2501786	Tiflet				-6.330,33.900,-6.330,33.900	sha1:739a74356ae0
+wikidata:Q2522066	Palestro				3.597,36.564,3.597,36.564	sha1:76d753095410
+wikidata:Q25247360	Tingi				-5.817,35.783,-5.817,35.783	sha1:5545897b0077
+wikidata:Q2548730	Taunat				-4.640,34.536,-4.640,34.536	sha1:c466f99452c4
+wikidata:Q2580972	Cáparra				-6.101,40.167,-6.101,40.167	sha1:8d75a908d1d8
+wikidata:Q2621177	Sidi Chami				-0.522,35.659,-0.522,35.659	sha1:993502bb7a27
+wikidata:Q2727884	Cartago Nova				-0.983,37.600,-0.983,37.600	sha1:c516fde11bcf
+wikidata:Q275689	Caldas da Rainha				-9.135,39.407,-9.135,39.407	sha1:95ca80756297
+wikidata:Q2794758	Djelfa				3.250,34.667,3.250,34.667	sha1:2a561def3507
+wikidata:Q280853	Zeluán				-2.942,35.073,-2.942,35.073	sha1:4f3f3b256ba4
+wikidata:Q28219770	Abyla				-5.316,35.888,-5.316,35.888	sha1:2cae3ee08fee
+wikidata:Q2830654	Alarcos				-4.010,38.957,-4.010,38.957	sha1:14ca0b392d94
+wikidata:Q2855339	Zona arqueológica de Medina Elvira				-3.708,37.238,-3.708,37.238	sha1:b758630eb8ff
+wikidata:Q2859571	Arausio				4.810,44.138,4.810,44.138	sha1:7cb53b060570
+wikidata:Q2895928	Beniane				0.229,35.099,0.229,35.099	sha1:98b8c2176273
+wikidata:Q2907474	Bni Drar				-1.994,34.828,-1.994,34.828	sha1:2fdc93132bed
+wikidata:Q2941505	Castra Cecilia				-6.349,39.500,-6.349,39.500	sha1:8c15686f2f14
+wikidata:Q29575107	Segontia				-2.650,41.067,-2.650,41.067	sha1:63096f02ac6b
+wikidata:Q3049730	El Aioun Sidi Mellouk				-2.513,34.573,-2.513,34.573	sha1:fcca9bf9bb88
+wikidata:Q3049894	El Guettana				-0.050,35.408,-0.050,35.408	sha1:017eaa9a4ec6
+wikidata:Q3094251	Gades				-6.299,36.535,-6.299,36.535	sha1:cb5b5cfb2343
+wikidata:Q3099183	Ued Lau				-5.093,35.450,-5.093,35.450	sha1:4baf67c220bf
+wikidata:Q3104753	Rafsái				-4.911,34.628,-4.911,34.628	sha1:5cddb0e153ad
+wikidata:Q3104786	Gharrous				0.401,35.196,0.401,35.196	sha1:78d32a16529f
+wikidata:Q311984	Alma				3.409,36.727,3.409,36.727	sha1:7c117bc0fb14
+wikidata:Q312000	Aumale				3.692,36.147,3.692,36.147	sha1:018c6b44ce2d
+wikidata:Q31877477	Alcanena				-8.669,39.459,-8.669,39.459	sha1:c3af682e0452
+wikidata:Q31915930	Ciudad de Cádiz				-6.289,36.527,-6.289,36.527	sha1:52f5087818dd
+wikidata:Q31916107	Elche				-0.699,38.265,-0.699,38.265	sha1:5060c02a3e58
+wikidata:Q31923541	Sagunto				-0.278,39.680,-0.278,39.680	sha1:7cf4f330d554
+wikidata:Q3217833	Larbaa				3.154,36.565,3.154,36.565	sha1:d8b3b026e321
+wikidata:Q331191	Abrantes				-8.198,39.463,-8.198,39.463	sha1:ac38b0e00e4b
+wikidata:Q3335196	Naema				-2.233,34.600,-2.233,34.600	sha1:d73ec42a5f4d
+wikidata:Q3344946	Braga				-8.420,41.550,-8.420,41.550	sha1:6549e73d3678
+wikidata:Q3348861	Coímbra				-8.419,40.206,-8.419,40.206	sha1:f4b40646ffd2
+wikidata:Q3358021	Oued Fodda				1.535,36.186,1.535,36.186	sha1:a924dc496ef4
+wikidata:Q33848291	Rio Tinto				-8.560,41.177,-8.560,41.177	sha1:1ed1f1d1bfbd
+wikidata:Q3424477	Montagnac				-1.429,35.060,-1.429,35.060	sha1:21f66c258e5a
+wikidata:Q3469437	Sala Colonia				-6.822,34.007,-6.822,34.007	sha1:f776e5556d47
+wikidata:Q3481104	Mercier-Lacombe				-0.243,35.236,-0.243,35.236	sha1:232797c5b0af
+wikidata:Q3483204	Bouknadel				-6.733,34.133,-6.733,34.133	sha1:b17b21ad49ff
+wikidata:Q3502671	Icosium				3.065,36.786,3.065,36.786	sha1:e0977d8db18c
+wikidata:Q3513903	Tahert				1.317,35.367,1.317,35.367	sha1:175f6bad83b7
+wikidata:Q3514786	Tamentfoust				3.230,36.806,3.230,36.806	sha1:8b9f53b31608
+wikidata:Q3528317	Tighennif				0.333,35.417,0.333,35.417	sha1:c20aa66949c0
+wikidata:Q3532864	Touissit				-1.769,34.479,-1.769,34.479	sha1:98b141dd80e3
+wikidata:Q3551	Rabat				-6.841,34.021,-6.841,34.021	sha1:46e7b7d9e15e
+wikidata:Q3552479	Urso				-5.090,37.242,-5.090,37.242	sha1:c09dfcdd05e9
+wikidata:Q3559084	Hemeroscopio				0.109,38.840,0.109,38.840	sha1:d63d96ae7ed0
+wikidata:Q3559159	Ciudad portuaria fenicia La Fonteta				-0.650,38.101,-0.650,38.101	sha1:a3fa50e59f74
+wikidata:Q3561	Argel				3.059,36.776,3.059,36.776	sha1:50667ef6717a
+wikidata:Q3571446	Bolskan				-0.411,42.141,-0.411,42.141	sha1:e8fd37ebd230
+wikidata:Q35719701	Loures				-9.168,38.831,-9.168,38.831	sha1:ec2a19e0cbdc
+wikidata:Q36433	Oporto				-8.611,41.150,-8.611,41.150	sha1:a6223bd4cdf6
+wikidata:Q401452	Saída				0.151,34.832,0.151,34.832	sha1:aade819bdd14
+wikidata:Q401741	Bou Saada				4.181,35.213,4.181,35.213	sha1:190661d742b9
+wikidata:Q402738	Relizane				0.555,35.738,0.555,35.738	sha1:eb044859414a
+wikidata:Q412703	Axdir				-3.915,35.193,-3.915,35.193	sha1:978021f90403
+wikidata:Q42807	Nimes				4.360,43.838,4.360,43.838	sha1:24be58e94832
+wikidata:Q42907493	Saiti				-0.516,38.989,-0.516,38.989	sha1:43d3fed208d9
+wikidata:Q4395887	Rosas				3.169,42.267,3.169,42.267	sha1:a9a79a66fe98
+wikidata:Q454875	Amarante				-8.080,41.270,-8.080,41.270	sha1:3bf3e012a7e4
+wikidata:Q466046	Salé				-6.817,34.050,-6.817,34.050	sha1:b78d1f36bb55
+wikidata:Q47287609	Resa				-2.020,42.375,-2.020,42.375	sha1:3075073fbaf9
+wikidata:Q47465	Aix-en-Provence				5.446,43.528,5.446,43.528	sha1:c49128aa131c
+wikidata:Q485581	Aveiro				-8.654,40.641,-8.654,40.641	sha1:27e44564f789
+wikidata:Q48739867	Rusada				4.423,36.909,4.423,36.909	sha1:24e898ffc7de
+wikidata:Q49292312	Vila Franca de Xira				-8.990,38.955,-8.990,38.955	sha1:a17c5ff42c18
+wikidata:Q49292315	Vila Nova de Gaia				-8.617,41.134,-8.617,41.134	sha1:450a67cb52a0
+wikidata:Q500560	Aflou				2.102,34.113,2.102,34.113	sha1:c6b4764fff1a
+wikidata:Q503856	Vila Real				-7.746,41.298,-7.746,41.298	sha1:e8a0df483c67
+wikidata:Q52603	Alcazarquivir				-5.900,34.999,-5.900,34.999	sha1:f9f6311f00d8
+wikidata:Q52873082	Yacimiento arqueológico Casa del Obispo				-6.295,36.529,-6.295,36.529	sha1:17aa3204cd58
+wikidata:Q537462	Beni Enzar				-2.934,35.260,-2.934,35.260	sha1:d32e80296c35
+wikidata:Q544733	Bordj Bou Arréridj				4.767,36.067,4.767,36.067	sha1:969c74730b83
+wikidata:Q545707	Muaskar				0.133,35.400,0.133,35.400	sha1:c102d21f5299
+wikidata:Q5475466	La Custodia				-2.391,42.505,-2.391,42.505	sha1:ce5edd47e8fc
+wikidata:Q551502	Mirandela				-7.177,41.490,-7.177,41.490	sha1:ae747c8c0351
+wikidata:Q551658	Vila Nova de Famalicão				-8.519,41.406,-8.519,41.406	sha1:ce6eb4f98433
+wikidata:Q551955	Vizela				-8.308,41.377,-8.308,41.377	sha1:03ad45103453
+wikidata:Q565568	Tiaret				1.317,35.367,1.317,35.367	sha1:b27dfe077f8c
+wikidata:Q56668978	Cerro Boyero				-4.213,37.770,-4.213,37.770	sha1:acb272a8863d
+wikidata:Q5702191	Aracillum				-4.134,43.030,-4.134,43.030	sha1:99ecc760a837
+wikidata:Q5719362	Barbesula				-5.300,36.297,-5.300,36.297	sha1:b4c0a3b851e4
+wikidata:Q5739026	Caesarobriga				-4.832,39.960,-4.832,39.960	sha1:455b65a261ec
+wikidata:Q574469	Taza				-4.009,34.214,-4.009,34.214	sha1:5efca33b79a0
+wikidata:Q5757857	Castra Servilia				-6.349,39.500,-6.349,39.500	sha1:8f6b181dae26
+wikidata:Q5763390	Cerro de la Plaza de Armas de Puente Tablas				-3.749,37.813,-3.749,37.813	sha1:e2e72e89b26c
+wikidata:Q576408	Abdera				-3.018,36.750,-3.018,36.750	sha1:24ba3ace41a7
+wikidata:Q5768702	Ciavieja				-2.801,36.776,-2.801,36.776	sha1:c40aec8906d1
+wikidata:Q5789709	Cortijo de Aparicio el Grande				-4.929,37.242,-4.929,37.242	sha1:56a865596c63
+wikidata:Q5840235	Esperilla				-5.810,36.888,-5.810,36.888	sha1:88884195b906
+wikidata:Q586722	Loulé				-8.023,37.140,-8.023,37.140	sha1:1d55d9f59134
+wikidata:Q5890310	Gádeira				-6.290,36.533,-6.290,36.533	sha1:353c570d264b
+wikidata:Q597	Lisboa				-9.133,38.709,-9.133,38.709	sha1:aa8a68b5d515
+wikidata:Q59975	Bugía				5.064,36.751,5.064,36.751	sha1:c717f9d2f37c
+wikidata:Q602426	Uezán				-5.582,34.798,-5.582,34.798	sha1:abd52fa7d844
+wikidata:Q6026356	Mundobriga				-1.700,41.250,-1.700,41.250	sha1:515d9f7fc835
+wikidata:Q606775	Larache				-6.154,35.195,-6.154,35.195	sha1:9d703deab5d1
+wikidata:Q6129295	Ciudad romana de Singilia Barba				-4.631,37.033,-4.631,37.033	sha1:3df7f55ad892
+wikidata:Q613913	Monte Arruit				-3.012,35.010,-3.012,35.010	sha1:a2290a3fa64f
+wikidata:Q6140277	Tejada La Nueva				-6.367,37.448,-6.367,37.448	sha1:a5d474d1513b
+wikidata:Q6140279	Tejada la Vieja				-6.362,37.497,-6.362,37.497	sha1:731e0754f8e0
+wikidata:Q6159672	Varia				-0.116,44.571,-0.116,44.571	sha1:018f1a34b4e7
+wikidata:Q6169531	Yacimiento arqueológico de Doña Blanca				-6.161,36.627,-6.161,36.627	sha1:6a8b91c34d16
+wikidata:Q6169555	Oretum				-3.718,38.760,-3.718,38.760	sha1:725d40a6d83d
+wikidata:Q622819	Portalegre				-7.433,39.291,-7.433,39.291	sha1:16dec1762b4d
+wikidata:Q631788	Paredes				-8.333,41.208,-8.333,41.208	sha1:6cb8b14cf90a
+wikidata:Q6397	Aviñón				4.808,43.949,4.808,43.949	sha1:937ec8f57e55
+wikidata:Q6441	Montpellier				3.877,43.611,3.877,43.611	sha1:2605da54bbe4
+wikidata:Q6555	Narbona				3.004,43.184,3.004,43.184	sha1:38e21852e876
+wikidata:Q66813953	Ruínas de Almofala, conhecidas pela designação de Casarão da Torre				-6.882,40.870,-6.882,40.870	sha1:8d415fe6c86a
+wikidata:Q6730	Perpiñán				2.895,42.697,2.895,42.697	sha1:bb78743ae946
+wikidata:Q676778	Xauen				-5.268,35.169,-5.268,35.169	sha1:336a9cf75929
+wikidata:Q722522	Albuira				3.901,36.374,3.901,36.374	sha1:37219ef82398
+wikidata:Q730328	Arcila				-6.038,35.462,-6.038,35.462	sha1:ed944bdeef09
+wikidata:Q750578	Villarreal de San Antonio				-7.416,37.195,-7.416,37.195	sha1:4f6898120775
+wikidata:Q750594	Guarda				-7.266,40.538,-7.266,40.538	sha1:587008b91d9c
+wikidata:Q757243	Dublineau				-0.002,35.457,-0.002,35.457	sha1:291e80755e92
+wikidata:Q757858	Peso da Régua				-7.788,41.164,-7.788,41.164	sha1:d831bfdb1c63
+wikidata:Q768261	Braganza				-6.759,41.807,-6.759,41.807	sha1:74c277e2dda2
+wikidata:Q770447	Tissemsilt				1.811,35.607,1.811,35.607	sha1:518a439495a1
+wikidata:Q770504	Aín Temushent				-1.140,35.294,-1.140,35.294	sha1:9031692bb785
+wikidata:Q770518	Boumerdès				3.473,36.759,3.473,36.759	sha1:d14197a8281e
+wikidata:Q7880	Toulouse				1.443,43.604,1.443,43.604	sha1:2e9e5a6acd6f
+wikidata:Q80349557	Gijón				-5.662,43.545,-5.662,43.545	sha1:103a90fb6bde
+wikidata:Q80985	Fez				-5.003,34.043,-5.003,34.043	sha1:431569314baa
+wikidata:Q81139	Torres Novas				-8.540,39.480,-8.540,39.480	sha1:dd8cda4a3033
+wikidata:Q824594	Nador				-2.929,35.174,-2.929,35.174	sha1:6109b80c2ed2
+wikidata:Q826511	Aldeia Galega				-8.975,38.706,-8.975,38.706	sha1:2dcbac75a5e8
+wikidata:Q841235	Almeirim				-8.629,39.209,-8.629,39.209	sha1:3bffc5592f90
+wikidata:Q849026	Covilhã				-7.504,40.280,-7.504,40.280	sha1:0daaa168ac86
+wikidata:Q849524	Mostaganem				0.090,35.933,0.090,35.933	sha1:85dc2ada7660
+wikidata:Q849561	Orléansville				1.332,36.165,1.332,36.165	sha1:d6edbfcab89b
+wikidata:Q852276	Sidi Bel Abbes				-0.633,35.200,-0.633,35.200	sha1:2fd229c7fdb3
+wikidata:Q86724954	Dea Augusta Vocontiorum				5.371,44.752,5.371,44.752	sha1:6ba768fce8d9
+wikidata:Q888390	Q888390				-4.781,36.902,-4.781,36.902	sha1:fd5918938343
+wikidata:Q9009214	Iponuba				-4.308,37.597,-4.308,37.597	sha1:4db9e722128a
+wikidata:Q9053113	Orippo				-6.004,37.274,-6.004,37.274	sha1:32136b65ef0c
+wikidata:Q9061216	Poblado íbero-romano de El Monastil				-0.788,38.495,-0.788,38.495	sha1:b07a210f6f77
+wikidata:Q9090626	Turtusha				0.517,40.800,0.517,40.800	sha1:d2061b44eb12
+wikidata:Q917319	Torres Vedras				-9.261,39.093,-9.261,39.093	sha1:e000a7e94516
+wikidata:Q917330	Santo Tirso				-8.477,41.344,-8.477,41.344	sha1:78960f188af7
+wikidata:Q966825	Pombal				-8.628,39.916,-8.628,39.916	sha1:d536d026568d
+wikidata:Q97173659	Arroyo del Fresno				-3.726,40.492,-3.726,40.492	sha1:f1c269c95634
+wikidata:Q97605270	Cerro del Real				-2.546,37.741,-2.546,37.741	sha1:e502fd85c2b5
+wikidata:Q97619318	Palacio Carrizosa				-6.144,36.686,-6.144,36.686	sha1:e7825e1ec9f6
+wikidata:Q97619324	Monja Victoria				-6.140,36.686,-6.140,36.686	sha1:3204f60d6ec8
+wikidata:Q97619325	Calle Franco				-6.141,36.685,-6.141,36.685	sha1:b8baf56c18e2
+wikidata:Q97620213	Gibalbín				-5.956,36.832,-5.956,36.832	sha1:7197b4142d20
+wikidata:Q97620586	Ocuri				-5.445,36.687,-5.445,36.687	sha1:142276ff0df9
+wikidata:Q97631223	Ciudadela de La Mota				-3.930,37.460,-3.930,37.460	sha1:0f3e0d70502f
+wikidata:Q97642035	Conjunto termal de Herrera				-4.849,37.354,-4.849,37.354	sha1:a5d269eeb30f
+wikidata:Q97643032	Centro Histórico de Lebrija				-6.084,36.919,-6.084,36.919	sha1:ac2c59fc38a6
+wikidata:Q97650902	Centro Histórico de Utrera				-5.783,37.179,-5.783,37.179	sha1:b51348d4b0c5
+wikidata:Q98060685	Cerco Industrial				-5.270,38.297,-5.270,38.297	sha1:9847d9cc3e1d
+wikidata:Q984656	Penafiel				-8.286,41.206,-8.286,41.206	sha1:bd292369a9e4
+wikidata:Q987964	Trofa				-8.559,41.336,-8.559,41.336	sha1:b935ef5aea14

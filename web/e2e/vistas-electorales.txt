@@ -1,0 +1,63 @@
+# Lista corta del comparador para la fase 5 (P0, ampliada en P0b): 40 vistas electorales y 5 de control no
+# electorales, ids de `e2e/vistas-comparar.json`, uno por línea (`#` = comentario). `vistasElectorales.test.ts`
+# comprueba que existen, que son 45 y que cubren cada familia. Uso:
+#   scripts/nucleo/comparar-builds.sh <worktree> --vistas "$(grep -v '^#' web/e2e/vistas-electorales.txt | paste -sd'|')"
+# Las de P0b leen además los paneles abiertos (`paneles`: Reparto y su hemiciclo, Pactos, Series, Escenarios)
+# y el color de cada unidad del mapa (`mapa`: lo que distingue una lente de otra). Todas las de P0b, con
+# `--vistas` y los ids que empiezan por «P0b · ».
+#
+# Lentes (con el color de cada unidad)
+P0b · lente ganador · provincias, 2023
+P0b · lente ganador-gradual · provincias, 2023
+P0b · lente participacion · provincias, 2023
+P0b · lente podio:2 · provincias, 2023
+P0b · lente ganador-gradual · municipios de la provincia de Madrid, 2019-11
+P0b · lente participacion · secciones del municipio de Madrid, 2023
+# Ganador (lente del resultado) por niveles y elecciones
+C6b · resultado por provincias, generales 2016
+C5b · resultado por comunidades, generales 2019-11
+C9a · la nación, resultado 2023
+C7 · municipios de España, resultado
+C8 · secciones de la provincia de Madrid, resultado
+C8 · zoom 6 · provincias de España hasta las secciones de Madrid, resultado
+# Mapa político (sin dato)
+C7 · municipios de Burgos, mapa político
+# Paneles: Reparto (y su hemiciclo), Pactos, Series electoral
+P0b · Reparto · 2023, sin selección
+P0b · Pactos · 2023, PSOE, SUMAR y ERC a favor
+P0b · Series electoral · Castilla y León y Burgos, 2023
+P0b · Series electoral · España, Burgos y Madrid, % de votos, 2023
+# Tabla e Inspector
+C6a · tabla del resultado por provincias, generales 2023
+C5b · tabla del resultado por comunidades, generales 2023
+C6b · España en el Inspector, por provincias, resultado 2023
+P0b · Inspector · Madrid (provincia), 2023
+P0b · Inspector · una sección de Burgos con sus mesas, 2023
+# Comparación entre elecciones
+P0b · comparar 2023 con 2019-11 · lado a lado, Madrid en el Inspector
+C6b · comparar 2023 con 2019-11 por comunidades (diferencia)
+# Escenarios de una simulación, con Reparto abierto
+P0b · escenario · swing PSOE +2
+P0b · escenario · trasvase PP → VOX
+P0b · escenario · votos del PP en Madrid editados
+P0b · escenario · Sainte-Laguë
+P0b · escenario · barrera del 5 %
+P0b · escenario · distrito único de un grupo de dos provincias
+C9a · distrito único con una edición, la nación
+P0b · simulación sin cambios · 2015-12-20, Navarra, Reparto
+P0b · simulación sin cambios · 2019-04-28, Navarra, Inspector
+# Escenarios del territorio (reasignación, virtual, fusión), con Reparto abierto
+P0b · escenario · Burgos a La Rioja, Reparto
+P0b · escenario · Treviño a Álava, Reparto
+P0b · escenario · fusión de Burgos y Palencia, Reparto
+C5b · escenario · León independiente, resultado por comunidades
+C8 · escenario · fusión de dos secciones de Burgos, resultado
+# En inglés
+P0b · en inglés · Reparto · 2023
+P0b · en inglés · lente participacion · provincias, 2023
+# Control (no electorales)
+C6a · tabla de población por provincias
+C7 · tabla de la renta por municipios de Burgos
+C9a · series de la nación, población
+C12b · países, Francia, población
+escenario · Burgos a La Rioja, por provincias

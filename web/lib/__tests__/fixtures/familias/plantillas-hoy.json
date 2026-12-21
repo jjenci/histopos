@@ -1,0 +1,982 @@
+{
+ "es": [
+  {
+   "label": "Ganadas por un partido",
+   "description": "Territorios cuyo ganador sea la sigla indicada.",
+   "def": {
+    "label": "Ganadas por PP",
+    "highlightColor": "#3b82f6",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "ganador"
+      },
+      "operator": "eq",
+      "value": "PP"
+     }
+    }
+   },
+   "vox": {
+    "label": "Ganadas por VOX",
+    "highlightColor": "#3b82f6",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "ganador"
+      },
+      "operator": "eq",
+      "value": "VOX"
+     }
+    }
+   }
+  },
+  {
+   "label": "NO ganadas por un partido",
+   "description": "Territorios donde la sigla indicada NO ganó.",
+   "def": {
+    "label": "No ganadas por PP",
+    "highlightColor": "#ef4444",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "not",
+     "child": {
+      "kind": "leaf",
+      "condition": {
+       "metric": {
+        "kind": "ganador"
+       },
+       "operator": "eq",
+       "value": "PP"
+      }
+     }
+    }
+   },
+   "vox": {
+    "label": "No ganadas por VOX",
+    "highlightColor": "#ef4444",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "not",
+     "child": {
+      "kind": "leaf",
+      "condition": {
+       "metric": {
+        "kind": "ganador"
+       },
+       "operator": "eq",
+       "value": "VOX"
+      }
+     }
+    }
+   }
+  },
+  {
+   "label": "Participación baja (< 60 %)",
+   "description": "Territorios con participación inferior al 60 %.",
+   "def": {
+    "label": "Participación < 60 %",
+    "highlightColor": "#ef4444",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "participacion"
+      },
+      "operator": "lt",
+      "value": 0.6
+     }
+    }
+   },
+   "vox": {
+    "label": "Participación < 60 %",
+    "highlightColor": "#ef4444",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "participacion"
+      },
+      "operator": "lt",
+      "value": 0.6
+     }
+    }
+   }
+  },
+  {
+   "label": "Mayoría absoluta de un partido (> 50 %)",
+   "description": "Más del 50 % de los votos válidos para una sigla.",
+   "def": {
+    "label": "Mayoría de PP",
+    "highlightColor": "#8b5cf6",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "pct_votos",
+       "sigla": "PP"
+      },
+      "operator": "gte",
+      "value": 0.5
+     }
+    }
+   },
+   "vox": {
+    "label": "Mayoría de VOX",
+    "highlightColor": "#8b5cf6",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "pct_votos",
+       "sigla": "VOX"
+      },
+      "operator": "gte",
+      "value": 0.5
+     }
+    }
+   }
+  },
+  {
+   "label": "Bloque derecha PP+VOX (> 50 %)",
+   "description": "Territorios donde PP+VOX suman más del 50 % de los votos.",
+   "def": {
+    "label": "PP+VOX > 50 %",
+    "highlightColor": "#0ea5e9",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "coalicion_pct",
+       "siglas": [
+        "PP",
+        "VOX"
+       ]
+      },
+      "operator": "gte",
+      "value": 0.5
+     }
+    }
+   },
+   "vox": {
+    "label": "PP+VOX > 50 %",
+    "highlightColor": "#0ea5e9",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "coalicion_pct",
+       "siglas": [
+        "PP",
+        "VOX"
+       ]
+      },
+      "operator": "gte",
+      "value": 0.5
+     }
+    }
+   }
+  },
+  {
+   "label": "Bloque progresista PSOE+SUMAR (> 50 %)",
+   "description": "Territorios donde PSOE+SUMAR suman más del 50 % de los votos.",
+   "def": {
+    "label": "PSOE+SUMAR > 50 %",
+    "highlightColor": "#e11d48",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "coalicion_pct",
+       "siglas": [
+        "PSOE",
+        "SUMAR"
+       ]
+      },
+      "operator": "gte",
+      "value": 0.5
+     }
+    }
+   },
+   "vox": {
+    "label": "PSOE+SUMAR > 50 %",
+    "highlightColor": "#e11d48",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "coalicion_pct",
+       "siglas": [
+        "PSOE",
+        "SUMAR"
+       ]
+      },
+      "operator": "gte",
+      "value": 0.5
+     }
+    }
+   }
+  },
+  {
+   "label": "Más de N escaños (circunscripción)",
+   "description": "Circunscripciones con más de N escaños a repartir.",
+   "def": {
+    "label": "Más de 6 escaños",
+    "highlightColor": "#10b981",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "escanos_total"
+      },
+      "operator": "gt",
+      "value": 6
+     }
+    }
+   },
+   "vox": {
+    "label": "Más de 6 escaños",
+    "highlightColor": "#10b981",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "escanos_total"
+      },
+      "operator": "gt",
+      "value": 6
+     }
+    }
+   }
+  },
+  {
+   "label": "Censo (gradiente)",
+   "description": "Todos los territorios coloreados por intensidad del censo electoral.",
+   "def": {
+    "label": "Gradiente censo",
+    "highlightColor": "#f59e0b",
+    "periodo": null,
+    "nivel": null,
+    "mode": "gradient",
+    "gradientMetric": {
+     "kind": "censo"
+    },
+    "root": {
+     "kind": "and",
+     "children": []
+    }
+   },
+   "vox": {
+    "label": "Gradiente censo",
+    "highlightColor": "#f59e0b",
+    "periodo": null,
+    "nivel": null,
+    "mode": "gradient",
+    "gradientMetric": {
+     "kind": "censo"
+    },
+    "root": {
+     "kind": "and",
+     "children": []
+    }
+   }
+  },
+  {
+   "label": "Participación (gradiente)",
+   "description": "Todos los territorios coloreados por tasa de participación.",
+   "def": {
+    "label": "Gradiente participación",
+    "highlightColor": "#6366f1",
+    "periodo": null,
+    "nivel": null,
+    "mode": "gradient",
+    "gradientMetric": {
+     "kind": "participacion"
+    },
+    "root": {
+     "kind": "and",
+     "children": []
+    }
+   },
+   "vox": {
+    "label": "Gradiente participación",
+    "highlightColor": "#6366f1",
+    "periodo": null,
+    "nivel": null,
+    "mode": "gradient",
+    "gradientMetric": {
+     "kind": "participacion"
+    },
+    "root": {
+     "kind": "and",
+     "children": []
+    }
+   }
+  },
+  {
+   "label": "Vuelco de ganador vs 2019",
+   "description": "Territorios donde el ganador cambió respecto a las generales del 10N 2019.",
+   "def": {
+    "label": "Vuelco vs 2019",
+    "highlightColor": "#f97316",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "flip_vs",
+       "eleccionId": "generales-2019-11-10"
+      },
+      "operator": "eq",
+      "value": 1
+     }
+    }
+   },
+   "vox": {
+    "label": "Vuelco vs 2019",
+    "highlightColor": "#f97316",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "flip_vs",
+       "eleccionId": "generales-2019-11-10"
+      },
+      "operator": "eq",
+      "value": 1
+     }
+    }
+   }
+  },
+  {
+   "label": "Un partido sube vs 2019 (> 5 pp)",
+   "description": "Territorios donde la sigla indicada ganó más de 5 puntos respecto al 10N 2019.",
+   "def": {
+    "label": "PP sube vs 2019",
+    "highlightColor": "#22c55e",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "delta_pct_votos",
+       "sigla": "PP",
+       "eleccionId": "generales-2019-11-10"
+      },
+      "operator": "gt",
+      "value": 0.05
+     }
+    }
+   },
+   "vox": {
+    "label": "VOX sube vs 2019",
+    "highlightColor": "#22c55e",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "delta_pct_votos",
+       "sigla": "VOX",
+       "eleccionId": "generales-2019-11-10"
+      },
+      "operator": "gt",
+      "value": 0.05
+     }
+    }
+   }
+  },
+  {
+   "label": "Δ participación vs 2019 (gradiente)",
+   "description": "Cambio de participación respecto al 10N 2019, coloreado por intensidad.",
+   "def": {
+    "label": "Δ participación vs 2019",
+    "highlightColor": "#0ea5e9",
+    "periodo": null,
+    "nivel": null,
+    "mode": "gradient",
+    "gradientMetric": {
+     "kind": "delta_participacion",
+     "eleccionId": "generales-2019-11-10"
+    },
+    "root": {
+     "kind": "and",
+     "children": []
+    }
+   },
+   "vox": {
+    "label": "Δ participación vs 2019",
+    "highlightColor": "#0ea5e9",
+    "periodo": null,
+    "nivel": null,
+    "mode": "gradient",
+    "gradientMetric": {
+     "kind": "delta_participacion",
+     "eleccionId": "generales-2019-11-10"
+    },
+    "root": {
+     "kind": "and",
+     "children": []
+    }
+   }
+  }
+ ],
+ "en": [
+  {
+   "label": "Won by a party",
+   "description": "Territories whose winner is the given acronym.",
+   "def": {
+    "label": "Won by PP",
+    "highlightColor": "#3b82f6",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "ganador"
+      },
+      "operator": "eq",
+      "value": "PP"
+     }
+    }
+   },
+   "vox": {
+    "label": "Won by VOX",
+    "highlightColor": "#3b82f6",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "ganador"
+      },
+      "operator": "eq",
+      "value": "VOX"
+     }
+    }
+   }
+  },
+  {
+   "label": "NOT won by a party",
+   "description": "Territories where the given acronym did NOT win.",
+   "def": {
+    "label": "Not won by PP",
+    "highlightColor": "#ef4444",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "not",
+     "child": {
+      "kind": "leaf",
+      "condition": {
+       "metric": {
+        "kind": "ganador"
+       },
+       "operator": "eq",
+       "value": "PP"
+      }
+     }
+    }
+   },
+   "vox": {
+    "label": "Not won by VOX",
+    "highlightColor": "#ef4444",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "not",
+     "child": {
+      "kind": "leaf",
+      "condition": {
+       "metric": {
+        "kind": "ganador"
+       },
+       "operator": "eq",
+       "value": "VOX"
+      }
+     }
+    }
+   }
+  },
+  {
+   "label": "Low turnout (< 60%)",
+   "description": "Territories with turnout below 60%.",
+   "def": {
+    "label": "Turnout < 60%",
+    "highlightColor": "#ef4444",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "participacion"
+      },
+      "operator": "lt",
+      "value": 0.6
+     }
+    }
+   },
+   "vox": {
+    "label": "Turnout < 60%",
+    "highlightColor": "#ef4444",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "participacion"
+      },
+      "operator": "lt",
+      "value": 0.6
+     }
+    }
+   }
+  },
+  {
+   "label": "Absolute majority for a party (> 50%)",
+   "description": "More than 50% of valid votes for one acronym.",
+   "def": {
+    "label": "PP majority",
+    "highlightColor": "#8b5cf6",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "pct_votos",
+       "sigla": "PP"
+      },
+      "operator": "gte",
+      "value": 0.5
+     }
+    }
+   },
+   "vox": {
+    "label": "VOX majority",
+    "highlightColor": "#8b5cf6",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "pct_votos",
+       "sigla": "VOX"
+      },
+      "operator": "gte",
+      "value": 0.5
+     }
+    }
+   }
+  },
+  {
+   "label": "Right-wing bloc PP+VOX (> 50%)",
+   "description": "Territories where PP+VOX add up to more than 50% of the votes.",
+   "def": {
+    "label": "PP+VOX > 50%",
+    "highlightColor": "#0ea5e9",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "coalicion_pct",
+       "siglas": [
+        "PP",
+        "VOX"
+       ]
+      },
+      "operator": "gte",
+      "value": 0.5
+     }
+    }
+   },
+   "vox": {
+    "label": "PP+VOX > 50%",
+    "highlightColor": "#0ea5e9",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "coalicion_pct",
+       "siglas": [
+        "PP",
+        "VOX"
+       ]
+      },
+      "operator": "gte",
+      "value": 0.5
+     }
+    }
+   }
+  },
+  {
+   "label": "Progressive bloc PSOE+SUMAR (> 50%)",
+   "description": "Territories where PSOE+SUMAR add up to more than 50% of the votes.",
+   "def": {
+    "label": "PSOE+SUMAR > 50%",
+    "highlightColor": "#e11d48",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "coalicion_pct",
+       "siglas": [
+        "PSOE",
+        "SUMAR"
+       ]
+      },
+      "operator": "gte",
+      "value": 0.5
+     }
+    }
+   },
+   "vox": {
+    "label": "PSOE+SUMAR > 50%",
+    "highlightColor": "#e11d48",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "coalicion_pct",
+       "siglas": [
+        "PSOE",
+        "SUMAR"
+       ]
+      },
+      "operator": "gte",
+      "value": 0.5
+     }
+    }
+   }
+  },
+  {
+   "label": "More than N seats (constituency)",
+   "description": "Constituencies with more than N seats to apportion.",
+   "def": {
+    "label": "More than 6 seats",
+    "highlightColor": "#10b981",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "escanos_total"
+      },
+      "operator": "gt",
+      "value": 6
+     }
+    }
+   },
+   "vox": {
+    "label": "More than 6 seats",
+    "highlightColor": "#10b981",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "escanos_total"
+      },
+      "operator": "gt",
+      "value": 6
+     }
+    }
+   }
+  },
+  {
+   "label": "Registered voters (gradient)",
+   "description": "All territories colored by number of registered voters.",
+   "def": {
+    "label": "Registered voters gradient",
+    "highlightColor": "#f59e0b",
+    "periodo": null,
+    "nivel": null,
+    "mode": "gradient",
+    "gradientMetric": {
+     "kind": "censo"
+    },
+    "root": {
+     "kind": "and",
+     "children": []
+    }
+   },
+   "vox": {
+    "label": "Registered voters gradient",
+    "highlightColor": "#f59e0b",
+    "periodo": null,
+    "nivel": null,
+    "mode": "gradient",
+    "gradientMetric": {
+     "kind": "censo"
+    },
+    "root": {
+     "kind": "and",
+     "children": []
+    }
+   }
+  },
+  {
+   "label": "Turnout (gradient)",
+   "description": "All territories colored by turnout rate.",
+   "def": {
+    "label": "Turnout gradient",
+    "highlightColor": "#6366f1",
+    "periodo": null,
+    "nivel": null,
+    "mode": "gradient",
+    "gradientMetric": {
+     "kind": "participacion"
+    },
+    "root": {
+     "kind": "and",
+     "children": []
+    }
+   },
+   "vox": {
+    "label": "Turnout gradient",
+    "highlightColor": "#6366f1",
+    "periodo": null,
+    "nivel": null,
+    "mode": "gradient",
+    "gradientMetric": {
+     "kind": "participacion"
+    },
+    "root": {
+     "kind": "and",
+     "children": []
+    }
+   }
+  },
+  {
+   "label": "Winner flip vs 2019",
+   "description": "Territories where the winner changed compared with the November 2019 general election.",
+   "def": {
+    "label": "Flip vs 2019",
+    "highlightColor": "#f97316",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "flip_vs",
+       "eleccionId": "generales-2019-11-10"
+      },
+      "operator": "eq",
+      "value": 1
+     }
+    }
+   },
+   "vox": {
+    "label": "Flip vs 2019",
+    "highlightColor": "#f97316",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "flip_vs",
+       "eleccionId": "generales-2019-11-10"
+      },
+      "operator": "eq",
+      "value": 1
+     }
+    }
+   }
+  },
+  {
+   "label": "A party gains vs 2019 (> 5 pts)",
+   "description": "Territories where the given acronym gained more than 5 points compared with the November 2019 election.",
+   "def": {
+    "label": "PP gains vs 2019",
+    "highlightColor": "#22c55e",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "delta_pct_votos",
+       "sigla": "PP",
+       "eleccionId": "generales-2019-11-10"
+      },
+      "operator": "gt",
+      "value": 0.05
+     }
+    }
+   },
+   "vox": {
+    "label": "VOX gains vs 2019",
+    "highlightColor": "#22c55e",
+    "periodo": null,
+    "nivel": null,
+    "mode": "match",
+    "gradientMetric": null,
+    "root": {
+     "kind": "leaf",
+     "condition": {
+      "metric": {
+       "kind": "delta_pct_votos",
+       "sigla": "VOX",
+       "eleccionId": "generales-2019-11-10"
+      },
+      "operator": "gt",
+      "value": 0.05
+     }
+    }
+   }
+  },
+  {
+   "label": "Δ turnout vs 2019 (gradient)",
+   "description": "Change in turnout compared with the November 2019 election, colored by intensity.",
+   "def": {
+    "label": "Δ turnout vs 2019",
+    "highlightColor": "#0ea5e9",
+    "periodo": null,
+    "nivel": null,
+    "mode": "gradient",
+    "gradientMetric": {
+     "kind": "delta_participacion",
+     "eleccionId": "generales-2019-11-10"
+    },
+    "root": {
+     "kind": "and",
+     "children": []
+    }
+   },
+   "vox": {
+    "label": "Δ turnout vs 2019",
+    "highlightColor": "#0ea5e9",
+    "periodo": null,
+    "nivel": null,
+    "mode": "gradient",
+    "gradientMetric": {
+     "kind": "delta_participacion",
+     "eleccionId": "generales-2019-11-10"
+    },
+    "root": {
+     "kind": "and",
+     "children": []
+    }
+   }
+  }
+ ]
+}

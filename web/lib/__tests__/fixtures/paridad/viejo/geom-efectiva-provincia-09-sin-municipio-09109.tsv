@@ -1,0 +1,9 @@
+# peticion	geom-efectiva-provincia-09-sin-municipio-09109
+# ruta	/api/geom/efectiva?codigo=09&nivel=provincia&simplify=0.005&sin=municipio:09109
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+09	Burgos		403	14000	-4.335,41.451,-2.776,43.199	{"con":0,"efectiva":true,"sin":1}

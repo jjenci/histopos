@@ -1,0 +1,26 @@
+# peticion	indicadores-ficha-pib
+# ruta	/api/indicadores?catalogo=1&indicador=pib
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=600
+# cuerpo	{"monetiza":false}
+## indicadores	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+pib	PIB					sha1:1175b5ea3b80
+## vocabulario	15
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+anyo_base	Año base					sha1:e2bdbf6dc8a9
+carburante	Carburante					sha1:fc2ead3cc1bd
+conversion	Conversión					sha1:5537bf60e251
+frecuencia	Frecuencia					sha1:532c1f491bf4
+fuente_energia	Fuente de energía					sha1:a992bc133d82
+grupo_edad	Grupo de edad					sha1:f09e1a6d9fbc
+metodo	Método					sha1:70835373e9fc
+moneda	Moneda					sha1:ed1694465aef
+normalizacion	Normalización					sha1:3e18cbd48fc4
+precios	Precios					sha1:b7ceebbd18d4
+referencia	Referencia territorial					sha1:559d272bed72
+sector	Sector					sha1:f3ac3e61d6d3
+sexo	Sexo					sha1:2e1d58db3fd7
+umbral_pobreza	Umbral de pobreza					sha1:6f85dcbd7721
+zona	Zona					sha1:ee12e71e54cf

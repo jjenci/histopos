@@ -1,0 +1,22 @@
+# peticion	ind-d0-precio_platano-mundo-2020
+# ruta	/api/indicadores?entidad=1&indicador=precio_platano&nivel=mundo&periodo=2020
+# resumen	dato
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# dato.dataset	null
+# dato.fuente	null
+# dato.indicador	"precio_platano"
+# dato.licencia	{"clasificacion":"evidencia","comercial":false,"copyleft":false,"derivable":true,"fuente":"imf_weo_2026_10","redistribuible":true}
+# dato.nivel	"mundo"
+# dato.periodo	"2020"
+# dato.resolucion.alternativas	[]
+# dato.resolucion.anio	2020
+# dato.resolucion.explicita	false
+# dato.resolucion.preferida	{"dataset":"imf_weo","nombre":"World Economic Outlook","servible":true,"sourceId":"imf_weo_2026_10","vintage":"2026-10"}
+# dato.resolucion.sinDato	false
+# dato.resolucion.sustitucion	null
+# dato.resolucion.usada	{"dataset":"imf_weo","nombre":"World Economic Outlook","servible":true,"sourceId":"imf_weo_2026_10","vintage":"2026-10"}
+## items	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+WLD						{"entidad_id":1516670,"valor":1217.199496}

@@ -1,0 +1,65 @@
+# peticion	ind-d0-poblacion-adm1-sin-dim
+# ruta	/api/indicadores?completar=1&entidad=1&indicador=poblacion&nivel=adm1
+# resumen	dato
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# dato.dataset	null
+# dato.fuente	null
+# dato.indicador	"poblacion"
+# dato.licencia	{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"ine_datos_abiertos","redistribuible":true}
+# dato.nivel	"adm1"
+# dato.periodo	"2025"
+## items	51
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+US-AK						{"entidad_id":564689,"serieId":641185,"valor":737270}
+US-AL						{"entidad_id":567948,"serieId":641186,"valor":5193088}
+US-AR						{"entidad_id":562705,"serieId":641187,"valor":3114791}
+US-AZ						{"entidad_id":567032,"serieId":641188,"valor":7623818}
+US-CA						{"entidad_id":568414,"serieId":641189,"valor":39355309}
+US-CO						{"entidad_id":565715,"serieId":641190,"valor":6012561}
+US-CT						{"entidad_id":563282,"serieId":641191,"valor":3688496}
+US-DC						{"entidad_id":562033,"serieId":641192,"valor":693645}
+US-DE						{"entidad_id":566817,"serieId":641193,"valor":1059952}
+US-FL						{"entidad_id":564194,"serieId":641194,"valor":23462518}
+US-GA						{"entidad_id":568500,"serieId":641195,"valor":11302748}
+US-HI						{"entidad_id":563041,"serieId":641196,"valor":1432820}
+US-IA						{"entidad_id":562503,"serieId":641197,"valor":3238387}
+US-ID						{"entidad_id":567357,"serieId":641198,"valor":2029733}
+US-IL						{"entidad_id":563816,"serieId":641199,"valor":12719141}
+US-IN						{"entidad_id":565606,"serieId":641200,"valor":6973333}
+US-KS						{"entidad_id":566582,"serieId":641201,"valor":2977220}
+US-KY						{"entidad_id":562300,"serieId":641202,"valor":4606864}
+US-LA						{"entidad_id":562579,"serieId":641203,"valor":4618189}
+US-MA						{"entidad_id":561554,"serieId":641204,"valor":7154084}
+US-MD						{"entidad_id":561150,"serieId":641205,"valor":6265347}
+US-ME						{"entidad_id":562044,"serieId":641206,"valor":1414874}
+US-MI						{"entidad_id":564121,"serieId":641207,"valor":10127884}
+US-MN						{"entidad_id":567468,"serieId":641208,"valor":5830405}
+US-MO						{"entidad_id":564087,"serieId":641209,"valor":6270541}
+US-MS						{"entidad_id":564122,"serieId":641210,"valor":2954160}
+US-MT						{"entidad_id":563732,"serieId":641211,"valor":1144694}
+US-NC						{"entidad_id":564370,"serieId":641212,"valor":11197968}
+US-ND						{"entidad_id":566327,"serieId":641213,"valor":799358}
+US-NE						{"entidad_id":561111,"serieId":641214,"valor":2018006}
+US-NH						{"entidad_id":566299,"serieId":641215,"valor":1415342}
+US-NJ						{"entidad_id":562603,"serieId":641216,"valor":9548215}
+US-NM						{"entidad_id":564714,"serieId":641217,"valor":2125498}
+US-NV						{"entidad_id":564563,"serieId":641218,"valor":3282188}
+US-NY						{"entidad_id":564389,"serieId":641219,"valor":20002427}
+US-OH						{"entidad_id":566392,"serieId":641220,"valor":11900510}
+US-OK						{"entidad_id":561436,"serieId":641221,"valor":4123288}
+US-OR						{"entidad_id":567729,"serieId":641222,"valor":4273586}
+US-PA						{"entidad_id":568095,"serieId":641223,"valor":13059432}
+US-RI						{"entidad_id":564973,"serieId":641224,"valor":1114521}
+US-SC						{"entidad_id":565627,"serieId":641225,"valor":5570274}
+US-SD						{"entidad_id":567346,"serieId":641226,"valor":935094}
+US-TN						{"entidad_id":566709,"serieId":641227,"valor":7315076}
+US-TX						{"entidad_id":563949,"serieId":641228,"valor":31709821}
+US-UT						{"entidad_id":561633,"serieId":641229,"valor":3538904}
+US-VA						{"entidad_id":561523,"serieId":641230,"valor":8880107}
+US-VT						{"entidad_id":567354,"serieId":641231,"valor":644663}
+US-WA						{"entidad_id":566121,"serieId":641232,"valor":8001020}
+US-WI						{"entidad_id":566652,"serieId":641233,"valor":5972787}
+US-WV						{"entidad_id":565164,"serieId":641234,"valor":1766147}
+US-WY						{"entidad_id":563964,"serieId":641235,"valor":588753}

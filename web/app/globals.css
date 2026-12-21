@@ -1,0 +1,417 @@
+@import "tailwindcss";
+
+/* ──────────────────────────────────────────────────────────────────────────
+   Estrategia de tema: dark-first por CLASE (no prefers-color-scheme).
+   `<html class="dark">` es el estado por defecto; el toggle del store añade
+   o quita `.dark`. Esto activa de inmediato todas las utilidades `dark:*` que
+   ya usa la app, y deja `light` como segundo tema sobre las clases base.
+   ────────────────────────────────────────────────────────────────────────── */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Paleta semántica — valores por tema. Tema claro = :root; oscuro = .dark.
+   Los componentes consumen los TOKENS (no estos crudos) vía @theme inline.
+   Los valores y sus contrastes salen de docs/diseno-producto.md §4.1–§4.5, y
+   `lib/__tests__/contraste.test.ts` comprueba que texto ≥ 4,5 y controles ≥ 3. */
+:root {
+  color-scheme: light;
+  /* Superficies (de menos a más elevado) */
+  --surface-0: #f4f5f7; /* fondo más profundo (lienzo del shell) */
+  --surface-1: #ffffff; /* paneles / chrome */
+  --surface-2: #f8fafc; /* elementos elevados (hover, raised) */
+  --surface-3: #ffffff; /* popovers, menús, diálogos: en claro eleva la sombra */
+  /* Bordes */
+  --border: #e4e7ec; /* decorativo: no porta significado */
+  --border-strong: #cbd2da; /* divisores de zona, cabeceras de tabla */
+  --border-control: #7b8492; /* inputs, selects, checkbox: ≥ 3:1 (WCAG 1.4.11) */
+  /* Texto */
+  --fg: #151c28;
+  --fg-muted: #4f5967;
+  --fg-subtle: #636c7a;
+  /* Acento (cockpit) y foco. El acento claro es sky-700: el blanco encima da 5,9. */
+  --accent: #0369a1;
+  --accent-hover: #075985;
+  --accent-fg: #ffffff;
+  --accent-soft: #e0f2fe;
+  --focus: #0369a1; /* anillo de foco (≠ selección) */
+  /* Estados (siempre con icono y texto: nunca solo el color) */
+  --success: #047857;
+  --warning: #b45309;
+  --danger: #c81e1e;
+  --danger-soft: #fee2e2;
+  /* Categórica (identidad): ocho tonos en orden fijo, nunca ciclados. Grupos, clases
+     nominales, sujetos en Series y Dispersión, franjas de fuente (`--fuente-n`). */
+  --cat-1: #2a78d6; /* azul */
+  --cat-2: #d4561f; /* naranja */
+  --cat-3: #138a60; /* aguamarina */
+  --cat-4: #b07800; /* ámbar */
+  --cat-5: #c9568a; /* magenta */
+  --cat-6: #008300; /* verde */
+  --cat-7: #6250d6; /* violeta */
+  --cat-8: #d23c3b; /* rojo */
+  /* Secuencial (magnitud, teal): «poco» se funde con el fondo. */
+  --seq-1: #c5fbf6;
+  --seq-2: #94e7e1;
+  --seq-3: #62d1cb;
+  --seq-4: #2abbb4;
+  --seq-5: #00a39c;
+  --seq-6: #008a84;
+  --seq-7: #00716c;
+  --seq-8: #005753;
+  --seq-9: #053e3c;
+  /* Divergente (Δ, morado ↔ naranja): −4 … 0 … +4, simétrica alrededor del centro. */
+  --div-n4: #4e3e69;
+  --div-n3: #835cbe;
+  --div-n2: #b38df4;
+  --div-n1: #decdff;
+  --div-0: #f0eeeb;
+  --div-p1: #fcccad;
+  --div-p2: #ec904b;
+  --div-p3: #bc6314;
+  --div-p4: #724b2f;
+  /* Mapa (MapLibre no lee var(): los lee `lib/map/tokensMapa.ts`). */
+  --map-fondo: #e9edf1; /* mar / fuera de geometría */
+  --map-fuera: #dde2e8; /* territorio fuera del ámbito */
+  --map-borde: #151c28; /* frontera entre unidades */
+  --map-borde-opacidad: 0.55;
+  --map-borde-sobre: #ffffff; /* halo bajo el borde de selección */
+  --map-borde-sobre-opacidad: 0.7;
+  /* Frontera de polaridad contraria, para las unidades con relleno OSCURO: `ElectionMap`
+     elige por unidad, entre `--map-borde` y este, el que da ≥ 3:1 contra su relleno
+     (o el de más contraste si ninguno llega), compuesta la opacidad sobre el relleno
+     (`lib/map/bordeContraste.ts`, §4.2: «la forma de cada unidad la garantiza el borde»).
+     Es el `--map-borde` del otro tema; con 0,7 un relleno de `--seq-7` o más oscuro ya
+     pasa de 3:1. Sin relleno (sin dato, fuera) manda siempre `--map-borde`. */
+  --map-borde-inverso: #e6e9ee;
+  --map-borde-inverso-opacidad: 0.7;
+  --map-trama: #151c28; /* puntos, rayas, cuadrícula, diagonal */
+  --map-halo: var(--surface-1); /* halo de rótulos */
+  /* Geografía del mapa base (`lib/map/geografiaBase.ts`): relieve y coberturas naturales.
+     Contexto, no dato: suaves para no competir con los rellenos. */
+  --map-relieve-sombra: #3d4a5c; /* ladera en sombra del hillshade (con alfa al pintar) */
+  --map-relieve-luz: #ffffff; /* ladera iluminada */
+  --map-vegetacion: #cfdcc4; /* bosque, prado, humedal */
+  --map-arena: #ece3cc; /* arena, roca */
+  --map-hielo: #fbfdff; /* glaciares */
+  /* Elevación: sombras de los niveles 2 y 3, y velo de los diálogos modales. */
+  --shadow-2: 0 1px 2px #0f172a14;
+  --shadow-3: 0 8px 24px #0f172a24;
+  --velo: #0f172a66;
+}
+
+.dark {
+  color-scheme: dark;
+  --surface-0: #0a0c10; /* lienzo del cockpit */
+  --surface-1: #14171c; /* paneles / chrome */
+  --surface-2: #1c2026; /* elevado */
+  --surface-3: #232830; /* popovers, menús, diálogos, tooltips del mapa */
+  --border: #272c34;
+  --border-strong: #3a414c;
+  --border-control: #727b89;
+  --fg: #e6e9ee;
+  --fg-muted: #a3acb8;
+  --fg-subtle: #8a93a0;
+  --accent: #38bdf8;
+  --accent-hover: #7dd3fc;
+  --accent-fg: #04141f;
+  --accent-soft: #0b2b3a;
+  --focus: #7dd3fc;
+  --success: #34d399;
+  --warning: #fbbf24;
+  --danger: #f87171;
+  --danger-soft: #3a1212;
+  --cat-1: #3987e5;
+  --cat-2: #d95926;
+  --cat-3: #199e70;
+  --cat-4: #c98500;
+  --cat-5: #d55181;
+  --cat-6: #008300;
+  --cat-7: #9085e9;
+  --cat-8: #e66767;
+  --seq-1: #053e3c;
+  --seq-2: #005653;
+  --seq-3: #006f6a;
+  --seq-4: #008882;
+  --seq-5: #00a099;
+  --seq-6: #23b7b0;
+  --seq-7: #5dccc6;
+  --seq-8: #8ee1db;
+  --seq-9: #bff4f0;
+  --div-n4: #deceff;
+  --div-n3: #b591f1;
+  --div-n2: #8662be;
+  --div-n1: #53446d;
+  --div-0: #393835;
+  --div-p1: #674428;
+  --div-p2: #b16410;
+  --div-p3: #e6954e;
+  --div-p4: #fed5b4;
+  --map-fondo: #0a0c10;
+  --map-fuera: #1a1e24;
+  --map-borde: #e6e9ee;
+  --map-borde-opacidad: 0.45;
+  --map-borde-sobre: #0a0c10;
+  --map-borde-sobre-opacidad: 0.6;
+  /* En oscuro, para los rellenos CLAROS (pasteles del mapa político, la parte alta de las
+     rampas): 0,65 basta para que los diez pasteles políticos pasen de 3:1. */
+  --map-borde-inverso: #151c28;
+  --map-borde-inverso-opacidad: 0.65;
+  --map-trama: #e6e9ee;
+  --map-halo: var(--surface-0);
+  --map-relieve-sombra: #000000;
+  --map-relieve-luz: #c8d0da;
+  --map-vegetacion: #1d2a22;
+  --map-arena: #2a2720;
+  --map-hielo: #2b313a;
+  --shadow-2: 0 1px 2px #0006;
+  --shadow-3: 0 8px 24px #000a;
+  --velo: #000b;
+}
+
+/* Alias que valen igual en los dos temas. Se declaran en `:root` Y en `.dark` para que
+   un `.dark` anidado los vuelva a resolver con sus propios valores.
+   - `--fuente-n` (franjas de fuente en la cinta y su punto en la leyenda) es alias de
+     `--cat-n`: mismo significado, identidad de dataset, ahora validado para CVD. El
+     slot lo elige un hash del código (`colorDeDataset`), así que ningún slot tiene un
+     significado propio que conservar; la franja y la leyenda leen la misma variable.
+   - `--map-*` que no son más que otro token con nombre de mapa. */
+:root,
+.dark {
+  --fuente-1: var(--cat-1);
+  --fuente-2: var(--cat-2);
+  --fuente-3: var(--cat-3);
+  --fuente-4: var(--cat-4);
+  --fuente-5: var(--cat-5);
+  --fuente-6: var(--cat-6);
+  --fuente-7: var(--cat-7);
+  --fuente-8: var(--cat-8);
+  --map-etiqueta: var(--fg); /* rótulos */
+  --map-seleccion: var(--accent); /* contorno de la ubicación seleccionada */
+  --map-foco: var(--focus); /* contorno de la ubicación enfocada por teclado */
+}
+
+/* Mapea los tokens a utilidades de Tailwind v4 (bg-surface-1, text-fg-muted,
+   border-border, border-control, ring-focus, shadow-3, …). `inline` deja que sigan
+   las variables por tema, así cambian al alternar `.dark`.
+   Las rampas `--seq-*`/`--div-*` y los `--map-*` NO pasan por aquí: el color lo decide
+   un cálculo (`lib/map/*`), no una clase. */
+@theme inline {
+  --color-background: var(--surface-0);
+  --color-foreground: var(--fg);
+
+  --color-surface-0: var(--surface-0);
+  --color-surface-1: var(--surface-1);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-border-control: var(--border-control);
+  /* `border-control` (y `border-t-control`, `divide-control`): el nombre corto que usan
+     los paneles para el borde de inputs. `border-*` busca primero en `--border-color-*`. */
+  --border-color-control: var(--border-control);
+
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-fg-subtle: var(--fg-subtle);
+
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-fg: var(--accent-fg);
+  --color-accent-soft: var(--accent-soft);
+  --color-focus: var(--focus);
+
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+
+  --color-cat-1: var(--cat-1);
+  --color-cat-2: var(--cat-2);
+  --color-cat-3: var(--cat-3);
+  --color-cat-4: var(--cat-4);
+  --color-cat-5: var(--cat-5);
+  --color-cat-6: var(--cat-6);
+  --color-cat-7: var(--cat-7);
+  --color-cat-8: var(--cat-8);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* `shadow-2` y `shadow-3`. Se llaman igual que la variable por tema, y Tailwind emite en
+   `@layer theme` toda variable de tema que una utilidad nombre con `var()`: sin `reference`
+   escribiría `--shadow-2: var(--shadow-2)` en `:root`, un ciclo que solo tapa el orden de
+   capas. `reference` genera las utilidades sin emitir la variable. */
+@theme inline reference {
+  --shadow-2: var(--shadow-2);
+  --shadow-3: var(--shadow-3);
+}
+
+/* Valores que no cambian con el tema: `@theme` normal (§4.3, §4.5 y §4.7).
+   - Escala de texto cerrada de seis pasos. `text-sm` pasa de 14 a 13 px: el 14 (`text-md`)
+     queda para los títulos. Nada por debajo de 11 px: `text-[Npx]` lo prohíbe el lint.
+   - Radios: `xs` muestras, badges y celdas resaltadas · `sm` botones, inputs, chips y
+     pestañas · `md` tarjetas, popovers, overlays del mapa y diálogos. */
+@theme {
+  --text-2xs: 11px;
+  --text-2xs--line-height: 14px;
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 13px;
+  --text-sm--line-height: 18px;
+  --text-md: 14px;
+  --text-md--line-height: 20px;
+  --text-lg: 18px;
+  --text-lg--line-height: 24px;
+  --text-num-xl: 24px;
+  --text-num-xl--line-height: 28px;
+  /* Pasos de portada (§4.3, «solo portada»): el h1 y los h2 de `/inicio`
+     (`components/portada/`). El cockpit sigue en la escala cerrada de seis. */
+  --text-titulo: 28px;
+  --text-titulo--line-height: 34px;
+  --text-display: 40px;
+  --text-display--line-height: 44px;
+
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+
+  --ease-std: cubic-bezier(0.2, 0, 0, 1);
+  --ease-salida: cubic-bezier(0.4, 0, 1, 1);
+  --animate-entrar: entrar 180ms var(--ease-std);
+  @keyframes entrar {
+    from {
+      opacity: 0;
+      transform: translateY(2px);
+    }
+  }
+}
+
+/* `@utility` (no `@layer utilities`): así admiten variantes (`md:num`,
+   `focus-visible:foco`). Las capas `z-*` sustituyen a los `z-[2000]` sueltos. */
+@utility num {
+  font-variant-numeric: tabular-nums slashed-zero;
+  font-feature-settings: "tnum" 1;
+}
+@utility foco {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+@utility z-mapa-overlay {
+  z-index: 10;
+}
+@utility z-cabecera {
+  z-index: 20;
+}
+@utility z-popover {
+  z-index: 40;
+}
+@utility z-dialogo {
+  z-index: 50;
+}
+@utility z-toast {
+  z-index: 60;
+}
+@utility z-skip {
+  z-index: 70;
+}
+
+/* Movimiento reducido: todo a 0 ms. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0ms !important;
+    transition-duration: 0ms !important;
+  }
+}
+
+body {
+  background: var(--surface-0);
+  color: var(--fg);
+  /* Antes: Arial — pisaba la Geist cargada por layout.tsx. */
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+/* En iOS, mantener el dedo sobre el lienzo abriría el menú del sistema (copiar, compartir…)
+   en vez de la pulsación larga del mapa (§8). */
+.maplibregl-canvas {
+  -webkit-touch-callout: none;
+}
+
+/* Controles de MapLibre (zoom) acordes al cockpit. */
+.maplibregl-ctrl-group {
+  background: var(--surface-1) !important;
+  border: 1px solid var(--border-strong) !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25) !important;
+}
+.maplibregl-ctrl-group button {
+  background: transparent !important;
+}
+.maplibregl-ctrl-group button + button {
+  border-top-color: var(--border) !important;
+}
+.maplibregl-ctrl-group button:hover {
+  background: var(--surface-2) !important;
+}
+/* Iconos de los botones (son máscaras): los teñimos con el color de texto. */
+.dark .maplibregl-ctrl-group button .maplibregl-ctrl-icon {
+  filter: invert(1) hue-rotate(180deg) brightness(0.9);
+}
+
+/* Scrollbars discretas, coherentes con el cockpit oscuro. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Ficha de hover del mapa: la barra que muestra cuánto falta para que se fije
+   (la duración la pone el componente, desde `RETARDO_FIJADO_MS`). */
+@keyframes ficha-progreso {
+  from { width: 0%; }
+  to { width: 100%; }
+}
+.ficha-progreso {
+  animation-name: ficha-progreso;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ficha-progreso { animation: none; width: 100%; opacity: 0.4; }
+}
+
+/* La portada (`components/portada/IlustracionHero.tsx`): el cursor de la cinta temporal
+   recorre el eje de ida y vuelta. `transform-box: view-box` para que el `translateX` en px
+   se mida en unidades del viewBox del SVG, no del elemento. Con movimiento reducido se queda
+   a mitad de recorrido, como `.ficha-progreso`. */
+@keyframes portada-cursor {
+  from { transform: translateX(0); }
+  to { transform: translateX(var(--portada-recorrido, 0px)); }
+}
+.portada-cursor {
+  transform-box: view-box;
+  animation: portada-cursor 14s var(--ease-std) infinite alternate;
+}
+@keyframes portada-pulso {
+  from { opacity: 1; }
+  to { opacity: 0.55; }
+}
+.portada-pulso {
+  animation: portada-pulso 3.5s ease-in-out infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  .portada-cursor { animation: none; transform: translateX(calc(var(--portada-recorrido, 0px) / 2)); }
+  .portada-pulso { animation: none; }
+}
+

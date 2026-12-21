@@ -1,0 +1,9 @@
+# peticion	geom-efectiva-defecto-subregion-039-sin-pais-prt
+# ruta	/api/geom/efectiva?simplify=0.05&sin=id:281539&ubicacion=id:281387
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"cartografia":{"conFecha":false,"id":"geoboundaries_cgaz"},"tolerancia":0.05,"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+id:281387	Europa Meridional		1698	1210000	-18.160,27.639,28.231,47.092	{"@id":281387,"con":0,"efectiva":true,"profundidad":-1,"sin":1}

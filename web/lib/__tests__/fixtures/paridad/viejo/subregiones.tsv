@@ -1,0 +1,31 @@
+# peticion	subregiones
+# ruta	/api/subregiones
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	null
+## .	23
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+005	América del Sur					sha1:6e8a0672372d
+010	Antártida					{"nPaises":1,"nombresPaises":["Antártida"],"paises":["ATA"],"region":"Antártida"}
+011	África Occidental					sha1:16345ba755ba
+013	América Central					sha1:e93db47d698a
+014	África Oriental					sha1:91df6849166f
+015	África Septentrional					sha1:cca6c5568c46
+017	África Central					sha1:9e309d12991a
+018	África Meridional					{"nPaises":5,"nombresPaises":["Botsuana","Lesoto","Namibia","Esuatini","Sudáfrica"],"paises":["BWA","LSO","NAM","SWZ","ZAF"],"region":"África"}
+021	América del Norte					{"nPaises":3,"nombresPaises":["Canadá","Groenlandia","Estados Unidos"],"paises":["CAN","GRL","USA"],"region":"América"}
+029	Caribe					sha1:e747a4968403
+030	Asia Oriental					sha1:db1c8a4dd162
+034	Asia Meridional					sha1:fea806889df3
+035	Sudeste Asiático					sha1:7373b9c0c97b
+039	Europa Meridional					sha1:68bfdeb14fd2
+053	Australia y Nueva Zelanda					{"nPaises":2,"nombresPaises":["Australia","Nueva Zelanda"],"paises":["AUS","NZL"],"region":"Oceanía"}
+054	Melanesia					{"nPaises":4,"nombresPaises":["Fiyi","Papúa Nueva Guinea","Islas Salomón","Vanuatu"],"paises":["FJI","PNG","SLB","VUT"],"region":"Oceanía"}
+057	Micronesia					sha1:32742c661c62
+061	Polinesia					{"nPaises":3,"nombresPaises":["Tonga","Tuvalu","Samoa"],"paises":["TON","TUV","WSM"],"region":"Oceanía"}
+143	Asia Central					{"nPaises":5,"nombresPaises":["Kazajistán","Kirguistán","Tayikistán","Turkmenistán","Uzbekistán"],"paises":["KAZ","KGZ","TJK","TKM","UZB"],"region":"Asia"}
+145	Asia Occidental					sha1:95d4599664ad
+151	Europa Oriental					sha1:453d0927f423
+154	Europa Septentrional					sha1:f0678e182227
+155	Europa Occidental					sha1:339401e55040

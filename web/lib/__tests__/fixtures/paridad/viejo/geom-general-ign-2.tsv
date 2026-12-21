@@ -1,0 +1,60 @@
+# peticion	geom-general-ign-2
+# ruta	/api/geom?nivel=provincia
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"type":"FeatureCollection"}
+## features	52
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+01	Araba/Álava		238	3040	-3.287,42.473,-2.235,43.217	{"ca_id":15,"escanos_congreso":4}
+02	Albacete		202	15000	-2.883,38.023,-0.916,39.423	{"ca_id":7,"escanos_congreso":4}
+03	Alacant/Alicante		376	5840	-1.094,37.844,0.234,38.887	{"ca_id":9,"escanos_congreso":12}
+04	Almería		558	8800	-3.140,35.938,-1.631,37.916	{"ca_id":1,"escanos_congreso":6}
+05	Ávila		209	8070	-5.738,40.082,-4.160,41.164	{"ca_id":6,"escanos_congreso":3}
+06	Badajoz		350	21800	-7.336,37.941,-4.649,39.452	{"ca_id":10,"escanos_congreso":5}
+07	Illes Balears		2295	4990	1.157,38.641,4.328,40.095	{"ca_id":4,"escanos_congreso":8}
+08	Barcelona		331	7740	1.360,41.193,2.776,42.323	{"ca_id":8,"escanos_congreso":32}
+09	Burgos		435	14300	-4.335,41.451,-2.517,43.199	{"ca_id":6,"escanos_congreso":4}
+10	Cáceres		279	19900	-7.541,39.031,-4.953,40.487	{"ca_id":10,"escanos_congreso":4}
+11	Cádiz		360	7480	-6.474,36.000,-5.087,37.052	{"ca_id":1,"escanos_congreso":9}
+12	Castelló/Castellón		244	6650	-0.846,39.715,0.690,40.789	{"ca_id":9,"escanos_congreso":5}
+13	Ciudad Real		259	19800	-5.047,38.342,-2.638,39.577	{"ca_id":7,"escanos_congreso":5}
+14	Córdoba		294	13800	-5.586,37.184,-4.001,38.729	{"ca_id":1,"escanos_congreso":6}
+15	A Coruña		4881	7970	-9.302,42.459,-7.662,43.792	{"ca_id":11,"escanos_congreso":8}
+16	Cuenca		221	17100	-3.170,39.226,-1.143,40.659	{"ca_id":7,"escanos_congreso":3}
+17	Girona		3281	5910	1.724,41.651,3.333,42.496	{"ca_id":8,"escanos_congreso":6}
+18	Granada		196	12700	-4.328,36.694,-2.208,38.084	{"ca_id":1,"escanos_congreso":7}
+19	Guadalajara		272	12200	-3.541,40.153,-1.536,41.328	{"ca_id":7,"escanos_congreso":3}
+20	Gipuzkoa		157	1980	-2.603,42.895,-1.729,43.396	{"ca_id":15,"escanos_congreso":6}
+21	Huelva		210	10200	-7.523,36.790,-6.122,38.208	{"ca_id":1,"escanos_congreso":5}
+22	Huesca		271	15700	-0.934,41.348,0.771,42.924	{"ca_id":2,"escanos_congreso":3}
+23	Jaén		194	13500	-4.288,37.378,-2.435,38.533	{"ca_id":1,"escanos_congreso":5}
+24	León		304	15600	-7.077,42.030,-4.734,43.238	{"ca_id":6,"escanos_congreso":4}
+25	Lleida		306	12200	0.320,41.276,1.855,42.861	{"ca_id":8,"escanos_congreso":4}
+26	La Rioja		226	5050	-3.134,41.920,-1.679,42.644	{"ca_id":16,"escanos_congreso":4}
+27	Lugo		390	9870	-8.000,42.326,-6.814,43.761	{"ca_id":11,"escanos_congreso":4}
+28	Madrid		290	8040	-4.579,39.885,-3.053,41.166	{"ca_id":12,"escanos_congreso":37}
+29	Málaga		179	7340	-5.611,36.310,-3.766,37.282	{"ca_id":1,"escanos_congreso":11}
+30	Murcia		597	11300	-2.344,37.374,-0.648,38.755	{"ca_id":13,"escanos_congreso":10}
+31	Navarra		284	10400	-2.500,41.910,-0.725,43.315	{"ca_id":14,"escanos_congreso":5}
+32	Ourense		205	7290	-8.366,41.807,-6.734,42.579	{"ca_id":11,"escanos_congreso":4}
+33	Asturias		3186	10600	-7.182,42.883,-4.510,43.666	{"ca_id":3,"escanos_congreso":7}
+34	Palencia		278	8050	-5.032,41.759,-3.891,43.061	{"ca_id":6,"escanos_congreso":3}
+35	Las Palmas		689	4090	-15.835,27.735,-13.335,29.416	{"ca_id":20,"escanos_congreso":8}
+36	Pontevedra		3045	4490	-8.949,41.869,-7.862,42.860	{"ca_id":11,"escanos_congreso":7}
+37	Salamanca		235	12400	-6.931,40.239,-5.090,41.294	{"ca_id":6,"escanos_congreso":4}
+38	Santa Cruz de Tenerife		4172	3370	-18.161,27.639,-16.119,28.857	{"ca_id":20,"escanos_congreso":7}
+39	Cantabria		597	5340	-4.852,42.758,-3.150,43.514	{"ca_id":5,"escanos_congreso":5}
+40	Segovia		169	6920	-4.725,40.633,-3.207,41.586	{"ca_id":6,"escanos_congreso":3}
+41	Sevilla		316	14000	-6.539,36.843,-4.653,38.197	{"ca_id":1,"escanos_congreso":12}
+42	Soria		216	10300	-3.550,41.057,-1.775,42.146	{"ca_id":6,"escanos_congreso":2}
+43	Tarragona		351	6310	0.159,40.523,1.653,41.583	{"ca_id":8,"escanos_congreso":6}
+44	Teruel		273	14900	-1.806,39.847,0.293,41.354	{"ca_id":2,"escanos_congreso":3}
+45	Toledo		292	15400	-5.406,39.258,-2.908,40.318	{"ca_id":7,"escanos_congreso":6}
+46	València/Valencia		263	10800	-1.529,38.687,-0.025,40.212	{"ca_id":9,"escanos_congreso":16}
+47	Valladolid		259	8110	-5.521,41.094,-3.981,42.312	{"ca_id":6,"escanos_congreso":5}
+48	Bizkaia		236	2220	-3.450,42.982,-2.413,43.457	{"ca_id":15,"escanos_congreso":8}
+49	Zamora		253	10600	-7.034,41.117,-5.229,42.254	{"ca_id":6,"escanos_congreso":3}
+50	Zaragoza		374	17300	-2.174,40.936,0.386,42.744	{"ca_id":2,"escanos_congreso":7}
+51	Ceuta		14	19.8	-5.382,35.871,-5.278,35.918	{"ca_id":17,"escanos_congreso":1}
+52	Melilla		10	12.3	-2.970,35.265,-2.923,35.320	{"ca_id":18,"escanos_congreso":1}

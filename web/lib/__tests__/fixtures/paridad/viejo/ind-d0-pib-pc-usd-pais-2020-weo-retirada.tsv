@@ -1,0 +1,214 @@
+# peticion	ind-d0-pib-pc-usd-pais-2020-weo-retirada
+# ruta	/api/indicadores?completar=1&dim={"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}&entidad=1&fuente=imf_weo_2026_04&indicador=pib&nivel=pais&periodo=2020
+# resumen	dato
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# dato.dataset	null
+# dato.fuente	"imf_weo_2026_04"
+# dato.indicador	"pib"
+# dato.licencia	{"clasificacion":"evidencia","comercial":false,"copyleft":false,"derivable":true,"fuente":"imf_weo_2026_04","redistribuible":true}
+# dato.nivel	"pais"
+# dato.periodo	"2020"
+# dato.resolucion.alternativas	[{"dataset":"wb_wdi","nombre":"World Development Indicators","servible":true,"sourceId":"wb_wdi_2026_07","vintage":"2026-07"}]
+# dato.resolucion.anio	2020
+# dato.resolucion.explicita	true
+# dato.resolucion.preferida	{"dataset":"imf_weo","nombre":"World Economic Outlook","servible":true,"sourceId":"imf_weo_2026_04","vintage":"2026-04"}
+# dato.resolucion.sinDato	false
+# dato.resolucion.sustitucion	null
+# dato.resolucion.usada	{"dataset":"imf_weo","nombre":"World Economic Outlook","servible":true,"sourceId":"imf_weo_2026_04","vintage":"2026-04"}
+## items	193
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+ABW						{"entidad_id":281639,"serieId":99023,"valor":22653.201657}
+AFG						{"entidad_id":281611,"serieId":99015,"valor":516.663987}
+AGO						{"entidad_id":281436,"serieId":99019,"valor":1977.089118}
+ALB						{"entidad_id":281528,"serieId":99016,"valor":5381.095903}
+AND						{"entidad_id":281529,"serieId":99018,"valor":36973.845377}
+ARE						{"entidad_id":281512,"serieId":99197,"valor":38448.752239}
+ARG						{"entidad_id":281450,"serieId":99021,"valor":8489.33217}
+ARM						{"entidad_id":281513,"serieId":99022,"valor":4267.453417}
+ATG						{"entidad_id":281475,"serieId":99020,"valor":14419.909465}
+AUS						{"entidad_id":281576,"serieId":99024,"valor":53321.572804}
+AUT						{"entidad_id":281567,"serieId":99025,"valor":48764.174818}
+AZE						{"entidad_id":281514,"serieId":99026,"valor":4280.429116}
+BDI						{"entidad_id":281414,"serieId":99042,"valor":244.862062}
+BEL						{"entidad_id":281568,"serieId":99031,"valor":45933.800677}
+BEN						{"entidad_id":281400,"serieId":99033,"valor":1199.233593}
+BFA						{"entidad_id":281401,"serieId":99041,"valor":830.472722}
+BGD						{"entidad_id":281496,"serieId":99028,"valor":2270.347623}
+BGR						{"entidad_id":281544,"serieId":99040,"valor":10206.626439}
+BHR						{"entidad_id":281515,"serieId":99027,"valor":24342.844455}
+BHS						{"entidad_id":281476,"serieId":99186,"valor":26612.552738}
+BIH						{"entidad_id":281530,"serieId":99036,"valor":5811.392846}
+BLR						{"entidad_id":281545,"serieId":99030,"valor":6536.526704}
+BLZ						{"entidad_id":281463,"serieId":99032,"valor":5209.415347}
+BOL						{"entidad_id":281451,"serieId":99035,"valor":3607.067812}
+BRA						{"entidad_id":281452,"serieId":99038,"valor":7057.071963}
+BRB						{"entidad_id":281477,"serieId":99029,"valor":18767.854352}
+BRN						{"entidad_id":281502,"serieId":99039,"valor":27178.738139}
+BTN						{"entidad_id":281497,"serieId":99034,"valor":3369.892651}
+BWA						{"entidad_id":281445,"serieId":99037,"valor":6310.518627}
+CAF						{"entidad_id":281437,"serieId":99047,"valor":504.657258}
+CAN						{"entidad_id":281470,"serieId":99046,"valor":43573.195077}
+CHE						{"entidad_id":281569,"serieId":99180,"valor":87797.148902}
+CHL						{"entidad_id":281453,"serieId":99049,"valor":13207.849527}
+CHN						{"entidad_id":281492,"serieId":99050,"valor":10700.359167}
+CIV						{"entidad_id":281402,"serieId":99055,"valor":2209.108502}
+CMR						{"entidad_id":281438,"serieId":99045,"valor":1557.853945}
+COD						{"entidad_id":281439,"serieId":99053,"valor":514.15228}
+COG						{"entidad_id":281440,"serieId":99154,"valor":2014.192834}
+COL						{"entidad_id":281454,"serieId":99051,"valor":5363.203113}
+COM						{"entidad_id":281415,"serieId":99052,"valor":1510.591646}
+CPV						{"entidad_id":281403,"serieId":99043,"valor":3646.827372}
+CRI						{"entidad_id":281464,"serieId":99054,"valor":12244.047495}
+CYP						{"entidad_id":281516,"serieId":99057,"valor":28295.899535}
+CZE						{"entidad_id":281546,"serieId":99058,"valor":23464.295752}
+DEU						{"entidad_id":281570,"serieId":99077,"valor":47953.682606}
+DJI						{"entidad_id":281416,"serieId":99061,"valor":3182.317644}
+DMA						{"entidad_id":281480,"serieId":99062,"valor":6872.220455}
+DNK						{"entidad_id":281554,"serieId":99060,"valor":61075.931536}
+DOM						{"entidad_id":281481,"serieId":99063,"valor":7524.961403}
+DZA						{"entidad_id":281430,"serieId":99017,"valor":3757.584855}
+ECU						{"entidad_id":281455,"serieId":99064,"valor":5469.758374}
+EGY						{"entidad_id":281431,"serieId":99065,"valor":3802.43795}
+ESP						{"entidad_id":281531,"serieId":99173,"valor":27188.391502}
+EST						{"entidad_id":281555,"serieId":99069,"valor":23914.828697}
+ETH						{"entidad_id":281612,"serieId":99071,"valor":969.014277}
+FIN						{"entidad_id":281556,"serieId":99073,"valor":48827.137984}
+FJI						{"entidad_id":281578,"serieId":99072,"valor":4692.746423}
+FRA						{"entidad_id":281571,"serieId":99074,"valor":39230.927737}
+FSM						{"entidad_id":281583,"serieId":99125,"valor":3837.824096}
+GAB						{"entidad_id":281441,"serieId":99075,"valor":7289.453366}
+GBR						{"entidad_id":281557,"serieId":99198,"valor":40844.287258}
+GEO						{"entidad_id":281517,"serieId":99076,"valor":4308.285684}
+GHA						{"entidad_id":281404,"serieId":99078,"valor":2195.455043}
+GIN						{"entidad_id":281405,"serieId":99082,"valor":1008.68658}
+GMB						{"entidad_id":281406,"serieId":99187,"valor":717.141475}
+GNB						{"entidad_id":281644,"serieId":99083,"valor":838.846584}
+GNQ						{"entidad_id":281442,"serieId":99067,"valor":7045.629409}
+GRC						{"entidad_id":281533,"serieId":99079,"valor":17839.122315}
+GRD						{"entidad_id":281483,"serieId":99080,"valor":9222.709019}
+GTM						{"entidad_id":281465,"serieId":99081,"valor":4477.541753}
+GUY						{"entidad_id":281457,"serieId":99084,"valor":6363.15451}
+HKG						{"entidad_id":281631,"serieId":99087,"valor":46446.056287}
+HND						{"entidad_id":281627,"serieId":99086,"valor":2307.431743}
+HRV						{"entidad_id":281534,"serieId":99056,"valor":14796.716391}
+HTI						{"entidad_id":281484,"serieId":99085,"valor":1235.47568}
+HUN						{"entidad_id":281547,"serieId":99088,"valor":16355.50498}
+IDN						{"entidad_id":281503,"serieId":99091,"valor":3919.465211}
+IND						{"entidad_id":281498,"serieId":99090,"valor":1862.198499}
+IRL						{"entidad_id":281560,"serieId":99094,"valor":86216.914426}
+IRN						{"entidad_id":281499,"serieId":99092,"valor":2493.036564}
+IRQ						{"entidad_id":281518,"serieId":99093,"valor":4547.329674}
+ISL						{"entidad_id":281561,"serieId":99089,"valor":62237.43125}
+ISR						{"entidad_id":281519,"serieId":99095,"valor":44594.509902}
+ITA						{"entidad_id":281535,"serieId":99096,"valor":31956.874412}
+JAM						{"entidad_id":281485,"serieId":99097,"valor":5508.814498}
+JOR						{"entidad_id":281520,"serieId":99099,"valor":4417.718432}
+JPN						{"entidad_id":281634,"serieId":99098,"valor":41233.596735}
+KAZ						{"entidad_id":281510,"serieId":99100,"valor":9121.988013}
+KEN						{"entidad_id":281418,"serieId":99101,"valor":2068.176165}
+KGZ						{"entidad_id":281599,"serieId":99105,"valor":1270.960896}
+KHM						{"entidad_id":281597,"serieId":99044,"valor":2062.561293}
+KIR						{"entidad_id":281584,"serieId":99102,"valor":1855.475301}
+KNA						{"entidad_id":281486,"serieId":99175,"valor":17155.437704}
+KOR						{"entidad_id":281493,"serieId":99103,"valor":33653.20224}
+KWT						{"entidad_id":281521,"serieId":99104,"valor":25610.725274}
+LAO						{"entidad_id":281614,"serieId":99106,"valor":2528.996979}
+LBN						{"entidad_id":281522,"serieId":99108,"valor":4172.100607}
+LBR						{"entidad_id":281407,"serieId":99110,"valor":589.810032}
+LBY						{"entidad_id":281432,"serieId":99111,"valor":6655.840769}
+LCA						{"entidad_id":281487,"serieId":99176,"valor":8479.011956}
+LIE						{"entidad_id":281572,"serieId":99208,"valor":163997.556571}
+LKA						{"entidad_id":281500,"serieId":99174,"valor":3846.175286}
+LSO						{"entidad_id":281446,"serieId":99109,"valor":935.911708}
+LTU						{"entidad_id":281563,"serieId":99112,"valor":20407.379471}
+LUX						{"entidad_id":281573,"serieId":99113,"valor":117570.398243}
+LVA						{"entidad_id":281564,"serieId":99107,"valor":17483.695836}
+MAC						{"entidad_id":281602,"serieId":99114,"valor":37007.848116}
+MAR						{"entidad_id":281433,"serieId":99129,"valor":3375.437979}
+MDA						{"entidad_id":281548,"serieId":99126,"valor":4361.472075}
+MDG						{"entidad_id":281419,"serieId":99115,"valor":477.375318}
+MDV						{"entidad_id":281606,"serieId":99118,"valor":9803.065587}
+MEX						{"entidad_id":281466,"serieId":99124,"valor":8744.029373}
+MHL						{"entidad_id":281585,"serieId":99121,"valor":5502.425895}
+MKD						{"entidad_id":281536,"serieId":99140,"valor":6672.521066}
+MLI						{"entidad_id":281408,"serieId":99119,"valor":956.836511}
+MLT						{"entidad_id":281537,"serieId":99120,"valor":31837.431325}
+MMR						{"entidad_id":281504,"serieId":99131,"valor":1452.869671}
+MNE						{"entidad_id":281538,"serieId":99128,"valor":7549.439524}
+MNG						{"entidad_id":281643,"serieId":99127,"valor":3965.097287}
+MOZ						{"entidad_id":281420,"serieId":99130,"valor":456.581705}
+MRT						{"entidad_id":281409,"serieId":99122,"valor":2040.676586}
+MUS						{"entidad_id":281421,"serieId":99123,"valor":9083.219887}
+MWI						{"entidad_id":281422,"serieId":99116,"valor":567.58961}
+MYS						{"entidad_id":281624,"serieId":99117,"valor":10400.227102}
+NAM						{"entidad_id":281447,"serieId":99132,"valor":3937.666943}
+NER						{"entidad_id":281410,"serieId":99138,"valor":568.606286}
+NGA						{"entidad_id":281411,"serieId":99139,"valor":2797.831296}
+NIC						{"entidad_id":281618,"serieId":99137,"valor":1930.112178}
+NLD						{"entidad_id":281575,"serieId":99135,"valor":53529.217909}
+NOR						{"entidad_id":281565,"serieId":99141,"valor":70990.272571}
+NPL						{"entidad_id":281501,"serieId":99134,"valor":1154.217288}
+NRU						{"entidad_id":281586,"serieId":99133,"valor":10721.848664}
+NZL						{"entidad_id":281577,"serieId":99136,"valor":41600.502321}
+OMN						{"entidad_id":281523,"serieId":99142,"valor":17076.319149}
+PAK						{"entidad_id":281642,"serieId":99143,"valor":1376.512192}
+PAN						{"entidad_id":281467,"serieId":99145,"valor":13336.413818}
+PER						{"entidad_id":281458,"serieId":99148,"valor":6407.682407}
+PHL						{"entidad_id":281505,"serieId":99149,"valor":3312.739424}
+PLW						{"entidad_id":281587,"serieId":99144,"valor":14696.881331}
+PNG						{"entidad_id":281580,"serieId":99146,"valor":2124.795719}
+POL						{"entidad_id":281549,"serieId":99150,"valor":15963.102494}
+PRI						{"entidad_id":281621,"serieId":99152,"valor":32643.179294}
+PRT						{"entidad_id":281539,"serieId":99151,"valor":22093.250049}
+PRY						{"entidad_id":281459,"serieId":99147,"valor":5712.584218}
+QAT						{"entidad_id":281525,"serieId":99153,"valor":50962.49905}
+ROU						{"entidad_id":281550,"serieId":99155,"valor":12983.757163}
+RUS						{"entidad_id":281551,"serieId":99156,"valor":10166.731546}
+RWA						{"entidad_id":281423,"serieId":99157,"valor":828.244495}
+SAU						{"entidad_id":281526,"serieId":99161,"valor":24318.285085}
+SDN						{"entidad_id":281434,"serieId":99014,"valor":794.10769}
+SEN						{"entidad_id":281412,"serieId":99162,"valor":1467.158387}
+SGP						{"entidad_id":281506,"serieId":99166,"valor":61772.518573}
+SLB						{"entidad_id":281581,"serieId":99169,"valor":2118.578925}
+SLE						{"entidad_id":281396,"serieId":99165,"valor":844.456159}
+SLV						{"entidad_id":281468,"serieId":99066,"valor":3997.175486}
+SMR						{"entidad_id":281540,"serieId":99159,"valor":45640.984475}
+SOM						{"entidad_id":281633,"serieId":99170,"valor":583.956494}
+SRB						{"entidad_id":281541,"serieId":99163,"valor":8098.709583}
+SSD						{"entidad_id":281424,"serieId":99172,"valor":506.925209}
+STP						{"entidad_id":281443,"serieId":99160,"valor":2187.544796}
+SUR						{"entidad_id":281460,"serieId":99178,"valor":4782.092189}
+SVK						{"entidad_id":281552,"serieId":99167,"valor":19723.139352}
+SVN						{"entidad_id":281542,"serieId":99168,"valor":25451.129841}
+SWE						{"entidad_id":281566,"serieId":99179,"valor":52437.633621}
+SWZ						{"entidad_id":281448,"serieId":99070,"valor":3754.809189}
+SYC						{"entidad_id":281425,"serieId":99164,"valor":12144.899606}
+TCD						{"entidad_id":281444,"serieId":99048,"valor":901.742774}
+TGO						{"entidad_id":281397,"serieId":99188,"valor":864.717705}
+THA						{"entidad_id":281507,"serieId":99185,"valor":6983.034081}
+TJK						{"entidad_id":281641,"serieId":99183,"valor":858.445162}
+TKM						{"entidad_id":281511,"serieId":99193,"valor":7272.267502}
+TLS						{"entidad_id":281508,"serieId":99059,"valor":1646.362703}
+TON						{"entidad_id":281593,"serieId":99189,"valor":5108.105693}
+TTO						{"entidad_id":281489,"serieId":99190,"valor":14925.795278}
+TUN						{"entidad_id":281435,"serieId":99191,"valor":3548.827536}
+TUR						{"entidad_id":281527,"serieId":99192,"valor":8758.704279}
+TUV						{"entidad_id":281594,"serieId":99194,"valor":5158.716813}
+TWN						{"entidad_id":281495,"serieId":99182,"valor":28727.742856}
+TZA						{"entidad_id":281426,"serieId":99184,"valor":1086.841387}
+UGA						{"entidad_id":281427,"serieId":99195,"valor":919.140561}
+UKR						{"entidad_id":281553,"serieId":99196,"valor":3781.328702}
+URY						{"entidad_id":281461,"serieId":99200,"valor":15256.948251}
+USA						{"entidad_id":281473,"serieId":99199,"valor":64517.997649}
+UZB						{"entidad_id":281638,"serieId":99201,"valor":2029.205816}
+VCT						{"entidad_id":281490,"serieId":99177,"valor":7802.906115}
+VEN						{"entidad_id":281462,"serieId":99203,"valor":1532.616577}
+VNM						{"entidad_id":281509,"serieId":99204,"valor":3548.610909}
+VUT						{"entidad_id":281582,"serieId":99202,"valor":3778.938194}
+WSM						{"entidad_id":281596,"serieId":99158,"valor":4303.007736}
+YEM						{"entidad_id":281635,"serieId":99205,"valor":663.160337}
+ZAF						{"entidad_id":281449,"serieId":99171,"valor":5660.105587}
+ZMB						{"entidad_id":281428,"serieId":99206,"valor":951.644335}
+ZWE						{"entidad_id":281429,"serieId":99207,"valor":2564.733273}

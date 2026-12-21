@@ -1,0 +1,8 @@
+# peticion	ind-renta-seccion
+# ruta	/api/indicadores?completar=1&indicador=renta&nivel=seccion
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	{"dataset":null,"fuente":null,"indicador":"renta","licencia":{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"ine_datos_abiertos","redistribuible":true},"nivel":"seccion","periodo":null}
+## items	0
+clave	nombre	padre	n_puntos	area_km2	bbox	resto

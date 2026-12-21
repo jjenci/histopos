@@ -1,0 +1,65 @@
+# peticion	ind-d0-pib-total-usd-adm1
+# ruta	/api/indicadores?completar=1&dim={"conversion":"mercado","moneda":"USD","normalizacion":"total","precios":"corrientes"}&entidad=1&indicador=pib&nivel=adm1
+# resumen	dato
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# dato.dataset	null
+# dato.fuente	null
+# dato.indicador	"pib"
+# dato.licencia	{"clasificacion":"inferida","comercial":true,"copyleft":false,"derivable":true,"fuente":"bea_regional","redistribuible":true}
+# dato.nivel	"adm1"
+# dato.periodo	"2025"
+## items	51
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+US-AK						{"entidad_id":564689,"serieId":641083,"valor":73634.8}
+US-AL						{"entidad_id":567948,"serieId":641084,"valor":339035.1}
+US-AR						{"entidad_id":562705,"serieId":641085,"valor":195988.2}
+US-AZ						{"entidad_id":567032,"serieId":641086,"valor":592103}
+US-CA						{"entidad_id":568414,"serieId":641087,"valor":4297449.8}
+US-CO						{"entidad_id":565715,"serieId":641088,"valor":574863.9}
+US-CT						{"entidad_id":563282,"serieId":641089,"valor":382595.5}
+US-DC						{"entidad_id":562033,"serieId":641090,"valor":192975.4}
+US-DE						{"entidad_id":566817,"serieId":641091,"valor":121940}
+US-FL						{"entidad_id":564194,"serieId":641092,"valor":1805620.2}
+US-GA						{"entidad_id":568500,"serieId":641093,"valor":936086.7}
+US-HI						{"entidad_id":563041,"serieId":641094,"valor":123163.8}
+US-IA						{"entidad_id":562503,"serieId":641095,"valor":271937.2}
+US-ID						{"entidad_id":567357,"serieId":641096,"valor":137401.9}
+US-IL						{"entidad_id":563816,"serieId":641097,"valor":1240982.7}
+US-IN						{"entidad_id":565606,"serieId":641098,"valor":542457.6}
+US-KS						{"entidad_id":566582,"serieId":641099,"valor":232106.7}
+US-KY						{"entidad_id":562300,"serieId":641100,"valor":313566.3}
+US-LA						{"entidad_id":562579,"serieId":641101,"valor":342321.2}
+US-MA						{"entidad_id":561554,"serieId":641102,"valor":813590.5}
+US-MD						{"entidad_id":561150,"serieId":641103,"valor":567018.5}
+US-ME						{"entidad_id":562044,"serieId":641104,"valor":101726.2}
+US-MI						{"entidad_id":564121,"serieId":641105,"valor":733887.1}
+US-MN						{"entidad_id":567468,"serieId":641106,"valor":515116.4}
+US-MO						{"entidad_id":564087,"serieId":641107,"valor":475377.3}
+US-MS						{"entidad_id":564122,"serieId":641108,"valor":162824.8}
+US-MT						{"entidad_id":563732,"serieId":641109,"valor":80945.2}
+US-NC						{"entidad_id":564370,"serieId":641110,"valor":895919.2}
+US-ND						{"entidad_id":566327,"serieId":641111,"valor":82349.8}
+US-NE						{"entidad_id":561111,"serieId":641112,"valor":206616.2}
+US-NH						{"entidad_id":566299,"serieId":641113,"valor":128278.6}
+US-NJ						{"entidad_id":562603,"serieId":641114,"valor":887793.1}
+US-NM						{"entidad_id":564714,"serieId":641115,"valor":152120}
+US-NV						{"entidad_id":564563,"serieId":641116,"valor":281376.7}
+US-NY						{"entidad_id":564389,"serieId":641117,"valor":2465749.3}
+US-OH						{"entidad_id":566392,"serieId":641118,"valor":976871.7}
+US-OK						{"entidad_id":561436,"serieId":641119,"valor":274292.2}
+US-OR						{"entidad_id":567729,"serieId":641120,"valor":343240.2}
+US-PA						{"entidad_id":568095,"serieId":641121,"valor":1056488.2}
+US-RI						{"entidad_id":564973,"serieId":641122,"valor":88240.6}
+US-SC						{"entidad_id":565627,"serieId":641123,"valor":378383}
+US-SD						{"entidad_id":567346,"serieId":641124,"valor":82001.9}
+US-TN						{"entidad_id":566709,"serieId":641125,"valor":586210.1}
+US-TX						{"entidad_id":563949,"serieId":641126,"valor":2932343.6}
+US-UT						{"entidad_id":561633,"serieId":641127,"valor":319178.6}
+US-VA						{"entidad_id":561523,"serieId":641128,"valor":807925}
+US-VT						{"entidad_id":567354,"serieId":641129,"valor":49657.5}
+US-WA						{"entidad_id":566121,"serieId":641130,"valor":892254.8}
+US-WI						{"entidad_id":566652,"serieId":641131,"valor":478781.2}
+US-WV						{"entidad_id":565164,"serieId":641132,"valor":111302.3}
+US-WY						{"entidad_id":563964,"serieId":641133,"valor":52491.2}

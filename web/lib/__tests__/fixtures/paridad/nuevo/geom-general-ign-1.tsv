@@ -1,0 +1,28 @@
+# peticion	geom-general-ign-1
+# ruta	/api/geom?ambito=id:281531&nivel=1
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	sha1:494680aad552
+## features	19
+#= padre	id:281531
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+01	Andalucía		675	87900	-7.523,35.938,-1.630,38.729	{"@id":283082,"clave":"id:283082","esquema":"ine_ccaa","nHijos":8,"profundidad":1}
+02	Aragón		150	47800	-2.163,39.852,0.771,42.924	{"@id":283083,"clave":"id:283083","esquema":"ine_ccaa","nHijos":3,"profundidad":1}
+03	Principado de Asturias		2969	10500	-7.182,42.883,-4.510,43.666	{"@id":283084,"clave":"id:283084","esquema":"ine_ccaa","nHijos":1,"profundidad":1}
+04	Illes Balears		1964	4890	1.157,38.641,4.328,40.095	{"@id":283086,"clave":"id:283086","esquema":"ine_ccaa","nHijos":1,"profundidad":1}
+05	Canarias		4600	7290	-18.161,27.639,-13.335,29.416	{"@id":283096,"clave":"id:283096","esquema":"ine_ccaa","nHijos":2,"profundidad":1}
+06	Cantabria		421	5310	-4.852,42.758,-3.151,43.514	{"@id":283087,"clave":"id:283087","esquema":"ine_ccaa","nHijos":1,"profundidad":1}
+07	Castilla y León		290	94200	-7.077,40.082,-1.775,43.238	{"@id":283077,"clave":"id:283077","esquema":"ine_ccaa","nHijos":9,"profundidad":1}
+08	Castilla-La Mancha		211	79500	-5.406,38.022,-0.916,41.325	{"@id":283093,"clave":"id:283093","esquema":"ine_ccaa","nHijos":5,"profundidad":1}
+09	Cataluña/Catalunya		3251	32100	0.159,40.523,3.333,42.855	{"@id":283089,"clave":"id:283089","esquema":"ine_ccaa","nHijos":4,"profundidad":1}
+10	Comunitat Valenciana		450	23400	-1.522,37.844,0.690,40.789	{"@id":283091,"clave":"id:283091","esquema":"ine_ccaa","nHijos":3,"profundidad":1}
+11	Extremadura		112	41700	-7.541,37.941,-4.649,40.486	{"@id":283092,"clave":"id:283092","esquema":"ine_ccaa","nHijos":2,"profundidad":1}
+12	Galicia		7483	29500	-9.302,41.807,-6.734,43.792	{"@id":283078,"clave":"id:283078","esquema":"ine_ccaa","nHijos":4,"profundidad":1}
+13	Comunidad de Madrid		76	7990	-4.568,39.885,-3.053,41.166	{"@id":283081,"clave":"id:283081","esquema":"ine_ccaa","nHijos":1,"profundidad":1}
+14	Región de Murcia		465	11300	-2.344,37.374,-0.648,38.755	{"@id":283085,"clave":"id:283085","esquema":"ine_ccaa","nHijos":1,"profundidad":1}
+15	Comunidad Foral de Navarra		80	10400	-2.500,41.914,-0.725,43.315	{"@id":283094,"clave":"id:283094","esquema":"ine_ccaa","nHijos":1,"profundidad":1}
+16	País Vasco/Euskadi		227	7240	-3.450,42.473,-1.729,43.457	{"@id":283095,"clave":"id:283095","esquema":"ine_ccaa","nHijos":3,"profundidad":1}
+17	La Rioja		68	5080	-3.134,41.920,-1.679,42.641	{"@id":283088,"clave":"id:283088","esquema":"ine_ccaa","nHijos":1,"profundidad":1}
+18	Ciudad Autónoma de Ceuta		5	11.7	-5.382,35.871,-5.278,35.912	{"@id":283090,"clave":"id:283090","esquema":"ine_ccaa","nHijos":1,"profundidad":1}
+19	Ciudad Autónoma de Melilla		5	13.1	-2.970,35.265,-2.923,35.320	{"@id":283079,"clave":"id:283079","esquema":"ine_ccaa","nHijos":1,"profundidad":1}

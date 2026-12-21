@@ -1,0 +1,243 @@
+{
+  "comentario": [
+    "Vistas de sistema (las seis de fábrica, tarea 15) y selecciones predeterminadas del Inspector del núcleo, como configuración (fase 2, E20). Es dato, no código: añadir o cambiar una vista es editar este fichero.",
+    "Lo leen lib/core/vistasSistema.ts (vistas) y lib/core/inspectorFields.ts (selecciones) y lo validan al cargar con el saneado de lo guardado: una vista que sanearVista cambia, o un ítem que no es del Inspector, se descarta con un error en la consola.",
+    "Textos por clave del diccionario (claveNombre, claveDescripcion, claveLabel). El dato del mapa: null (sin dato), {metrica, dimensiones…} o {destacada: id} (una expresión destacada del catálogo, lib/core/destacadas.ts; sin ella, sin dato). Un ítem {tipo: destacada, id} es esa expresión como campo (sin ella, no sale).",
+    "Marcas: aterrizaje (una vista: con la que abre la app, y de ella salen la lente y el nivel de partida del store), destacada (las que ofrece el primer paso del onboarding, en este orden), defecto (una selección: la de partida del Inspector y la de quien no mira nada de un dominio), deVista (selección de una vista: el selector del Inspector no la ofrece salvo que sea la activa).",
+    "Qué campo sale de qué fuente: docs/ux-workbench.md, «Las seis vistas por defecto».",
+    "Destino final: filas de analysis.saved_view como vistas de sistema cuando la tarea 23 dé propietario a las vistas (docs/ux-workbench.md, «Vistas personalizadas: dónde se guardan»)."
+  ],
+  "seleccionesInspector": [
+    {
+      "id": "economia",
+      "claveLabel": "nucleo.inspector.preset.economia.label",
+      "claveDescripcion": "nucleo.inspector.preset.economia.descripcion",
+      "defecto": true,
+      "nota": "Cada indicador se publica a unos niveles concretos (población: provincia y país; renta: municipio; paro EPA: CCAA; PIB y PIB pc: país): en un nivel dado unos traen dato y otros «—». Solo indicadores que se publican a algún nivel navegable. El PIB per cápita es pib con su expresión (088).",
+      "items": [
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "poblacion" } },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "renta" } },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "epa_tasa_paro" } },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "pib" } },
+        {
+          "tipo": "campo",
+          "metrica": {
+            "kind": "indicador",
+            "codigo": "pib",
+            "dimensiones": { "normalizacion": "per_capita", "conversion": "mercado", "precios": "corrientes", "moneda": "USD" }
+          }
+        },
+        { "tipo": "relacion", "relacion": "inferiores" }
+      ]
+    },
+    {
+      "id": "politica",
+      "claveLabel": "nucleo.inspector.preset.politica.label",
+      "claveDescripcion": "nucleo.inspector.preset.politica.descripcion",
+      "deVista": true,
+      "nota": "El partido del gobernante va dentro de la relación «gobierno» (tarea 08).",
+      "items": [
+        { "tipo": "relacion", "relacion": "gobierno" },
+        { "tipo": "relacion", "relacion": "ultima_eleccion" },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "democracia_liberal_vdem" } },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "indice_percepcion_corrupcion" } },
+        { "tipo": "hueco", "id": "regimen_politico" }
+      ]
+    },
+    {
+      "id": "militar",
+      "claveLabel": "nucleo.inspector.preset.militar.label",
+      "claveDescripcion": "nucleo.inspector.preset.militar.descripcion",
+      "deVista": true,
+      "nota": "El gasto es el estimado de GMSD (basado en SIPRI): el COFOG del FMI (gasto_defensa_pct_pib) cubre ~65 países y su último año tiene 3; los efectivos (WMEAT) no se sirven por licencia sin confirmar.",
+      "items": [
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "gasto_militar_est" } },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "gasto_militar_pib_est" } },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "muertes_combate" } },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "conflictos_activos" } },
+        { "tipo": "relacion", "relacion": "pertenencias" },
+        { "tipo": "hueco", "id": "efectivos" },
+        { "tipo": "hueco", "id": "armamento" }
+      ]
+    },
+    {
+      "id": "economica",
+      "claveLabel": "nucleo.inspector.preset.economica.label",
+      "claveDescripcion": "nucleo.inspector.preset.economica.descripcion",
+      "deVista": true,
+      "items": [
+        { "tipo": "destacada", "id": "pib" },
+        { "tipo": "destacada", "id": "pib_pc" },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "crecimiento_pib_real" } },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "deuda_publica_bruta" } },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "saldo_fiscal" } },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "inflacion" } },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "tasa_paro_oit" } }
+      ]
+    },
+    {
+      "id": "demografia",
+      "claveLabel": "nucleo.inspector.preset.demografia.label",
+      "claveDescripcion": "nucleo.inspector.preset.demografia.descripcion",
+      "deVista": true,
+      "items": [
+        { "tipo": "destacada", "id": "poblacion" },
+        { "tipo": "destacada", "id": "densidad" },
+        { "tipo": "destacada", "id": "poblacion_0_14" },
+        { "tipo": "destacada", "id": "poblacion_65_mas" },
+        { "tipo": "destacada", "id": "poblacion_urbana" },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "esperanza_vida" } },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "fecundidad" } },
+        {
+          "tipo": "campo",
+          "metrica": { "kind": "indicador", "codigo": "migrantes_internacionales", "dimensiones": { "normalizacion": "pct_de_poblacion" } }
+        },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "idh" } },
+        { "tipo": "hueco", "id": "religion" },
+        { "tipo": "hueco", "id": "lengua" }
+      ]
+    },
+    {
+      "id": "otros",
+      "claveLabel": "nucleo.inspector.preset.otros.label",
+      "claveDescripcion": "nucleo.inspector.preset.otros.descripcion",
+      "deVista": true,
+      "nota": "uso_internet_pct y gini existen, pero su último año tiene 10 y 4 países: con el periodo «más reciente» el campo saldría vacío casi en todas partes.",
+      "items": [
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "co2", "dimensiones": { "normalizacion": "per_capita" } } },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "acceso_electricidad" } },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "consumo_electricidad" } },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "indice_innovacion_global" } },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "indice_percepcion_corrupcion" } }
+      ]
+    },
+    {
+      "id": "general",
+      "claveLabel": "nucleo.inspector.preset.general.label",
+      "claveDescripcion": "nucleo.inspector.preset.general.descripcion",
+      "deVista": true,
+      "items": [
+        { "tipo": "relacion", "relacion": "gobierno" },
+        { "tipo": "destacada", "id": "poblacion" },
+        { "tipo": "destacada", "id": "pib_pc" },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "idh" } },
+        { "tipo": "campo", "metrica": { "kind": "indicador", "codigo": "esperanza_vida" } }
+      ]
+    }
+  ],
+  "vistas": [
+    {
+      "id": "politica",
+      "claveNombre": "nucleo.vistas.politica.nombre",
+      "claveDescripcion": "nucleo.vistas.politica.descripcion",
+      "aterrizaje": true,
+      "destacada": true,
+      "nota": "Sin dato, con el mapa político y por países: el aterrizaje.",
+      "dato": null,
+      "lens": { "kind": "politico" },
+      "nivel": "pais",
+      "drillPath": [],
+      "fuenteFronteras": null,
+      "asOf": null,
+      "representacion": "areas",
+      "comparacion": null,
+      "vuelta": 1,
+      "tier": 1,
+      "fronterasVisibles": true,
+      "inspector": { "presetId": "politica" },
+      "panel": "inspector"
+    },
+    {
+      "id": "militar",
+      "claveNombre": "nucleo.vistas.militar.nombre",
+      "claveDescripcion": "nucleo.vistas.militar.descripcion",
+      "dato": { "metrica": { "kind": "indicador", "codigo": "gasto_militar_est" } },
+      "lens": { "kind": "politico" },
+      "nivel": "pais",
+      "drillPath": [],
+      "fuenteFronteras": null,
+      "asOf": null,
+      "representacion": "areas",
+      "comparacion": null,
+      "vuelta": 1,
+      "tier": 1,
+      "fronterasVisibles": true,
+      "inspector": { "presetId": "militar" },
+      "panel": "inspector"
+    },
+    {
+      "id": "economica",
+      "claveNombre": "nucleo.vistas.economica.nombre",
+      "claveDescripcion": "nucleo.vistas.economica.descripcion",
+      "destacada": true,
+      "dato": { "destacada": "pib_pc" },
+      "lens": { "kind": "politico" },
+      "nivel": "pais",
+      "drillPath": [],
+      "fuenteFronteras": null,
+      "asOf": null,
+      "representacion": "areas",
+      "comparacion": null,
+      "vuelta": 1,
+      "tier": 1,
+      "fronterasVisibles": true,
+      "inspector": { "presetId": "economica" },
+      "panel": "inspector"
+    },
+    {
+      "id": "demografia",
+      "claveNombre": "nucleo.vistas.demografia.nombre",
+      "claveDescripcion": "nucleo.vistas.demografia.descripcion",
+      "destacada": true,
+      "dato": { "metrica": { "kind": "indicador", "codigo": "poblacion" } },
+      "lens": { "kind": "politico" },
+      "nivel": "pais",
+      "drillPath": [],
+      "fuenteFronteras": null,
+      "asOf": null,
+      "representacion": "areas",
+      "comparacion": null,
+      "vuelta": 1,
+      "tier": 1,
+      "fronterasVisibles": true,
+      "inspector": { "presetId": "demografia" },
+      "panel": "inspector"
+    },
+    {
+      "id": "otros",
+      "claveNombre": "nucleo.vistas.otros.nombre",
+      "claveDescripcion": "nucleo.vistas.otros.descripcion",
+      "dato": { "metrica": { "kind": "indicador", "codigo": "co2" }, "dimensiones": { "normalizacion": "per_capita" } },
+      "lens": { "kind": "politico" },
+      "nivel": "pais",
+      "drillPath": [],
+      "fuenteFronteras": null,
+      "asOf": null,
+      "representacion": "areas",
+      "comparacion": null,
+      "vuelta": 1,
+      "tier": 1,
+      "fronterasVisibles": true,
+      "inspector": { "presetId": "otros" },
+      "panel": "inspector"
+    },
+    {
+      "id": "general",
+      "claveNombre": "nucleo.vistas.general.nombre",
+      "claveDescripcion": "nucleo.vistas.general.descripcion",
+      "dato": { "metrica": { "kind": "indicador", "codigo": "poblacion" } },
+      "lens": { "kind": "politico" },
+      "nivel": "pais",
+      "drillPath": [],
+      "fuenteFronteras": null,
+      "asOf": null,
+      "representacion": "areas",
+      "comparacion": null,
+      "vuelta": 1,
+      "tier": 1,
+      "fronterasVisibles": true,
+      "inspector": { "presetId": "general" },
+      "panel": "inspector"
+    }
+  ]
+}

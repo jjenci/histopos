@@ -1,0 +1,3342 @@
+{
+ "es": {
+  "elecciones": {
+   "generales-2023-07-23": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+     }
+    },
+    "resumen": "D'Hondt · barrera 3 % por circunscripción · 350",
+    "camara": "Congreso de los Diputados",
+    "jurisdiccion": "España · Congreso de los Diputados",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "representación proporcional por listas",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "generales-2019-11-10": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+     }
+    },
+    "resumen": "D'Hondt · barrera 3 % por circunscripción · 350",
+    "camara": "Congreso de los Diputados",
+    "jurisdiccion": "España · Congreso de los Diputados",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "representación proporcional por listas",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "generales-2019-04-28": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+     }
+    },
+    "resumen": "D'Hondt · barrera 3 % por circunscripción · 350",
+    "camara": "Congreso de los Diputados",
+    "jurisdiccion": "España · Congreso de los Diputados",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "representación proporcional por listas",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "generales-2016-06-26": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+     }
+    },
+    "resumen": "D'Hondt · barrera 3 % por circunscripción · 350",
+    "camara": "Congreso de los Diputados",
+    "jurisdiccion": "España · Congreso de los Diputados",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "representación proporcional por listas",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "generales-2015-12-20": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+     }
+    },
+    "resumen": "D'Hondt · barrera 3 % por circunscripción · 350",
+    "camara": "Congreso de los Diputados",
+    "jurisdiccion": "España · Congreso de los Diputados",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "representación proporcional por listas",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "generales-2011-11-20": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+     }
+    },
+    "resumen": "D'Hondt · barrera 3 % por circunscripción · 350",
+    "camara": "Congreso de los Diputados",
+    "jurisdiccion": "España · Congreso de los Diputados",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "representación proporcional por listas",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "generales-2008-03-09": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+     }
+    },
+    "resumen": "D'Hondt · barrera 3 % por circunscripción · 350",
+    "camara": "Congreso de los Diputados",
+    "jurisdiccion": "España · Congreso de los Diputados",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "representación proporcional por listas",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "generales-2004-03-14": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+     }
+    },
+    "resumen": "D'Hondt · barrera 3 % por circunscripción · 350",
+    "camara": "Congreso de los Diputados",
+    "jurisdiccion": "España · Congreso de los Diputados",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "representación proporcional por listas",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "generales-2000-03-12": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+     }
+    },
+    "resumen": "D'Hondt · barrera 3 % por circunscripción · 350",
+    "camara": "Congreso de los Diputados",
+    "jurisdiccion": "España · Congreso de los Diputados",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "representación proporcional por listas",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "generales-1996-03-03": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+     }
+    },
+    "resumen": "D'Hondt · barrera 3 % por circunscripción · 350",
+    "camara": "Congreso de los Diputados",
+    "jurisdiccion": "España · Congreso de los Diputados",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "representación proporcional por listas",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "senado-2019-11-10": {
+    "capacidades": {
+     "simulable": false,
+     "regla": {
+      "metodo": "voto_limitado",
+      "umbral_pct": null,
+      "umbral_ambito": null,
+      "magnitud_origen": "fija"
+     },
+     "reparto": "publicado",
+     "motivo": "Voto limitado: cada elector vota hasta 3, 2 o 1 candidatos y salen los más votados; sin D'Hondt. Se enseñan los escaños publicados por la fuente.",
+     "pactos": false,
+     "motivoPactos": "Sin Pactos en el Senado: faltan los senadores que designan los parlamentos autonómicos, y una mayoría sobre los 208 electos sería falsa.",
+     "votosAditivos": false
+    },
+    "resumen": "Voto limitado · 208 senadores electos",
+    "camara": "Senado",
+    "jurisdiccion": "España · Senado",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "voto limitado",
+    "pais": "ES",
+    "fichas": {
+     "1/1": "Senado 10N 2019",
+     "1/2": "Senado 10N 2019",
+     "2/1": "Senado 10N 2019",
+     "2/2": "Senado 10N 2019"
+    },
+    "comparar": [
+     {
+      "nombre": "Senado 10N 2019",
+      "b": {
+       "eleccionId": "senado-sin-regla"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Senado 10N 2019",
+      "b": {
+       "eleccionId": "senado-2019-11-10"
+      }
+     },
+     {
+      "nombre": "Senado 10N 2019 · Distritos",
+      "b": {
+       "eleccionId": "senado-2019-11-10",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Senado 10N 2019",
+      "b": {
+       "eleccionId": "senado-sin-regla"
+      }
+     }
+    ]
+   },
+   "europeas-2019-05-26": {
+    "capacidades": {
+     "simulable": false,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": null,
+      "umbral_ambito": null,
+      "magnitud_origen": "fichero"
+     },
+     "reparto": "publicado",
+     "motivo": "Circunscripción única, D'Hondt sin barrera: se enseñan los escaños publicados por la fuente.",
+     "pactos": false,
+     "motivoPactos": "Sin Pactos: la delegación española en el Parlamento Europeo no es una cámara.",
+     "votosAditivos": true
+    },
+    "resumen": "D'Hondt sin barrera · circunscripción única · 54",
+    "camara": "Parlamento Europeo",
+    "jurisdiccion": "España · Parlamento Europeo",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "representación proporcional por listas",
+    "pais": "ES",
+    "fichas": {
+     "1/1": "Europeas 26M 2019",
+     "1/2": "Europeas 26M 2019",
+     "2/1": "Europeas 26M 2019",
+     "2/2": "Europeas 26M 2019"
+    },
+    "comparar": [
+     {
+      "nombre": "Europeas 26M 2019",
+      "b": {
+       "eleccionId": "europeas-sin-regla"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Europeas 26M 2019",
+      "b": {
+       "eleccionId": "europeas-2019-05-26"
+      }
+     },
+     {
+      "nombre": "Europeas 26M 2019 · Distritos",
+      "b": {
+       "eleccionId": "europeas-2019-05-26",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Europeas 26M 2019",
+      "b": {
+       "eleccionId": "europeas-sin-regla"
+      }
+     }
+    ]
+   },
+   "municipales-2019-05-26": {
+    "capacidades": {
+     "simulable": false,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.05,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "poblacion"
+     },
+     "reparto": "por_circunscripcion",
+     "motivo": "Cada ayuntamiento reparte sus concejales (D'Hondt con barrera del 5 % en el municipio): se enseñan los publicados por la fuente.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": "D'Hondt · barrera 5 % por municipio · concejales por población",
+    "camara": "Elecciones municipales",
+    "jurisdiccion": "España · Elecciones municipales",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "representación proporcional por listas",
+    "pais": "ES",
+    "fichas": {
+     "1/1": "Municipales 26M 2019",
+     "1/2": "Municipales 26M 2019",
+     "2/1": "Municipales 26M 2019",
+     "2/2": "Municipales 26M 2019"
+    },
+    "comparar": [
+     {
+      "nombre": "Municipales 26M 2019",
+      "b": {
+       "eleccionId": "municipales-sin-regla"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Municipales 26M 2019",
+      "b": {
+       "eleccionId": "municipales-2019-05-26"
+      }
+     },
+     {
+      "nombre": "Municipales 26M 2019 · Distritos",
+      "b": {
+       "eleccionId": "municipales-2019-05-26",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Municipales 26M 2019",
+      "b": {
+       "eleccionId": "municipales-sin-regla"
+      }
+     }
+    ]
+   },
+   "de-bundestag-2025-02-23": {
+    "capacidades": {
+     "simulable": false,
+     "regla": null,
+     "reparto": "publicado",
+     "motivo": "Sin regla de reparto modelada para sistema mixto proporcional (MMP) (Bundestag): se enseñan los escaños publicados por la fuente.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": null,
+    "camara": "Bundestag",
+    "jurisdiccion": "Alemania · Bundestag",
+    "tier1": "Erststimme · Wahlkreise",
+    "tier2": "Zweitstimme · listas",
+    "tiers": [
+     1,
+     2
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "sistema mixto proporcional (MMP)",
+    "pais": "DE",
+    "fichas": {
+     "1/1": "Bundestag 2025 · Erststimme · Wahlkreise",
+     "1/2": "Bundestag 2025 · Erststimme · Wahlkreise",
+     "2/1": "Bundestag 2025 · Zweitstimme · listas",
+     "2/2": "Bundestag 2025 · Zweitstimme · listas"
+    },
+    "comparar": [
+     {
+      "nombre": "Bundestag 2025 · Zweitstimme · listas",
+      "b": {
+       "eleccionId": "de-bundestag-2025-02-23",
+       "tier": 2
+      }
+     },
+     {
+      "nombre": "Bundestag 2025",
+      "b": {
+       "eleccionId": "de-bundestag-2025-02-23-con-regla"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Bundestag 2025",
+      "b": {
+       "eleccionId": "de-bundestag-2025-02-23",
+       "tier": 2
+      }
+     },
+     {
+      "nombre": "Bundestag 2025 · Erststimme · Wahlkreise",
+      "b": {
+       "eleccionId": "de-bundestag-2025-02-23",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Bundestag 2025",
+      "b": {
+       "eleccionId": "de-bundestag-2025-02-23-con-regla",
+       "tier": 2
+      }
+     }
+    ]
+   },
+   "fr-assemblee-2024-06-30": {
+    "capacidades": {
+     "simulable": false,
+     "regla": null,
+     "reparto": "publicado",
+     "motivo": "Sin regla de reparto modelada para mayoritario a dos vueltas (Assemblée nationale): se enseñan los escaños publicados por la fuente.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": null,
+    "camara": "Assemblée nationale",
+    "jurisdiccion": "Francia · Assemblée nationale",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1,
+     2
+    ],
+    "sistema": "mayoritario a dos vueltas",
+    "pais": "FR",
+    "fichas": {
+     "1/1": "Législatives 2024 · 1.ª vuelta",
+     "1/2": "Législatives 2024 · 2.ª vuelta",
+     "2/1": "Législatives 2024 · 1.ª vuelta",
+     "2/2": "Législatives 2024 · 2.ª vuelta"
+    },
+    "comparar": [
+     {
+      "nombre": "Législatives 2024 · 2.ª vuelta",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · 1.ª vuelta",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30-con-regla"
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · 2.ª vuelta",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30-con-regla",
+       "vuelta": 2
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Législatives 2024 · 1.ª vuelta",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30"
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · 2.ª vuelta",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · Distritos",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · 1.ª vuelta",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30-con-regla"
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · 2.ª vuelta",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30-con-regla",
+       "vuelta": 2
+      }
+     }
+    ]
+   },
+   "it-camera-2022-09-25": {
+    "capacidades": {
+     "simulable": false,
+     "regla": null,
+     "reparto": "publicado",
+     "motivo": "Sin regla de reparto modelada para sistema mixto (Camera dei deputati): se enseñan los escaños publicados por la fuente.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": null,
+    "camara": "Camera dei deputati",
+    "jurisdiccion": "Italia · Camera dei deputati",
+    "tier1": "Uninominale · collegi",
+    "tier2": "Plurinominale · listas",
+    "tiers": [
+     1,
+     2
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "sistema mixto",
+    "pais": "IT",
+    "fichas": {
+     "1/1": "Camera 2022 · Uninominale · collegi",
+     "1/2": "Camera 2022 · Uninominale · collegi",
+     "2/1": "Camera 2022 · Plurinominale · listas",
+     "2/2": "Camera 2022 · Plurinominale · listas"
+    },
+    "comparar": [
+     {
+      "nombre": "Camera 2022 · Plurinominale · listas",
+      "b": {
+       "eleccionId": "it-camera-2022-09-25",
+       "tier": 2
+      }
+     },
+     {
+      "nombre": "Camera 2022",
+      "b": {
+       "eleccionId": "it-camera-2022-09-25-con-regla"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Camera 2022",
+      "b": {
+       "eleccionId": "it-camera-2022-09-25",
+       "tier": 2
+      }
+     },
+     {
+      "nombre": "Camera 2022 · Uninominale · collegi",
+      "b": {
+       "eleccionId": "it-camera-2022-09-25",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Camera 2022",
+      "b": {
+       "eleccionId": "it-camera-2022-09-25-con-regla",
+       "tier": 2
+      }
+     }
+    ]
+   },
+   "pt-assembleia-2025-05-18": {
+    "capacidades": {
+     "simulable": false,
+     "regla": null,
+     "reparto": "publicado",
+     "motivo": "Sin regla de reparto modelada para representación proporcional por listas (Assembleia da República): se enseñan los escaños publicados por la fuente.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": null,
+    "camara": "Assembleia da República",
+    "jurisdiccion": "Portugal · Assembleia da República",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "representación proporcional por listas",
+    "pais": "PT",
+    "fichas": {
+     "1/1": "Legislativas 2025",
+     "1/2": "Legislativas 2025",
+     "2/1": "Legislativas 2025",
+     "2/2": "Legislativas 2025"
+    },
+    "comparar": [
+     {
+      "nombre": "Legislativas 2025",
+      "b": {
+       "eleccionId": "pt-assembleia-2025-05-18-con-regla"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Legislativas 2025",
+      "b": {
+       "eleccionId": "pt-assembleia-2025-05-18"
+      }
+     },
+     {
+      "nombre": "Legislativas 2025 · Distritos",
+      "b": {
+       "eleccionId": "pt-assembleia-2025-05-18",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Legislativas 2025",
+      "b": {
+       "eleccionId": "pt-assembleia-2025-05-18-con-regla"
+      }
+     }
+    ]
+   },
+   "cz-snemovna-2025-10-04": {
+    "capacidades": {
+     "simulable": false,
+     "regla": null,
+     "reparto": "publicado",
+     "motivo": "Sin regla de reparto modelada para representación proporcional por listas (Poslanecká sněmovna): se enseñan los escaños publicados por la fuente.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": null,
+    "camara": "Poslanecká sněmovna",
+    "jurisdiccion": "Chequia · Poslanecká sněmovna",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "representación proporcional por listas",
+    "pais": "CZ",
+    "fichas": {
+     "1/1": "Sněmovna 2025",
+     "1/2": "Sněmovna 2025",
+     "2/1": "Sněmovna 2025",
+     "2/2": "Sněmovna 2025"
+    },
+    "comparar": [
+     {
+      "nombre": "Sněmovna 2025",
+      "b": {
+       "eleccionId": "cz-snemovna-2025-10-04-con-regla"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Sněmovna 2025",
+      "b": {
+       "eleccionId": "cz-snemovna-2025-10-04"
+      }
+     },
+     {
+      "nombre": "Sněmovna 2025 · Distritos",
+      "b": {
+       "eleccionId": "cz-snemovna-2025-10-04",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Sněmovna 2025",
+      "b": {
+       "eleccionId": "cz-snemovna-2025-10-04-con-regla"
+      }
+     }
+    ]
+   },
+   "generales-sin-regla": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": null
+    },
+    "resumen": null,
+    "camara": "Congreso de los Diputados",
+    "jurisdiccion": "España · Congreso de los Diputados",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "representación proporcional por listas",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "senado-sin-regla": {
+    "capacidades": {
+     "simulable": false,
+     "regla": null,
+     "reparto": "publicado",
+     "motivo": "Voto limitado: cada elector vota hasta 3, 2 o 1 candidatos y salen los más votados; sin D'Hondt. Se enseñan los escaños publicados por la fuente.",
+     "pactos": false,
+     "motivoPactos": "Sin Pactos en el Senado: faltan los senadores que designan los parlamentos autonómicos, y una mayoría sobre los 208 electos sería falsa.",
+     "votosAditivos": false
+    },
+    "resumen": "Voto limitado · 208 senadores electos",
+    "camara": "Senado",
+    "jurisdiccion": "España · Senado",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "voto limitado",
+    "pais": "ES",
+    "fichas": {
+     "1/1": "Senado 10N 2019",
+     "1/2": "Senado 10N 2019",
+     "2/1": "Senado 10N 2019",
+     "2/2": "Senado 10N 2019"
+    },
+    "comparar": [
+     {
+      "nombre": "Senado 10N 2019",
+      "b": {
+       "eleccionId": "senado-2019-11-10"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Senado 10N 2019",
+      "b": {
+       "eleccionId": "senado-2019-11-10"
+      }
+     },
+     {
+      "nombre": "Senado 10N 2019",
+      "b": {
+       "eleccionId": "senado-sin-regla"
+      }
+     },
+     {
+      "nombre": "Senado 10N 2019 · Distritos",
+      "b": {
+       "eleccionId": "senado-sin-regla",
+       "vuelta": 2
+      }
+     }
+    ]
+   },
+   "europeas-sin-regla": {
+    "capacidades": {
+     "simulable": false,
+     "regla": null,
+     "reparto": "publicado",
+     "motivo": "Circunscripción única, D'Hondt sin barrera: se enseñan los escaños publicados por la fuente.",
+     "pactos": false,
+     "motivoPactos": "Sin Pactos: la delegación española en el Parlamento Europeo no es una cámara.",
+     "votosAditivos": true
+    },
+    "resumen": null,
+    "camara": "Parlamento Europeo",
+    "jurisdiccion": "España · Parlamento Europeo",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "representación proporcional por listas",
+    "pais": "ES",
+    "fichas": {
+     "1/1": "Europeas 26M 2019",
+     "1/2": "Europeas 26M 2019",
+     "2/1": "Europeas 26M 2019",
+     "2/2": "Europeas 26M 2019"
+    },
+    "comparar": [
+     {
+      "nombre": "Europeas 26M 2019",
+      "b": {
+       "eleccionId": "europeas-2019-05-26"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Europeas 26M 2019",
+      "b": {
+       "eleccionId": "europeas-2019-05-26"
+      }
+     },
+     {
+      "nombre": "Europeas 26M 2019",
+      "b": {
+       "eleccionId": "europeas-sin-regla"
+      }
+     },
+     {
+      "nombre": "Europeas 26M 2019 · Distritos",
+      "b": {
+       "eleccionId": "europeas-sin-regla",
+       "vuelta": 2
+      }
+     }
+    ]
+   },
+   "municipales-sin-regla": {
+    "capacidades": {
+     "simulable": false,
+     "regla": null,
+     "reparto": "por_circunscripcion",
+     "motivo": "Cada ayuntamiento reparte sus concejales (D'Hondt con barrera del 5 % en el municipio): se enseñan los publicados por la fuente.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": null,
+    "camara": "Elecciones municipales",
+    "jurisdiccion": "España · Elecciones municipales",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "representación proporcional por listas",
+    "pais": "ES",
+    "fichas": {
+     "1/1": "Municipales 26M 2019",
+     "1/2": "Municipales 26M 2019",
+     "2/1": "Municipales 26M 2019",
+     "2/2": "Municipales 26M 2019"
+    },
+    "comparar": [
+     {
+      "nombre": "Municipales 26M 2019",
+      "b": {
+       "eleccionId": "municipales-2019-05-26"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Municipales 26M 2019",
+      "b": {
+       "eleccionId": "municipales-2019-05-26"
+      }
+     },
+     {
+      "nombre": "Municipales 26M 2019",
+      "b": {
+       "eleccionId": "municipales-sin-regla"
+      }
+     },
+     {
+      "nombre": "Municipales 26M 2019 · Distritos",
+      "b": {
+       "eleccionId": "municipales-sin-regla",
+       "vuelta": 2
+      }
+     }
+    ]
+   },
+   "de-bundestag-2025-02-23-con-regla": {
+    "capacidades": {
+     "simulable": false,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.05,
+      "umbral_ambito": "nacional",
+      "magnitud_origen": "fichero"
+     },
+     "reparto": "publicado",
+     "motivo": "Sin regla de reparto modelada para sistema mixto proporcional (MMP) (Bundestag): se enseñan los escaños publicados por la fuente.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": "D'Hondt · barrera 5 % nacional · 630",
+    "camara": "Bundestag",
+    "jurisdiccion": "Alemania · Bundestag",
+    "tier1": "Erststimme · Wahlkreise",
+    "tier2": "Zweitstimme · listas",
+    "tiers": [
+     1,
+     2
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "sistema mixto proporcional (MMP)",
+    "pais": "DE",
+    "fichas": {
+     "1/1": "Bundestag 2025 · Erststimme · Wahlkreise",
+     "1/2": "Bundestag 2025 · Erststimme · Wahlkreise",
+     "2/1": "Bundestag 2025 · Zweitstimme · listas",
+     "2/2": "Bundestag 2025 · Zweitstimme · listas"
+    },
+    "comparar": [
+     {
+      "nombre": "Bundestag 2025",
+      "b": {
+       "eleccionId": "de-bundestag-2025-02-23"
+      }
+     },
+     {
+      "nombre": "Bundestag 2025 · Zweitstimme · listas",
+      "b": {
+       "eleccionId": "de-bundestag-2025-02-23-con-regla",
+       "tier": 2
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Bundestag 2025",
+      "b": {
+       "eleccionId": "de-bundestag-2025-02-23",
+       "tier": 2
+      }
+     },
+     {
+      "nombre": "Bundestag 2025",
+      "b": {
+       "eleccionId": "de-bundestag-2025-02-23-con-regla",
+       "tier": 2
+      }
+     },
+     {
+      "nombre": "Bundestag 2025 · Erststimme · Wahlkreise",
+      "b": {
+       "eleccionId": "de-bundestag-2025-02-23-con-regla",
+       "vuelta": 2
+      }
+     }
+    ]
+   },
+   "fr-assemblee-2024-06-30-con-regla": {
+    "capacidades": {
+     "simulable": false,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.05,
+      "umbral_ambito": "nacional",
+      "magnitud_origen": "fichero"
+     },
+     "reparto": "publicado",
+     "motivo": "Sin regla de reparto modelada para mayoritario a dos vueltas (Assemblée nationale): se enseñan los escaños publicados por la fuente.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": "D'Hondt · barrera 5 % nacional · 577",
+    "camara": "Assemblée nationale",
+    "jurisdiccion": "Francia · Assemblée nationale",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1,
+     2
+    ],
+    "sistema": "mayoritario a dos vueltas",
+    "pais": "FR",
+    "fichas": {
+     "1/1": "Législatives 2024 · 1.ª vuelta",
+     "1/2": "Législatives 2024 · 2.ª vuelta",
+     "2/1": "Législatives 2024 · 1.ª vuelta",
+     "2/2": "Législatives 2024 · 2.ª vuelta"
+    },
+    "comparar": [
+     {
+      "nombre": "Législatives 2024 · 1.ª vuelta",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30"
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · 2.ª vuelta",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · 2.ª vuelta",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30-con-regla",
+       "vuelta": 2
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Législatives 2024 · 1.ª vuelta",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30"
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · 2.ª vuelta",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · 1.ª vuelta",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30-con-regla"
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · 2.ª vuelta",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30-con-regla",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · Distritos",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30-con-regla",
+       "vuelta": 2
+      }
+     }
+    ]
+   },
+   "it-camera-2022-09-25-con-regla": {
+    "capacidades": {
+     "simulable": false,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.05,
+      "umbral_ambito": "nacional",
+      "magnitud_origen": "fichero"
+     },
+     "reparto": "publicado",
+     "motivo": "Sin regla de reparto modelada para sistema mixto (Camera dei deputati): se enseñan los escaños publicados por la fuente.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": "D'Hondt · barrera 5 % nacional · 400",
+    "camara": "Camera dei deputati",
+    "jurisdiccion": "Italia · Camera dei deputati",
+    "tier1": "Uninominale · collegi",
+    "tier2": "Plurinominale · listas",
+    "tiers": [
+     1,
+     2
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "sistema mixto",
+    "pais": "IT",
+    "fichas": {
+     "1/1": "Camera 2022 · Uninominale · collegi",
+     "1/2": "Camera 2022 · Uninominale · collegi",
+     "2/1": "Camera 2022 · Plurinominale · listas",
+     "2/2": "Camera 2022 · Plurinominale · listas"
+    },
+    "comparar": [
+     {
+      "nombre": "Camera 2022",
+      "b": {
+       "eleccionId": "it-camera-2022-09-25"
+      }
+     },
+     {
+      "nombre": "Camera 2022 · Plurinominale · listas",
+      "b": {
+       "eleccionId": "it-camera-2022-09-25-con-regla",
+       "tier": 2
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Camera 2022",
+      "b": {
+       "eleccionId": "it-camera-2022-09-25",
+       "tier": 2
+      }
+     },
+     {
+      "nombre": "Camera 2022",
+      "b": {
+       "eleccionId": "it-camera-2022-09-25-con-regla",
+       "tier": 2
+      }
+     },
+     {
+      "nombre": "Camera 2022 · Uninominale · collegi",
+      "b": {
+       "eleccionId": "it-camera-2022-09-25-con-regla",
+       "vuelta": 2
+      }
+     }
+    ]
+   },
+   "pt-assembleia-2025-05-18-con-regla": {
+    "capacidades": {
+     "simulable": false,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.05,
+      "umbral_ambito": "nacional",
+      "magnitud_origen": "fichero"
+     },
+     "reparto": "publicado",
+     "motivo": "Sin regla de reparto modelada para representación proporcional por listas (Assembleia da República): se enseñan los escaños publicados por la fuente.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": "D'Hondt · barrera 5 % nacional · 230",
+    "camara": "Assembleia da República",
+    "jurisdiccion": "Portugal · Assembleia da República",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "representación proporcional por listas",
+    "pais": "PT",
+    "fichas": {
+     "1/1": "Legislativas 2025",
+     "1/2": "Legislativas 2025",
+     "2/1": "Legislativas 2025",
+     "2/2": "Legislativas 2025"
+    },
+    "comparar": [
+     {
+      "nombre": "Legislativas 2025",
+      "b": {
+       "eleccionId": "pt-assembleia-2025-05-18"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Legislativas 2025",
+      "b": {
+       "eleccionId": "pt-assembleia-2025-05-18"
+      }
+     },
+     {
+      "nombre": "Legislativas 2025",
+      "b": {
+       "eleccionId": "pt-assembleia-2025-05-18-con-regla"
+      }
+     },
+     {
+      "nombre": "Legislativas 2025 · Distritos",
+      "b": {
+       "eleccionId": "pt-assembleia-2025-05-18-con-regla",
+       "vuelta": 2
+      }
+     }
+    ]
+   },
+   "cz-snemovna-2025-10-04-con-regla": {
+    "capacidades": {
+     "simulable": false,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.05,
+      "umbral_ambito": "nacional",
+      "magnitud_origen": "fichero"
+     },
+     "reparto": "publicado",
+     "motivo": "Sin regla de reparto modelada para representación proporcional por listas (Poslanecká sněmovna): se enseñan los escaños publicados por la fuente.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": "D'Hondt · barrera 5 % nacional · 200",
+    "camara": "Poslanecká sněmovna",
+    "jurisdiccion": "Chequia · Poslanecká sněmovna",
+    "tier1": "Distritos",
+    "tier2": "Listas",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "representación proporcional por listas",
+    "pais": "CZ",
+    "fichas": {
+     "1/1": "Sněmovna 2025",
+     "1/2": "Sněmovna 2025",
+     "2/1": "Sněmovna 2025",
+     "2/2": "Sněmovna 2025"
+    },
+    "comparar": [
+     {
+      "nombre": "Sněmovna 2025",
+      "b": {
+       "eleccionId": "cz-snemovna-2025-10-04"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Sněmovna 2025",
+      "b": {
+       "eleccionId": "cz-snemovna-2025-10-04"
+      }
+     },
+     {
+      "nombre": "Sněmovna 2025",
+      "b": {
+       "eleccionId": "cz-snemovna-2025-10-04-con-regla"
+      }
+     },
+     {
+      "nombre": "Sněmovna 2025 · Distritos",
+      "b": {
+       "eleccionId": "cz-snemovna-2025-10-04-con-regla",
+       "vuelta": 2
+      }
+     }
+    ]
+   }
+  },
+  "jurisdicciones": [
+   {
+    "id": "ES-CD",
+    "etiqueta": "España · Congreso de los Diputados",
+    "camara": "Congreso de los Diputados",
+    "elecciones": [
+     "generales-2023-07-23",
+     "generales-2019-11-10",
+     "generales-2019-04-28",
+     "generales-2016-06-26",
+     "generales-2015-12-20",
+     "generales-2011-11-20",
+     "generales-2008-03-09",
+     "generales-2004-03-14",
+     "generales-2000-03-12",
+     "generales-1996-03-03"
+    ]
+   },
+   {
+    "id": "ES-SE",
+    "etiqueta": "España · Senado",
+    "camara": "Senado",
+    "elecciones": [
+     "senado-2019-11-10"
+    ]
+   },
+   {
+    "id": "ES-EP",
+    "etiqueta": "España · Parlamento Europeo",
+    "camara": "Parlamento Europeo",
+    "elecciones": [
+     "europeas-2019-05-26"
+    ]
+   },
+   {
+    "id": "ES-MU",
+    "etiqueta": "España · Elecciones municipales",
+    "camara": "Elecciones municipales",
+    "elecciones": [
+     "municipales-2019-05-26"
+    ]
+   },
+   {
+    "id": "DE-BT",
+    "etiqueta": "Alemania · Bundestag",
+    "camara": "Bundestag",
+    "elecciones": [
+     "de-bundestag-2025-02-23"
+    ]
+   },
+   {
+    "id": "CZ-PS",
+    "etiqueta": "Chequia · Poslanecká sněmovna",
+    "camara": "Poslanecká sněmovna",
+    "elecciones": [
+     "cz-snemovna-2025-10-04"
+    ]
+   },
+   {
+    "id": "FR-AN",
+    "etiqueta": "Francia · Assemblée nationale",
+    "camara": "Assemblée nationale",
+    "elecciones": [
+     "fr-assemblee-2024-06-30"
+    ]
+   },
+   {
+    "id": "IT-CD",
+    "etiqueta": "Italia · Camera dei deputati",
+    "camara": "Camera dei deputati",
+    "elecciones": [
+     "it-camera-2022-09-25"
+    ]
+   },
+   {
+    "id": "PT-AR",
+    "etiqueta": "Portugal · Assembleia da República",
+    "camara": "Assembleia da República",
+    "elecciones": [
+     "pt-assembleia-2025-05-18"
+    ]
+   }
+  ],
+  "grupos": [
+   {
+    "pais": "ES",
+    "etiqueta": "España",
+    "jurisdicciones": [
+     {
+      "id": "ES-CD",
+      "camara": "Congreso de los Diputados"
+     },
+     {
+      "id": "ES-SE",
+      "camara": "Senado"
+     },
+     {
+      "id": "ES-EP",
+      "camara": "Parlamento Europeo"
+     },
+     {
+      "id": "ES-MU",
+      "camara": "Elecciones municipales"
+     }
+    ]
+   },
+   {
+    "pais": "DE",
+    "etiqueta": "Alemania",
+    "jurisdicciones": [
+     {
+      "id": "DE-BT",
+      "camara": "Bundestag"
+     }
+    ]
+   },
+   {
+    "pais": "CZ",
+    "etiqueta": "Chequia",
+    "jurisdicciones": [
+     {
+      "id": "CZ-PS",
+      "camara": "Poslanecká sněmovna"
+     }
+    ]
+   },
+   {
+    "pais": "FR",
+    "etiqueta": "Francia",
+    "jurisdicciones": [
+     {
+      "id": "FR-AN",
+      "camara": "Assemblée nationale"
+     }
+    ]
+   },
+   {
+    "pais": "IT",
+    "etiqueta": "Italia",
+    "jurisdicciones": [
+     {
+      "id": "IT-CD",
+      "camara": "Camera dei deputati"
+     }
+    ]
+   },
+   {
+    "pais": "PT",
+    "etiqueta": "Portugal",
+    "jurisdicciones": [
+     {
+      "id": "PT-AR",
+      "camara": "Assembleia da República"
+     }
+    ]
+   }
+  ],
+  "sistemas": {
+   "lista_pr": "representación proporcional por listas",
+   "mmp": "sistema mixto proporcional (MMP)",
+   "dos_vueltas": "mayoritario a dos vueltas",
+   "mixto": "sistema mixto",
+   "fptp": "mayoritario a una vuelta",
+   "voto_limitado": "voto limitado",
+   "irv": "irv",
+   "stv": "stv",
+   "null": "su sistema electoral",
+   "otro": "otro"
+  },
+  "metodos": {
+   "dhondt": "D'Hondt",
+   "sainte_lague": "Sainte-Laguë",
+   "sainte_lague_mod": "Sainte-Laguë mod.",
+   "imperiali": "Imperiali (divisor)",
+   "danish": "Danés",
+   "adams": "Adams",
+   "huntington_hill": "Huntington-Hill",
+   "hare": "Hare (resto mayor)",
+   "droop": "Droop",
+   "hagenbach_bischoff": "Hagenbach-Bischoff",
+   "imperiali_quota": "Imperiali (cuota)"
+  }
+ },
+ "en": {
+  "elecciones": {
+   "generales-2023-07-23": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+     }
+    },
+    "resumen": "D'Hondt · 3% threshold per constituency · 350",
+    "camara": "Congress of Deputies",
+    "jurisdiccion": "Spain · Congress of Deputies",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "list proportional representation",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "generales-2019-11-10": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+     }
+    },
+    "resumen": "D'Hondt · 3% threshold per constituency · 350",
+    "camara": "Congress of Deputies",
+    "jurisdiccion": "Spain · Congress of Deputies",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "list proportional representation",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "generales-2019-04-28": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+     }
+    },
+    "resumen": "D'Hondt · 3% threshold per constituency · 350",
+    "camara": "Congress of Deputies",
+    "jurisdiccion": "Spain · Congress of Deputies",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "list proportional representation",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "generales-2016-06-26": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+     }
+    },
+    "resumen": "D'Hondt · 3% threshold per constituency · 350",
+    "camara": "Congress of Deputies",
+    "jurisdiccion": "Spain · Congress of Deputies",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "list proportional representation",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "generales-2015-12-20": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+     }
+    },
+    "resumen": "D'Hondt · 3% threshold per constituency · 350",
+    "camara": "Congress of Deputies",
+    "jurisdiccion": "Spain · Congress of Deputies",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "list proportional representation",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "generales-2011-11-20": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+     }
+    },
+    "resumen": "D'Hondt · 3% threshold per constituency · 350",
+    "camara": "Congress of Deputies",
+    "jurisdiccion": "Spain · Congress of Deputies",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "list proportional representation",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "generales-2008-03-09": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+     }
+    },
+    "resumen": "D'Hondt · 3% threshold per constituency · 350",
+    "camara": "Congress of Deputies",
+    "jurisdiccion": "Spain · Congress of Deputies",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "list proportional representation",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "generales-2004-03-14": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+     }
+    },
+    "resumen": "D'Hondt · 3% threshold per constituency · 350",
+    "camara": "Congress of Deputies",
+    "jurisdiccion": "Spain · Congress of Deputies",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "list proportional representation",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "generales-2000-03-12": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+     }
+    },
+    "resumen": "D'Hondt · 3% threshold per constituency · 350",
+    "camara": "Congress of Deputies",
+    "jurisdiccion": "Spain · Congress of Deputies",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "list proportional representation",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "generales-1996-03-03": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.03,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "fichero"
+     }
+    },
+    "resumen": "D'Hondt · 3% threshold per constituency · 350",
+    "camara": "Congress of Deputies",
+    "jurisdiccion": "Spain · Congress of Deputies",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "list proportional representation",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "senado-2019-11-10": {
+    "capacidades": {
+     "simulable": false,
+     "regla": {
+      "metodo": "voto_limitado",
+      "umbral_pct": null,
+      "umbral_ambito": null,
+      "magnitud_origen": "fija"
+     },
+     "reparto": "publicado",
+     "motivo": "Limited vote: each voter votes for up to 3, 2 or 1 candidates and the most voted win; no D'Hondt. The seats published by the source are shown.",
+     "pactos": false,
+     "motivoPactos": "No Pacts in the Senate: the senators appointed by the regional parliaments are missing, and a majority over the 208 elected would be false.",
+     "votosAditivos": false
+    },
+    "resumen": "Limited vote · 208 elected senators",
+    "camara": "Senate",
+    "jurisdiccion": "Spain · Senate",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "limited vote",
+    "pais": "ES",
+    "fichas": {
+     "1/1": "Senado 10N 2019",
+     "1/2": "Senado 10N 2019",
+     "2/1": "Senado 10N 2019",
+     "2/2": "Senado 10N 2019"
+    },
+    "comparar": [
+     {
+      "nombre": "Senado 10N 2019",
+      "b": {
+       "eleccionId": "senado-sin-regla"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Senado 10N 2019",
+      "b": {
+       "eleccionId": "senado-2019-11-10"
+      }
+     },
+     {
+      "nombre": "Senado 10N 2019 · Districts",
+      "b": {
+       "eleccionId": "senado-2019-11-10",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Senado 10N 2019",
+      "b": {
+       "eleccionId": "senado-sin-regla"
+      }
+     }
+    ]
+   },
+   "europeas-2019-05-26": {
+    "capacidades": {
+     "simulable": false,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": null,
+      "umbral_ambito": null,
+      "magnitud_origen": "fichero"
+     },
+     "reparto": "publicado",
+     "motivo": "Single constituency, D'Hondt with no threshold: the seats published by the source are shown.",
+     "pactos": false,
+     "motivoPactos": "No Pacts: the Spanish delegation to the European Parliament is not a chamber.",
+     "votosAditivos": true
+    },
+    "resumen": "D'Hondt with no threshold · single constituency · 54",
+    "camara": "European Parliament",
+    "jurisdiccion": "Spain · European Parliament",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "list proportional representation",
+    "pais": "ES",
+    "fichas": {
+     "1/1": "Europeas 26M 2019",
+     "1/2": "Europeas 26M 2019",
+     "2/1": "Europeas 26M 2019",
+     "2/2": "Europeas 26M 2019"
+    },
+    "comparar": [
+     {
+      "nombre": "Europeas 26M 2019",
+      "b": {
+       "eleccionId": "europeas-sin-regla"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Europeas 26M 2019",
+      "b": {
+       "eleccionId": "europeas-2019-05-26"
+      }
+     },
+     {
+      "nombre": "Europeas 26M 2019 · Districts",
+      "b": {
+       "eleccionId": "europeas-2019-05-26",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Europeas 26M 2019",
+      "b": {
+       "eleccionId": "europeas-sin-regla"
+      }
+     }
+    ]
+   },
+   "municipales-2019-05-26": {
+    "capacidades": {
+     "simulable": false,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.05,
+      "umbral_ambito": "circunscripcion",
+      "magnitud_origen": "poblacion"
+     },
+     "reparto": "por_circunscripcion",
+     "motivo": "Each town council apportions its councilors (D'Hondt with a 5% threshold in the municipality): the ones published by the source are shown.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": "D'Hondt · 5% threshold per municipality · councilors by population",
+    "camara": "Municipal elections",
+    "jurisdiccion": "Spain · Municipal elections",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "list proportional representation",
+    "pais": "ES",
+    "fichas": {
+     "1/1": "Municipales 26M 2019",
+     "1/2": "Municipales 26M 2019",
+     "2/1": "Municipales 26M 2019",
+     "2/2": "Municipales 26M 2019"
+    },
+    "comparar": [
+     {
+      "nombre": "Municipales 26M 2019",
+      "b": {
+       "eleccionId": "municipales-sin-regla"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Municipales 26M 2019",
+      "b": {
+       "eleccionId": "municipales-2019-05-26"
+      }
+     },
+     {
+      "nombre": "Municipales 26M 2019 · Districts",
+      "b": {
+       "eleccionId": "municipales-2019-05-26",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Municipales 26M 2019",
+      "b": {
+       "eleccionId": "municipales-sin-regla"
+      }
+     }
+    ]
+   },
+   "de-bundestag-2025-02-23": {
+    "capacidades": {
+     "simulable": false,
+     "regla": null,
+     "reparto": "publicado",
+     "motivo": "No apportionment rule modeled for mixed-member proportional system (MMP) (Bundestag): the seats published by the source are shown.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": null,
+    "camara": "Bundestag",
+    "jurisdiccion": "Germany · Bundestag",
+    "tier1": "Erststimme · Wahlkreise",
+    "tier2": "Zweitstimme · lists",
+    "tiers": [
+     1,
+     2
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "mixed-member proportional system (MMP)",
+    "pais": "DE",
+    "fichas": {
+     "1/1": "Bundestag 2025 · Erststimme · Wahlkreise",
+     "1/2": "Bundestag 2025 · Erststimme · Wahlkreise",
+     "2/1": "Bundestag 2025 · Zweitstimme · lists",
+     "2/2": "Bundestag 2025 · Zweitstimme · lists"
+    },
+    "comparar": [
+     {
+      "nombre": "Bundestag 2025 · Zweitstimme · lists",
+      "b": {
+       "eleccionId": "de-bundestag-2025-02-23",
+       "tier": 2
+      }
+     },
+     {
+      "nombre": "Bundestag 2025",
+      "b": {
+       "eleccionId": "de-bundestag-2025-02-23-con-regla"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Bundestag 2025",
+      "b": {
+       "eleccionId": "de-bundestag-2025-02-23",
+       "tier": 2
+      }
+     },
+     {
+      "nombre": "Bundestag 2025 · Erststimme · Wahlkreise",
+      "b": {
+       "eleccionId": "de-bundestag-2025-02-23",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Bundestag 2025",
+      "b": {
+       "eleccionId": "de-bundestag-2025-02-23-con-regla",
+       "tier": 2
+      }
+     }
+    ]
+   },
+   "fr-assemblee-2024-06-30": {
+    "capacidades": {
+     "simulable": false,
+     "regla": null,
+     "reparto": "publicado",
+     "motivo": "No apportionment rule modeled for two-round majority system (Assemblée nationale): the seats published by the source are shown.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": null,
+    "camara": "Assemblée nationale",
+    "jurisdiccion": "France · Assemblée nationale",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1,
+     2
+    ],
+    "sistema": "two-round majority system",
+    "pais": "FR",
+    "fichas": {
+     "1/1": "Législatives 2024 · 1st round",
+     "1/2": "Législatives 2024 · 2nd round",
+     "2/1": "Législatives 2024 · 1st round",
+     "2/2": "Législatives 2024 · 2nd round"
+    },
+    "comparar": [
+     {
+      "nombre": "Législatives 2024 · 2nd round",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · 1st round",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30-con-regla"
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · 2nd round",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30-con-regla",
+       "vuelta": 2
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Législatives 2024 · 1st round",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30"
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · 2nd round",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · Districts",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · 1st round",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30-con-regla"
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · 2nd round",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30-con-regla",
+       "vuelta": 2
+      }
+     }
+    ]
+   },
+   "it-camera-2022-09-25": {
+    "capacidades": {
+     "simulable": false,
+     "regla": null,
+     "reparto": "publicado",
+     "motivo": "No apportionment rule modeled for mixed system (Camera dei deputati): the seats published by the source are shown.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": null,
+    "camara": "Camera dei deputati",
+    "jurisdiccion": "Italy · Camera dei deputati",
+    "tier1": "Uninominale · collegi",
+    "tier2": "Plurinominale · lists",
+    "tiers": [
+     1,
+     2
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "mixed system",
+    "pais": "IT",
+    "fichas": {
+     "1/1": "Camera 2022 · Uninominale · collegi",
+     "1/2": "Camera 2022 · Uninominale · collegi",
+     "2/1": "Camera 2022 · Plurinominale · lists",
+     "2/2": "Camera 2022 · Plurinominale · lists"
+    },
+    "comparar": [
+     {
+      "nombre": "Camera 2022 · Plurinominale · lists",
+      "b": {
+       "eleccionId": "it-camera-2022-09-25",
+       "tier": 2
+      }
+     },
+     {
+      "nombre": "Camera 2022",
+      "b": {
+       "eleccionId": "it-camera-2022-09-25-con-regla"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Camera 2022",
+      "b": {
+       "eleccionId": "it-camera-2022-09-25",
+       "tier": 2
+      }
+     },
+     {
+      "nombre": "Camera 2022 · Uninominale · collegi",
+      "b": {
+       "eleccionId": "it-camera-2022-09-25",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Camera 2022",
+      "b": {
+       "eleccionId": "it-camera-2022-09-25-con-regla",
+       "tier": 2
+      }
+     }
+    ]
+   },
+   "pt-assembleia-2025-05-18": {
+    "capacidades": {
+     "simulable": false,
+     "regla": null,
+     "reparto": "publicado",
+     "motivo": "No apportionment rule modeled for list proportional representation (Assembleia da República): the seats published by the source are shown.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": null,
+    "camara": "Assembleia da República",
+    "jurisdiccion": "Portugal · Assembleia da República",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "list proportional representation",
+    "pais": "PT",
+    "fichas": {
+     "1/1": "Legislativas 2025",
+     "1/2": "Legislativas 2025",
+     "2/1": "Legislativas 2025",
+     "2/2": "Legislativas 2025"
+    },
+    "comparar": [
+     {
+      "nombre": "Legislativas 2025",
+      "b": {
+       "eleccionId": "pt-assembleia-2025-05-18-con-regla"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Legislativas 2025",
+      "b": {
+       "eleccionId": "pt-assembleia-2025-05-18"
+      }
+     },
+     {
+      "nombre": "Legislativas 2025 · Districts",
+      "b": {
+       "eleccionId": "pt-assembleia-2025-05-18",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Legislativas 2025",
+      "b": {
+       "eleccionId": "pt-assembleia-2025-05-18-con-regla"
+      }
+     }
+    ]
+   },
+   "cz-snemovna-2025-10-04": {
+    "capacidades": {
+     "simulable": false,
+     "regla": null,
+     "reparto": "publicado",
+     "motivo": "No apportionment rule modeled for list proportional representation (Poslanecká sněmovna): the seats published by the source are shown.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": null,
+    "camara": "Poslanecká sněmovna",
+    "jurisdiccion": "Czechia · Poslanecká sněmovna",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "list proportional representation",
+    "pais": "CZ",
+    "fichas": {
+     "1/1": "Sněmovna 2025",
+     "1/2": "Sněmovna 2025",
+     "2/1": "Sněmovna 2025",
+     "2/2": "Sněmovna 2025"
+    },
+    "comparar": [
+     {
+      "nombre": "Sněmovna 2025",
+      "b": {
+       "eleccionId": "cz-snemovna-2025-10-04-con-regla"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Sněmovna 2025",
+      "b": {
+       "eleccionId": "cz-snemovna-2025-10-04"
+      }
+     },
+     {
+      "nombre": "Sněmovna 2025 · Districts",
+      "b": {
+       "eleccionId": "cz-snemovna-2025-10-04",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Sněmovna 2025",
+      "b": {
+       "eleccionId": "cz-snemovna-2025-10-04-con-regla"
+      }
+     }
+    ]
+   },
+   "generales-sin-regla": {
+    "capacidades": {
+     "simulable": true,
+     "motivo": null,
+     "reparto": "simulado",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true,
+     "regla": null
+    },
+    "resumen": null,
+    "camara": "Congress of Deputies",
+    "jurisdiccion": "Spain · Congress of Deputies",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "list proportional representation",
+    "pais": "ES",
+    "fichas": {
+     "1/1": null,
+     "1/2": null,
+     "2/1": null,
+     "2/2": null
+    },
+    "comparar": null,
+    "comparar2": null
+   },
+   "senado-sin-regla": {
+    "capacidades": {
+     "simulable": false,
+     "regla": null,
+     "reparto": "publicado",
+     "motivo": "Limited vote: each voter votes for up to 3, 2 or 1 candidates and the most voted win; no D'Hondt. The seats published by the source are shown.",
+     "pactos": false,
+     "motivoPactos": "No Pacts in the Senate: the senators appointed by the regional parliaments are missing, and a majority over the 208 elected would be false.",
+     "votosAditivos": false
+    },
+    "resumen": "Limited vote · 208 elected senators",
+    "camara": "Senate",
+    "jurisdiccion": "Spain · Senate",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "limited vote",
+    "pais": "ES",
+    "fichas": {
+     "1/1": "Senado 10N 2019",
+     "1/2": "Senado 10N 2019",
+     "2/1": "Senado 10N 2019",
+     "2/2": "Senado 10N 2019"
+    },
+    "comparar": [
+     {
+      "nombre": "Senado 10N 2019",
+      "b": {
+       "eleccionId": "senado-2019-11-10"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Senado 10N 2019",
+      "b": {
+       "eleccionId": "senado-2019-11-10"
+      }
+     },
+     {
+      "nombre": "Senado 10N 2019",
+      "b": {
+       "eleccionId": "senado-sin-regla"
+      }
+     },
+     {
+      "nombre": "Senado 10N 2019 · Districts",
+      "b": {
+       "eleccionId": "senado-sin-regla",
+       "vuelta": 2
+      }
+     }
+    ]
+   },
+   "europeas-sin-regla": {
+    "capacidades": {
+     "simulable": false,
+     "regla": null,
+     "reparto": "publicado",
+     "motivo": "Single constituency, D'Hondt with no threshold: the seats published by the source are shown.",
+     "pactos": false,
+     "motivoPactos": "No Pacts: the Spanish delegation to the European Parliament is not a chamber.",
+     "votosAditivos": true
+    },
+    "resumen": null,
+    "camara": "European Parliament",
+    "jurisdiccion": "Spain · European Parliament",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "list proportional representation",
+    "pais": "ES",
+    "fichas": {
+     "1/1": "Europeas 26M 2019",
+     "1/2": "Europeas 26M 2019",
+     "2/1": "Europeas 26M 2019",
+     "2/2": "Europeas 26M 2019"
+    },
+    "comparar": [
+     {
+      "nombre": "Europeas 26M 2019",
+      "b": {
+       "eleccionId": "europeas-2019-05-26"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Europeas 26M 2019",
+      "b": {
+       "eleccionId": "europeas-2019-05-26"
+      }
+     },
+     {
+      "nombre": "Europeas 26M 2019",
+      "b": {
+       "eleccionId": "europeas-sin-regla"
+      }
+     },
+     {
+      "nombre": "Europeas 26M 2019 · Districts",
+      "b": {
+       "eleccionId": "europeas-sin-regla",
+       "vuelta": 2
+      }
+     }
+    ]
+   },
+   "municipales-sin-regla": {
+    "capacidades": {
+     "simulable": false,
+     "regla": null,
+     "reparto": "por_circunscripcion",
+     "motivo": "Each town council apportions its councilors (D'Hondt with a 5% threshold in the municipality): the ones published by the source are shown.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": null,
+    "camara": "Municipal elections",
+    "jurisdiccion": "Spain · Municipal elections",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "list proportional representation",
+    "pais": "ES",
+    "fichas": {
+     "1/1": "Municipales 26M 2019",
+     "1/2": "Municipales 26M 2019",
+     "2/1": "Municipales 26M 2019",
+     "2/2": "Municipales 26M 2019"
+    },
+    "comparar": [
+     {
+      "nombre": "Municipales 26M 2019",
+      "b": {
+       "eleccionId": "municipales-2019-05-26"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Municipales 26M 2019",
+      "b": {
+       "eleccionId": "municipales-2019-05-26"
+      }
+     },
+     {
+      "nombre": "Municipales 26M 2019",
+      "b": {
+       "eleccionId": "municipales-sin-regla"
+      }
+     },
+     {
+      "nombre": "Municipales 26M 2019 · Districts",
+      "b": {
+       "eleccionId": "municipales-sin-regla",
+       "vuelta": 2
+      }
+     }
+    ]
+   },
+   "de-bundestag-2025-02-23-con-regla": {
+    "capacidades": {
+     "simulable": false,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.05,
+      "umbral_ambito": "nacional",
+      "magnitud_origen": "fichero"
+     },
+     "reparto": "publicado",
+     "motivo": "No apportionment rule modeled for mixed-member proportional system (MMP) (Bundestag): the seats published by the source are shown.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": "D'Hondt · 5% national threshold · 630",
+    "camara": "Bundestag",
+    "jurisdiccion": "Germany · Bundestag",
+    "tier1": "Erststimme · Wahlkreise",
+    "tier2": "Zweitstimme · lists",
+    "tiers": [
+     1,
+     2
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "mixed-member proportional system (MMP)",
+    "pais": "DE",
+    "fichas": {
+     "1/1": "Bundestag 2025 · Erststimme · Wahlkreise",
+     "1/2": "Bundestag 2025 · Erststimme · Wahlkreise",
+     "2/1": "Bundestag 2025 · Zweitstimme · lists",
+     "2/2": "Bundestag 2025 · Zweitstimme · lists"
+    },
+    "comparar": [
+     {
+      "nombre": "Bundestag 2025",
+      "b": {
+       "eleccionId": "de-bundestag-2025-02-23"
+      }
+     },
+     {
+      "nombre": "Bundestag 2025 · Zweitstimme · lists",
+      "b": {
+       "eleccionId": "de-bundestag-2025-02-23-con-regla",
+       "tier": 2
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Bundestag 2025",
+      "b": {
+       "eleccionId": "de-bundestag-2025-02-23",
+       "tier": 2
+      }
+     },
+     {
+      "nombre": "Bundestag 2025",
+      "b": {
+       "eleccionId": "de-bundestag-2025-02-23-con-regla",
+       "tier": 2
+      }
+     },
+     {
+      "nombre": "Bundestag 2025 · Erststimme · Wahlkreise",
+      "b": {
+       "eleccionId": "de-bundestag-2025-02-23-con-regla",
+       "vuelta": 2
+      }
+     }
+    ]
+   },
+   "fr-assemblee-2024-06-30-con-regla": {
+    "capacidades": {
+     "simulable": false,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.05,
+      "umbral_ambito": "nacional",
+      "magnitud_origen": "fichero"
+     },
+     "reparto": "publicado",
+     "motivo": "No apportionment rule modeled for two-round majority system (Assemblée nationale): the seats published by the source are shown.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": "D'Hondt · 5% national threshold · 577",
+    "camara": "Assemblée nationale",
+    "jurisdiccion": "France · Assemblée nationale",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1,
+     2
+    ],
+    "sistema": "two-round majority system",
+    "pais": "FR",
+    "fichas": {
+     "1/1": "Législatives 2024 · 1st round",
+     "1/2": "Législatives 2024 · 2nd round",
+     "2/1": "Législatives 2024 · 1st round",
+     "2/2": "Législatives 2024 · 2nd round"
+    },
+    "comparar": [
+     {
+      "nombre": "Législatives 2024 · 1st round",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30"
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · 2nd round",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · 2nd round",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30-con-regla",
+       "vuelta": 2
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Législatives 2024 · 1st round",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30"
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · 2nd round",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · 1st round",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30-con-regla"
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · 2nd round",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30-con-regla",
+       "vuelta": 2
+      }
+     },
+     {
+      "nombre": "Législatives 2024 · Districts",
+      "b": {
+       "eleccionId": "fr-assemblee-2024-06-30-con-regla",
+       "vuelta": 2
+      }
+     }
+    ]
+   },
+   "it-camera-2022-09-25-con-regla": {
+    "capacidades": {
+     "simulable": false,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.05,
+      "umbral_ambito": "nacional",
+      "magnitud_origen": "fichero"
+     },
+     "reparto": "publicado",
+     "motivo": "No apportionment rule modeled for mixed system (Camera dei deputati): the seats published by the source are shown.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": "D'Hondt · 5% national threshold · 400",
+    "camara": "Camera dei deputati",
+    "jurisdiccion": "Italy · Camera dei deputati",
+    "tier1": "Uninominale · collegi",
+    "tier2": "Plurinominale · lists",
+    "tiers": [
+     1,
+     2
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "mixed system",
+    "pais": "IT",
+    "fichas": {
+     "1/1": "Camera 2022 · Uninominale · collegi",
+     "1/2": "Camera 2022 · Uninominale · collegi",
+     "2/1": "Camera 2022 · Plurinominale · lists",
+     "2/2": "Camera 2022 · Plurinominale · lists"
+    },
+    "comparar": [
+     {
+      "nombre": "Camera 2022",
+      "b": {
+       "eleccionId": "it-camera-2022-09-25"
+      }
+     },
+     {
+      "nombre": "Camera 2022 · Plurinominale · lists",
+      "b": {
+       "eleccionId": "it-camera-2022-09-25-con-regla",
+       "tier": 2
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Camera 2022",
+      "b": {
+       "eleccionId": "it-camera-2022-09-25",
+       "tier": 2
+      }
+     },
+     {
+      "nombre": "Camera 2022",
+      "b": {
+       "eleccionId": "it-camera-2022-09-25-con-regla",
+       "tier": 2
+      }
+     },
+     {
+      "nombre": "Camera 2022 · Uninominale · collegi",
+      "b": {
+       "eleccionId": "it-camera-2022-09-25-con-regla",
+       "vuelta": 2
+      }
+     }
+    ]
+   },
+   "pt-assembleia-2025-05-18-con-regla": {
+    "capacidades": {
+     "simulable": false,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.05,
+      "umbral_ambito": "nacional",
+      "magnitud_origen": "fichero"
+     },
+     "reparto": "publicado",
+     "motivo": "No apportionment rule modeled for list proportional representation (Assembleia da República): the seats published by the source are shown.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": "D'Hondt · 5% national threshold · 230",
+    "camara": "Assembleia da República",
+    "jurisdiccion": "Portugal · Assembleia da República",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "list proportional representation",
+    "pais": "PT",
+    "fichas": {
+     "1/1": "Legislativas 2025",
+     "1/2": "Legislativas 2025",
+     "2/1": "Legislativas 2025",
+     "2/2": "Legislativas 2025"
+    },
+    "comparar": [
+     {
+      "nombre": "Legislativas 2025",
+      "b": {
+       "eleccionId": "pt-assembleia-2025-05-18"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Legislativas 2025",
+      "b": {
+       "eleccionId": "pt-assembleia-2025-05-18"
+      }
+     },
+     {
+      "nombre": "Legislativas 2025",
+      "b": {
+       "eleccionId": "pt-assembleia-2025-05-18-con-regla"
+      }
+     },
+     {
+      "nombre": "Legislativas 2025 · Districts",
+      "b": {
+       "eleccionId": "pt-assembleia-2025-05-18-con-regla",
+       "vuelta": 2
+      }
+     }
+    ]
+   },
+   "cz-snemovna-2025-10-04-con-regla": {
+    "capacidades": {
+     "simulable": false,
+     "regla": {
+      "metodo": "dhondt",
+      "umbral_pct": 0.05,
+      "umbral_ambito": "nacional",
+      "magnitud_origen": "fichero"
+     },
+     "reparto": "publicado",
+     "motivo": "No apportionment rule modeled for list proportional representation (Poslanecká sněmovna): the seats published by the source are shown.",
+     "pactos": true,
+     "motivoPactos": null,
+     "votosAditivos": true
+    },
+    "resumen": "D'Hondt · 5% national threshold · 200",
+    "camara": "Poslanecká sněmovna",
+    "jurisdiccion": "Czechia · Poslanecká sněmovna",
+    "tier1": "Districts",
+    "tier2": "Lists",
+    "tiers": [
+     1
+    ],
+    "vueltas": [
+     1
+    ],
+    "sistema": "list proportional representation",
+    "pais": "CZ",
+    "fichas": {
+     "1/1": "Sněmovna 2025",
+     "1/2": "Sněmovna 2025",
+     "2/1": "Sněmovna 2025",
+     "2/2": "Sněmovna 2025"
+    },
+    "comparar": [
+     {
+      "nombre": "Sněmovna 2025",
+      "b": {
+       "eleccionId": "cz-snemovna-2025-10-04"
+      }
+     }
+    ],
+    "comparar2": [
+     {
+      "nombre": "Sněmovna 2025",
+      "b": {
+       "eleccionId": "cz-snemovna-2025-10-04"
+      }
+     },
+     {
+      "nombre": "Sněmovna 2025",
+      "b": {
+       "eleccionId": "cz-snemovna-2025-10-04-con-regla"
+      }
+     },
+     {
+      "nombre": "Sněmovna 2025 · Districts",
+      "b": {
+       "eleccionId": "cz-snemovna-2025-10-04-con-regla",
+       "vuelta": 2
+      }
+     }
+    ]
+   }
+  },
+  "jurisdicciones": [
+   {
+    "id": "ES-CD",
+    "etiqueta": "Spain · Congress of Deputies",
+    "camara": "Congress of Deputies",
+    "elecciones": [
+     "generales-2023-07-23",
+     "generales-2019-11-10",
+     "generales-2019-04-28",
+     "generales-2016-06-26",
+     "generales-2015-12-20",
+     "generales-2011-11-20",
+     "generales-2008-03-09",
+     "generales-2004-03-14",
+     "generales-2000-03-12",
+     "generales-1996-03-03"
+    ]
+   },
+   {
+    "id": "ES-SE",
+    "etiqueta": "Spain · Senate",
+    "camara": "Senate",
+    "elecciones": [
+     "senado-2019-11-10"
+    ]
+   },
+   {
+    "id": "ES-EP",
+    "etiqueta": "Spain · European Parliament",
+    "camara": "European Parliament",
+    "elecciones": [
+     "europeas-2019-05-26"
+    ]
+   },
+   {
+    "id": "ES-MU",
+    "etiqueta": "Spain · Municipal elections",
+    "camara": "Municipal elections",
+    "elecciones": [
+     "municipales-2019-05-26"
+    ]
+   },
+   {
+    "id": "CZ-PS",
+    "etiqueta": "Czechia · Poslanecká sněmovna",
+    "camara": "Poslanecká sněmovna",
+    "elecciones": [
+     "cz-snemovna-2025-10-04"
+    ]
+   },
+   {
+    "id": "FR-AN",
+    "etiqueta": "France · Assemblée nationale",
+    "camara": "Assemblée nationale",
+    "elecciones": [
+     "fr-assemblee-2024-06-30"
+    ]
+   },
+   {
+    "id": "DE-BT",
+    "etiqueta": "Germany · Bundestag",
+    "camara": "Bundestag",
+    "elecciones": [
+     "de-bundestag-2025-02-23"
+    ]
+   },
+   {
+    "id": "IT-CD",
+    "etiqueta": "Italy · Camera dei deputati",
+    "camara": "Camera dei deputati",
+    "elecciones": [
+     "it-camera-2022-09-25"
+    ]
+   },
+   {
+    "id": "PT-AR",
+    "etiqueta": "Portugal · Assembleia da República",
+    "camara": "Assembleia da República",
+    "elecciones": [
+     "pt-assembleia-2025-05-18"
+    ]
+   }
+  ],
+  "grupos": [
+   {
+    "pais": "ES",
+    "etiqueta": "Spain",
+    "jurisdicciones": [
+     {
+      "id": "ES-CD",
+      "camara": "Congress of Deputies"
+     },
+     {
+      "id": "ES-SE",
+      "camara": "Senate"
+     },
+     {
+      "id": "ES-EP",
+      "camara": "European Parliament"
+     },
+     {
+      "id": "ES-MU",
+      "camara": "Municipal elections"
+     }
+    ]
+   },
+   {
+    "pais": "CZ",
+    "etiqueta": "Czechia",
+    "jurisdicciones": [
+     {
+      "id": "CZ-PS",
+      "camara": "Poslanecká sněmovna"
+     }
+    ]
+   },
+   {
+    "pais": "FR",
+    "etiqueta": "France",
+    "jurisdicciones": [
+     {
+      "id": "FR-AN",
+      "camara": "Assemblée nationale"
+     }
+    ]
+   },
+   {
+    "pais": "DE",
+    "etiqueta": "Germany",
+    "jurisdicciones": [
+     {
+      "id": "DE-BT",
+      "camara": "Bundestag"
+     }
+    ]
+   },
+   {
+    "pais": "IT",
+    "etiqueta": "Italy",
+    "jurisdicciones": [
+     {
+      "id": "IT-CD",
+      "camara": "Camera dei deputati"
+     }
+    ]
+   },
+   {
+    "pais": "PT",
+    "etiqueta": "Portugal",
+    "jurisdicciones": [
+     {
+      "id": "PT-AR",
+      "camara": "Assembleia da República"
+     }
+    ]
+   }
+  ],
+  "sistemas": {
+   "lista_pr": "list proportional representation",
+   "mmp": "mixed-member proportional system (MMP)",
+   "dos_vueltas": "two-round majority system",
+   "mixto": "mixed system",
+   "fptp": "first-past-the-post",
+   "voto_limitado": "limited vote",
+   "irv": "irv",
+   "stv": "stv",
+   "null": "its electoral system",
+   "otro": "otro"
+  },
+  "metodos": {
+   "dhondt": "D'Hondt",
+   "sainte_lague": "Sainte-Laguë",
+   "sainte_lague_mod": "Sainte-Laguë mod.",
+   "imperiali": "Imperiali (divisor)",
+   "danish": "Danish",
+   "adams": "Adams",
+   "huntington_hill": "Huntington-Hill",
+   "hare": "Hare (largest remainder)",
+   "droop": "Droop",
+   "hagenbach_bischoff": "Hagenbach-Bischoff",
+   "imperiali_quota": "Imperiali (quota)"
+  }
+ }
+}

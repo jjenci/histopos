@@ -1,0 +1,86 @@
+{
+ "ruta": "/api/indicadores?completar=1&dim={\"conversion\":\"mercado\",\"moneda\":\"USD\",\"normalizacion\":\"per_capita\",\"precios\":\"corrientes\",\"referencia\":\"epoca\"}&entidad=1&indicador=pib&nivel=pais&periodo=2000",
+ "estado": 200,
+ "cabeceras": {
+  "content-type": "application/json",
+  "cache-control": "public, max-age=300, s-maxage=86400"
+ },
+ "cuerpo": {
+  "indicador": "pib",
+  "nivel": "pais",
+  "periodo": "2000",
+  "fuente": null,
+  "dataset": null,
+  "items": [
+   {
+    "clave": "ABW",
+    "entidad_id": 281639,
+    "valor": 18403.085569,
+    "serieId": 641585
+   },
+   {
+    "clave": "AGO",
+    "entidad_id": 281436,
+    "valor": 780.892558,
+    "serieId": 641587
+   },
+   {
+    "clave": "ALB",
+    "entidad_id": 281528,
+    "valor": 1129.032732,
+    "serieId": 641588
+   },
+   {
+    "clave": "ARE",
+    "entidad_id": 281512,
+    "valor": 32495.862485,
+    "serieId": 641590
+   }
+  ],
+  "licencia": {
+   "fuente": "imf_weo_2026_10",
+   "redistribuible": true,
+   "derivable": true,
+   "comercial": false,
+   "copyleft": false,
+   "clasificacion": "evidencia"
+  },
+  "resolucion": {
+   "anio": 2000,
+   "usada": {
+    "sourceId": "imf_weo_2026_10",
+    "dataset": "imf_weo",
+    "nombre": "World Economic Outlook",
+    "vintage": "2026-10",
+    "servible": true
+   },
+   "preferida": {
+    "sourceId": "imf_weo_2026_10",
+    "dataset": "imf_weo",
+    "nombre": "World Economic Outlook",
+    "vintage": "2026-10",
+    "servible": true
+   },
+   "explicita": false,
+   "sustitucion": null,
+   "alternativas": [
+    {
+     "sourceId": "wb_wdi_2026_07",
+     "dataset": "wb_wdi",
+     "nombre": "World Development Indicators",
+     "vintage": "2026-07",
+     "servible": true
+    }
+   ],
+   "sinDato": false,
+   "referencia": {
+    "pedida": "epoca",
+    "servida": "actual"
+   }
+  },
+  "referencia": {
+   "pedida": "epoca",
+   "servida": "actual"
+  }
+ }
+}

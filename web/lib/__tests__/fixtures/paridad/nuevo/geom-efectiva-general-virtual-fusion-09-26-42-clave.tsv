@@ -1,0 +1,9 @@
+# peticion	geom-efectiva-general-virtual-fusion-09-26-42-clave
+# ruta	/api/geom/efectiva?con=id:283101,id:283124,id:283135&simplify=0.01&ubicacion=VIR:fusion
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"cartografia":{"conFecha":false,"id":"ign_es"},"tolerancia":0.01,"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+VIR:fusion			293	29700	-4.335,41.057,-1.679,43.199	{"con":3,"efectiva":true,"profundidad":null,"sin":0}

@@ -1,0 +1,12 @@
+# peticion	geom-fuentes-pais
+# ruta	/api/geom/fuentes?nivel=pais
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=3600
+# cuerpo	{"porDefecto":"geoboundaries_cgaz"}
+## fuentes	4
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+cliopatria	Cliopatria (Seshat)					sha1:c1ad1987fdb9
+geoboundaries_cgaz	geoBoundaries CGAZ (CGAZ)					sha1:b628aac182c4
+natural_earth	Natural Earth (5.1.1)					sha1:62f20cda522d
+openhistoricalmap	OpenHistoricalMap					sha1:b3e74ce378ef

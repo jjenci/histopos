@@ -1,0 +1,9 @@
+# peticion	geom-efectiva-ccaa-07-sin-provincia-09
+# ruta	/api/geom/efectiva?codigo=07&nivel=ccaa&simplify=0.01&sin=provincia:09
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+07	Castilla y León		310	79900	-7.077,40.082,-1.775,43.238	{"con":0,"efectiva":true,"sin":1}

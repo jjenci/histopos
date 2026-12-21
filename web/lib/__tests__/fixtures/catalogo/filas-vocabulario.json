@@ -1,0 +1,182 @@
+[
+ {
+  "tipo": "metodo",
+  "clave": "dhondt",
+  "rotulo": "D'Hondt",
+  "motor": true
+ },
+ {
+  "tipo": "metodo",
+  "clave": "sainte_lague",
+  "rotulo": "Sainte-Laguë",
+  "motor": true
+ },
+ {
+  "tipo": "metodo",
+  "clave": "sainte_lague_mod",
+  "rotulo": "Sainte-Laguë mod.",
+  "motor": true
+ },
+ {
+  "tipo": "metodo",
+  "clave": "imperiali",
+  "rotulo": "Imperiali (divisor)",
+  "motor": true
+ },
+ {
+  "tipo": "metodo",
+  "clave": "danish",
+  "rotulo": "Danés",
+  "motor": true
+ },
+ {
+  "tipo": "metodo",
+  "clave": "adams",
+  "rotulo": "Adams",
+  "motor": true
+ },
+ {
+  "tipo": "metodo",
+  "clave": "huntington_hill",
+  "rotulo": "Huntington-Hill",
+  "motor": true
+ },
+ {
+  "tipo": "metodo",
+  "clave": "hare",
+  "rotulo": "Hare (resto mayor)",
+  "motor": true
+ },
+ {
+  "tipo": "metodo",
+  "clave": "droop",
+  "rotulo": "Droop",
+  "motor": true
+ },
+ {
+  "tipo": "metodo",
+  "clave": "hagenbach_bischoff",
+  "rotulo": "Hagenbach-Bischoff",
+  "motor": true
+ },
+ {
+  "tipo": "metodo",
+  "clave": "imperiali_quota",
+  "rotulo": "Imperiali (cuota)",
+  "motor": true
+ },
+ {
+  "tipo": "metodo",
+  "clave": "voto_limitado",
+  "rotulo": "Voto limitado",
+  "motor": false
+ },
+ {
+  "tipo": "metodo",
+  "clave": "mayoritario_plurinominal",
+  "rotulo": "Mayoritario plurinominal",
+  "motor": false
+ },
+ {
+  "tipo": "metodo",
+  "clave": "fptp",
+  "rotulo": "Mayoritario a una vuelta",
+  "motor": false
+ },
+ {
+  "tipo": "metodo",
+  "clave": "dos_vueltas",
+  "rotulo": "Mayoritario a dos vueltas",
+  "motor": false
+ },
+ {
+  "tipo": "metodo",
+  "clave": "mmp",
+  "rotulo": "Sistema mixto proporcional (MMP)",
+  "motor": false
+ },
+ {
+  "tipo": "metodo",
+  "clave": "mixto",
+  "rotulo": "Sistema mixto",
+  "motor": false
+ },
+ {
+  "tipo": "metodo",
+  "clave": "stv",
+  "rotulo": "Stv",
+  "motor": false
+ },
+ {
+  "tipo": "metodo",
+  "clave": "irv",
+  "rotulo": "Irv",
+  "motor": false
+ },
+ {
+  "tipo": "sistema",
+  "clave": "lista_pr",
+  "rotulo": "representación proporcional por listas",
+  "motor": false
+ },
+ {
+  "tipo": "sistema",
+  "clave": "mmp",
+  "rotulo": "sistema mixto proporcional (MMP)",
+  "motor": false
+ },
+ {
+  "tipo": "sistema",
+  "clave": "dos_vueltas",
+  "rotulo": "mayoritario a dos vueltas",
+  "motor": false
+ },
+ {
+  "tipo": "sistema",
+  "clave": "mixto",
+  "rotulo": "sistema mixto",
+  "motor": false
+ },
+ {
+  "tipo": "sistema",
+  "clave": "fptp",
+  "rotulo": "mayoritario a una vuelta",
+  "motor": false
+ },
+ {
+  "tipo": "sistema",
+  "clave": "voto_limitado",
+  "rotulo": "voto limitado",
+  "motor": false
+ },
+ {
+  "tipo": "sistema",
+  "clave": "irv",
+  "rotulo": "irv",
+  "motor": false
+ },
+ {
+  "tipo": "sistema",
+  "clave": "stv",
+  "rotulo": "stv",
+  "motor": false
+ },
+ {
+  "tipo": "umbral_ambito",
+  "clave": "circunscripcion",
+  "rotulo": "barrera {pct} por circunscripción",
+  "motor": false
+ },
+ {
+  "tipo": "umbral_ambito",
+  "clave": "nacional",
+  "rotulo": "barrera {pct} nacional",
+  "motor": false
+ },
+ {
+  "tipo": "umbral_ambito",
+  "clave": "regional",
+  "rotulo": "barrera {pct} regional",
+  "motor": false
+ }
+]

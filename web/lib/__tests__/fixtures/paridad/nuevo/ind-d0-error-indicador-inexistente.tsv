@@ -1,0 +1,13 @@
+# peticion	ind-d0-error-indicador-inexistente
+# ruta	/api/indicadores?entidad=1&indicador=no_existe_d0&nivel=pais
+# resumen	dato
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# dato.dataset	null
+# dato.fuente	null
+# dato.indicador	"no_existe_d0"
+# dato.nivel	"pais"
+# dato.periodo	null
+## items	0
+clave	nombre	padre	n_puntos	area_km2	bbox	resto

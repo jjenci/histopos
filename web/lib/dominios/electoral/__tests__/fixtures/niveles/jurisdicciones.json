@@ -1,0 +1,12 @@
+{
+  "_": "Los niveles con resultado de cada jurisdicción como los declara /api/catalogo (parte periodos, P9b; `leerNivelesJurisdicciones`). ES-CD: la consulta contra la BD del PC (2026-12-07, las 10 generales). Las demás no están cargadas en el PC: lo que daría `v_eleccion_niveles` con lo que cargan sus adaptadores de la ingesta (`mir_es.py`: Senado `es_senado_circ`, europeas `es_europeas_circ`, municipales `ine_municipio`, las tres con `resultado_provincia` y `resultado_municipio`; las de fuera, esquemas sin nivel del árbol: `de_wahlkreis_*`, `fr_circo_2012`, `it_collegio_*`, `pt_circulo`, `cz_volkraj`).",
+  "ES-CD": [["provincia", true], ["municipio", false], ["seccion", false], ["mesa", false]],
+  "ES-SE": [["provincia", false], ["municipio", false], ["circunscripcion", true]],
+  "ES-EP": [["provincia", false], ["municipio", false], ["circunscripcion", true]],
+  "ES-MU": [["provincia", false], ["municipio", true]],
+  "DE-BT": [["circunscripcion", true]],
+  "FR-AN": [["circunscripcion", true]],
+  "IT-CD": [["circunscripcion", true]],
+  "PT-AR": [["circunscripcion", true]],
+  "CZ-PS": [["circunscripcion", true]]
+}

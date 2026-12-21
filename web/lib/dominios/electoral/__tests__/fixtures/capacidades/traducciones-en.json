@@ -1,0 +1,52 @@
+{
+    "vocabulario": {
+        "rotulo": {
+            "metodo/irv": "Irv",
+            "metodo/mmp": "Mixed-member proportional system (MMP)",
+            "metodo/stv": "Stv",
+            "metodo/fptp": "First-past-the-post",
+            "metodo/hare": "Hare (largest remainder)",
+            "sistema/irv": "irv",
+            "sistema/mmp": "mixed-member proportional system (MMP)",
+            "sistema/stv": "stv",
+            "metodo/adams": "Adams",
+            "metodo/droop": "Droop",
+            "metodo/mixto": "Mixed system",
+            "sistema/fptp": "first-past-the-post",
+            "metodo/danish": "Danish",
+            "metodo/dhondt": "D'Hondt",
+            "sistema/mixto": "mixed system",
+            "metodo/imperiali": "Imperiali (divisor)",
+            "sistema/lista_pr": "list proportional representation",
+            "metodo/dos_vueltas": "Two-round majority system",
+            "metodo/sainte_lague": "Sainte-Laguë",
+            "sistema/dos_vueltas": "two-round majority system",
+            "metodo/voto_limitado": "Limited vote",
+            "sistema/voto_limitado": "limited vote",
+            "metodo/huntington_hill": "Huntington-Hill",
+            "metodo/imperiali_quota": "Imperiali (quota)",
+            "umbral_ambito/nacional": "{pct} national threshold",
+            "umbral_ambito/regional": "{pct} regional threshold",
+            "metodo/sainte_lague_mod": "Sainte-Laguë mod.",
+            "metodo/hagenbach_bischoff": "Hagenbach-Bischoff",
+            "umbral_ambito/circunscripcion": "{pct} threshold per constituency",
+            "metodo/mayoritario_plurinominal": "Plurinominal majority"
+        }
+    },
+    "jurisdiccion": {
+        "rotulo_camara": {
+            "ES-CD": "Congress of Deputies",
+            "ES-EP": "European Parliament",
+            "ES-MU": "Municipal elections",
+            "ES-SE": "Senate"
+        }
+    },
+    "jurisdiccion_tier": {
+        "rotulo": {
+            "DE-BT/1": "Erststimme · Wahlkreise",
+            "DE-BT/2": "Zweitstimme · lists",
+            "IT-CD/1": "Uninominale · collegi",
+            "IT-CD/2": "Plurinominale · lists"
+        }
+    }
+}

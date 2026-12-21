@@ -1,0 +1,282 @@
+{
+  "version": 1,
+  "fecha": "2026-11-27T23:49:15.172Z",
+  "servidor": "http://datamaps-web-prod:3000",
+  "sha": "b89c143",
+  "carga": {
+    "1m": 1.97,
+    "5m": 4.79,
+    "15m": 4.42,
+    "origen": "/host/loadavg"
+  },
+  "tiradas": 20,
+  "primeraEnFrio": false,
+  "peticiones": {
+    "mundo-pib-pc-2023-completar": {
+      "ruta": "/api/indicadores?completar=1&dim={\"conversion\":\"mercado\",\"moneda\":\"USD\",\"normalizacion\":\"per_capita\",\"precios\":\"corrientes\"}&entidad=1&indicador=pib&nivel=pais&periodo=2023",
+      "peticiones": 1,
+      "estado": 200,
+      "errores": 0,
+      "no_json": 0,
+      "filas": 193,
+      "tiradas": 20,
+      "p50_ms": 46.7,
+      "p95_ms": 75.2,
+      "min_ms": 44.2,
+      "max_ms": 86.7,
+      "bytes": 14856,
+      "bytes_gzip": 3700,
+      "primera_ms": 657.9
+    },
+    "mundo-pib-pc-2023": {
+      "ruta": "/api/indicadores?dim={\"conversion\":\"mercado\",\"moneda\":\"USD\",\"normalizacion\":\"per_capita\",\"precios\":\"corrientes\"}&entidad=1&indicador=pib&nivel=pais&periodo=2023",
+      "peticiones": 1,
+      "estado": 200,
+      "errores": 0,
+      "no_json": 0,
+      "filas": 193,
+      "tiradas": 20,
+      "p50_ms": 45.5,
+      "p95_ms": 47,
+      "min_ms": 43.8,
+      "max_ms": 47.3,
+      "bytes": 14856,
+      "bytes_gzip": 3700,
+      "primera_ms": 48
+    },
+    "mundo-poblacion-2023-completar": {
+      "ruta": "/api/indicadores?completar=1&dim={\"normalizacion\":\"total\"}&entidad=1&indicador=poblacion&nivel=pais&periodo=2023",
+      "peticiones": 1,
+      "estado": 200,
+      "errores": 0,
+      "no_json": 0,
+      "filas": 193,
+      "tiradas": 20,
+      "p50_ms": 34.1,
+      "p95_ms": 36.3,
+      "min_ms": 32.6,
+      "max_ms": 38,
+      "bytes": 14410,
+      "bytes_gzip": 3352,
+      "primera_ms": 34.7
+    },
+    "mundo-poblacion-2023": {
+      "ruta": "/api/indicadores?dim={\"normalizacion\":\"total\"}&entidad=1&indicador=poblacion&nivel=pais&periodo=2023",
+      "peticiones": 1,
+      "estado": 200,
+      "errores": 0,
+      "no_json": 0,
+      "filas": 193,
+      "tiradas": 20,
+      "p50_ms": 33.3,
+      "p95_ms": 35.1,
+      "min_ms": 31.6,
+      "max_ms": 35.3,
+      "bytes": 14410,
+      "bytes_gzip": 3352,
+      "primera_ms": 33.2
+    },
+    "municipio-renta-pc-2023-completar": {
+      "ruta": "/api/indicadores?completar=1&dim={\"normalizacion\":\"per_capita\"}&entidad=1&indicador=renta&nivel=municipio&periodo=2023",
+      "peticiones": 1,
+      "estado": 200,
+      "errores": 0,
+      "no_json": 0,
+      "filas": 8059,
+      "tiradas": 20,
+      "p50_ms": 1379.9,
+      "p95_ms": 1836.4,
+      "min_ms": 953.2,
+      "max_ms": 1838.8,
+      "bytes": 419711,
+      "bytes_gzip": 71004,
+      "primera_ms": 1909.6
+    },
+    "municipio-paro-2025M06-completar": {
+      "ruta": "/api/indicadores?completar=1&dim={\"normalizacion\":\"total\"}&entidad=1&indicador=paro_registrado&nivel=municipio&periodo=2025-M06",
+      "peticiones": 1,
+      "estado": 200,
+      "errores": 0,
+      "no_json": 0,
+      "filas": 6502,
+      "tiradas": 20,
+      "p50_ms": 2602.1,
+      "p95_ms": 2676.5,
+      "min_ms": 2556.3,
+      "max_ms": 2681.4,
+      "bytes": 320215,
+      "bytes_gzip": 49162,
+      "primera_ms": 21535.2
+    },
+    "provincia-paro-2025M06-completar": {
+      "ruta": "/api/indicadores?completar=1&dim={\"normalizacion\":\"total\"}&entidad=1&indicador=paro_registrado&nivel=provincia&periodo=2025-M06",
+      "peticiones": 1,
+      "estado": 200,
+      "errores": 0,
+      "no_json": 0,
+      "filas": 52,
+      "tiradas": 20,
+      "p50_ms": 2960.2,
+      "p95_ms": 3073.9,
+      "min_ms": 2910.2,
+      "max_ms": 3082.9,
+      "bytes": 8131,
+      "bytes_gzip": 1261,
+      "primera_ms": 3017.3
+    },
+    "serie-mundial-pib-pc-60": {
+      "ruta": "/api/indicadores?completar=1&dim={\"conversion\":\"mercado\",\"moneda\":\"USD\",\"normalizacion\":\"per_capita\",\"precios\":\"corrientes\"}&entidad=1&indicador=pib&nivel=pais (serie 1972-2031)",
+      "peticiones": 60,
+      "estado": 200,
+      "errores": 0,
+      "no_json": 0,
+      "filas": 10357,
+      "tiradas": 20,
+      "p50_ms": 3202.6,
+      "p95_ms": 3331.1,
+      "min_ms": 3109.5,
+      "max_ms": 3338.5,
+      "bytes": 804336,
+      "bytes_gzip": 203883,
+      "primera_ms": 3618.1
+    },
+    "electoral-provincias-2023": {
+      "ruta": "/api/datos?ambito=id:281531&cartografia=ign_es&m={\"indicador\":\"censo_electoral\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&m={\"indicador\":\"escanos\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"},\"desglose\":[\"partido\"]}&m={\"indicador\":\"escanos_en_juego\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&m={\"indicador\":\"votantes\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&m={\"indicador\":\"votos\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"},\"desglose\":[\"partido\"]}&m={\"indicador\":\"votos_blancos\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&m={\"indicador\":\"votos_nulos\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&m={\"indicador\":\"votos_validos\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&nivel=provincia&t=2023-07-23",
+      "peticiones": 1,
+      "estado": 200,
+      "errores": 0,
+      "no_json": 0,
+      "filas": 1410,
+      "tiradas": 20,
+      "p50_ms": 18.6,
+      "p95_ms": 27.4,
+      "min_ms": 15.5,
+      "max_ms": 37.6,
+      "bytes": 77510,
+      "bytes_gzip": 7044,
+      "primera_ms": 157.6,
+      "medida": {
+        "fecha": "2026-12-09T21:21:37.576Z",
+        "sha": "a2d735a",
+        "carga": {
+          "1m": 6.26,
+          "5m": 10.25,
+          "15m": 10.07,
+          "origen": "/host/loadavg"
+        },
+        "cargaAlAcabar": {
+          "1m": 5.84,
+          "5m": 9.96,
+          "15m": 9.98,
+          "origen": "/host/loadavg"
+        },
+        "nota": "fase 5, P11: por /api/datos (la ruta vieja se borró), medida aparte (grabar --solo electoral-*) contra datamaps-web-prod y puesta en la base; la de la baseline del simulador, fuera"
+      }
+    },
+    "electoral-municipios-espana-2023": {
+      "ruta": "/api/datos?ambito=id:281531&cartografia=ign_es&m={\"indicador\":\"censo_electoral\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&m={\"indicador\":\"escanos\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"},\"desglose\":[\"partido\"]}&m={\"indicador\":\"escanos_en_juego\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&m={\"indicador\":\"votantes\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&m={\"indicador\":\"votos\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"},\"desglose\":[\"partido\"]}&m={\"indicador\":\"votos_blancos\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&m={\"indicador\":\"votos_nulos\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&m={\"indicador\":\"votos_validos\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&nivel=municipio&t=2023-07-23",
+      "peticiones": 1,
+      "estado": 200,
+      "errores": 0,
+      "no_json": 0,
+      "filas": 130772,
+      "tiradas": 20,
+      "p50_ms": 302.3,
+      "p95_ms": 317.4,
+      "min_ms": 274.3,
+      "max_ms": 318.2,
+      "bytes": 2084663,
+      "bytes_gzip": 299628,
+      "primera_ms": 637,
+      "medida": {
+        "fecha": "2026-12-09T21:21:37.576Z",
+        "sha": "a2d735a",
+        "carga": {
+          "1m": 6.26,
+          "5m": 10.25,
+          "15m": 10.07,
+          "origen": "/host/loadavg"
+        },
+        "cargaAlAcabar": {
+          "1m": 5.84,
+          "5m": 9.96,
+          "15m": 9.98,
+          "origen": "/host/loadavg"
+        },
+        "nota": "fase 5, P11: por /api/datos (la ruta vieja se borró), medida aparte (grabar --solo electoral-*) contra datamaps-web-prod y puesta en la base; la de la baseline del simulador, fuera"
+      }
+    },
+    "electoral-secciones-provincia-28-2023": {
+      "ruta": "/api/datos?ambito=id:283130&cartografia=ign_es&m={\"indicador\":\"censo_electoral\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&m={\"indicador\":\"escanos\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"},\"desglose\":[\"partido\"]}&m={\"indicador\":\"escanos_en_juego\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&m={\"indicador\":\"votantes\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&m={\"indicador\":\"votos\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"},\"desglose\":[\"partido\"]}&m={\"indicador\":\"votos_blancos\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&m={\"indicador\":\"votos_nulos\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&m={\"indicador\":\"votos_validos\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&nivel=seccion&t=2023-07-23",
+      "peticiones": 1,
+      "estado": 200,
+      "errores": 0,
+      "no_json": 0,
+      "filas": 71664,
+      "tiradas": 20,
+      "p50_ms": 190.3,
+      "p95_ms": 302.8,
+      "min_ms": 152.1,
+      "max_ms": 304.9,
+      "bytes": 1140259,
+      "bytes_gzip": 137642,
+      "primera_ms": 1260.5,
+      "medida": {
+        "fecha": "2026-12-09T21:21:37.576Z",
+        "sha": "a2d735a",
+        "carga": {
+          "1m": 6.26,
+          "5m": 10.25,
+          "15m": 10.07,
+          "origen": "/host/loadavg"
+        },
+        "cargaAlAcabar": {
+          "1m": 5.84,
+          "5m": 9.96,
+          "15m": 9.98,
+          "origen": "/host/loadavg"
+        },
+        "nota": "fase 5, P11: por /api/datos (la ruta vieja se borró), medida aparte (grabar --solo electoral-*) contra datamaps-web-prod y puesta en la base; la de la baseline del simulador, fuera"
+      }
+    },
+    "electoral-mesas-seccion-2807901001-2023": {
+      "ruta": "/api/datos?ambito=id:308832&cartografia=ign_es&m={\"indicador\":\"censo_electoral\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&m={\"indicador\":\"escanos\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"},\"desglose\":[\"partido\"]}&m={\"indicador\":\"escanos_en_juego\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&m={\"indicador\":\"votantes\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&m={\"indicador\":\"votos\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"},\"desglose\":[\"partido\"]}&m={\"indicador\":\"votos_blancos\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&m={\"indicador\":\"votos_nulos\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&m={\"indicador\":\"votos_validos\",\"dimensiones\":{\"jurisdiccion\":\"ES-CD\"}}&nivel=mesa&t=2023-07-23",
+      "peticiones": 1,
+      "estado": 200,
+      "errores": 0,
+      "no_json": 0,
+      "filas": 16,
+      "tiradas": 20,
+      "p50_ms": 9.7,
+      "p95_ms": 10.9,
+      "min_ms": 8.3,
+      "max_ms": 11.3,
+      "bytes": 13953,
+      "bytes_gzip": 1397,
+      "primera_ms": 251.2,
+      "medida": {
+        "fecha": "2026-12-09T21:21:37.576Z",
+        "sha": "a2d735a",
+        "carga": {
+          "1m": 6.26,
+          "5m": 10.25,
+          "15m": 10.07,
+          "origen": "/host/loadavg"
+        },
+        "cargaAlAcabar": {
+          "1m": 5.84,
+          "5m": 9.96,
+          "15m": 9.98,
+          "origen": "/host/loadavg"
+        },
+        "nota": "fase 5, P11: por /api/datos (la ruta vieja se borró), medida aparte (grabar --solo electoral-*) contra datamaps-web-prod y puesta en la base; la de la baseline del simulador, fuera"
+      }
+    }
+  },
+  "cargaAlAcabar": {
+    "1m": 1.12,
+    "5m": 2.79,
+    "15m": 3.68,
+    "origen": "/host/loadavg"
+  }
+}

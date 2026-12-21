@@ -1,0 +1,6 @@
+# peticion	geom-cartografia-pais-cshapes-1938
+# ruta	/api/geom?asOf=1938&cartografia=cshapes_2_0&nivel=0
+# estado	451
+# content-type	application/json
+# cache-control	no-store
+# cuerpo	{"cartografia":"cshapes_2_0","error":"licencia","flag":"comercial"}

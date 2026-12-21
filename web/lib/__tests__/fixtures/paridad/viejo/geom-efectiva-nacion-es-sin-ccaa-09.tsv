@@ -1,0 +1,9 @@
+# peticion	geom-efectiva-nacion-es-sin-ccaa-09
+# ruta	/api/geom/efectiva?codigo=ES&nivel=nacion&simplify=0.02&sin=ccaa:09
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+ES	España		19601	474000	-18.161,27.646,4.328,43.792	{"con":0,"efectiva":true,"sin":1}

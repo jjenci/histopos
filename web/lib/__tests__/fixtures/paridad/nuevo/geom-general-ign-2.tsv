@@ -1,0 +1,60 @@
+# peticion	geom-general-ign-2
+# ruta	/api/geom?ambito=id:281531&nivel=2
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	sha1:45df04a11760
+## features	52
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+01	Araba/Álava	id:283095	238	3040	-3.287,42.473,-2.235,43.217	{"@id":283136,"clave":"id:283136","esquema":"ine_provincia","nHijos":51,"profundidad":2}
+02	Albacete	id:283093	202	15000	-2.883,38.023,-0.916,39.423	{"@id":283144,"clave":"id:283144","esquema":"ine_provincia","nHijos":87,"profundidad":2}
+03	Alacant/Alicante	id:283091	376	5840	-1.094,37.844,0.234,38.887	{"@id":283147,"clave":"id:283147","esquema":"ine_provincia","nHijos":141,"profundidad":2}
+04	Almería	id:283082	558	8800	-3.140,35.938,-1.631,37.916	{"@id":283134,"clave":"id:283134","esquema":"ine_provincia","nHijos":103,"profundidad":2}
+05	Ávila	id:283077	209	8070	-5.738,40.082,-4.160,41.164	{"@id":283146,"clave":"id:283146","esquema":"ine_provincia","nHijos":248,"profundidad":2}
+06	Badajoz	id:283092	350	21800	-7.336,37.941,-4.649,39.452	{"@id":283148,"clave":"id:283148","esquema":"ine_provincia","nHijos":165,"profundidad":2}
+07	Illes Balears	id:283086	2295	4990	1.157,38.641,4.328,40.095	{"@id":283102,"clave":"id:283102","esquema":"ine_provincia","nHijos":67,"profundidad":2}
+08	Barcelona	id:283089	331	7740	1.360,41.193,2.776,42.323	{"@id":283100,"clave":"id:283100","esquema":"ine_provincia","nHijos":311,"profundidad":2}
+09	Burgos	id:283077	435	14300	-4.335,41.451,-2.517,43.199	{"@id":283101,"clave":"id:283101","esquema":"ine_provincia","nHijos":371,"profundidad":2}
+10	Cáceres	id:283092	279	19900	-7.541,39.031,-4.953,40.487	{"@id":283103,"clave":"id:283103","esquema":"ine_provincia","nHijos":223,"profundidad":2}
+11	Cádiz	id:283082	360	7480	-6.474,36.000,-5.087,37.052	{"@id":283105,"clave":"id:283105","esquema":"ine_provincia","nHijos":45,"profundidad":2}
+12	Castelló/Castellón	id:283091	244	6650	-0.846,39.715,0.690,40.789	{"@id":283109,"clave":"id:283109","esquema":"ine_provincia","nHijos":135,"profundidad":2}
+13	Ciudad Real	id:283093	259	19800	-5.047,38.342,-2.638,39.577	{"@id":283104,"clave":"id:283104","esquema":"ine_provincia","nHijos":102,"profundidad":2}
+14	Córdoba	id:283082	294	13800	-5.586,37.184,-4.001,38.729	{"@id":283112,"clave":"id:283112","esquema":"ine_provincia","nHijos":77,"profundidad":2}
+15	A Coruña	id:283078	4881	7970	-9.302,42.459,-7.662,43.792	{"@id":283106,"clave":"id:283106","esquema":"ine_provincia","nHijos":93,"profundidad":2}
+16	Cuenca	id:283093	221	17100	-3.170,39.226,-1.143,40.659	{"@id":283114,"clave":"id:283114","esquema":"ine_provincia","nHijos":238,"profundidad":2}
+17	Girona	id:283089	3281	5910	1.724,41.651,3.333,42.496	{"@id":283107,"clave":"id:283107","esquema":"ine_provincia","nHijos":221,"profundidad":2}
+18	Granada	id:283082	196	12700	-4.328,36.694,-2.208,38.084	{"@id":283115,"clave":"id:283115","esquema":"ine_provincia","nHijos":174,"profundidad":2}
+19	Guadalajara	id:283093	272	12200	-3.541,40.153,-1.536,41.328	{"@id":283108,"clave":"id:283108","esquema":"ine_provincia","nHijos":288,"profundidad":2}
+20	Gipuzkoa	id:283095	157	1980	-2.603,42.895,-1.729,43.396	{"@id":283110,"clave":"id:283110","esquema":"ine_provincia","nHijos":88,"profundidad":2}
+21	Huelva	id:283082	210	10200	-7.523,36.790,-6.122,38.208	{"@id":283116,"clave":"id:283116","esquema":"ine_provincia","nHijos":80,"profundidad":2}
+22	Huesca	id:283083	271	15700	-0.934,41.348,0.771,42.924	{"@id":283118,"clave":"id:283118","esquema":"ine_provincia","nHijos":202,"profundidad":2}
+23	Jaén	id:283082	194	13500	-4.288,37.378,-2.435,38.533	{"@id":283111,"clave":"id:283111","esquema":"ine_provincia","nHijos":97,"profundidad":2}
+24	León	id:283077	304	15600	-7.077,42.030,-4.734,43.238	{"@id":283121,"clave":"id:283121","esquema":"ine_provincia","nHijos":211,"profundidad":2}
+25	Lleida	id:283089	306	12200	0.320,41.276,1.855,42.861	{"@id":283122,"clave":"id:283122","esquema":"ine_provincia","nHijos":231,"profundidad":2}
+26	La Rioja	id:283088	226	5050	-3.134,41.920,-1.679,42.644	{"@id":283124,"clave":"id:283124","esquema":"ine_provincia","nHijos":174,"profundidad":2}
+27	Lugo	id:283078	390	9870	-8.000,42.326,-6.814,43.761	{"@id":283128,"clave":"id:283128","esquema":"ine_provincia","nHijos":67,"profundidad":2}
+28	Madrid	id:283081	290	8040	-4.579,39.885,-3.053,41.166	{"@id":283130,"clave":"id:283130","esquema":"ine_provincia","nHijos":179,"profundidad":2}
+29	Málaga	id:283082	179	7340	-5.611,36.310,-3.766,37.282	{"@id":283119,"clave":"id:283119","esquema":"ine_provincia","nHijos":103,"profundidad":2}
+30	Murcia	id:283085	597	11300	-2.344,37.374,-0.648,38.755	{"@id":283120,"clave":"id:283120","esquema":"ine_provincia","nHijos":45,"profundidad":2}
+31	Navarra	id:283094	284	10400	-2.500,41.910,-0.725,43.315	{"@id":283137,"clave":"id:283137","esquema":"ine_provincia","nHijos":272,"profundidad":2}
+32	Ourense	id:283078	205	7290	-8.366,41.807,-6.734,42.579	{"@id":283138,"clave":"id:283138","esquema":"ine_provincia","nHijos":92,"profundidad":2}
+33	Asturias	id:283084	3186	10600	-7.182,42.883,-4.510,43.666	{"@id":283123,"clave":"id:283123","esquema":"ine_provincia","nHijos":78,"profundidad":2}
+34	Palencia	id:283077	278	8050	-5.032,41.759,-3.891,43.061	{"@id":283139,"clave":"id:283139","esquema":"ine_provincia","nHijos":191,"profundidad":2}
+35	Las Palmas	id:283096	689	4090	-15.835,27.735,-13.335,29.416	{"@id":283113,"clave":"id:283113","esquema":"ine_provincia","nHijos":34,"profundidad":2}
+36	Pontevedra	id:283078	3045	4490	-8.949,41.869,-7.862,42.860	{"@id":283125,"clave":"id:283125","esquema":"ine_provincia","nHijos":61,"profundidad":2}
+37	Salamanca	id:283077	235	12400	-6.931,40.239,-5.090,41.294	{"@id":283126,"clave":"id:283126","esquema":"ine_provincia","nHijos":362,"profundidad":2}
+38	Santa Cruz de Tenerife	id:283096	4172	3370	-18.161,27.639,-16.119,28.857	{"@id":283132,"clave":"id:283132","esquema":"ine_provincia","nHijos":54,"profundidad":2}
+39	Cantabria	id:283087	597	5340	-4.852,42.758,-3.150,43.514	{"@id":283127,"clave":"id:283127","esquema":"ine_provincia","nHijos":102,"profundidad":2}
+40	Segovia	id:283077	169	6920	-4.725,40.633,-3.207,41.586	{"@id":283140,"clave":"id:283140","esquema":"ine_provincia","nHijos":209,"profundidad":2}
+41	Sevilla	id:283082	316	14000	-6.539,36.843,-4.653,38.197	{"@id":283141,"clave":"id:283141","esquema":"ine_provincia","nHijos":106,"profundidad":2}
+42	Soria	id:283077	216	10300	-3.550,41.057,-1.775,42.146	{"@id":283135,"clave":"id:283135","esquema":"ine_provincia","nHijos":183,"profundidad":2}
+43	Tarragona	id:283089	351	6310	0.159,40.523,1.653,41.583	{"@id":283142,"clave":"id:283142","esquema":"ine_provincia","nHijos":184,"profundidad":2}
+44	Teruel	id:283083	273	14900	-1.806,39.847,0.293,41.354	{"@id":283129,"clave":"id:283129","esquema":"ine_provincia","nHijos":236,"profundidad":2}
+45	Toledo	id:283093	292	15400	-5.406,39.258,-2.908,40.318	{"@id":283143,"clave":"id:283143","esquema":"ine_provincia","nHijos":204,"profundidad":2}
+46	València/Valencia	id:283091	263	10800	-1.529,38.687,-0.025,40.212	{"@id":283145,"clave":"id:283145","esquema":"ine_provincia","nHijos":266,"profundidad":2}
+47	Valladolid	id:283077	259	8110	-5.521,41.094,-3.981,42.312	{"@id":283117,"clave":"id:283117","esquema":"ine_provincia","nHijos":225,"profundidad":2}
+48	Bizkaia	id:283095	236	2220	-3.450,42.982,-2.413,43.457	{"@id":283097,"clave":"id:283097","esquema":"ine_provincia","nHijos":113,"profundidad":2}
+49	Zamora	id:283077	253	10600	-7.034,41.117,-5.229,42.254	{"@id":283131,"clave":"id:283131","esquema":"ine_provincia","nHijos":248,"profundidad":2}
+50	Zaragoza	id:283083	374	17300	-2.174,40.936,0.386,42.744	{"@id":283133,"clave":"id:283133","esquema":"ine_provincia","nHijos":293,"profundidad":2}
+51	Ceuta	id:283090	14	19.8	-5.382,35.871,-5.278,35.918	{"@id":283098,"clave":"id:283098","esquema":"ine_provincia","nHijos":1,"profundidad":2}
+52	Melilla	id:283079	10	12.3	-2.970,35.265,-2.923,35.320	{"@id":283099,"clave":"id:283099","esquema":"ine_provincia","nHijos":1,"profundidad":2}

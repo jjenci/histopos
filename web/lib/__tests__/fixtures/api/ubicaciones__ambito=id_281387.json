@@ -1,0 +1,219 @@
+{
+  "ambito": {
+    "clave": "id:281387",
+    "nombre": "Europa Meridional",
+    "codigo": "039",
+    "esquema": "un_m49",
+    "clase": "region_estadistica",
+    "profundidad": -1,
+    "padre": "id:281370",
+    "bbox": [
+      -31.25782,
+      27.63936,
+      28.23086,
+      47.09205
+    ]
+  },
+  "cartografia": {
+    "id": "geoboundaries_cgaz",
+    "conFecha": false
+  },
+  "niveles": [
+    {
+      "clave": "0",
+      "etiqueta": "País",
+      "etiquetaPlural": "Países",
+      "nUnidades": 16,
+      "conFrontera": true,
+      "areaKm2": 1302639.214083609,
+      "zoomMin": null,
+      "nivelDato": "pais"
+    },
+    {
+      "clave": "1",
+      "etiqueta": null,
+      "etiquetaPlural": null,
+      "nUnidades": 231,
+      "conFrontera": true,
+      "areaKm2": 1302461.1519564458,
+      "zoomMin": null,
+      "nivelDato": "adm1"
+    },
+    {
+      "clave": "2",
+      "etiqueta": null,
+      "etiquetaPlural": null,
+      "nUnidades": 1432,
+      "conFrontera": true,
+      "areaKm2": 1285611.6764956086,
+      "zoomMin": null,
+      "nivelDato": "adm2"
+    },
+    {
+      "clave": "3",
+      "etiqueta": null,
+      "etiquetaPlural": null,
+      "nUnidades": 12057,
+      "conFrontera": true,
+      "areaKm2": 1110916.7137935818,
+      "zoomMin": null,
+      "nivelDato": "adm3"
+    },
+    {
+      "clave": "4",
+      "etiqueta": null,
+      "etiquetaPlural": null,
+      "nUnidades": 7901,
+      "conFrontera": true,
+      "areaKm2": 301358.1259018932,
+      "zoomMin": null,
+      "nivelDato": "adm4"
+    }
+  ],
+  "ubicaciones": [
+    {
+      "clave": "id:281528",
+      "nombre": "Albania",
+      "codigo": "ALB",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281387",
+      "nHijos": 12,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281529",
+      "nombre": "Andorra",
+      "codigo": "AND",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281387",
+      "nHijos": 7,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281530",
+      "nombre": "Bosnia y Herzegovina",
+      "codigo": "BIH",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281387",
+      "nHijos": 3,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281534",
+      "nombre": "Croacia",
+      "codigo": "HRV",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281387",
+      "nHijos": 21,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281542",
+      "nombre": "Eslovenia",
+      "codigo": "SVN",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281387",
+      "nHijos": 3,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281531",
+      "nombre": "España",
+      "codigo": "ESP",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281387",
+      "nHijos": 19,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281532",
+      "nombre": "Gibraltar",
+      "codigo": "GIB",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281387",
+      "nHijos": 0,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281533",
+      "nombre": "Grecia",
+      "codigo": "GRC",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281387",
+      "nHijos": 9,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281535",
+      "nombre": "Italia",
+      "codigo": "ITA",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281387",
+      "nHijos": 5,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281536",
+      "nombre": "Macedonia del Norte",
+      "codigo": "MKD",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281387",
+      "nHijos": 8,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281537",
+      "nombre": "Malta",
+      "codigo": "MLT",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281387",
+      "nHijos": 68,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281538",
+      "nombre": "Montenegro",
+      "codigo": "MNE",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281387",
+      "nHijos": 23,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281539",
+      "nombre": "Portugal",
+      "codigo": "PRT",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281387",
+      "nHijos": 38,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281540",
+      "nombre": "San Marino",
+      "codigo": "SMR",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281387",
+      "nHijos": 9,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281543",
+      "nombre": "Santa Sede (Ciudad Estado del Vaticano)",
+      "codigo": "VAT",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281387",
+      "nHijos": 1,
+      "profundidad": 0
+    },
+    {
+      "clave": "id:281541",
+      "nombre": "Serbia",
+      "codigo": "SRB",
+      "esquema": "iso_3166_1_alpha3",
+      "padre": "id:281387",
+      "nHijos": 25,
+      "profundidad": 0
+    }
+  ]
+}

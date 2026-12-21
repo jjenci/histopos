@@ -1,0 +1,57 @@
+# peticion	ind-pib-pc-eur-provincia-entidad
+# ruta	/api/indicadores?completar=1&dim={"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}&indicador=pib&nivel=provincia
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	{"dataset":null,"fuente":null,"indicador":"pib","licencia":{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"eurostat_dissemination","redistribuible":true},"nivel":"provincia","periodo":"2023"}
+## items	49
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+01						{"valor":41700}
+02						{"valor":26500}
+03						{"valor":23500}
+04						{"valor":24100}
+05						{"valor":23300}
+06						{"valor":22400}
+08						{"valor":35900}
+09						{"valor":31500}
+10						{"valor":26400}
+11						{"valor":21300}
+12						{"valor":29000}
+13						{"valor":25300}
+14						{"valor":22200}
+15						{"valor":29700}
+16						{"valor":29500}
+17						{"valor":35800}
+18						{"valor":22200}
+19						{"valor":24800}
+20						{"valor":39000}
+21						{"valor":24600}
+22						{"valor":35900}
+23						{"valor":21100}
+24						{"valor":27200}
+25						{"valor":33600}
+26						{"valor":32400}
+27						{"valor":29000}
+28						{"valor":42600}
+29						{"valor":23400}
+30						{"valor":25500}
+31						{"valor":37000}
+32						{"valor":29300}
+33						{"valor":28100}
+34						{"valor":32000}
+36						{"valor":27100}
+37						{"valor":29300}
+39						{"valor":28400}
+40						{"valor":28300}
+41						{"valor":24900}
+42						{"valor":31500}
+43						{"valor":34500}
+44						{"valor":32000}
+45						{"valor":23200}
+46						{"valor":28100}
+47						{"valor":31400}
+48						{"valor":38300}
+49						{"valor":26200}
+50						{"valor":34900}
+51						{"valor":22400}
+52						{"valor":20500}

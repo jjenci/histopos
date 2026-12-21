@@ -1,0 +1,9 @@
+# peticion	geom-efectiva-defecto-division-bretagne-sin-finistere
+# ruta	/api/geom/efectiva?simplify=0.01&sin=id:583897&ubicacion=id:564216
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"cartografia":{"conFecha":false,"id":"geoboundaries_cgaz"},"tolerancia":0.01,"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+id:564216	Bretagne		631	20600	-4.788,47.280,-1.021,48.881	{"@id":564216,"con":0,"efectiva":true,"profundidad":1,"sin":1}

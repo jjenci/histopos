@@ -1,0 +1,126 @@
+[
+    {
+        "id": "CZ-PS",
+        "orden": null,
+        "regla": null,
+        "camara": "Poslanecká sněmovna",
+        "sistema": "lista_pr",
+        "tiers_rotulo": null,
+        "color_partido": "curado",
+        "rotulo_camara": "Poslanecká sněmovna"
+    },
+    {
+        "id": "DE-BT",
+        "orden": null,
+        "regla": null,
+        "camara": "Bundestag",
+        "sistema": "mmp",
+        "tiers_rotulo": {
+            "1": "Erststimme · Wahlkreise",
+            "2": "Zweitstimme · listas"
+        },
+        "color_partido": "curado",
+        "rotulo_camara": "Bundestag"
+    },
+    {
+        "id": "ES-CD",
+        "orden": 1,
+        "regla": {
+            "metodo": "dhondt",
+            "umbral_pct": 0.03,
+            "umbral_base": "validos",
+            "umbral_ambito": "circunscripcion",
+            "vigente_desde": "1977-06-15",
+            "magnitud_origen": "fichero"
+        },
+        "camara": "Congreso de los Diputados",
+        "sistema": "lista_pr",
+        "tiers_rotulo": null,
+        "color_partido": "bd",
+        "rotulo_camara": "Congreso de los Diputados"
+    },
+    {
+        "id": "ES-EP",
+        "orden": 3,
+        "regla": {
+            "metodo": "dhondt",
+            "umbral_pct": null,
+            "umbral_base": "validos",
+            "umbral_ambito": null,
+            "vigente_desde": "1987-06-10",
+            "magnitud_origen": "fichero"
+        },
+        "camara": "Parlamento Europeo (circunscripcion Espana)",
+        "sistema": "lista_pr",
+        "tiers_rotulo": null,
+        "color_partido": "curado",
+        "rotulo_camara": "Parlamento Europeo"
+    },
+    {
+        "id": "ES-MU",
+        "orden": 4,
+        "regla": {
+            "metodo": "dhondt",
+            "umbral_pct": 0.05,
+            "umbral_base": "validos",
+            "umbral_ambito": "circunscripcion",
+            "vigente_desde": "1979-04-03",
+            "magnitud_origen": "poblacion"
+        },
+        "camara": "Ayuntamientos",
+        "sistema": "lista_pr",
+        "tiers_rotulo": null,
+        "color_partido": "curado",
+        "rotulo_camara": "Elecciones municipales"
+    },
+    {
+        "id": "ES-SE",
+        "orden": 2,
+        "regla": {
+            "metodo": "voto_limitado",
+            "umbral_pct": null,
+            "umbral_base": "validos",
+            "umbral_ambito": null,
+            "vigente_desde": "1977-06-15",
+            "magnitud_origen": "fija"
+        },
+        "camara": "Senado (eleccion directa)",
+        "sistema": "voto_limitado",
+        "tiers_rotulo": null,
+        "color_partido": "curado",
+        "rotulo_camara": "Senado"
+    },
+    {
+        "id": "FR-AN",
+        "orden": null,
+        "regla": null,
+        "camara": "Assemblée nationale",
+        "sistema": "dos_vueltas",
+        "tiers_rotulo": null,
+        "color_partido": "curado",
+        "rotulo_camara": "Assemblée nationale"
+    },
+    {
+        "id": "IT-CD",
+        "orden": null,
+        "regla": null,
+        "camara": "Camera dei deputati",
+        "sistema": "mixto",
+        "tiers_rotulo": {
+            "1": "Uninominale · collegi",
+            "2": "Plurinominale · listas"
+        },
+        "color_partido": "curado",
+        "rotulo_camara": "Camera dei deputati"
+    },
+    {
+        "id": "PT-AR",
+        "orden": null,
+        "regla": null,
+        "camara": "Assembleia da República",
+        "sistema": "lista_pr",
+        "tiers_rotulo": null,
+        "color_partido": "curado",
+        "rotulo_camara": "Assembleia da República"
+    }
+]

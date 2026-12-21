@@ -1,0 +1,55 @@
+{
+  "literal-indicador": {
+    "components/panels/calculos/ComposerFormula.tsx": 2,
+    "lib/core/eleccion.ts": 1,
+    "lib/core/formula.ts": 1,
+    "lib/core/proxiesReasignacion.ts": 4,
+    "lib/core/puntos.ts": 2,
+    "lib/core/relaciones.ts": 33
+  },
+  "literal-nivel": {
+    "components/panels/GestorDatosPanel.tsx": 1,
+    "components/territorios/FichaEntidad.tsx": 5,
+    "lib/core/ambito.ts": 1,
+    "lib/core/eleccion.ts": 3,
+    "lib/core/hierarchy.ts": 1,
+    "lib/core/lens.ts": 1,
+    "lib/core/procedencia.ts": 8,
+    "lib/core/proxiesReasignacion.ts": 4,
+    "lib/core/serie.ts": 1,
+    "lib/core/tolerancias.ts": 7,
+    "lib/core/vistaHistorica.ts": 1,
+    "lib/core/vistas.ts": 1,
+    "lib/dominios/electoral/ui/EditorPanel.tsx": 8,
+    "lib/queries.ts": 19,
+    "lib/query/useComparacionMapa.ts": 1,
+    "lib/query/useCreditos.ts": 1,
+    "lib/query/useCrossEleccionData.ts": 4,
+    "lib/query/useFronterasHist.ts": 2,
+    "lib/query/useItemsB.ts": 3,
+    "lib/query/useProcedencia.ts": 2,
+    "lib/query/useTerritoryData.ts": 39,
+    "lib/query/useTiempoSlice.ts": 4,
+    "lib/store/viewSlice.ts": 2,
+    "lib/types.ts": 5,
+    "lib/vista/urlVista.ts": 3
+  },
+  "rama-dominio": {
+    "lib/core/eleccion.ts": 2,
+    "lib/query/useEscanosPublicados.ts": 4,
+    "lib/query/useTerritoryData.ts": 33
+  },
+  "literal-electoral": {
+    "components/panels/MetricsPanel.tsx": 2,
+    "lib/clasificacion/sistema.ts": 15,
+    "lib/core/coloresPartido.ts": 1,
+    "lib/core/eleccion.ts": 3,
+    "lib/dominios/electoral/descriptores.ts": 1,
+    "lib/dominios/electoral/escanosPublicados.ts": 1,
+    "lib/dominios/electoral/motor/apportion.ts": 23,
+    "lib/dominios/electoral/reglas.ts": 1
+  },
+  "literal-fuente": {
+    "lib/core/proxiesReasignacion.ts": 2
+  }
+}

@@ -1,0 +1,537 @@
+{
+  "ambito": {
+    "clave": "id:281531",
+    "nombre": "España",
+    "codigo": "ESP",
+    "esquema": "iso_3166_1_alpha3",
+    "clase": "pais",
+    "profundidad": 0,
+    "padre": "id:281387",
+    "bbox": [
+      -18.16103,
+      27.63885,
+      4.32778,
+      43.79238
+    ]
+  },
+  "cartografia": {
+    "id": "ign_es",
+    "conFecha": false
+  },
+  "niveles": [
+    {
+      "clave": "1",
+      "etiqueta": "Comunidad autónoma",
+      "etiquetaPlural": "Comunidades autónomas",
+      "nUnidades": 19,
+      "conFrontera": true,
+      "areaKm2": 505553.2107010709,
+      "zoomMin": null,
+      "nivelDato": "ccaa",
+      "esquema": "ine_ccaa"
+    },
+    {
+      "clave": "2",
+      "etiqueta": "Provincia",
+      "etiquetaPlural": "Provincias",
+      "nUnidades": 52,
+      "conFrontera": true,
+      "areaKm2": 506115.1099074661,
+      "zoomMin": 5,
+      "nivelDato": "provincia",
+      "esquema": "ine_provincia"
+    },
+    {
+      "clave": "3",
+      "etiqueta": "Municipio",
+      "etiquetaPlural": "Municipios",
+      "nUnidades": 8132,
+      "conFrontera": true,
+      "areaKm2": 504622.4949812013,
+      "zoomMin": 7.2,
+      "nivelDato": "municipio",
+      "esquema": "ine_municipio"
+    },
+    {
+      "clave": "4",
+      "etiqueta": "Sección censal",
+      "etiquetaPlural": "Secciones censales",
+      "nUnidades": 36446,
+      "conFrontera": true,
+      "areaKm2": 504467.72556179273,
+      "zoomMin": 10,
+      "nivelDato": "seccion",
+      "esquema": "ine_seccion"
+    }
+  ],
+  "ubicaciones": [
+    {
+      "clave": "id:283106",
+      "nombre": "A Coruña",
+      "codigo": "15",
+      "esquema": "ine_provincia",
+      "padre": "id:283078",
+      "nHijos": 93,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283147",
+      "nombre": "Alacant/Alicante",
+      "codigo": "03",
+      "esquema": "ine_provincia",
+      "padre": "id:283091",
+      "nHijos": 141,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283144",
+      "nombre": "Albacete",
+      "codigo": "02",
+      "esquema": "ine_provincia",
+      "padre": "id:283093",
+      "nHijos": 87,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283134",
+      "nombre": "Almería",
+      "codigo": "04",
+      "esquema": "ine_provincia",
+      "padre": "id:283082",
+      "nHijos": 103,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283136",
+      "nombre": "Araba/Álava",
+      "codigo": "01",
+      "esquema": "ine_provincia",
+      "padre": "id:283095",
+      "nHijos": 51,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283123",
+      "nombre": "Asturias",
+      "codigo": "33",
+      "esquema": "ine_provincia",
+      "padre": "id:283084",
+      "nHijos": 78,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283148",
+      "nombre": "Badajoz",
+      "codigo": "06",
+      "esquema": "ine_provincia",
+      "padre": "id:283092",
+      "nHijos": 165,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283100",
+      "nombre": "Barcelona",
+      "codigo": "08",
+      "esquema": "ine_provincia",
+      "padre": "id:283089",
+      "nHijos": 311,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283097",
+      "nombre": "Bizkaia",
+      "codigo": "48",
+      "esquema": "ine_provincia",
+      "padre": "id:283095",
+      "nHijos": 113,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283101",
+      "nombre": "Burgos",
+      "codigo": "09",
+      "esquema": "ine_provincia",
+      "padre": "id:283077",
+      "nHijos": 371,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283127",
+      "nombre": "Cantabria",
+      "codigo": "39",
+      "esquema": "ine_provincia",
+      "padre": "id:283087",
+      "nHijos": 102,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283109",
+      "nombre": "Castelló/Castellón",
+      "codigo": "12",
+      "esquema": "ine_provincia",
+      "padre": "id:283091",
+      "nHijos": 135,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283098",
+      "nombre": "Ceuta",
+      "codigo": "51",
+      "esquema": "ine_provincia",
+      "padre": "id:283090",
+      "nHijos": 1,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283104",
+      "nombre": "Ciudad Real",
+      "codigo": "13",
+      "esquema": "ine_provincia",
+      "padre": "id:283093",
+      "nHijos": 102,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283114",
+      "nombre": "Cuenca",
+      "codigo": "16",
+      "esquema": "ine_provincia",
+      "padre": "id:283093",
+      "nHijos": 238,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283103",
+      "nombre": "Cáceres",
+      "codigo": "10",
+      "esquema": "ine_provincia",
+      "padre": "id:283092",
+      "nHijos": 223,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283105",
+      "nombre": "Cádiz",
+      "codigo": "11",
+      "esquema": "ine_provincia",
+      "padre": "id:283082",
+      "nHijos": 45,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283112",
+      "nombre": "Córdoba",
+      "codigo": "14",
+      "esquema": "ine_provincia",
+      "padre": "id:283082",
+      "nHijos": 77,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283110",
+      "nombre": "Gipuzkoa",
+      "codigo": "20",
+      "esquema": "ine_provincia",
+      "padre": "id:283095",
+      "nHijos": 88,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283107",
+      "nombre": "Girona",
+      "codigo": "17",
+      "esquema": "ine_provincia",
+      "padre": "id:283089",
+      "nHijos": 221,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283115",
+      "nombre": "Granada",
+      "codigo": "18",
+      "esquema": "ine_provincia",
+      "padre": "id:283082",
+      "nHijos": 174,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283108",
+      "nombre": "Guadalajara",
+      "codigo": "19",
+      "esquema": "ine_provincia",
+      "padre": "id:283093",
+      "nHijos": 288,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283116",
+      "nombre": "Huelva",
+      "codigo": "21",
+      "esquema": "ine_provincia",
+      "padre": "id:283082",
+      "nHijos": 80,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283118",
+      "nombre": "Huesca",
+      "codigo": "22",
+      "esquema": "ine_provincia",
+      "padre": "id:283083",
+      "nHijos": 202,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283102",
+      "nombre": "Illes Balears",
+      "codigo": "07",
+      "esquema": "ine_provincia",
+      "padre": "id:283086",
+      "nHijos": 67,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283111",
+      "nombre": "Jaén",
+      "codigo": "23",
+      "esquema": "ine_provincia",
+      "padre": "id:283082",
+      "nHijos": 97,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283124",
+      "nombre": "La Rioja",
+      "codigo": "26",
+      "esquema": "ine_provincia",
+      "padre": "id:283088",
+      "nHijos": 174,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283113",
+      "nombre": "Las Palmas",
+      "codigo": "35",
+      "esquema": "ine_provincia",
+      "padre": "id:283096",
+      "nHijos": 34,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283121",
+      "nombre": "León",
+      "codigo": "24",
+      "esquema": "ine_provincia",
+      "padre": "id:283077",
+      "nHijos": 211,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283122",
+      "nombre": "Lleida",
+      "codigo": "25",
+      "esquema": "ine_provincia",
+      "padre": "id:283089",
+      "nHijos": 231,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283128",
+      "nombre": "Lugo",
+      "codigo": "27",
+      "esquema": "ine_provincia",
+      "padre": "id:283078",
+      "nHijos": 67,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283130",
+      "nombre": "Madrid",
+      "codigo": "28",
+      "esquema": "ine_provincia",
+      "padre": "id:283081",
+      "nHijos": 179,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283099",
+      "nombre": "Melilla",
+      "codigo": "52",
+      "esquema": "ine_provincia",
+      "padre": "id:283079",
+      "nHijos": 1,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283120",
+      "nombre": "Murcia",
+      "codigo": "30",
+      "esquema": "ine_provincia",
+      "padre": "id:283085",
+      "nHijos": 45,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283119",
+      "nombre": "Málaga",
+      "codigo": "29",
+      "esquema": "ine_provincia",
+      "padre": "id:283082",
+      "nHijos": 103,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283137",
+      "nombre": "Navarra",
+      "codigo": "31",
+      "esquema": "ine_provincia",
+      "padre": "id:283094",
+      "nHijos": 272,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283138",
+      "nombre": "Ourense",
+      "codigo": "32",
+      "esquema": "ine_provincia",
+      "padre": "id:283078",
+      "nHijos": 92,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283139",
+      "nombre": "Palencia",
+      "codigo": "34",
+      "esquema": "ine_provincia",
+      "padre": "id:283077",
+      "nHijos": 191,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283125",
+      "nombre": "Pontevedra",
+      "codigo": "36",
+      "esquema": "ine_provincia",
+      "padre": "id:283078",
+      "nHijos": 61,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283126",
+      "nombre": "Salamanca",
+      "codigo": "37",
+      "esquema": "ine_provincia",
+      "padre": "id:283077",
+      "nHijos": 362,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283132",
+      "nombre": "Santa Cruz de Tenerife",
+      "codigo": "38",
+      "esquema": "ine_provincia",
+      "padre": "id:283096",
+      "nHijos": 54,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283140",
+      "nombre": "Segovia",
+      "codigo": "40",
+      "esquema": "ine_provincia",
+      "padre": "id:283077",
+      "nHijos": 209,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283141",
+      "nombre": "Sevilla",
+      "codigo": "41",
+      "esquema": "ine_provincia",
+      "padre": "id:283082",
+      "nHijos": 106,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283135",
+      "nombre": "Soria",
+      "codigo": "42",
+      "esquema": "ine_provincia",
+      "padre": "id:283077",
+      "nHijos": 183,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283142",
+      "nombre": "Tarragona",
+      "codigo": "43",
+      "esquema": "ine_provincia",
+      "padre": "id:283089",
+      "nHijos": 184,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283129",
+      "nombre": "Teruel",
+      "codigo": "44",
+      "esquema": "ine_provincia",
+      "padre": "id:283083",
+      "nHijos": 236,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283143",
+      "nombre": "Toledo",
+      "codigo": "45",
+      "esquema": "ine_provincia",
+      "padre": "id:283093",
+      "nHijos": 204,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283117",
+      "nombre": "Valladolid",
+      "codigo": "47",
+      "esquema": "ine_provincia",
+      "padre": "id:283077",
+      "nHijos": 225,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283145",
+      "nombre": "València/Valencia",
+      "codigo": "46",
+      "esquema": "ine_provincia",
+      "padre": "id:283091",
+      "nHijos": 266,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283131",
+      "nombre": "Zamora",
+      "codigo": "49",
+      "esquema": "ine_provincia",
+      "padre": "id:283077",
+      "nHijos": 248,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283133",
+      "nombre": "Zaragoza",
+      "codigo": "50",
+      "esquema": "ine_provincia",
+      "padre": "id:283083",
+      "nHijos": 293,
+      "profundidad": 2
+    },
+    {
+      "clave": "id:283146",
+      "nombre": "Ávila",
+      "codigo": "05",
+      "esquema": "ine_provincia",
+      "padre": "id:283077",
+      "nHijos": 248,
+      "profundidad": 2
+    }
+  ]
+}

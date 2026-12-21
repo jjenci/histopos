@@ -1,0 +1,66 @@
+# peticion	ind-d0-tasa_paro_mensual-adm1
+# ruta	/api/indicadores?entidad=1&indicador=tasa_paro_mensual&nivel=adm1
+# resumen	dato
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# dato.dataset	null
+# dato.fuente	null
+# dato.indicador	"tasa_paro_mensual"
+# dato.licencia	{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"bls_timeseries","redistribuible":true}
+# dato.nivel	"adm1"
+# dato.periodo	"2026-M08"
+## items	52
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+US-AK						{"entidad_id":564689,"serieId":641338,"valor":4.3}
+US-AL						{"entidad_id":567948,"serieId":641339,"valor":3.4}
+US-AR						{"entidad_id":562705,"serieId":641340,"valor":3.9}
+US-AZ						{"entidad_id":567032,"serieId":641341,"valor":4.9}
+US-CA						{"entidad_id":568414,"serieId":641342,"valor":5.1}
+US-CO						{"entidad_id":565715,"serieId":641343,"valor":4}
+US-CT						{"entidad_id":563282,"serieId":641344,"valor":5.1}
+US-DC						{"entidad_id":562033,"serieId":641345,"valor":5.7}
+US-DE						{"entidad_id":566817,"serieId":641346,"valor":4.7}
+US-FL						{"entidad_id":564194,"serieId":641347,"valor":4.5}
+US-GA						{"entidad_id":568500,"serieId":641348,"valor":3.2}
+US-HI						{"entidad_id":563041,"serieId":641349,"valor":2.7}
+US-IA						{"entidad_id":562503,"serieId":641350,"valor":3.2}
+US-ID						{"entidad_id":567357,"serieId":641351,"valor":3.6}
+US-IL						{"entidad_id":563816,"serieId":641352,"valor":4.7}
+US-IN						{"entidad_id":565606,"serieId":641353,"valor":3.3}
+US-KS						{"entidad_id":566582,"serieId":641354,"valor":3.8}
+US-KY						{"entidad_id":562300,"serieId":641355,"valor":4.7}
+US-LA						{"entidad_id":562579,"serieId":641356,"valor":4.2}
+US-MA						{"entidad_id":561554,"serieId":641357,"valor":4.3}
+US-MD						{"entidad_id":561150,"serieId":641358,"valor":4.1}
+US-ME						{"entidad_id":562044,"serieId":641359,"valor":3.2}
+US-MI						{"entidad_id":564121,"serieId":641360,"valor":5}
+US-MN						{"entidad_id":567468,"serieId":641361,"valor":4.4}
+US-MO						{"entidad_id":564087,"serieId":641362,"valor":3.5}
+US-MS						{"entidad_id":564122,"serieId":641363,"valor":3.4}
+US-MT						{"entidad_id":563732,"serieId":641364,"valor":3.2}
+US-NC						{"entidad_id":564370,"serieId":641365,"valor":3.5}
+US-ND						{"entidad_id":566327,"serieId":641366,"valor":2.2}
+US-NE						{"entidad_id":561111,"serieId":641367,"valor":2.9}
+US-NH						{"entidad_id":566299,"serieId":641368,"valor":2.8}
+US-NJ						{"entidad_id":562603,"serieId":641369,"valor":4.3}
+US-NM						{"entidad_id":564714,"serieId":641370,"valor":4.7}
+US-NV						{"entidad_id":564563,"serieId":641371,"valor":4.8}
+US-NY						{"entidad_id":564389,"serieId":641372,"valor":4.3}
+US-OH						{"entidad_id":566392,"serieId":641373,"valor":3.3}
+US-OK						{"entidad_id":561436,"serieId":641374,"valor":4.3}
+US-OR						{"entidad_id":567729,"serieId":641375,"valor":5.1}
+US-PA						{"entidad_id":568095,"serieId":641376,"valor":3.7}
+US-PR						{"entidad_id":562920,"serieId":641377,"valor":6.1}
+US-RI						{"entidad_id":564973,"serieId":641378,"valor":3.7}
+US-SC						{"entidad_id":565627,"serieId":641379,"valor":4.1}
+US-SD						{"entidad_id":567346,"serieId":641380,"valor":2}
+US-TN						{"entidad_id":566709,"serieId":641381,"valor":3.4}
+US-TX						{"entidad_id":563949,"serieId":641382,"valor":4.4}
+US-UT						{"entidad_id":561633,"serieId":641383,"valor":3.5}
+US-VA						{"entidad_id":561523,"serieId":641384,"valor":3.6}
+US-VT						{"entidad_id":567354,"serieId":641385,"valor":2.6}
+US-WA						{"entidad_id":566121,"serieId":641386,"valor":4.9}
+US-WI						{"entidad_id":566652,"serieId":641387,"valor":3.2}
+US-WV						{"entidad_id":565164,"serieId":641388,"valor":4}
+US-WY						{"entidad_id":563964,"serieId":641389,"valor":3}

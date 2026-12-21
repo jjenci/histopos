@@ -1,0 +1,29 @@
+# Override de PRODUCCIÓN para la web: build + `node server.js` (standalone) en vez de
+# `next dev` con el código montado.
+#
+#   docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build web
+#
+# Memoria: el dev server ronda 1,5–2 GB de RSS (grafo de módulos, source maps, HMR); el
+# servidor standalone se queda en unos cientos de MB. El heap de V8 se acota por debajo del
+# límite del contenedor para que el GC trabaje antes de que el kernel mate el proceso.
+services:
+  web:
+    image: datamaps-web:prod
+    build:
+      context: ./web
+    volumes: !reset []
+    command: !reset null
+    environment:
+      NODE_ENV: production
+      # URL pública del sitio (`https://…`, sin ruta). Sin ella las fichas del explorador salen
+      # `noindex`, `robots.txt` pide `Disallow: /` y el sitemap va vacío (docs/seo.md).
+      SITE_URL: ${SITE_URL:-}
+      NODE_OPTIONS: --max-old-space-size=${WEB_PROD_HEAP_MB:-384}
+    mem_limit: ${WEB_PROD_MEM_LIMIT:-640m}
+    # Rotación de logs (la misma que `x-logging` de docker-compose.yml: las anclas YAML no cruzan
+    # ficheros). El healthcheck lo trae la imagen (`HEALTHCHECK` de web/Dockerfile).
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

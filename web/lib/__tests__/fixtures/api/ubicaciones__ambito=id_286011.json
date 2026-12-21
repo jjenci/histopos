@@ -1,0 +1,62 @@
+{
+  "ambito": {
+    "clave": "id:286011",
+    "nombre": "Madrid",
+    "codigo": "28079",
+    "esquema": "ine_municipio",
+    "clase": "division",
+    "profundidad": 3,
+    "padre": "id:283130",
+    "bbox": [
+      -3.88896,
+      40.31279,
+      -3.51918,
+      40.64328
+    ]
+  },
+  "cartografia": {
+    "id": "ign_es",
+    "conFecha": false
+  },
+  "niveles": [
+    {
+      "clave": "4",
+      "etiqueta": "Sección censal",
+      "etiquetaPlural": "Secciones censales",
+      "nUnidades": 2450,
+      "conFrontera": true,
+      "areaKm2": 602.323480066506,
+      "zoomMin": 10,
+      "nivelDato": "seccion"
+    }
+  ],
+  "ubicaciones": [
+    {
+      "clave": "id:308832",
+      "nombre": "Madrid — distrito 01 sección 001",
+      "codigo": "2807901001",
+      "esquema": "ine_seccion",
+      "padre": "id:286011",
+      "nHijos": 0,
+      "profundidad": 4
+    },
+    {
+      "clave": "id:308833",
+      "nombre": "Madrid — distrito 01 sección 002",
+      "codigo": "2807901002",
+      "esquema": "ine_seccion",
+      "padre": "id:286011",
+      "nHijos": 0,
+      "profundidad": 4
+    },
+    {
+      "clave": "id:308838",
+      "nombre": "Madrid — distrito 01 sección 003",
+      "codigo": "2807901003",
+      "esquema": "ine_seccion",
+      "padre": "id:286011",
+      "nHijos": 0,
+      "profundidad": 4
+    }
+  ]
+}

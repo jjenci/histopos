@@ -1,0 +1,27 @@
+# peticion	ind-pib-pc-eur-ccaa
+# ruta	/api/indicadores?completar=1&dim={"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}&indicador=pib&nivel=ccaa
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	{"dataset":null,"fuente":null,"indicador":"pib","licencia":{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"eurostat_dissemination","redistribuible":true},"nivel":"ccaa","periodo":"2024"}
+## items	19
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+01						{"valor":24500}
+02						{"valor":36700}
+03						{"valor":29700}
+04						{"valor":36100}
+05						{"valor":25900}
+06						{"valor":29900}
+07						{"valor":30900}
+08						{"valor":26300}
+09						{"valor":37500}
+10						{"valor":27600}
+11						{"valor":25200}
+12						{"valor":30200}
+13						{"valor":44700}
+14						{"valor":26900}
+15						{"valor":39100}
+16						{"valor":41000}
+17						{"valor":34100}
+18						{"valor":23100}
+19						{"valor":21100}

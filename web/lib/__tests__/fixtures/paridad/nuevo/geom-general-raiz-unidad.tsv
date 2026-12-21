@@ -1,0 +1,9 @@
+# peticion	geom-general-raiz-unidad
+# ruta	/api/geom?ambito=id:281531&nivel=0
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	sha1:4af7c81bd421
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+ESP	España	id:281387	22877	506000	-18.161,27.639,4.328,43.792	{"@id":281531,"clave":"id:281531","esquema":"iso_3166_1_alpha3","nHijos":19,"profundidad":0}

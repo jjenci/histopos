@@ -1,0 +1,146 @@
+[
+ {
+  "jurisdiccion_id": "CZ-PS",
+  "sigla": "PP",
+  "coaliciones": {
+   "bloqueDerecha": [
+    "PP",
+    "VOX"
+   ],
+   "bloqueProgresista": [
+    "PSOE",
+    "SUMAR"
+   ]
+  },
+  "eleccion_referencia": "generales-2019-11-10",
+  "eleccion_referencia_cargada": true
+ },
+ {
+  "jurisdiccion_id": "DE-BT",
+  "sigla": "PP",
+  "coaliciones": {
+   "bloqueDerecha": [
+    "PP",
+    "VOX"
+   ],
+   "bloqueProgresista": [
+    "PSOE",
+    "SUMAR"
+   ]
+  },
+  "eleccion_referencia": "generales-2019-11-10",
+  "eleccion_referencia_cargada": true
+ },
+ {
+  "jurisdiccion_id": "ES-CD",
+  "sigla": "PP",
+  "coaliciones": {
+   "bloqueDerecha": [
+    "PP",
+    "VOX"
+   ],
+   "bloqueProgresista": [
+    "PSOE",
+    "SUMAR"
+   ]
+  },
+  "eleccion_referencia": "generales-2019-11-10",
+  "eleccion_referencia_cargada": true
+ },
+ {
+  "jurisdiccion_id": "ES-EP",
+  "sigla": "PP",
+  "coaliciones": {
+   "bloqueDerecha": [
+    "PP",
+    "VOX"
+   ],
+   "bloqueProgresista": [
+    "PSOE",
+    "SUMAR"
+   ]
+  },
+  "eleccion_referencia": "generales-2019-11-10",
+  "eleccion_referencia_cargada": true
+ },
+ {
+  "jurisdiccion_id": "ES-MU",
+  "sigla": "PP",
+  "coaliciones": {
+   "bloqueDerecha": [
+    "PP",
+    "VOX"
+   ],
+   "bloqueProgresista": [
+    "PSOE",
+    "SUMAR"
+   ]
+  },
+  "eleccion_referencia": "generales-2019-11-10",
+  "eleccion_referencia_cargada": true
+ },
+ {
+  "jurisdiccion_id": "ES-SE",
+  "sigla": "PP",
+  "coaliciones": {
+   "bloqueDerecha": [
+    "PP",
+    "VOX"
+   ],
+   "bloqueProgresista": [
+    "PSOE",
+    "SUMAR"
+   ]
+  },
+  "eleccion_referencia": "generales-2019-11-10",
+  "eleccion_referencia_cargada": true
+ },
+ {
+  "jurisdiccion_id": "FR-AN",
+  "sigla": "PP",
+  "coaliciones": {
+   "bloqueDerecha": [
+    "PP",
+    "VOX"
+   ],
+   "bloqueProgresista": [
+    "PSOE",
+    "SUMAR"
+   ]
+  },
+  "eleccion_referencia": "generales-2019-11-10",
+  "eleccion_referencia_cargada": true
+ },
+ {
+  "jurisdiccion_id": "IT-CD",
+  "sigla": "PP",
+  "coaliciones": {
+   "bloqueDerecha": [
+    "PP",
+    "VOX"
+   ],
+   "bloqueProgresista": [
+    "PSOE",
+    "SUMAR"
+   ]
+  },
+  "eleccion_referencia": "generales-2019-11-10",
+  "eleccion_referencia_cargada": true
+ },
+ {
+  "jurisdiccion_id": "PT-AR",
+  "sigla": "PP",
+  "coaliciones": {
+   "bloqueDerecha": [
+    "PP",
+    "VOX"
+   ],
+   "bloqueProgresista": [
+    "PSOE",
+    "SUMAR"
+   ]
+  },
+  "eleccion_referencia": "generales-2019-11-10",
+  "eleccion_referencia_cargada": true
+ }
+]

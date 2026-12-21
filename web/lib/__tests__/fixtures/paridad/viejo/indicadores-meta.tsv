@@ -1,0 +1,39 @@
+# peticion	indicadores-meta
+# ruta	/api/indicadores?meta=1
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=600
+# cuerpo	sha1:c75d09b0e2fa
+## destacadas	15
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+densidad						{"ayuda":"Habitantes por km² de superficie terrestre.","dimensiones":{"normalizacion":"por_km2"},"indicador":"poblacion","orden":2,"rotulo":"Densidad"}
+migrantes						sha1:aa8eff1eb019
+migrantes_pct						sha1:c7f692c62b92
+pib						sha1:9a46ba58d643
+pib_pc						sha1:9fc571cfac75
+pib_ppa						sha1:49812a9b5008
+pib_ppa_pc						sha1:61698a39f3dd
+poblacion						{"ayuda":"Población residente total, en personas.","dimensiones":{"normalizacion":"total"},"indicador":"poblacion","orden":1,"rotulo":"Población"}
+poblacion_0_14						sha1:bb1d429f54a1
+poblacion_65_mas						sha1:83b3fc5ef638
+poblacion_urbana						sha1:588c9992630d
+rnb						sha1:5a9d04a1d0de
+rnb_pc						sha1:d9d75274b6c5
+rnb_ppa						sha1:8ccebd031fc0
+rnb_ppa_pc						sha1:ef0b0a05fd4d
+## ejes	7
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+						sha1:1eb8c41ba103
+						sha1:6bb6928fac2d
+						{"eje":"moneda","ordenEje":5,"regla":{"agregacion":"no_agregable"},"valor":"LCU"}
+						{"eje":"normalizacion","magnitud":"extensiva","ordenEje":1,"regla":{"agregacion":"suma"},"valor":"total"}
+						{"eje":"normalizacion","magnitud":"indice","ordenEje":1,"regla":{"agregacion":"no_agregable"},"valor":"indice"}
+						{"eje":"normalizacion","magnitud":"intensiva","ordenEje":1,"regla":{"agregacion":"media_ponderada","pesoIndicador":"poblacion"},"valor":"per_capita"}
+						{"eje":"normalizacion","magnitud":"intensiva","ordenEje":1,"regla":{"agregacion":"media_ponderada","pesoIndicador":"superficie"},"valor":"por_km2"}
+## expresiones	5
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+						sha1:23e02cf88cfd
+						sha1:3e6171b164b6
+						sha1:55f2951dd63e
+						sha1:6c374d4dc27a
+						{"cuando":{"umbral_pobreza":"nacional"},"indicador":"tasa_pobreza","orden":3,"regla":{"agregacion":"no_agregable"}}

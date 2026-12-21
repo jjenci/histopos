@@ -1,0 +1,62 @@
+{
+  "ambito": {
+    "clave": "id:283955",
+    "nombre": "Burgos",
+    "codigo": "09059",
+    "esquema": "ine_municipio",
+    "clase": "division",
+    "profundidad": 3,
+    "padre": "id:283101",
+    "bbox": [
+      -3.79437,
+      42.28558,
+      -3.58538,
+      42.40299
+    ]
+  },
+  "cartografia": {
+    "id": "ign_es",
+    "conFecha": false
+  },
+  "niveles": [
+    {
+      "clave": "4",
+      "etiqueta": "Sección censal",
+      "etiquetaPlural": "Secciones censales",
+      "nUnidades": 147,
+      "conFrontera": true,
+      "areaKm2": 107.68375115293857,
+      "zoomMin": 10,
+      "nivelDato": "seccion"
+    }
+  ],
+  "ubicaciones": [
+    {
+      "clave": "id:298610",
+      "nombre": "Burgos — distrito 01 sección 001",
+      "codigo": "0905901001",
+      "esquema": "ine_seccion",
+      "padre": "id:283955",
+      "nHijos": 0,
+      "profundidad": 4
+    },
+    {
+      "clave": "id:298611",
+      "nombre": "Burgos — distrito 01 sección 002",
+      "codigo": "0905901002",
+      "esquema": "ine_seccion",
+      "padre": "id:283955",
+      "nHijos": 0,
+      "profundidad": 4
+    },
+    {
+      "clave": "id:298615",
+      "nombre": "Burgos — distrito 02 sección 001",
+      "codigo": "0905902001",
+      "esquema": "ine_seccion",
+      "padre": "id:283955",
+      "nHijos": 0,
+      "profundidad": 4
+    }
+  ]
+}

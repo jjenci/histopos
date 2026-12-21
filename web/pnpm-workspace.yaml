@@ -1,0 +1,10 @@
+allowBuilds:
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
+# Parches de dependencias (`patches/`). postgres@3.4.9: su contador de filas no vuelve a cero cuando una
+# consulta acaba en error con filas ya recibidas (un statement_timeout a mitad de un resultado
+# grande), y la consulta siguiente de esa conexión llega con huecos delante (`[r]` = undefined, `null`
+# en el JSON). El parche lo pone a cero en ReadyForQuery. Lo vigila `lib/__tests__/parchePostgres.test.ts`.
+patchedDependencies:
+  postgres@3.4.9: patches/postgres@3.4.9.patch

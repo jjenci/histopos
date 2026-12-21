@@ -1,0 +1,59 @@
+# peticion	ind-renta_personal-pc-adm1
+# ruta	/api/indicadores?dim={"normalizacion":"per_capita"}&indicador=renta_personal&nivel=adm1
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	{"dataset":null,"fuente":null,"indicador":"renta_personal","licencia":{"clasificacion":"inferida","comercial":true,"copyleft":false,"derivable":true,"fuente":"bea_regional","redistribuible":true},"nivel":"adm1","periodo":"2025"}
+## items	51
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+US-AK						{"serieId":641287,"valor":80510}
+US-AL						{"serieId":641288,"valor":59754}
+US-AR						{"serieId":641289,"valor":61697}
+US-AZ						{"serieId":641290,"valor":68373}
+US-CA						{"serieId":641291,"valor":90957}
+US-CO						{"serieId":641292,"valor":86342}
+US-CT						{"serieId":641293,"valor":102307}
+US-DC						{"serieId":641294,"valor":119772}
+US-DE						{"serieId":641295,"valor":68630}
+US-FL						{"serieId":641296,"valor":78345}
+US-GA						{"serieId":641297,"valor":65111}
+US-HI						{"serieId":641298,"valor":76966}
+US-IA						{"serieId":641299,"valor":67321}
+US-ID						{"serieId":641300,"valor":64200}
+US-IL						{"serieId":641301,"valor":78987}
+US-IN						{"serieId":641302,"valor":66455}
+US-KS						{"serieId":641303,"valor":69149}
+US-KY						{"serieId":641304,"valor":60835}
+US-LA						{"serieId":641305,"valor":64103}
+US-MA						{"serieId":641306,"valor":98700}
+US-MD						{"serieId":641307,"valor":82387}
+US-ME						{"serieId":641308,"valor":71742}
+US-MI						{"serieId":641309,"valor":67245}
+US-MN						{"serieId":641310,"valor":78197}
+US-MO						{"serieId":641311,"valor":69836}
+US-MS						{"serieId":641312,"valor":54433}
+US-MT						{"serieId":641313,"valor":72066}
+US-NC						{"serieId":641314,"valor":68274}
+US-ND						{"serieId":641315,"valor":77438}
+US-NE						{"serieId":641316,"valor":76055}
+US-NH						{"serieId":641317,"valor":88145}
+US-NJ						{"serieId":641318,"valor":89720}
+US-NM						{"serieId":641319,"valor":62089}
+US-NV						{"serieId":641320,"valor":73767}
+US-NY						{"serieId":641321,"valor":91504}
+US-OH						{"serieId":641322,"valor":67584}
+US-OK						{"serieId":641323,"valor":66055}
+US-OR						{"serieId":641324,"valor":73283}
+US-PA						{"serieId":641325,"valor":75370}
+US-RI						{"serieId":641326,"valor":75233}
+US-SC						{"serieId":641327,"valor":63435}
+US-SD						{"serieId":641328,"valor":78999}
+US-TN						{"serieId":641329,"valor":69274}
+US-TX						{"serieId":641330,"valor":73156}
+US-UT						{"serieId":641331,"valor":70323}
+US-VA						{"serieId":641332,"valor":80903}
+US-VT						{"serieId":641333,"valor":75723}
+US-WA						{"serieId":641334,"valor":88944}
+US-WI						{"serieId":641335,"valor":71219}
+US-WV						{"serieId":641336,"valor":58217}
+US-WY						{"serieId":641337,"valor":91109}

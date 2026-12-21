@@ -1,0 +1,511 @@
+{
+ "elecciones": [
+  {
+   "id": "zz-prueba-tiers-2099-06-18",
+   "tipo": "legislativas",
+   "fecha": "2099-06-18",
+   "denominacion": "Prueba con dos tiers",
+   "jurisdiccion_id": "FR-AN",
+   "pais": "FR",
+   "vueltas": 1,
+   "escanos_totales": null,
+   "tiers": [
+    1,
+    2
+   ],
+   "pais_iso3": "FRA",
+   "pais_clave": "id:281571",
+   "sistema": "dos_vueltas",
+   "camara": "Assemblée nationale",
+   "regla": null
+  },
+  {
+   "id": "zz-prueba-vueltas-2099-06-11",
+   "tipo": "legislativas",
+   "fecha": "2099-06-11",
+   "denominacion": "Prueba a dos vueltas",
+   "jurisdiccion_id": "FR-AN",
+   "pais": "FR",
+   "vueltas": 2,
+   "escanos_totales": null,
+   "tiers": [
+    1
+   ],
+   "pais_iso3": "FRA",
+   "pais_clave": "id:281571",
+   "sistema": "dos_vueltas",
+   "camara": "Assemblée nationale",
+   "regla": null
+  }
+ ],
+ "a": {
+  "eleccion": {
+   "id": "zz-prueba-vueltas-2099-06-11",
+   "tipo": "legislativas",
+   "fecha": "2099-06-11",
+   "denominacion": "Prueba a dos vueltas",
+   "jurisdiccion_id": "FR-AN",
+   "pais": "FR",
+   "vueltas": 2,
+   "escanos_totales": null,
+   "tiers": [
+    1
+   ],
+   "pais_iso3": "FRA",
+   "pais_clave": "id:281571",
+   "sistema": "dos_vueltas",
+   "camara": "Assemblée nationale",
+   "regla": null
+  },
+  "nivel": "circunscripcion",
+  "vuelta": 2,
+  "tier": 1,
+  "items": [
+   {
+    "id": 583897,
+    "clave": "29",
+    "nombre": "Finistère",
+    "ganador": {
+     "sigla": "PSOE",
+     "color": "#E30613",
+     "votos": 2100,
+     "pct": 0.525,
+     "escanos": 1
+    },
+    "partidos": [
+     {
+      "sigla": "PSOE",
+      "color": "#E30613",
+      "votos": 2100,
+      "pct": 0.525,
+      "escanos": 1
+     },
+     {
+      "sigla": "PP",
+      "color": "#1F8FE2",
+      "votos": 1900,
+      "pct": 0.475,
+      "escanos": 0
+     }
+    ],
+    "participacion": null,
+    "escanos_circunscripcion": 1
+   },
+   {
+    "id": 583933,
+    "clave": "56",
+    "nombre": "Morbihan",
+    "ganador": {
+     "sigla": "PP",
+     "color": "#1F8FE2",
+     "votos": 2050,
+     "pct": 0.5125,
+     "escanos": 1
+    },
+    "partidos": [
+     {
+      "sigla": "PP",
+      "color": "#1F8FE2",
+      "votos": 2050,
+      "pct": 0.5125,
+      "escanos": 1
+     },
+     {
+      "sigla": "PSOE",
+      "color": "#E30613",
+      "votos": 1950,
+      "pct": 0.4875,
+      "escanos": 0
+     }
+    ],
+    "participacion": null,
+    "escanos_circunscripcion": 1
+   }
+  ]
+ },
+ "b": {
+  "v": 1,
+  "periodos": [
+   {
+    "periodo": "2099-06-11",
+    "fecha": "2099-06-11",
+    "anio": 2099,
+    "frecuencia": "diaria"
+   }
+  ],
+  "ubicaciones": [
+   {
+    "entidad": 583897,
+    "codigo": "29",
+    "nivel": "circunscripcion",
+    "nombre": "Finistère"
+   },
+   {
+    "entidad": 583933,
+    "codigo": "56",
+    "nivel": "circunscripcion",
+    "nombre": "Morbihan"
+   }
+  ],
+  "series": [
+   {
+    "medida": 0,
+    "serie": null,
+    "sourceId": "bundeswahlleiterin_kerg",
+    "dataset": "bundeswahlleiterin_kerg",
+    "nombre": null,
+    "vintage": null,
+    "unidad": null,
+    "licencia": {
+     "redistribuible": true,
+     "derivable": true,
+     "comercial": true,
+     "copyleft": false,
+     "clasificacion": "inferida"
+    },
+    "atribucion": "Die Bundeswahlleiterin · Bundeswahlleiterin: Ergebnisse nach Wahlkreisen (kerg2)",
+    "dimensiones": {
+     "partido": "1"
+    }
+   },
+   {
+    "medida": 0,
+    "serie": null,
+    "sourceId": "bundeswahlleiterin_kerg",
+    "dataset": "bundeswahlleiterin_kerg",
+    "nombre": null,
+    "vintage": null,
+    "unidad": null,
+    "licencia": {
+     "redistribuible": true,
+     "derivable": true,
+     "comercial": true,
+     "copyleft": false,
+     "clasificacion": "inferida"
+    },
+    "atribucion": "Die Bundeswahlleiterin · Bundeswahlleiterin: Ergebnisse nach Wahlkreisen (kerg2)",
+    "dimensiones": {
+     "partido": "2"
+    }
+   },
+   {
+    "medida": 1,
+    "serie": null,
+    "sourceId": "bundeswahlleiterin_kerg",
+    "dataset": "bundeswahlleiterin_kerg",
+    "nombre": null,
+    "vintage": null,
+    "unidad": null,
+    "licencia": {
+     "redistribuible": true,
+     "derivable": true,
+     "comercial": true,
+     "copyleft": false,
+     "clasificacion": "inferida"
+    },
+    "atribucion": "Die Bundeswahlleiterin · Bundeswahlleiterin: Ergebnisse nach Wahlkreisen (kerg2)",
+    "dimensiones": {
+     "partido": "1"
+    }
+   },
+   {
+    "medida": 1,
+    "serie": null,
+    "sourceId": "bundeswahlleiterin_kerg",
+    "dataset": "bundeswahlleiterin_kerg",
+    "nombre": null,
+    "vintage": null,
+    "unidad": null,
+    "licencia": {
+     "redistribuible": true,
+     "derivable": true,
+     "comercial": true,
+     "copyleft": false,
+     "clasificacion": "inferida"
+    },
+    "atribucion": "Die Bundeswahlleiterin · Bundeswahlleiterin: Ergebnisse nach Wahlkreisen (kerg2)",
+    "dimensiones": {
+     "partido": "2"
+    }
+   },
+   {
+    "medida": 2,
+    "serie": null,
+    "sourceId": "bundeswahlleiterin_kerg",
+    "dataset": "bundeswahlleiterin_kerg",
+    "nombre": null,
+    "vintage": null,
+    "unidad": null,
+    "licencia": {
+     "redistribuible": true,
+     "derivable": true,
+     "comercial": true,
+     "copyleft": false,
+     "clasificacion": "inferida"
+    },
+    "atribucion": "Die Bundeswahlleiterin · Bundeswahlleiterin: Ergebnisse nach Wahlkreisen (kerg2)"
+   }
+  ],
+  "medidas": [
+   {
+    "clave": "ind:votos#jurisdiccion=FR-AN,tier=1,vuelta=2~d:partido",
+    "pedida": {
+     "indicador": "votos",
+     "dimensiones": {
+      "jurisdiccion": "FR-AN",
+      "vuelta": "2",
+      "tier": "1"
+     },
+     "desglose": [
+      "partido"
+     ]
+    },
+    "indicador": "votos",
+    "dimensiones": {
+     "jurisdiccion": "FR-AN",
+     "vuelta": "2",
+     "tier": "1"
+    },
+    "estado": "ok",
+    "porNivel": {
+     "circunscripcion": {
+      "estado": "ok",
+      "frecuencia": "diaria",
+      "anioServido": 2099,
+      "periodoServido": "2099-06-11",
+      "resolucion": {
+       "2099": {
+        "anio": 2099,
+        "usada": {
+         "sourceId": "bundeswahlleiterin_kerg",
+         "dataset": "bundeswahlleiterin_kerg",
+         "nombre": "Bundeswahlleiterin: Ergebnisse nach Wahlkreisen (kerg2)",
+         "vintage": null,
+         "servible": true
+        },
+        "preferida": {
+         "sourceId": "bundeswahlleiterin_kerg",
+         "dataset": "bundeswahlleiterin_kerg",
+         "nombre": "Bundeswahlleiterin: Ergebnisse nach Wahlkreisen (kerg2)",
+         "vintage": null,
+         "servible": true
+        },
+        "explicita": false,
+        "sustitucion": null,
+        "alternativas": [],
+        "sinDato": false
+       }
+      },
+      "cobertura": [
+       {
+        "sourceId": "bundeswahlleiterin_kerg",
+        "dataset": "bundeswahlleiterin_kerg",
+        "estado": null,
+        "rangos": [
+         [
+          2099,
+          2099
+         ]
+        ],
+        "orden": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "clave": "ind:escanos#jurisdiccion=FR-AN,tier=1,vuelta=2~d:partido",
+    "pedida": {
+     "indicador": "escanos",
+     "dimensiones": {
+      "jurisdiccion": "FR-AN",
+      "vuelta": "2",
+      "tier": "1"
+     },
+     "desglose": [
+      "partido"
+     ]
+    },
+    "indicador": "escanos",
+    "dimensiones": {
+     "jurisdiccion": "FR-AN",
+     "vuelta": "2",
+     "tier": "1"
+    },
+    "estado": "ok",
+    "porNivel": {
+     "circunscripcion": {
+      "estado": "ok",
+      "frecuencia": "diaria",
+      "anioServido": 2099,
+      "periodoServido": "2099-06-11",
+      "resolucion": {
+       "2099": {
+        "anio": 2099,
+        "usada": {
+         "sourceId": "bundeswahlleiterin_kerg",
+         "dataset": "bundeswahlleiterin_kerg",
+         "nombre": "Bundeswahlleiterin: Ergebnisse nach Wahlkreisen (kerg2)",
+         "vintage": null,
+         "servible": true
+        },
+        "preferida": {
+         "sourceId": "bundeswahlleiterin_kerg",
+         "dataset": "bundeswahlleiterin_kerg",
+         "nombre": "Bundeswahlleiterin: Ergebnisse nach Wahlkreisen (kerg2)",
+         "vintage": null,
+         "servible": true
+        },
+        "explicita": false,
+        "sustitucion": null,
+        "alternativas": [],
+        "sinDato": false
+       }
+      },
+      "cobertura": [
+       {
+        "sourceId": "bundeswahlleiterin_kerg",
+        "dataset": "bundeswahlleiterin_kerg",
+        "estado": null,
+        "rangos": [
+         [
+          2099,
+          2099
+         ]
+        ],
+        "orden": 0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "clave": "ind:escanos_en_juego#jurisdiccion=FR-AN,tier=1,vuelta=2",
+    "pedida": {
+     "indicador": "escanos_en_juego",
+     "dimensiones": {
+      "jurisdiccion": "FR-AN",
+      "vuelta": "2",
+      "tier": "1"
+     }
+    },
+    "indicador": "escanos_en_juego",
+    "dimensiones": {
+     "jurisdiccion": "FR-AN",
+     "vuelta": "2",
+     "tier": "1"
+    },
+    "estado": "ok",
+    "porNivel": {
+     "circunscripcion": {
+      "estado": "ok",
+      "frecuencia": "diaria",
+      "anioServido": 2099,
+      "periodoServido": "2099-06-11",
+      "resolucion": {
+       "2099": {
+        "anio": 2099,
+        "usada": {
+         "sourceId": "bundeswahlleiterin_kerg",
+         "dataset": "bundeswahlleiterin_kerg",
+         "nombre": "Bundeswahlleiterin: Ergebnisse nach Wahlkreisen (kerg2)",
+         "vintage": null,
+         "servible": true
+        },
+        "preferida": {
+         "sourceId": "bundeswahlleiterin_kerg",
+         "dataset": "bundeswahlleiterin_kerg",
+         "nombre": "Bundeswahlleiterin: Ergebnisse nach Wahlkreisen (kerg2)",
+         "vintage": null,
+         "servible": true
+        },
+        "explicita": false,
+        "sustitucion": null,
+        "alternativas": [],
+        "sinDato": false
+       }
+      },
+      "cobertura": [
+       {
+        "sourceId": "bundeswahlleiterin_kerg",
+        "dataset": "bundeswahlleiterin_kerg",
+        "estado": null,
+        "rangos": [
+         [
+          2099,
+          2099
+         ]
+        ],
+        "orden": 0
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "valoresEje": {
+   "partido": {
+    "1": {
+     "etiqueta": "PSOE",
+     "nombre": "Partido Socialista Obrero Español",
+     "color": "#E30613"
+    },
+    "2": {
+     "etiqueta": "PP",
+     "nombre": "Partido Popular",
+     "color": "#1F8FE2"
+    }
+   }
+  },
+  "filas": {
+   "s": [
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    3,
+    4,
+    4
+   ],
+   "u": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "p": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "v": [
+    2100,
+    1900,
+    1950,
+    2050,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+   ]
+  }
+ }
+}

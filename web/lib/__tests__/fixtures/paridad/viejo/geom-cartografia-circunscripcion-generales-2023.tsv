@@ -1,0 +1,8 @@
+# peticion	geom-cartografia-circunscripcion-generales-2023
+# ruta	/api/geom?ambito=id:281531&cartografia=electoral:generales-2023-07-23:1&nivel=2
+# estado	200
+# content-type	application/json
+# cache-control	no-store
+# cuerpo	{"cartografia":{"conFecha":false,"id":"electoral:generales-2023-07-23:1"},"nivel":"2","tolerancia":0.002,"type":"FeatureCollection"}
+## features	0
+clave	nombre	padre	n_puntos	area_km2	bbox	resto

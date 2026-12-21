@@ -1,0 +1,9 @@
+# peticion	geom-general-raiz-unidad
+# ruta	/api/geom?nivel=nacion
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+ES	España		22792	506000	-18.161,27.646,4.328,43.792	

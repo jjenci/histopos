@@ -1,0 +1,6 @@
+# peticion	geom-cartografia-circunscripcion-bundestag
+# ruta	/api/geom?ambito=id:281570&cartografia=electoral:de-bundestag-2025-02-23:1&nivel=2
+# estado	404
+# content-type	application/json
+# cache-control	
+# cuerpo	{"error":"not_found","message":"elección no encontrada: de-bundestag-2025-02-23"}

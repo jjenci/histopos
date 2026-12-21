@@ -1,0 +1,31 @@
+# peticion	geom-cartografia-subregion-natural_earth
+# ruta	/api/geom?cartografia=natural_earth&nivel=-1
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"cartografia":{"conFecha":false,"id":"natural_earth"},"nivel":"-1","tolerancia":0.05,"type":"FeatureCollection"}
+## features	23
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+005	América del Sur	id:281368	3910	17700000	-109.451,-55.919,-28.877,15.701	{"@id":281378,"clave":"id:281378","esquema":"un_m49","nHijos":14,"profundidad":-1}
+011	África Occidental	id:281372	780	6070000	-25.360,-40.398,15.970,27.285	{"@id":281373,"clave":"id:281373","esquema":"un_m49","nHijos":17,"profundidad":-1}
+013	América Central	id:281368	1084	2490000	-118.365,5.515,-77.163,32.713	{"@id":281379,"clave":"id:281379","esquema":"un_m49","nHijos":8,"profundidad":-1}
+014	África Oriental	id:281372	1073	6870000	21.980,-26.846,72.495,18.005	{"@id":281374,"clave":"id:281374","esquema":"un_m49","nHijos":21,"profundidad":-1}
+015	África Septentrional	id:281372	537	7670000	-17.105,8.682,38.604,37.345	{"@id":281375,"clave":"id:281375","esquema":"un_m49","nHijos":7,"profundidad":-1}
+017	África Central	id:281372	556	6590000	5.619,-18.031,31.271,23.445	{"@id":281376,"clave":"id:281376","esquema":"un_m49","nHijos":9,"profundidad":-1}
+018	África Meridional	id:281372	170	2680000	11.718,-46.966,37.978,-16.951	{"@id":281377,"clave":"id:281377","esquema":"un_m49","nHijos":5,"profundidad":-1}
+021	América del Norte	id:281368	14479	21500000	-179.119,18.906,179.781,83.634	{"@id":281380,"clave":"id:281380","esquema":"un_m49","nHijos":5,"profundidad":-1}
+029	Caribe	id:281368	908	226000	-84.950,10.056,-59.427,26.920	{"@id":281381,"clave":"id:281381","esquema":"un_m49","nHijos":28,"profundidad":-1}
+030	Asia Oriental	id:281369	2974	11600000	73.608,15.782,153.986,53.563	{"@id":281382,"clave":"id:281382","esquema":"un_m49","nHijos":8,"profundidad":-1}
+034	Asia Meridional	id:281369	2143	6700000	44.015,-0.689,97.362,39.766	{"@id":281383,"clave":"id:281383","esquema":"un_m49","nHijos":9,"profundidad":-1}
+035	Sudeste Asiático	id:281369	4345	4440000	92.178,-10.893,140.977,28.530	{"@id":281384,"clave":"id:281384","esquema":"un_m49","nHijos":11,"profundidad":-1}
+039	Europa Meridional	id:281370	1652	1300000	-31.281,27.643,28.240,47.085	{"@id":281387,"clave":"id:281387","esquema":"un_m49","nHijos":16,"profundidad":-1}
+053	Australia y Nueva Zelanda	id:281371	1904	7990000	-177.958,-54.746,178.839,-8.543	{"@id":281391,"clave":"id:281391","esquema":"un_m49","nHijos":5,"profundidad":-1}
+054	Melanesia	id:281371	1202	540000	-180.000,-22.645,180.000,-1.354	{"@id":281392,"clave":"id:281392","esquema":"un_m49","nHijos":5,"profundidad":-1}
+057	Micronesia	id:281371	419	2610	-174.543,-11.461,176.851,20.555	{"@id":281393,"clave":"id:281393","esquema":"un_m49","nHijos":7,"profundidad":-1}
+061	Polinesia	id:281371	551	5620	-178.157,-27.634,179.906,-5.679	{"@id":281394,"clave":"id:281394","esquema":"un_m49","nHijos":10,"profundidad":-1}
+143	Asia Central	id:281369	676	3980000	46.478,35.141,87.324,55.435	{"@id":281385,"clave":"id:281385","esquema":"un_m49","nHijos":5,"profundidad":-1}
+145	Asia Occidental	id:281369	1004	4520000	25.663,12.111,59.825,43.539	{"@id":281386,"clave":"id:281386","esquema":"un_m49","nHijos":18,"profundidad":-1}
+151	Europa Oriental	id:281370	5219	18600000	-180.000,41.206,180.000,81.830	{"@id":281388,"clave":"id:281388","esquema":"un_m49","nHijos":10,"profundidad":-1}
+154	Europa Septentrional	id:281370	4587	1780000	-24.540,-54.456,33.640,80.769	{"@id":281389,"clave":"id:281389","esquema":"un_m49","nHijos":16,"profundidad":-1}
+155	Europa Occidental	id:281370	922	1190000	-109.228,-21.368,55.855,55.051	{"@id":281390,"clave":"id:281390","esquema":"un_m49","nHijos":9,"profundidad":-1}
+id:281395	Antártida	id:281367	3703	12300000	-180.000,-90.000,180.000,-60.525	{"@id":281395,"codigo":null,"esquema":null,"nHijos":1,"profundidad":-1}

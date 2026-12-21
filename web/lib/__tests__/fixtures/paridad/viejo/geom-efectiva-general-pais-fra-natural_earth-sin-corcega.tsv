@@ -1,0 +1,9 @@
+# peticion	geom-efectiva-general-pais-fra-natural_earth-sin-corcega
+# ruta	/api/geom/efectiva?cartografia=natural_earth&simplify=0.05&sin=id:568387,id:561070&ubicacion=id:281571
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"cartografia":{"conFecha":false,"id":"natural_earth"},"tolerancia":0.05,"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+id:281571	Francia		381	627000	-109.228,-21.368,55.855,51.088	{"@id":281571,"con":0,"efectiva":true,"profundidad":0,"sin":2}

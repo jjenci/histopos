@@ -1,0 +1,22 @@
+# peticion	geom-cartografia-pais-openhistoricalmap--44
+# ruta	/api/geom?asOf=-44&cartografia=openhistoricalmap&nivel=0
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"cartografia":{"conFecha":true,"id":"openhistoricalmap"},"nivel":"0","tolerancia":0.05,"type":"FeatureCollection"}
+## features	14
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+id:281720	Catawba		31	123000	-82.586,33.119,-77.337,36.792	sha1:486919e16aa8
+id:281722	Han Occidental		651	3970000	94.849,17.725,128.349,42.617	sha1:1ceb90156075
+id:281816	Reino de Buyeo		31	124000	123.547,42.220,128.727,46.040	sha1:d368509cdd5d
+id:282001	Reino de Leinster		19	10000	-7.540,52.059,-5.916,53.451	sha1:443c36077683
+id:282031	Sind		51	143000	66.553,23.651,71.120,28.495	sha1:c824f1e2485a
+id:282104	Imperio parto		151	2060000	37.853,25.349,63.000,39.307	sha1:16224a9dce59
+id:282185	República romana		823	1840000	-9.583,29.828,40.644,52.240	sha1:3b67338a5765
+id:282407	Monte Albán		12	62500	-99.007,16.237,-95.228,18.074	sha1:b0ded285dbaf
+id:282413	Reino del Ponto		30	58700	35.310,39.652,42.479,42.726	sha1:4b3d844b7ef2
+id:282466	Uaxactún		5	404	-89.765,17.340,-89.446,17.545	sha1:540cb210a670
+id:282856	Confederación Gaya		39	16000	127.500,34.454,129.250,36.015	sha1:d17e12762c9e
+id:282950	Teotihuacán		10	40800	-100.805,18.941,-98.279,20.917	sha1:5048796ab5be
+id:282979	Mutul		6	1210	-90.074,17.096,-89.457,17.326	sha1:8061b90bc387
+id:283015	Fenicia		23	14100	34.941,32.541,36.429,35.377	sha1:975bb97f32a7

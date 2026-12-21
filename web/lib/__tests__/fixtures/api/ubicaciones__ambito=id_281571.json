@@ -1,0 +1,191 @@
+{
+  "ambito": {
+    "clave": "id:281571",
+    "nombre": "Francia",
+    "codigo": "FRA",
+    "esquema": "iso_3166_1_alpha3",
+    "clase": "pais",
+    "profundidad": 0,
+    "bbox": [
+      -178.19295,
+      -49.73461,
+      172.05794,
+      51.08954
+    ]
+  },
+  "cartografia": {
+    "id": "geoboundaries_cgaz",
+    "conFecha": false
+  },
+  "niveles": [
+    {
+      "clave": "1",
+      "etiqueta": "Región",
+      "etiquetaPlural": "Regiones",
+      "nUnidades": 13,
+      "conFrontera": true,
+      "areaKm2": 549526.6335487203,
+      "zoomMin": null,
+      "nivelDato": "adm1"
+    },
+    {
+      "clave": "2",
+      "etiqueta": "Departamento",
+      "etiquetaPlural": "Departamentos",
+      "nUnidades": 96,
+      "conFrontera": true,
+      "areaKm2": 548441.2256760697,
+      "zoomMin": null,
+      "nivelDato": "adm2"
+    },
+    {
+      "clave": "3",
+      "etiqueta": "Arrondissement",
+      "etiquetaPlural": "Arrondissement",
+      "nUnidades": 320,
+      "conFrontera": true,
+      "areaKm2": 549195.2412328365,
+      "zoomMin": null,
+      "nivelDato": "adm3"
+    },
+    {
+      "clave": "4",
+      "etiqueta": null,
+      "etiquetaPlural": null,
+      "nUnidades": 2054,
+      "conFrontera": true,
+      "areaKm2": 552945.5166762648,
+      "zoomMin": null,
+      "nivelDato": "adm4"
+    },
+    {
+      "clave": "5",
+      "etiqueta": "Arrondissement municipal, Commune simple, Préfecture, Préfecture de région,Sous-préfrecture",
+      "etiquetaPlural": "Arrondissement municipal, Commune simple, Préfecture, Préfecture de région,Sous-préfrecture",
+      "nUnidades": 35010,
+      "conFrontera": true,
+      "areaKm2": 638294.8458271709,
+      "zoomMin": null,
+      "nivelDato": "adm5"
+    }
+  ],
+  "ubicaciones": [
+    {
+      "clave": "id:566721",
+      "nombre": "Auvergne-Rhône-Alpes",
+      "codigo": "503",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 12,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:563726",
+      "nombre": "Bourgogne-Franche-Comté",
+      "codigo": "495",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 8,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:564216",
+      "nombre": "Bretagne",
+      "codigo": "500",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 4,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:561447",
+      "nombre": "Centre-Val de Loire",
+      "codigo": "494",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 6,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:567893",
+      "nombre": "Corse",
+      "codigo": "505",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 2,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:568107",
+      "nombre": "Grand Est",
+      "codigo": "498",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 10,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:565819",
+      "nombre": "Hauts-de-France",
+      "codigo": "497",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 5,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:561043",
+      "nombre": "Normandie",
+      "codigo": "496",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 5,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:562651",
+      "nombre": "Nouvelle-Aquitaine",
+      "codigo": "501",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 12,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:568424",
+      "nombre": "Occitanie",
+      "codigo": "502",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 13,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:564244",
+      "nombre": "Pays de la Loire",
+      "codigo": "499",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 5,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:566918",
+      "nombre": "Provence-Alpes-Côte d'Azur",
+      "codigo": "504",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 6,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:564274",
+      "nombre": "Île-de-France",
+      "codigo": "493",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 8,
+      "profundidad": 1
+    }
+  ]
+}

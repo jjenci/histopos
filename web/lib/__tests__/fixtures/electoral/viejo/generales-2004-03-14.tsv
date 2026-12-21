@@ -1,0 +1,1023 @@
+# Dorado electoral de generales-2004-03-14. NO editar a mano: lo genera lib/__tests__/doradoElectoral.test.ts
+# desde fixtures/electoral/ (grabadas contra producción). Regenerar: vitest run -u lib/__tests__/doradoElectoral.test.ts
+eleccion	generales-2004-03-14	escanos_totales=350	magnitudes=350	repartidos=350	circunscripciones=52
+circ	01	Araba/Álava	entidad=283136	magnitud=4	escanos=4	ganador=PSOE	censo=247350	votantes=191049	validos=182340	blancos=2626	nulos=8709	participacion=0.772383262583
+voto	01	CDS	votos=360	escanos=0	pct=0.001974
+voto	01	DN	votos=110	escanos=0	pct=0.000603
+voto	01	EA	votos=7838	escanos=0	pct=0.042986
+voto	01	EAJ-PNV	votos=47090	escanos=1	pct=0.258254
+voto	01	EH-BILDU	votos=3417	escanos=0	pct=0.01874
+voto	01	FE	votos=49	escanos=0	pct=0.000269
+voto	01	FE DE LAS JONS	votos=71	escanos=0	pct=0.000389
+voto	01	IR	votos=281	escanos=0	pct=0.001541
+voto	01	IU	votos=14181	escanos=0	pct=0.077772
+voto	01	MSR	votos=103	escanos=0	pct=0.000565
+voto	01	PC	votos=64	escanos=0	pct=0.000351
+voto	01	PH	votos=1021	escanos=0	pct=0.005599
+voto	01	PP	votos=48992	escanos=1	pct=0.268685
+voto	01	PSOE	votos=56137	escanos=2	pct=0.30787
+circ	02	Albacete	entidad=283144	magnitud=4	escanos=4	ganador=PP	censo=298751	votantes=236833	validos=235023	blancos=4372	nulos=1810	participacion=0.792743789979
+voto	02	CDS	votos=371	escanos=0	pct=0.001579
+voto	02	CENB	votos=580	escanos=0	pct=0.002468
+voto	02	DN	votos=223	escanos=0	pct=0.000949
+voto	02	F.A.	votos=95	escanos=0	pct=0.000404
+voto	02	FE	votos=160	escanos=0	pct=0.000681
+voto	02	IR	votos=139	escanos=0	pct=0.000591
+voto	02	IU	votos=9145	escanos=0	pct=0.038911
+voto	02	MSR	votos=49	escanos=0	pct=0.000208
+voto	02	PADE	votos=116	escanos=0	pct=0.000494
+voto	02	PCPE	votos=212	escanos=0	pct=0.000902
+voto	02	PFYV	votos=353	escanos=0	pct=0.001502
+voto	02	PP	votos=110338	escanos=2	pct=0.469477
+voto	02	PSOE	votos=108715	escanos=2	pct=0.462572
+voto	02	TC-PNC	votos=155	escanos=0	pct=0.00066
+circ	03	Alacant/Alicante	entidad=283147	magnitud=11	escanos=11	ganador=PP	censo=1154642	votantes=895123	validos=889522	blancos=12342	nulos=5601	participacion=0.775238558791
+voto	03	BLOC-EV	votos=7384	escanos=0	pct=0.008301
+voto	03	CDS	votos=1694	escanos=0	pct=0.001904
+voto	03	CENB	votos=1513	escanos=0	pct=0.001701
+voto	03	DN	votos=782	escanos=0	pct=0.000879
+voto	03	ERC	votos=2791	escanos=0	pct=0.003138
+voto	03	ESPAÑA 2000	votos=383	escanos=0	pct=0.000431
+voto	03	F.A.	votos=462	escanos=0	pct=0.000519
+voto	03	FE	votos=299	escanos=0	pct=0.000336
+voto	03	FE DE LAS JONS	votos=477	escanos=0	pct=0.000536
+voto	03	IU	votos=34774	escanos=0	pct=0.039093
+voto	03	LVE	votos=8235	escanos=0	pct=0.009258
+voto	03	MSR	votos=164	escanos=0	pct=0.000184
+voto	03	P.CANNABIS	votos=5463	escanos=0	pct=0.006142
+voto	03	PADE	votos=341	escanos=0	pct=0.000383
+voto	03	PCPE	votos=966	escanos=0	pct=0.001086
+voto	03	PFYV	votos=798	escanos=0	pct=0.000897
+voto	03	PH	votos=674	escanos=0	pct=0.000758
+voto	03	PP	votos=434812	escanos=6	pct=0.488815
+voto	03	PRF	votos=289	escanos=0	pct=0.000325
+voto	03	PSOE	votos=374631	escanos=5	pct=0.42116
+voto	03	UCL	votos=248	escanos=0	pct=0.000279
+circ	04	Almería	entidad=283134	magnitud=5	escanos=5	ganador=PSOE	censo=427300	votantes=307389	validos=305836	blancos=4197	nulos=1553	participacion=0.719375146267
+voto	04	A	votos=126	escanos=0	pct=0.000412
+voto	04	A-IZ	votos=901	escanos=0	pct=0.002946
+voto	04	CDS	votos=257	escanos=0	pct=0.00084
+voto	04	CENB	votos=273	escanos=0	pct=0.000893
+voto	04	DN	votos=128	escanos=0	pct=0.000419
+voto	04	FE	votos=138	escanos=0	pct=0.000451
+voto	04	FE DE LAS JONS	votos=171	escanos=0	pct=0.000559
+voto	04	IR	votos=116	escanos=0	pct=0.000379
+voto	04	IU	votos=9522	escanos=0	pct=0.031134
+voto	04	MSR	votos=108	escanos=0	pct=0.000353
+voto	04	PA	votos=7190	escanos=0	pct=0.023509
+voto	04	PADE	votos=135	escanos=0	pct=0.000441
+voto	04	PFYV	votos=172	escanos=0	pct=0.000562
+voto	04	PH	votos=205	escanos=0	pct=0.00067
+voto	04	PP	votos=135434	escanos=2	pct=0.442832
+voto	04	PSA	votos=773	escanos=0	pct=0.002527
+voto	04	PSOE	votos=145868	escanos=3	pct=0.476948
+voto	04	PTPRE	votos=122	escanos=0	pct=0.000399
+circ	05	Ávila	entidad=283146	magnitud=3	escanos=3	ganador=PP	censo=143633	votantes=114712	validos=113582	blancos=1997	nulos=1130	participacion=0.798646550584
+voto	05	CDS	votos=327	escanos=0	pct=0.002879
+voto	05	CENB	votos=134	escanos=0	pct=0.00118
+voto	05	DN	votos=31	escanos=0	pct=0.000273
+voto	05	F.A.	votos=46	escanos=0	pct=0.000405
+voto	05	FE	votos=71	escanos=0	pct=0.000625
+voto	05	FE DE LAS JONS	votos=66	escanos=0	pct=0.000581
+voto	05	IR	votos=97	escanos=0	pct=0.000854
+voto	05	IU	votos=3598	escanos=0	pct=0.031678
+voto	05	MSR	votos=29	escanos=0	pct=0.000255
+voto	05	PADE	votos=56	escanos=0	pct=0.000493
+voto	05	PCPE	votos=59	escanos=0	pct=0.000519
+voto	05	PFYV	votos=87	escanos=0	pct=0.000766
+voto	05	PH	votos=113	escanos=0	pct=0.000995
+voto	05	PMAR	votos=77	escanos=0	pct=0.000678
+voto	05	PP	votos=67622	escanos=2	pct=0.595358
+voto	05	PSOE	votos=38640	escanos=1	pct=0.340195
+voto	05	TC-PNC	votos=532	escanos=0	pct=0.004684
+circ	06	Badajoz	entidad=283148	magnitud=6	escanos=6	ganador=PSOE	censo=538519	votantes=427261	validos=424220	blancos=5578	nulos=3041	participacion=0.793400047166
+voto	06	CDS	votos=423	escanos=0	pct=0.000997
+voto	06	CENB	votos=496	escanos=0	pct=0.001169
+voto	06	DN	votos=173	escanos=0	pct=0.000408
+voto	06	EU	votos=1508	escanos=0	pct=0.003555
+voto	06	F.A.	votos=120	escanos=0	pct=0.000283
+voto	06	FE	votos=77	escanos=0	pct=0.000182
+voto	06	FE DE LAS JONS	votos=138	escanos=0	pct=0.000325
+voto	06	IR	votos=264	escanos=0	pct=0.000622
+voto	06	IU	votos=16589	escanos=0	pct=0.039105
+voto	06	LV	votos=1886	escanos=0	pct=0.004446
+voto	06	MSR	votos=99	escanos=0	pct=0.000233
+voto	06	PCPE	votos=617	escanos=0	pct=0.001454
+voto	06	PFYV	votos=201	escanos=0	pct=0.000474
+voto	06	PH	votos=180	escanos=0	pct=0.000424
+voto	06	PP	votos=176699	escanos=3	pct=0.416527
+voto	06	PSOE	votos=219172	escanos=3	pct=0.516647
+circ	07	Illes Balears	entidad=283102	magnitud=8	escanos=8	ganador=PP	censo=687769	votantes=473481	validos=470119	blancos=9073	nulos=3362	participacion=0.688430272373
+voto	07	ASI	votos=1237	escanos=0	pct=0.002631
+voto	07	CENB	votos=1588	escanos=0	pct=0.003378
+voto	07	DN	votos=227	escanos=0	pct=0.000483
+voto	07	FE	votos=272	escanos=0	pct=0.000579
+voto	07	FE DE LAS JONS	votos=325	escanos=0	pct=0.000691
+voto	07	GVE	votos=2662	escanos=0	pct=0.005662
+voto	07	IR	votos=825	escanos=0	pct=0.001755
+voto	07	MSR	votos=134	escanos=0	pct=0.000285
+voto	07	PP	votos=215737	escanos=4	pct=0.458899
+voto	07	PSM-EN,EU,EV,ER	votos=40289	escanos=0	pct=0.0857
+voto	07	PSOE	votos=185623	escanos=4	pct=0.394843
+voto	07	TD	votos=407	escanos=0	pct=0.000866
+voto	07	UCM	votos=751	escanos=0	pct=0.001597
+voto	07	UM	votos=10558	escanos=0	pct=0.022458
+voto	07	UPB	votos=411	escanos=0	pct=0.000874
+circ	08	Barcelona	entidad=283100	magnitud=31	escanos=31	ganador=PSOE	censo=4007119	votantes=3052310	validos=3043835	blancos=27979	nulos=8475	participacion=0.761721825581
+voto	08	CDS	votos=2113	escanos=0	pct=0.000694
+voto	08	CENB	votos=2686	escanos=0	pct=0.000882
+voto	08	CIU	votos=586854	escanos=6	pct=0.192801
+voto	08	DN	votos=1029	escanos=0	pct=0.000338
+voto	08	EI	votos=1812	escanos=0	pct=0.000595
+voto	08	ERC	votos=428986	escanos=4	pct=0.140936
+voto	08	EV-AE	votos=26739	escanos=0	pct=0.008785
+voto	08	FDE	votos=377	escanos=0	pct=0.000124
+voto	08	FE	votos=999	escanos=0	pct=0.000328
+voto	08	FE DE LAS JONS	votos=1359	escanos=0	pct=0.000446
+voto	08	IR	votos=1889	escanos=0	pct=0.000621
+voto	08	IU	votos=198116	escanos=2	pct=0.065088
+voto	08	LI (LIT-CI)	votos=324	escanos=0	pct=0.000106
+voto	08	MSR	votos=522	escanos=0	pct=0.000171
+voto	08	N	votos=410	escanos=0	pct=0.000135
+voto	08	PADE	votos=591	escanos=0	pct=0.000194
+voto	08	PCPE	votos=1534	escanos=0	pct=0.000504
+voto	08	PFYV	votos=1586	escanos=0	pct=0.000521
+voto	08	PH	votos=1141	escanos=0	pct=0.000375
+voto	08	PNCA	votos=566	escanos=0	pct=0.000186
+voto	08	POSI	votos=2691	escanos=0	pct=0.000884
+voto	08	PP	votos=485504	escanos=5	pct=0.159504
+voto	08	PSOE	votos=1268028	escanos=14	pct=0.416589
+circ	09	Burgos	entidad=283101	magnitud=4	escanos=4	ganador=PP	censo=303158	votantes=237291	validos=235597	blancos=6046	nulos=1694	participacion=0.782730457385
+voto	09	CDS	votos=422	escanos=0	pct=0.001791
+voto	09	CENB	votos=963	escanos=0	pct=0.004087
+voto	09	DN	votos=148	escanos=0	pct=0.000628
+voto	09	F.A.	votos=74	escanos=0	pct=0.000314
+voto	09	FE	votos=113	escanos=0	pct=0.00048
+voto	09	FE DE LAS JONS	votos=118	escanos=0	pct=0.000501
+voto	09	IR	votos=214	escanos=0	pct=0.000908
+voto	09	IU	votos=7703	escanos=0	pct=0.032696
+voto	09	LV-GV	votos=1581	escanos=0	pct=0.006711
+voto	09	MSR	votos=55	escanos=0	pct=0.000233
+voto	09	PADE	votos=176	escanos=0	pct=0.000747
+voto	09	PC	votos=63	escanos=0	pct=0.000267
+voto	09	PCPE	votos=155	escanos=0	pct=0.000658
+voto	09	PFYV	votos=227	escanos=0	pct=0.000964
+voto	09	PH	votos=179	escanos=0	pct=0.00076
+voto	09	PP	votos=122415	escanos=2	pct=0.519595
+voto	09	PSOE	votos=91727	escanos=2	pct=0.389339
+voto	09	TC-PNC	votos=3218	escanos=0	pct=0.013659
+circ	10	Cáceres	entidad=283103	magnitud=4	escanos=4	ganador=PSOE	censo=346699	votantes=274549	validos=272426	blancos=3311	nulos=2123	participacion=0.791894409848
+voto	10	CDS	votos=304	escanos=0	pct=0.001116
+voto	10	CENB	votos=273	escanos=0	pct=0.001002
+voto	10	DN	votos=110	escanos=0	pct=0.000404
+voto	10	EU	votos=2408	escanos=0	pct=0.008839
+voto	10	F.A.	votos=83	escanos=0	pct=0.000305
+voto	10	FE	votos=52	escanos=0	pct=0.000191
+voto	10	FE DE LAS JONS	votos=109	escanos=0	pct=0.0004
+voto	10	IR	votos=120	escanos=0	pct=0.00044
+voto	10	IU	votos=7569	escanos=0	pct=0.027784
+voto	10	LV	votos=1247	escanos=0	pct=0.004577
+voto	10	MSR	votos=40	escanos=0	pct=0.000147
+voto	10	PCPE	votos=255	escanos=0	pct=0.000936
+voto	10	PFYV	votos=150	escanos=0	pct=0.000551
+voto	10	PH	votos=114	escanos=0	pct=0.000418
+voto	10	PP	votos=118627	escanos=2	pct=0.435447
+voto	10	PSOE	votos=137654	escanos=2	pct=0.50529
+circ	11	Cádiz	entidad=283105	magnitud=9	escanos=9	ganador=PSOE	censo=927135	votantes=648216	validos=643639	blancos=11634	nulos=4577	participacion=0.699160316459
+voto	11	A	votos=739	escanos=0	pct=0.001148
+voto	11	CDS	votos=536	escanos=0	pct=0.000833
+voto	11	CENB	votos=1089	escanos=0	pct=0.001692
+voto	11	DN	votos=477	escanos=0	pct=0.000741
+voto	11	FE	votos=377	escanos=0	pct=0.000586
+voto	11	FE DE LAS JONS	votos=494	escanos=0	pct=0.000768
+voto	11	IR	votos=670	escanos=0	pct=0.001041
+voto	11	IU	votos=38611	escanos=0	pct=0.059989
+voto	11	MSR	votos=309	escanos=0	pct=0.00048
+voto	11	PA	votos=33592	escanos=0	pct=0.052191
+voto	11	PH	votos=713	escanos=0	pct=0.001108
+voto	11	PP	votos=216416	escanos=3	pct=0.336238
+voto	11	PPCR	votos=500	escanos=0	pct=0.000777
+voto	11	PSA	votos=9975	escanos=0	pct=0.015498
+voto	11	PSOE	votos=326152	escanos=6	pct=0.506731
+voto	11	PTPRE	votos=1355	escanos=0	pct=0.002105
+circ	12	Castelló/Castellón	entidad=283109	magnitud=5	escanos=5	ganador=PP	censo=401529	votantes=314877	validos=312174	blancos=5025	nulos=2703	participacion=0.784194914938
+voto	12	BLOC-EV	votos=6325	escanos=0	pct=0.020261
+voto	12	CDS	votos=752	escanos=0	pct=0.002409
+voto	12	CENB	votos=881	escanos=0	pct=0.002822
+voto	12	DN	votos=205	escanos=0	pct=0.000657
+voto	12	ERC	votos=2210	escanos=0	pct=0.007079
+voto	12	ESPAÑA 2000	votos=694	escanos=0	pct=0.002223
+voto	12	F.A.	votos=172	escanos=0	pct=0.000551
+voto	12	FE	votos=121	escanos=0	pct=0.000388
+voto	12	FE DE LAS JONS	votos=211	escanos=0	pct=0.000676
+voto	12	IU	votos=10322	escanos=0	pct=0.033065
+voto	12	LVE	votos=2153	escanos=0	pct=0.006897
+voto	12	MSR	votos=60	escanos=0	pct=0.000192
+voto	12	PCPE	votos=255	escanos=0	pct=0.000817
+voto	12	PFYV	votos=390	escanos=0	pct=0.001249
+voto	12	PH	votos=282	escanos=0	pct=0.000903
+voto	12	POSI	votos=266	escanos=0	pct=0.000852
+voto	12	PP	votos=142462	escanos=3	pct=0.456354
+voto	12	PRF	votos=152	escanos=0	pct=0.000487
+voto	12	PSOE	votos=139236	escanos=2	pct=0.44602
+circ	13	Ciudad Real	entidad=283104	magnitud=5	escanos=5	ganador=PSOE	censo=393118	votantes=308897	validos=306041	blancos=4721	nulos=2856	participacion=0.785761527073
+voto	13	CDS	votos=351	escanos=0	pct=0.001147
+voto	13	CENB	votos=485	escanos=0	pct=0.001585
+voto	13	DN	votos=128	escanos=0	pct=0.000418
+voto	13	F.A.	votos=62	escanos=0	pct=0.000203
+voto	13	FE	votos=132	escanos=0	pct=0.000431
+voto	13	FE DE LAS JONS	votos=141	escanos=0	pct=0.000461
+voto	13	IR	votos=108	escanos=0	pct=0.000353
+voto	13	IU	votos=8581	escanos=0	pct=0.028039
+voto	13	MSR	votos=85	escanos=0	pct=0.000278
+voto	13	PADE	votos=140	escanos=0	pct=0.000457
+voto	13	PCPE	votos=192	escanos=0	pct=0.000627
+voto	13	PH	votos=288	escanos=0	pct=0.000941
+voto	13	PP	votos=142508	escanos=2	pct=0.46565
+voto	13	PSOE	votos=147271	escanos=3	pct=0.481213
+voto	13	TC-PNC	votos=247	escanos=0	pct=0.000807
+voto	13	UD CA	votos=601	escanos=0	pct=0.001964
+circ	14	Córdoba	entidad=283112	magnitud=7	escanos=7	ganador=PSOE	censo=633108	votantes=497087	validos=493991	blancos=8256	nulos=3096	participacion=0.785153559898
+voto	14	A	votos=456	escanos=0	pct=0.000923
+voto	14	CDS	votos=390	escanos=0	pct=0.000789
+voto	14	CENB	votos=736	escanos=0	pct=0.00149
+voto	14	DN	votos=190	escanos=0	pct=0.000385
+voto	14	FE	votos=161	escanos=0	pct=0.000326
+voto	14	FE DE LAS JONS	votos=179	escanos=0	pct=0.000362
+voto	14	IR	votos=356	escanos=0	pct=0.000721
+voto	14	IU	votos=47908	escanos=0	pct=0.096982
+voto	14	MSR	votos=134	escanos=0	pct=0.000271
+voto	14	PA	votos=19648	escanos=0	pct=0.039774
+voto	14	PADE	votos=227	escanos=0	pct=0.00046
+voto	14	PFYV	votos=413	escanos=0	pct=0.000836
+voto	14	PH	votos=390	escanos=0	pct=0.000789
+voto	14	PP	votos=166665	escanos=3	pct=0.337385
+voto	14	PSA	votos=1558	escanos=0	pct=0.003154
+voto	14	PSOE	votos=246324	escanos=4	pct=0.498641
+circ	15	A Coruña	entidad=283106	magnitud=9	escanos=9	ganador=PP	censo=1053549	votantes=743936	validos=738681	blancos=13347	nulos=5255	participacion=0.706123777821
+voto	15	AU.TO.NO.MO	votos=1659	escanos=0	pct=0.002246
+voto	15	BNG	votos=86459	escanos=1	pct=0.117045
+voto	15	CDS	votos=1012	escanos=0	pct=0.00137
+voto	15	CG	votos=827	escanos=0	pct=0.00112
+voto	15	DN	votos=438	escanos=0	pct=0.000593
+voto	15	FE	votos=234	escanos=0	pct=0.000317
+voto	15	FE DE LAS JONS	votos=243	escanos=0	pct=0.000329
+voto	15	FPG	votos=775	escanos=0	pct=0.001049
+voto	15	IR	votos=1082	escanos=0	pct=0.001465
+voto	15	IU	votos=14125	escanos=0	pct=0.019122
+voto	15	MSR	votos=207	escanos=0	pct=0.00028
+voto	15	PADE	votos=430	escanos=0	pct=0.000582
+voto	15	PH	votos=1130	escanos=0	pct=0.00153
+voto	15	PP	votos=329389	escanos=4	pct=0.445915
+voto	15	PSOE	votos=287324	escanos=4	pct=0.388969
+circ	16	Cuenca	entidad=283114	magnitud=3	escanos=3	ganador=PP	censo=165560	votantes=134862	validos=133760	blancos=2091	nulos=1102	participacion=0.814580816622
+voto	16	CDS	votos=191	escanos=0	pct=0.001428
+voto	16	CENB	votos=171	escanos=0	pct=0.001278
+voto	16	DN	votos=61	escanos=0	pct=0.000456
+voto	16	F.A.	votos=46	escanos=0	pct=0.000344
+voto	16	FE	votos=34	escanos=0	pct=0.000254
+voto	16	FE DE LAS JONS	votos=62	escanos=0	pct=0.000464
+voto	16	IR	votos=91	escanos=0	pct=0.00068
+voto	16	IU	votos=3258	escanos=0	pct=0.024357
+voto	16	MSR	votos=37	escanos=0	pct=0.000277
+voto	16	PCPE	votos=84	escanos=0	pct=0.000628
+voto	16	PFYV	votos=129	escanos=0	pct=0.000964
+voto	16	PH	votos=112	escanos=0	pct=0.000837
+voto	16	PP	votos=66515	escanos=2	pct=0.497271
+voto	16	PSOE	votos=60697	escanos=1	pct=0.453775
+voto	16	TC-PNC	votos=181	escanos=0	pct=0.001353
+circ	17	Girona	entidad=283107	magnitud=6	escanos=6	ganador=PSOE	censo=472424	votantes=359194	validos=357642	blancos=2672	nulos=1552	participacion=0.760321236855
+voto	17	CDS	votos=238	escanos=0	pct=0.000665
+voto	17	CENB	votos=415	escanos=0	pct=0.00116
+voto	17	CIU	votos=96928	escanos=2	pct=0.27102
+voto	17	DN	votos=139	escanos=0	pct=0.000389
+voto	17	EI	votos=216	escanos=0	pct=0.000604
+voto	17	ERC	votos=83482	escanos=2	pct=0.233423
+voto	17	EV-AV	votos=1836	escanos=0	pct=0.005134
+voto	17	FE	votos=237	escanos=0	pct=0.000663
+voto	17	IR	votos=827	escanos=0	pct=0.002312
+voto	17	IU	votos=15070	escanos=0	pct=0.042137
+voto	17	LI (LIT-CI)	votos=97	escanos=0	pct=0.000271
+voto	17	MSR	votos=77	escanos=0	pct=0.000215
+voto	17	PCPE	votos=299	escanos=0	pct=0.000836
+voto	17	PFYV	votos=201	escanos=0	pct=0.000562
+voto	17	PH	votos=153	escanos=0	pct=0.000428
+voto	17	PNCA	votos=87	escanos=0	pct=0.000243
+voto	17	POSI	votos=620	escanos=0	pct=0.001734
+voto	17	PP	votos=40959	escanos=0	pct=0.114525
+voto	17	PSOE	votos=113089	escanos=2	pct=0.316207
+circ	18	Granada	entidad=283115	magnitud=7	escanos=7	ganador=PSOE	censo=694244	votantes=525722	validos=522422	blancos=8276	nulos=3300	participacion=0.757258255023
+voto	18	CDS	votos=480	escanos=0	pct=0.000919
+voto	18	CENB	votos=682	escanos=0	pct=0.001305
+voto	18	DN	votos=203	escanos=0	pct=0.000389
+voto	18	ESPAÑA 2000	votos=167	escanos=0	pct=0.00032
+voto	18	FE	votos=170	escanos=0	pct=0.000325
+voto	18	FE DE LAS JONS	votos=190	escanos=0	pct=0.000364
+voto	18	IR	votos=244	escanos=0	pct=0.000467
+voto	18	IU	votos=31227	escanos=0	pct=0.059774
+voto	18	MSR	votos=113	escanos=0	pct=0.000216
+voto	18	PA	votos=14030	escanos=0	pct=0.026856
+voto	18	PADE	votos=201	escanos=0	pct=0.000385
+voto	18	PCPE	votos=372	escanos=0	pct=0.000712
+voto	18	PFYV	votos=415	escanos=0	pct=0.000794
+voto	18	PH	votos=418	escanos=0	pct=0.0008
+voto	18	PP	votos=193484	escanos=3	pct=0.37036
+voto	18	PSA	votos=2490	escanos=0	pct=0.004766
+voto	18	PSOE	votos=268870	escanos=4	pct=0.514661
+voto	18	PTPRE	votos=390	escanos=0	pct=0.000747
+circ	19	Guadalajara	entidad=283108	magnitud=3	escanos=3	ganador=PP	censo=151073	votantes=121104	validos=119964	blancos=2544	nulos=1140	participacion=0.80162570413
+voto	19	CDS	votos=159	escanos=0	pct=0.001325
+voto	19	CENB	votos=504	escanos=0	pct=0.004201
+voto	19	DN	votos=116	escanos=0	pct=0.000967
+voto	19	F.A.	votos=46	escanos=0	pct=0.000383
+voto	19	FE	votos=70	escanos=0	pct=0.000584
+voto	19	FE DE LAS JONS	votos=91	escanos=0	pct=0.000759
+voto	19	GPHAE	votos=35	escanos=0	pct=0.000292
+voto	19	IR	votos=113	escanos=0	pct=0.000942
+voto	19	IU	votos=5310	escanos=0	pct=0.044263
+voto	19	MSR	votos=28	escanos=0	pct=0.000233
+voto	19	PADE	votos=119	escanos=0	pct=0.000992
+voto	19	PCPE	votos=73	escanos=0	pct=0.000609
+voto	19	PFYV	votos=172	escanos=0	pct=0.001434
+voto	19	PH	votos=107	escanos=0	pct=0.000892
+voto	19	PP	votos=57078	escanos=2	pct=0.475793
+voto	19	PRGU	votos=330	escanos=0	pct=0.002751
+voto	19	PSOE	votos=52915	escanos=1	pct=0.441091
+voto	19	TC-PNC	votos=154	escanos=0	pct=0.001284
+circ	20	Gipuzkoa	entidad=283110	magnitud=6	escanos=6	ganador=EAJ-PNV	censo=581772	votantes=422121	validos=372792	blancos=5509	nulos=49329	participacion=0.725578061509
+voto	20	CDS	votos=323	escanos=0	pct=0.000866
+voto	20	DN	votos=249	escanos=0	pct=0.000668
+voto	20	EA	votos=42971	escanos=1	pct=0.115268
+voto	20	EAJ-PNV	votos=115402	escanos=2	pct=0.309561
+voto	20	EH-BILDU	votos=22352	escanos=0	pct=0.059958
+voto	20	F.A.	votos=100	escanos=0	pct=0.000268
+voto	20	FE	votos=70	escanos=0	pct=0.000188
+voto	20	FE DE LAS JONS	votos=115	escanos=0	pct=0.000308
+voto	20	IR	votos=505	escanos=0	pct=0.001355
+voto	20	IU	votos=28668	escanos=0	pct=0.076901
+voto	20	MSR	votos=161	escanos=0	pct=0.000432
+voto	20	PC	votos=208	escanos=0	pct=0.000558
+voto	20	PH	votos=1155	escanos=0	pct=0.003098
+voto	20	PP	votos=56904	escanos=1	pct=0.152643
+voto	20	PSOE	votos=98100	escanos=2	pct=0.263149
+circ	21	Huelva	entidad=283116	magnitud=5	escanos=5	ganador=PSOE	censo=378388	votantes=277028	validos=275121	blancos=4009	nulos=1907	participacion=0.732126811633
+voto	21	A	votos=150	escanos=0	pct=0.000545
+voto	21	CDS	votos=162	escanos=0	pct=0.000589
+voto	21	CENB	votos=351	escanos=0	pct=0.001276
+voto	21	DN	votos=116	escanos=0	pct=0.000422
+voto	21	F.A.	votos=68	escanos=0	pct=0.000247
+voto	21	FE	votos=93	escanos=0	pct=0.000338
+voto	21	FE DE LAS JONS	votos=91	escanos=0	pct=0.000331
+voto	21	IR	votos=145	escanos=0	pct=0.000527
+voto	21	IU	votos=15097	escanos=0	pct=0.054874
+voto	21	MSR	votos=52	escanos=0	pct=0.000189
+voto	21	PA	votos=14542	escanos=0	pct=0.052857
+voto	21	PH	votos=190	escanos=0	pct=0.000691
+voto	21	PP	votos=84173	escanos=2	pct=0.305949
+voto	21	PSA	votos=1055	escanos=0	pct=0.003835
+voto	21	PSOE	votos=154579	escanos=3	pct=0.561858
+voto	21	PTPRE	votos=248	escanos=0	pct=0.000901
+circ	22	Huesca	entidad=283118	magnitud=3	escanos=3	ganador=PSOE	censo=176976	votantes=135595	validos=134687	blancos=2627	nulos=908	participacion=0.76617733478
+voto	22	CDS	votos=117	escanos=0	pct=0.000869
+voto	22	CENB	votos=149	escanos=0	pct=0.001106
+voto	22	CHA	votos=8629	escanos=0	pct=0.064067
+voto	22	DN	votos=225	escanos=0	pct=0.001671
+voto	22	F.A.	votos=25	escanos=0	pct=0.000186
+voto	22	FE	votos=34	escanos=0	pct=0.000252
+voto	22	FE DE LAS JONS	votos=48	escanos=0	pct=0.000356
+voto	22	IR	votos=118	escanos=0	pct=0.000876
+voto	22	IU	votos=3650	escanos=0	pct=0.0271
+voto	22	MSR	votos=49	escanos=0	pct=0.000364
+voto	22	PAR	votos=6782	escanos=0	pct=0.050354
+voto	22	PCPE	votos=102	escanos=0	pct=0.000757
+voto	22	PFYV	votos=74	escanos=0	pct=0.000549
+voto	22	PH	votos=65	escanos=0	pct=0.000483
+voto	22	PP	votos=50493	escanos=1	pct=0.374891
+voto	22	PSOE	votos=61500	escanos=2	pct=0.456614
+circ	23	Jaén	entidad=283111	magnitud=6	escanos=6	ganador=PSOE	censo=525882	votantes=422857	validos=420132	blancos=4951	nulos=2725	participacion=0.804091031828
+voto	23	A	votos=201	escanos=0	pct=0.000478
+voto	23	CDS	votos=225	escanos=0	pct=0.000536
+voto	23	CENB	votos=380	escanos=0	pct=0.000904
+voto	23	DN	votos=134	escanos=0	pct=0.000319
+voto	23	ESPAÑA 2000	votos=109	escanos=0	pct=0.000259
+voto	23	FE	votos=105	escanos=0	pct=0.00025
+voto	23	FE DE LAS JONS	votos=134	escanos=0	pct=0.000319
+voto	23	IR	votos=150	escanos=0	pct=0.000357
+voto	23	IU	votos=24483	escanos=0	pct=0.058275
+voto	23	MSR	votos=72	escanos=0	pct=0.000171
+voto	23	PA	votos=15493	escanos=0	pct=0.036877
+voto	23	PFYV	votos=221	escanos=0	pct=0.000526
+voto	23	PH	votos=507	escanos=0	pct=0.001207
+voto	23	PP	votos=143288	escanos=2	pct=0.341055
+voto	23	PSA	votos=1068	escanos=0	pct=0.002542
+voto	23	PSOE	votos=228611	escanos=4	pct=0.544141
+circ	24	León	entidad=283121	magnitud=5	escanos=5	ganador=PSOE	censo=450239	votantes=336885	validos=335135	blancos=5031	nulos=1750	participacion=0.748235936914
+voto	24	CDS	votos=292	escanos=0	pct=0.000871
+voto	24	CENB	votos=527	escanos=0	pct=0.001573
+voto	24	DN	votos=110	escanos=0	pct=0.000328
+voto	24	FE	votos=173	escanos=0	pct=0.000516
+voto	24	FE DE LAS JONS	votos=158	escanos=0	pct=0.000471
+voto	24	IR	votos=187	escanos=0	pct=0.000558
+voto	24	IU	votos=7160	escanos=0	pct=0.021365
+voto	24	MSR	votos=65	escanos=0	pct=0.000194
+voto	24	PFYV	votos=212	escanos=0	pct=0.000633
+voto	24	PP	votos=150688	escanos=2	pct=0.449634
+voto	24	PREPAL	votos=232	escanos=0	pct=0.000692
+voto	24	PSOE	votos=156786	escanos=3	pct=0.467829
+voto	24	TC-PNC	votos=108	escanos=0	pct=0.000322
+voto	24	UPL	votos=13406	escanos=0	pct=0.040002
+circ	25	Lleida	entidad=283122	magnitud=4	escanos=4	ganador=PSOE	censo=312352	votantes=234244	validos=233283	blancos=1874	nulos=961	participacion=0.749935969675
+voto	25	CDS	votos=85	escanos=0	pct=0.000364
+voto	25	CENB	votos=190	escanos=0	pct=0.000814
+voto	25	CIU	votos=68735	escanos=1	pct=0.294642
+voto	25	DN	votos=73	escanos=0	pct=0.000313
+voto	25	EI	votos=135	escanos=0	pct=0.000579
+voto	25	ERC	votos=50104	escanos=1	pct=0.214778
+voto	25	EV-AE	votos=1171	escanos=0	pct=0.00502
+voto	25	FE	votos=52	escanos=0	pct=0.000223
+voto	25	FE DE LAS JONS	votos=86	escanos=0	pct=0.000369
+voto	25	IR	votos=382	escanos=0	pct=0.001637
+voto	25	IU	votos=6910	escanos=0	pct=0.029621
+voto	25	LI (LIT-CI)	votos=33	escanos=0	pct=0.000141
+voto	25	MSR	votos=36	escanos=0	pct=0.000154
+voto	25	PCPE	votos=102	escanos=0	pct=0.000437
+voto	25	PFYV	votos=86	escanos=0	pct=0.000369
+voto	25	PH	votos=96	escanos=0	pct=0.000412
+voto	25	PNCA	votos=46	escanos=0	pct=0.000197
+voto	25	PP	votos=34116	escanos=0	pct=0.146243
+voto	25	PSOE	votos=68971	escanos=2	pct=0.295654
+circ	26	La Rioja	entidad=283124	magnitud=4	escanos=4	ganador=PP	censo=234758	votantes=186545	validos=185099	blancos=3827	nulos=1446	participacion=0.79462680718
+voto	26	CDS	votos=272	escanos=0	pct=0.001469
+voto	26	CENB	votos=926	escanos=0	pct=0.005003
+voto	26	DN	votos=123	escanos=0	pct=0.000665
+voto	26	FE	votos=154	escanos=0	pct=0.000832
+voto	26	IR	votos=253	escanos=0	pct=0.001367
+voto	26	IU	votos=5115	escanos=0	pct=0.027634
+voto	26	MSR	votos=101	escanos=0	pct=0.000546
+voto	26	PC	votos=63	escanos=0	pct=0.00034
+voto	26	PFYV	votos=434	escanos=0	pct=0.002345
+voto	26	PP	votos=92441	escanos=2	pct=0.499414
+voto	26	PSOE	votos=81390	escanos=2	pct=0.439711
+circ	27	Lugo	entidad=283128	magnitud=4	escanos=4	ganador=PP	censo=347409	votantes=251243	validos=249434	blancos=2935	nulos=1809	participacion=0.723190821193
+voto	27	AU.TO.NO.MO	votos=323	escanos=0	pct=0.001295
+voto	27	BNG	votos=25313	escanos=0	pct=0.101482
+voto	27	CDS	votos=271	escanos=0	pct=0.001086
+voto	27	CG	votos=211	escanos=0	pct=0.000846
+voto	27	DN	votos=150	escanos=0	pct=0.000601
+voto	27	FE	votos=70	escanos=0	pct=0.000281
+voto	27	FE DE LAS JONS	votos=81	escanos=0	pct=0.000325
+voto	27	FPG	votos=220	escanos=0	pct=0.000882
+voto	27	IR	votos=122	escanos=0	pct=0.000489
+voto	27	IU	votos=2570	escanos=0	pct=0.010303
+voto	27	MSR	votos=68	escanos=0	pct=0.000273
+voto	27	PADE	votos=132	escanos=0	pct=0.000529
+voto	27	PH	votos=274	escanos=0	pct=0.001098
+voto	27	PP	votos=123986	escanos=2	pct=0.497069
+voto	27	PSOE	votos=92708	escanos=2	pct=0.371673
+circ	28	Madrid	entidad=283130	magnitud=35	escanos=35	ganador=PP	censo=4458159	votantes=3519243	validos=3501778	blancos=72038	nulos=17465	participacion=0.789393783398
+voto	28	ADN	votos=2215	escanos=0	pct=0.000633
+voto	28	AUN	votos=923	escanos=0	pct=0.000264
+voto	28	CDS	votos=7528	escanos=0	pct=0.00215
+voto	28	CENB	votos=9990	escanos=0	pct=0.002853
+voto	28	DN	votos=4036	escanos=0	pct=0.001153
+voto	28	ESPAÑA 2000	votos=528	escanos=0	pct=0.000151
+voto	28	F.A.	votos=909	escanos=0	pct=0.00026
+voto	28	FE	votos=1943	escanos=0	pct=0.000555
+voto	28	FE DE LAS JONS	votos=2676	escanos=0	pct=0.000764
+voto	28	IR	votos=1530	escanos=0	pct=0.000437
+voto	28	IU	votos=225109	escanos=2	pct=0.064284
+voto	28	LI (LIT-CI)	votos=181	escanos=0	pct=0.000052
+voto	28	LV-CM	votos=19600	escanos=0	pct=0.005597
+voto	28	LVE	votos=15984	escanos=0	pct=0.004565
+voto	28	MSR	votos=684	escanos=0	pct=0.000195
+voto	28	OTRADEM	votos=1302	escanos=0	pct=0.000372
+voto	28	PADE	votos=1024	escanos=0	pct=0.000292
+voto	28	PAE	votos=2082	escanos=0	pct=0.000595
+voto	28	PC	votos=238	escanos=0	pct=0.000068
+voto	28	PCPE	votos=1746	escanos=0	pct=0.000499
+voto	28	PFYV	votos=2888	escanos=0	pct=0.000825
+voto	28	PH	votos=1770	escanos=0	pct=0.000505
+voto	28	PMAR	votos=1211	escanos=0	pct=0.000346
+voto	28	POSI	votos=892	escanos=0	pct=0.000255
+voto	28	PP	votos=1576636	escanos=17	pct=0.450239
+voto	28	PSOE	votos=1544676	escanos=16	pct=0.441112
+voto	28	TC-PNC	votos=1029	escanos=0	pct=0.000294
+voto	28	UCL	votos=410	escanos=0	pct=0.000117
+circ	29	Málaga	entidad=283119	magnitud=10	escanos=10	ganador=PSOE	censo=1033244	votantes=742996	validos=738976	blancos=13022	nulos=4020	participacion=0.719090553635
+voto	29	A	votos=603	escanos=0	pct=0.000816
+voto	29	CDS	votos=586	escanos=0	pct=0.000793
+voto	29	CENB	votos=905	escanos=0	pct=0.001225
+voto	29	DN	votos=319	escanos=0	pct=0.000432
+voto	29	ESPAÑA 2000	votos=227	escanos=0	pct=0.000307
+voto	29	F.A.	votos=220	escanos=0	pct=0.000298
+voto	29	FE	votos=270	escanos=0	pct=0.000365
+voto	29	FE DE LAS JONS	votos=340	escanos=0	pct=0.00046
+voto	29	IR	votos=670	escanos=0	pct=0.000907
+voto	29	IU	votos=47182	escanos=0	pct=0.063848
+voto	29	MSR	votos=196	escanos=0	pct=0.000265
+voto	29	PA	votos=32368	escanos=0	pct=0.043801
+voto	29	PADE	votos=460	escanos=0	pct=0.000622
+voto	29	PFYV	votos=510	escanos=0	pct=0.00069
+voto	29	PH	votos=774	escanos=0	pct=0.001047
+voto	29	PP	votos=269063	escanos=4	pct=0.364102
+voto	29	PPCR	votos=392	escanos=0	pct=0.00053
+voto	29	PSA	votos=2793	escanos=0	pct=0.00378
+voto	29	PSOE	votos=367758	escanos=6	pct=0.497659
+voto	29	UN	votos=318	escanos=0	pct=0.00043
+circ	30	Murcia	entidad=283120	magnitud=9	escanos=9	ganador=PP	censo=941101	votantes=725266	validos=720775	blancos=10331	nulos=4491	participacion=0.770656922052
+voto	30	CCSE	votos=308	escanos=0	pct=0.000427
+voto	30	CDS	votos=1153	escanos=0	pct=0.0016
+voto	30	CENB	votos=957	escanos=0	pct=0.001328
+voto	30	DN	votos=258	escanos=0	pct=0.000358
+voto	30	F.A.	votos=361	escanos=0	pct=0.000501
+voto	30	FE	votos=228	escanos=0	pct=0.000316
+voto	30	FE DE LAS JONS	votos=353	escanos=0	pct=0.00049
+voto	30	IR	votos=521	escanos=0	pct=0.000723
+voto	30	IU	votos=30787	escanos=0	pct=0.042714
+voto	30	LVRM	votos=7074	escanos=0	pct=0.009814
+voto	30	MSR	votos=183	escanos=0	pct=0.000254
+voto	30	PADE	votos=426	escanos=0	pct=0.000591
+voto	30	PCPE	votos=419	escanos=0	pct=0.000581
+voto	30	PDN	votos=232	escanos=0	pct=0.000322
+voto	30	PFYV	votos=657	escanos=0	pct=0.000912
+voto	30	PNT	votos=379	escanos=0	pct=0.000526
+voto	30	PP	votos=413902	escanos=6	pct=0.574246
+voto	30	PSOE	votos=252246	escanos=3	pct=0.349965
+circ	31	Navarra	entidad=283137	magnitud=5	escanos=5	ganador=PP	censo=466143	votantes=355339	validos=339508	blancos=6739	nulos=15831	participacion=0.762296119431
+voto	31	CDN	votos=5573	escanos=0	pct=0.016415
+voto	31	CDS	votos=763	escanos=0	pct=0.002247
+voto	31	DN	votos=351	escanos=0	pct=0.001034
+voto	31	EH-BILDU	votos=61045	escanos=1	pct=0.179804
+voto	31	ESPAÑA 2000	votos=221	escanos=0	pct=0.000651
+voto	31	FE	votos=195	escanos=0	pct=0.000574
+voto	31	IR	votos=634	escanos=0	pct=0.001867
+voto	31	IU	votos=19899	escanos=0	pct=0.058611
+voto	31	MSR	votos=173	escanos=0	pct=0.00051
+voto	31	PC	votos=620	escanos=0	pct=0.001826
+voto	31	PFYV	votos=778	escanos=0	pct=0.002292
+voto	31	PH	votos=958	escanos=0	pct=0.002822
+voto	31	PP	votos=127653	escanos=2	pct=0.375994
+voto	31	PSOE	votos=113906	escanos=2	pct=0.335503
+circ	32	Ourense	entidad=283138	magnitud=4	escanos=4	ganador=PP	censo=354892	votantes=241498	validos=239953	blancos=2559	nulos=1545	participacion=0.680483076542
+voto	32	AU.TO.NO.MO	votos=231	escanos=0	pct=0.000963
+voto	32	BNG	votos=26153	escanos=0	pct=0.108992
+voto	32	CDS	votos=233	escanos=0	pct=0.000971
+voto	32	CG	votos=586	escanos=0	pct=0.002442
+voto	32	DN	votos=75	escanos=0	pct=0.000313
+voto	32	FE	votos=70	escanos=0	pct=0.000292
+voto	32	FE DE LAS JONS	votos=83	escanos=0	pct=0.000346
+voto	32	FPG	votos=195	escanos=0	pct=0.000813
+voto	32	IR	votos=87	escanos=0	pct=0.000363
+voto	32	IU	votos=2055	escanos=0	pct=0.008564
+voto	32	MSR	votos=53	escanos=0	pct=0.000221
+voto	32	PADE	votos=91	escanos=0	pct=0.000379
+voto	32	PH	votos=215	escanos=0	pct=0.000896
+voto	32	PP	votos=132631	escanos=3	pct=0.552737
+voto	32	PSOE	votos=74636	escanos=1	pct=0.311044
+circ	33	Asturias	entidad=283123	magnitud=8	escanos=8	ganador=PP	censo=986307	votantes=707557	validos=703655	blancos=14453	nulos=3902	participacion=0.717380085511
+voto	33	AA	votos=1970	escanos=0	pct=0.0028
+voto	33	CDS	votos=582	escanos=0	pct=0.000827
+voto	33	CENB	votos=1348	escanos=0	pct=0.001916
+voto	33	DN	votos=254	escanos=0	pct=0.000361
+voto	33	F.A.	votos=179	escanos=0	pct=0.000254
+voto	33	FE	votos=181	escanos=0	pct=0.000257
+voto	33	FE DE LAS JONS	votos=253	escanos=0	pct=0.00036
+voto	33	IAS	votos=854	escanos=0	pct=0.001214
+voto	33	IR	votos=377	escanos=0	pct=0.000536
+voto	33	IU	votos=59253	escanos=0	pct=0.084207
+voto	33	MSR	votos=216	escanos=0	pct=0.000307
+voto	33	PAS	votos=4292	escanos=0	pct=0.0061
+voto	33	PCPE	votos=798	escanos=0	pct=0.001134
+voto	33	PH	votos=415	escanos=0	pct=0.00059
+voto	33	PP	votos=307977	escanos=4	pct=0.437682
+voto	33	PSOE	votos=305240	escanos=4	pct=0.433792
+voto	33	VERDES	votos=5013	escanos=0	pct=0.007124
+circ	34	Palencia	entidad=283139	magnitud=3	escanos=3	ganador=PP	censo=152663	votantes=121286	validos=120307	blancos=2362	nulos=979	participacion=0.794468862789
+voto	34	CDS	votos=279	escanos=0	pct=0.002319
+voto	34	CENB	votos=287	escanos=0	pct=0.002386
+voto	34	DN	votos=55	escanos=0	pct=0.000457
+voto	34	F.A.	votos=34	escanos=0	pct=0.000283
+voto	34	FE	votos=41	escanos=0	pct=0.000341
+voto	34	FE DE LAS JONS	votos=70	escanos=0	pct=0.000582
+voto	34	IR	votos=109	escanos=0	pct=0.000906
+voto	34	IU	votos=3415	escanos=0	pct=0.028386
+voto	34	MSR	votos=20	escanos=0	pct=0.000166
+voto	34	PADE	votos=118	escanos=0	pct=0.000981
+voto	34	PCPE	votos=124	escanos=0	pct=0.001031
+voto	34	PFYV	votos=164	escanos=0	pct=0.001363
+voto	34	PH	votos=152	escanos=0	pct=0.001263
+voto	34	PP	votos=60449	escanos=2	pct=0.502456
+voto	34	PSOE	votos=51824	escanos=1	pct=0.430765
+voto	34	TC-PNC	votos=804	escanos=0	pct=0.006683
+circ	35	Las Palmas	entidad=283113	magnitud=8	escanos=8	ganador=PP	censo=736100	votantes=498492	validos=495137	blancos=6049	nulos=3355	participacion=0.677206901236
+voto	35	AMAGA	votos=468	escanos=0	pct=0.000945
+voto	35	APCA	votos=1204	escanos=0	pct=0.002432
+voto	35	AXGC	votos=957	escanos=0	pct=0.001933
+voto	35	CCa	votos=89420	escanos=1	pct=0.180596
+voto	35	CDS	votos=788	escanos=0	pct=0.001591
+voto	35	DN	votos=307	escanos=0	pct=0.00062
+voto	35	F.A.	votos=248	escanos=0	pct=0.000501
+voto	35	FE	votos=220	escanos=0	pct=0.000444
+voto	35	FE DE LAS JONS	votos=288	escanos=0	pct=0.000582
+voto	35	IR	votos=337	escanos=0	pct=0.000681
+voto	35	IU	votos=9876	escanos=0	pct=0.019946
+voto	35	LV-GV	votos=6301	escanos=0	pct=0.012726
+voto	35	MSR	votos=155	escanos=0	pct=0.000313
+voto	35	PCPE	votos=1044	escanos=0	pct=0.002109
+voto	35	PH	votos=554	escanos=0	pct=0.001119
+voto	35	PP	votos=208995	escanos=4	pct=0.422095
+voto	35	PSOE	votos=167926	escanos=3	pct=0.339151
+circ	36	Pontevedra	entidad=283125	magnitud=7	escanos=7	ganador=PP	censo=848580	votantes=612137	validos=607616	blancos=10009	nulos=4521	participacion=0.721366282495
+voto	36	AU.TO.NO.MO	votos=911	escanos=0	pct=0.001499
+voto	36	BNG	votos=70763	escanos=1	pct=0.11646
+voto	36	CDS	votos=991	escanos=0	pct=0.001631
+voto	36	CG	votos=611	escanos=0	pct=0.001006
+voto	36	DN	votos=366	escanos=0	pct=0.000602
+voto	36	FE	votos=252	escanos=0	pct=0.000415
+voto	36	FE DE LAS JONS	votos=308	escanos=0	pct=0.000507
+voto	36	FPG	votos=1067	escanos=0	pct=0.001756
+voto	36	IR	votos=378	escanos=0	pct=0.000622
+voto	36	IU	votos=13158	escanos=0	pct=0.021655
+voto	36	MSR	votos=211	escanos=0	pct=0.000347
+voto	36	PH	votos=1121	escanos=0	pct=0.001845
+voto	36	PP	votos=279454	escanos=3	pct=0.459919
+voto	36	PSOE	votos=228016	escanos=3	pct=0.375263
+circ	37	Salamanca	entidad=283126	magnitud=4	escanos=4	ganador=PP	censo=312366	votantes=239375	validos=237653	blancos=4692	nulos=1722	participacion=0.766328601704
+voto	37	CDS	votos=447	escanos=0	pct=0.001881
+voto	37	CENB	votos=485	escanos=0	pct=0.002041
+voto	37	DN	votos=101	escanos=0	pct=0.000425
+voto	37	F.A.	votos=53	escanos=0	pct=0.000223
+voto	37	FE	votos=92	escanos=0	pct=0.000387
+voto	37	FE DE LAS JONS	votos=95	escanos=0	pct=0.0004
+voto	37	IR	votos=140	escanos=0	pct=0.000589
+voto	37	IU	votos=4713	escanos=0	pct=0.019831
+voto	37	MSR	votos=83	escanos=0	pct=0.000349
+voto	37	PCPE	votos=111	escanos=0	pct=0.000467
+voto	37	PFYV	votos=281	escanos=0	pct=0.001182
+voto	37	PH	votos=227	escanos=0	pct=0.000955
+voto	37	PP	votos=128932	escanos=2	pct=0.542522
+voto	37	PREPAL	votos=512	escanos=0	pct=0.002154
+voto	37	PSOE	votos=94655	escanos=2	pct=0.398291
+voto	37	TC-PNC	votos=163	escanos=0	pct=0.000686
+voto	37	UPSA	votos=1871	escanos=0	pct=0.007873
+circ	38	Santa Cruz de Tenerife	entidad=283132	magnitud=7	escanos=7	ganador=PSOE	censo=721764	votantes=473984	validos=471709	blancos=4333	nulos=2275	participacion=0.656702190744
+voto	38	APCA	votos=1511	escanos=0	pct=0.003203
+voto	38	CCa	votos=145801	escanos=2	pct=0.309091
+voto	38	CDS	votos=657	escanos=0	pct=0.001393
+voto	38	DN	votos=210	escanos=0	pct=0.000445
+voto	38	F.A.	votos=208	escanos=0	pct=0.000441
+voto	38	FE	votos=134	escanos=0	pct=0.000284
+voto	38	FE DE LAS JONS	votos=200	escanos=0	pct=0.000424
+voto	38	IR	votos=305	escanos=0	pct=0.000647
+voto	38	IU	votos=8736	escanos=0	pct=0.01852
+voto	38	LG	votos=378	escanos=0	pct=0.000801
+voto	38	LV-GV	votos=4732	escanos=0	pct=0.010032
+voto	38	MSR	votos=106	escanos=0	pct=0.000225
+voto	38	PCPE	votos=548	escanos=0	pct=0.001162
+voto	38	PH	votos=341	escanos=0	pct=0.000723
+voto	38	PNC	votos=4092	escanos=0	pct=0.008675
+voto	38	POSI	votos=582	escanos=0	pct=0.001234
+voto	38	PP	votos=133677	escanos=2	pct=0.283389
+voto	38	PSOE	votos=165158	escanos=3	pct=0.350127
+circ	39	Cantabria	entidad=283127	magnitud=5	escanos=5	ganador=PP	censo=479055	votantes=370070	validos=366826	blancos=8267	nulos=3244	participacion=0.772500026093
+voto	39	CDS	votos=896	escanos=0	pct=0.002443
+voto	39	CENB	votos=1326	escanos=0	pct=0.003615
+voto	39	CNC	votos=1431	escanos=0	pct=0.003901
+voto	39	DN	votos=204	escanos=0	pct=0.000556
+voto	39	F.A.	votos=140	escanos=0	pct=0.000382
+voto	39	FE	votos=167	escanos=0	pct=0.000455
+voto	39	FE DE LAS JONS	votos=209	escanos=0	pct=0.00057
+voto	39	IU	votos=12146	escanos=0	pct=0.033111
+voto	39	MSR	votos=500	escanos=0	pct=0.001363
+voto	39	PC	votos=126	escanos=0	pct=0.000343
+voto	39	PCPE	votos=431	escanos=0	pct=0.001175
+voto	39	PH	votos=694	escanos=0	pct=0.001892
+voto	39	PP	votos=190383	escanos=3	pct=0.519001
+voto	39	PSOE	votos=149906	escanos=2	pct=0.408657
+circ	40	Segovia	entidad=283140	magnitud=3	escanos=3	ganador=PP	censo=124633	votantes=101091	validos=100096	blancos=2183	nulos=995	participacion=0.811109417249
+voto	40	CDS	votos=241	escanos=0	pct=0.002408
+voto	40	CENB	votos=433	escanos=0	pct=0.004326
+voto	40	DN	votos=49	escanos=0	pct=0.00049
+voto	40	F.A.	votos=34	escanos=0	pct=0.00034
+voto	40	FE	votos=48	escanos=0	pct=0.00048
+voto	40	FE DE LAS JONS	votos=67	escanos=0	pct=0.000669
+voto	40	IR	votos=104	escanos=0	pct=0.001039
+voto	40	IU	votos=3470	escanos=0	pct=0.034667
+voto	40	MSR	votos=33	escanos=0	pct=0.00033
+voto	40	PADE	votos=95	escanos=0	pct=0.000949
+voto	40	PCPE	votos=89	escanos=0	pct=0.000889
+voto	40	PFYV	votos=191	escanos=0	pct=0.001908
+voto	40	PH	votos=119	escanos=0	pct=0.001189
+voto	40	PP	votos=52500	escanos=2	pct=0.524496
+voto	40	PSOE	votos=39976	escanos=1	pct=0.399377
+voto	40	TC-PNC	votos=464	escanos=0	pct=0.004636
+circ	41	Sevilla	entidad=283141	magnitud=12	escanos=12	ganador=PSOE	censo=1431672	votantes=1103758	validos=1097156	blancos=19960	nulos=6602	participacion=0.770957314245
+voto	41	A	votos=655	escanos=0	pct=0.000597
+voto	41	CDS	votos=700	escanos=0	pct=0.000638
+voto	41	CENB	votos=2237	escanos=0	pct=0.002039
+voto	41	DN	votos=389	escanos=0	pct=0.000355
+voto	41	FE	votos=394	escanos=0	pct=0.000359
+voto	41	FE DE LAS JONS	votos=591	escanos=0	pct=0.000539
+voto	41	IR	votos=1111	escanos=0	pct=0.001013
+voto	41	IU	votos=73344	escanos=0	pct=0.066849
+voto	41	MSR	votos=292	escanos=0	pct=0.000266
+voto	41	PA	votos=45005	escanos=0	pct=0.04102
+voto	41	PFYV	votos=865	escanos=0	pct=0.000788
+voto	41	PH	votos=858	escanos=0	pct=0.000782
+voto	41	PP	votos=306464	escanos=4	pct=0.279326
+voto	41	PSA	votos=4415	escanos=0	pct=0.004024
+voto	41	PSDA	votos=583	escanos=0	pct=0.000531
+voto	41	PSOE	votos=639293	escanos=8	pct=0.582682
+circ	42	Soria	entidad=283135	magnitud=3	escanos=3	ganador=PP	censo=78533	votantes=59071	validos=57459	blancos=1255	nulos=1612	participacion=0.752180611972
+voto	42	CDS	votos=89	escanos=0	pct=0.001549
+voto	42	CENB	votos=100	escanos=0	pct=0.00174
+voto	42	DN	votos=23	escanos=0	pct=0.0004
+voto	42	F.A.	votos=17	escanos=0	pct=0.000296
+voto	42	FE	votos=20	escanos=0	pct=0.000348
+voto	42	FE DE LAS JONS	votos=32	escanos=0	pct=0.000557
+voto	42	GPHAE	votos=17	escanos=0	pct=0.000296
+voto	42	I.DE.S.	votos=2934	escanos=0	pct=0.051062
+voto	42	IR	votos=34	escanos=0	pct=0.000592
+voto	42	IU	votos=1230	escanos=0	pct=0.021407
+voto	42	MSR	votos=8	escanos=0	pct=0.000139
+voto	42	PADE	votos=25	escanos=0	pct=0.000435
+voto	42	PC	votos=28	escanos=0	pct=0.000487
+voto	42	PCPE	votos=28	escanos=0	pct=0.000487
+voto	42	PFYV	votos=39	escanos=0	pct=0.000679
+voto	42	PH	votos=35	escanos=0	pct=0.000609
+voto	42	PP	votos=29187	escanos=2	pct=0.507962
+voto	42	PSOE	votos=22287	escanos=1	pct=0.387877
+voto	42	TC-PNC	votos=71	escanos=0	pct=0.001236
+circ	43	Tarragona	entidad=283142	magnitud=6	escanos=6	ganador=PSOE	censo=516556	votantes=386841	validos=385013	blancos=3398	nulos=1828	participacion=0.748884922448
+voto	43	CDS	votos=200	escanos=0	pct=0.000519
+voto	43	CENB	votos=350	escanos=0	pct=0.000909
+voto	43	CIU	votos=82954	escanos=1	pct=0.215458
+voto	43	DN	votos=151	escanos=0	pct=0.000392
+voto	43	EI	votos=169	escanos=0	pct=0.000439
+voto	43	ERC	votos=76330	escanos=1	pct=0.198253
+voto	43	ESPAÑA 2000	votos=117	escanos=0	pct=0.000304
+voto	43	EV-AE	votos=2618	escanos=0	pct=0.0068
+voto	43	FE	votos=122	escanos=0	pct=0.000317
+voto	43	FE DE LAS JONS	votos=116	escanos=0	pct=0.000301
+voto	43	IR	votos=227	escanos=0	pct=0.00059
+voto	43	IU	votos=14694	escanos=0	pct=0.038165
+voto	43	LI (LIT-CI)	votos=33	escanos=0	pct=0.000086
+voto	43	MSR	votos=56	escanos=0	pct=0.000145
+voto	43	PADE	votos=83	escanos=0	pct=0.000216
+voto	43	PC	votos=61	escanos=0	pct=0.000158
+voto	43	PCPE	votos=396	escanos=0	pct=0.001029
+voto	43	PFYV	votos=155	escanos=0	pct=0.000403
+voto	43	PH	votos=160	escanos=0	pct=0.000416
+voto	43	PNCA	votos=58	escanos=0	pct=0.000151
+voto	43	POSI	votos=377	escanos=0	pct=0.000979
+voto	43	PP	votos=65528	escanos=1	pct=0.170197
+voto	43	PSOE	votos=136660	escanos=3	pct=0.354949
+circ	44	Teruel	entidad=283129	magnitud=3	escanos=3	ganador=PSOE	censo=116140	votantes=88687	validos=87982	blancos=1349	nulos=705	participacion=0.763621491304
+voto	44	CDS	votos=81	escanos=0	pct=0.000921
+voto	44	CENB	votos=99	escanos=0	pct=0.001125
+voto	44	CHA	votos=4463	escanos=0	pct=0.050726
+voto	44	DN	votos=30	escanos=0	pct=0.000341
+voto	44	FE	votos=29	escanos=0	pct=0.00033
+voto	44	FE DE LAS JONS	votos=54	escanos=0	pct=0.000614
+voto	44	IR	votos=53	escanos=0	pct=0.000602
+voto	44	IU	votos=2514	escanos=0	pct=0.028574
+voto	44	MSR	votos=18	escanos=0	pct=0.000205
+voto	44	PADE	votos=23	escanos=0	pct=0.000261
+voto	44	PAR	votos=7000	escanos=0	pct=0.079562
+voto	44	PCPE	votos=110	escanos=0	pct=0.00125
+voto	44	PFYV	votos=47	escanos=0	pct=0.000534
+voto	44	PH	votos=40	escanos=0	pct=0.000455
+voto	44	PP	votos=35920	escanos=1	pct=0.408265
+voto	44	PSOE	votos=36152	escanos=2	pct=0.410902
+circ	45	Toledo	entidad=283143	magnitud=5	escanos=5	ganador=PP	censo=450260	votantes=364046	validos=360904	blancos=4998	nulos=3142	participacion=0.808523963932
+voto	45	CDS	votos=557	escanos=0	pct=0.001543
+voto	45	CENB	votos=530	escanos=0	pct=0.001469
+voto	45	DN	votos=159	escanos=0	pct=0.000441
+voto	45	F.A.	votos=114	escanos=0	pct=0.000316
+voto	45	FE	votos=165	escanos=0	pct=0.000457
+voto	45	FE DE LAS JONS	votos=193	escanos=0	pct=0.000535
+voto	45	IR	votos=163	escanos=0	pct=0.000452
+voto	45	IU	votos=12707	escanos=0	pct=0.035209
+voto	45	MSR	votos=88	escanos=0	pct=0.000244
+voto	45	PADE	votos=134	escanos=0	pct=0.000371
+voto	45	PCPE	votos=208	escanos=0	pct=0.000576
+voto	45	PFYV	votos=725	escanos=0	pct=0.002009
+voto	45	PH	votos=322	escanos=0	pct=0.000892
+voto	45	PMAR	votos=273	escanos=0	pct=0.000756
+voto	45	POSI	votos=152	escanos=0	pct=0.000421
+voto	45	PP	votos=171325	escanos=3	pct=0.474711
+voto	45	PSOE	votos=167807	escanos=2	pct=0.464963
+voto	45	TC-PNC	votos=284	escanos=0	pct=0.000787
+circ	46	València/Valencia	entidad=283145	magnitud=16	escanos=16	ganador=PP	censo=1884448	votantes=1464020	validos=1454856	blancos=21438	nulos=9164	participacion=0.776895939819
+voto	46	BLOC-EV	votos=27050	escanos=0	pct=0.018593
+voto	46	CDS	votos=2539	escanos=0	pct=0.001745
+voto	46	CENB	votos=3628	escanos=0	pct=0.002494
+voto	46	DN	votos=801	escanos=0	pct=0.000551
+voto	46	ERC	votos=8293	escanos=0	pct=0.0057
+voto	46	ESPAÑA 2000	votos=1644	escanos=0	pct=0.00113
+voto	46	F.A.	votos=366	escanos=0	pct=0.000252
+voto	46	FDE	votos=242	escanos=0	pct=0.000166
+voto	46	FE	votos=539	escanos=0	pct=0.00037
+voto	46	FE DE LAS JONS	votos=563	escanos=0	pct=0.000387
+voto	46	IRV	votos=2111	escanos=0	pct=0.001451
+voto	46	IU	votos=78515	escanos=1	pct=0.053968
+voto	46	LVE	votos=11127	escanos=0	pct=0.007648
+voto	46	MSR	votos=261	escanos=0	pct=0.000179
+voto	46	P.CANNABIS	votos=9604	escanos=0	pct=0.006601
+voto	46	PADE	votos=322	escanos=0	pct=0.000221
+voto	46	PCPE	votos=1111	escanos=0	pct=0.000764
+voto	46	PFYV	votos=1991	escanos=0	pct=0.001369
+voto	46	PH	votos=905	escanos=0	pct=0.000622
+voto	46	POSI	votos=741	escanos=0	pct=0.000509
+voto	46	PP	votos=665526	escanos=8	pct=0.457451
+voto	46	PRF	votos=610	escanos=0	pct=0.000419
+voto	46	PSICV	votos=1096	escanos=0	pct=0.000753
+voto	46	PSOE	votos=613833	escanos=7	pct=0.42192
+circ	47	Valladolid	entidad=283117	magnitud=5	escanos=5	ganador=PP	censo=431757	votantes=350444	validos=348402	blancos=7578	nulos=2042	participacion=0.811669527072
+voto	47	CDS	votos=1015	escanos=0	pct=0.002913
+voto	47	CENB	votos=562	escanos=0	pct=0.001613
+voto	47	CI	votos=2421	escanos=0	pct=0.006949
+voto	47	DN	votos=123	escanos=0	pct=0.000353
+voto	47	ESPAÑA 2000	votos=119	escanos=0	pct=0.000342
+voto	47	F.A.	votos=109	escanos=0	pct=0.000313
+voto	47	FE	votos=128	escanos=0	pct=0.000367
+voto	47	FE DE LAS JONS	votos=213	escanos=0	pct=0.000611
+voto	47	IR	votos=157	escanos=0	pct=0.000451
+voto	47	IU	votos=13029	escanos=0	pct=0.037396
+voto	47	MSR	votos=77	escanos=0	pct=0.000221
+voto	47	P.CANNABIS	votos=1851	escanos=0	pct=0.005313
+voto	47	PADE	votos=152	escanos=0	pct=0.000436
+voto	47	PCPE	votos=236	escanos=0	pct=0.000677
+voto	47	PFYV	votos=367	escanos=0	pct=0.001053
+voto	47	PH	votos=491	escanos=0	pct=0.001409
+voto	47	PP	votos=163009	escanos=3	pct=0.467876
+voto	47	PSOE	votos=155401	escanos=2	pct=0.446039
+voto	47	TC-PNC	votos=1364	escanos=0	pct=0.003915
+circ	48	Bizkaia	entidad=283097	magnitud=9	escanos=9	ganador=EAJ-PNV	censo=974689	votantes=739164	validos=693185	blancos=8754	nulos=45979	participacion=0.758358820095
+voto	48	CDS	votos=789	escanos=0	pct=0.001138
+voto	48	DN	votos=348	escanos=0	pct=0.000502
+voto	48	EA	votos=30096	escanos=0	pct=0.043417
+voto	48	EAJ-PNV	votos=258488	escanos=4	pct=0.372899
+voto	48	EH-BILDU	votos=12791	escanos=0	pct=0.018453
+voto	48	FE	votos=147	escanos=0	pct=0.000212
+voto	48	FE DE LAS JONS	votos=134	escanos=0	pct=0.000193
+voto	48	IR	votos=407	escanos=0	pct=0.000587
+voto	48	IU	votos=59493	escanos=0	pct=0.085826
+voto	48	MSR	votos=264	escanos=0	pct=0.000381
+voto	48	PC	votos=243	escanos=0	pct=0.000351
+voto	48	PH	votos=1846	escanos=0	pct=0.002663
+voto	48	PKD	votos=2300	escanos=0	pct=0.003318
+voto	48	POSI	votos=1682	escanos=0	pct=0.002426
+voto	48	PP	votos=129889	escanos=2	pct=0.18738
+voto	48	PSOE	votos=185514	escanos=3	pct=0.267626
+circ	49	Zamora	entidad=283131	magnitud=3	escanos=3	ganador=PP	censo=182355	votantes=135768	validos=134626	blancos=2525	nulos=1142	participacion=0.744525787612
+voto	49	CDS	votos=194	escanos=0	pct=0.001441
+voto	49	CENB	votos=190	escanos=0	pct=0.001411
+voto	49	DN	votos=55	escanos=0	pct=0.000409
+voto	49	F.A.	votos=62	escanos=0	pct=0.000461
+voto	49	FE	votos=52	escanos=0	pct=0.000386
+voto	49	FE DE LAS JONS	votos=62	escanos=0	pct=0.000461
+voto	49	IU	votos=3375	escanos=0	pct=0.025069
+voto	49	MSR	votos=38	escanos=0	pct=0.000282
+voto	49	PCPE	votos=55	escanos=0	pct=0.000409
+voto	49	PFYV	votos=122	escanos=0	pct=0.000906
+voto	49	PP	votos=71821	escanos=2	pct=0.533485
+voto	49	PREPAL	votos=578	escanos=0	pct=0.004293
+voto	49	PSOE	votos=53757	escanos=1	pct=0.399306
+voto	49	TC-PNC	votos=92	escanos=0	pct=0.000683
+voto	49	UCL	votos=140	escanos=0	pct=0.00104
+voto	49	UPL	votos=754	escanos=0	pct=0.005601
+voto	49	ZU	votos=754	escanos=0	pct=0.005601
+circ	50	Zaragoza	entidad=283133	magnitud=7	escanos=7	ganador=PSOE	censo=726777	votantes=561450	validos=558332	blancos=11703	nulos=3118	participacion=0.772520319163
+voto	50	CDS	votos=577	escanos=0	pct=0.001033
+voto	50	CENB	votos=789	escanos=0	pct=0.001413
+voto	50	CHA	votos=81160	escanos=1	pct=0.145362
+voto	50	DN	votos=326	escanos=0	pct=0.000584
+voto	50	F.A.	votos=136	escanos=0	pct=0.000244
+voto	50	FE	votos=195	escanos=0	pct=0.000349
+voto	50	FE DE LAS JONS	votos=208	escanos=0	pct=0.000373
+voto	50	IR	votos=257	escanos=0	pct=0.00046
+voto	50	IU	votos=15672	escanos=0	pct=0.028069
+voto	50	MSR	votos=96	escanos=0	pct=0.000172
+voto	50	PAR	votos=22758	escanos=0	pct=0.040761
+voto	50	PC	votos=99	escanos=0	pct=0.000177
+voto	50	PCPE	votos=248	escanos=0	pct=0.000444
+voto	50	PFYV	votos=598	escanos=0	pct=0.001071
+voto	50	PH	votos=254	escanos=0	pct=0.000455
+voto	50	PP	votos=198480	escanos=3	pct=0.355487
+voto	50	PSOE	votos=224776	escanos=3	pct=0.402585
+circ	51	Ceuta	entidad=283098	magnitud=1	escanos=1	ganador=PP	censo=56743	votantes=36010	validos=35691	blancos=515	nulos=319	participacion=0.634615723525
+voto	51	DN	votos=62	escanos=0	pct=0.001737
+voto	51	FE	votos=116	escanos=0	pct=0.00325
+voto	51	IR	votos=37	escanos=0	pct=0.001037
+voto	51	IU	votos=218	escanos=0	pct=0.006108
+voto	51	PADE	votos=25	escanos=0	pct=0.0007
+voto	51	PP	votos=21142	escanos=1	pct=0.592362
+voto	51	PSOE	votos=12769	escanos=0	pct=0.357765
+voto	51	PSPC	votos=807	escanos=0	pct=0.022611
+circ	52	Melilla	entidad=283099	magnitud=1	escanos=1	ganador=PP	censo=49116	votantes=27432	validos=27207	blancos=435	nulos=225	participacion=0.558514537014
+voto	52	CDS	votos=89	escanos=0	pct=0.003271
+voto	52	DN	votos=30	escanos=0	pct=0.001103
+voto	52	ESPAÑA 2000	votos=22	escanos=0	pct=0.000809
+voto	52	FE	votos=46	escanos=0	pct=0.001691
+voto	52	IR	votos=57	escanos=0	pct=0.002095
+voto	52	IU	votos=229	escanos=0	pct=0.008417
+voto	52	LV-GV	votos=135	escanos=0	pct=0.004962
+voto	52	PADE	votos=35	escanos=0	pct=0.001286
+voto	52	PP	votos=14856	escanos=1	pct=0.546036
+voto	52	PSOE	votos=11273	escanos=0	pct=0.414342
+total	A	votos=2930	escanos=0
+total	A-IZ	votos=901	escanos=0
+total	AA	votos=1970	escanos=0
+total	ADN	votos=2215	escanos=0
+total	AMAGA	votos=468	escanos=0
+total	APCA	votos=2715	escanos=0
+total	ASI	votos=1237	escanos=0
+total	AU.TO.NO.MO	votos=3124	escanos=0
+total	AUN	votos=923	escanos=0
+total	AXGC	votos=957	escanos=0
+total	BLOC-EV	votos=40759	escanos=0
+total	BNG	votos=208688	escanos=2
+total	CCSE	votos=308	escanos=0
+total	CCa	votos=235221	escanos=3
+total	CDN	votos=5573	escanos=0
+total	CDS	votos=34101	escanos=0
+total	CENB	votos=40208	escanos=0
+total	CG	votos=2235	escanos=0
+total	CHA	votos=94252	escanos=1
+total	CI	votos=2421	escanos=0
+total	CIU	votos=835471	escanos=10
+total	CNC	votos=1431	escanos=0
+total	DN	votos=15180	escanos=0
+total	EA	votos=80905	escanos=1
+total	EAJ-PNV	votos=420980	escanos=7
+total	EH-BILDU	votos=99605	escanos=1
+total	EI	votos=2332	escanos=0
+total	ERC	votos=652196	escanos=8
+total	ESPAÑA 2000	votos=4231	escanos=0
+total	EU	votos=3916	escanos=0
+total	EV-AE	votos=30528	escanos=0
+total	EV-AV	votos=1836	escanos=0
+total	F.A.	votos=4589	escanos=0
+total	FDE	votos=619	escanos=0
+total	FE	votos=10311	escanos=0
+total	FE DE LAS JONS	votos=12266	escanos=0
+total	FPG	votos=2257	escanos=0
+total	GPHAE	votos=52	escanos=0
+total	GVE	votos=2662	escanos=0
+total	I.DE.S.	votos=2934	escanos=0
+total	IAS	votos=854	escanos=0
+total	IR	votos=16993	escanos=0
+total	IRV	votos=2111	escanos=0
+total	IU	votos=1284081	escanos=5
+total	LG	votos=378	escanos=0
+total	LI (LIT-CI)	votos=668	escanos=0
+total	LV	votos=3133	escanos=0
+total	LV-CM	votos=19600	escanos=0
+total	LV-GV	votos=12749	escanos=0
+total	LVE	votos=37499	escanos=0
+total	LVRM	votos=7074	escanos=0
+total	MSR	votos=6768	escanos=0
+total	N	votos=410	escanos=0
+total	OTRADEM	votos=1302	escanos=0
+total	P.CANNABIS	votos=16918	escanos=0
+total	PA	votos=181868	escanos=0
+total	PADE	votos=5677	escanos=0
+total	PAE	votos=2082	escanos=0
+total	PAR	votos=36540	escanos=0
+total	PAS	votos=4292	escanos=0
+total	PC	votos=1813	escanos=0
+total	PCPE	votos=12979	escanos=0
+total	PDN	votos=232	escanos=0
+total	PFYV	votos=16699	escanos=0
+total	PH	votos=21758	escanos=0
+total	PKD	votos=2300	escanos=0
+total	PMAR	votos=1561	escanos=0
+total	PNC	votos=4092	escanos=0
+total	PNCA	votos=757	escanos=0
+total	PNT	votos=379	escanos=0
+total	POSI	votos=8003	escanos=0
+total	PP	votos=9763144	escanos=148
+total	PPCR	votos=892	escanos=0
+total	PREPAL	votos=1322	escanos=0
+total	PRF	votos=1051	escanos=0
+total	PRGU	votos=330	escanos=0
+total	PSA	votos=24127	escanos=0
+total	PSDA	votos=583	escanos=0
+total	PSICV	votos=1096	escanos=0
+total	PSM-EN,EU,EV,ER	votos=40289	escanos=0
+total	PSOE	votos=11026163	escanos=164
+total	PSPC	votos=807	escanos=0
+total	PTPRE	votos=2115	escanos=0
+total	TC-PNC	votos=8866	escanos=0
+total	TD	votos=407	escanos=0
+total	UCL	votos=798	escanos=0
+total	UCM	votos=751	escanos=0
+total	UD CA	votos=601	escanos=0
+total	UM	votos=10558	escanos=0
+total	UN	votos=318	escanos=0
+total	UPB	votos=411	escanos=0
+total	UPL	votos=14160	escanos=0
+total	UPSA	votos=1871	escanos=0
+total	VERDES	votos=5013	escanos=0
+total	ZU	votos=754	escanos=0

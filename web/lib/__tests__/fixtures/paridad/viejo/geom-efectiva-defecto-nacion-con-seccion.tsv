@@ -1,0 +1,6 @@
+# peticion	geom-efectiva-defecto-nacion-con-seccion
+# ruta	/api/geom/efectiva?con=id:298610&simplify=0.02&ubicacion=id:281531
+# estado	503
+# content-type	application/json
+# cache-control	no-store
+# cuerpo	{"error":"bd_no_disponible"}

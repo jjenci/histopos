@@ -1,0 +1,9 @@
+# peticion	geom-efectiva-defecto-provincia-09-sin-municipio-09109
+# ruta	/api/geom/efectiva?sin=id:283977&ubicacion=id:283101
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"cartografia":{"conFecha":false,"id":"ign_es"},"tolerancia":0.005,"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+id:283101	Burgos		403	14000	-4.335,41.451,-2.776,43.199	{"@id":283101,"con":0,"efectiva":true,"profundidad":2,"sin":1}

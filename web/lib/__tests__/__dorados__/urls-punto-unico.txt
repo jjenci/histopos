@@ -1,0 +1,585 @@
+# URLs doradas del punto único (generalización, fase 0, P4): lo que pide useTerritoryData()
+# sin provider, con la coordenada en el store y la red doblada (lib/__tests__/_redDoble.ts).
+# Regenerar: docker run --rm --user 1001:1001 -e HOME=/tmp -v <checkout>:/repo -w /repo/web node:22-alpine \
+#   node_modules/.bin/vitest run -u lib/__tests__/urlsPuntoUnico.test.tsx
+# Cada caso dos veces: [punto único] = useTerritoryData(); [más mapa] = + useDatoActivo({ extra }) de MapCanvas.
+# Enlaces fríos (al final): [más Inspector] = + el dato del Inspector, desde el estado inicial y con la URL aplicada después.
+# URLs normalizadas: consulta ordenada, valores decodificados, sin gv=. «(404)» = el doble no sabía servirla.
+
+## pais · null · poblacion total
+# nivel=pais drill=[] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=poblacion {"normalizacion":"total"}
+[punto único]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion","dimensiones":{"normalizacion":"total"}}&nivel=pais
+GET /api/geom?nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion","dimensiones":{"normalizacion":"total"}}&nivel=pais
+GET /api/geom?nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## pais · null · pib per cápita
+# nivel=pais drill=[] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=pib {"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}
+[punto único]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}}&nivel=pais
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion"}&nivel=pais
+GET /api/geom?nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}}&nivel=pais
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion"}&nivel=pais
+GET /api/geom?nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## pais · natural_earth · poblacion total
+# nivel=pais drill=[] fronteras=natural_earth asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=poblacion {"normalizacion":"total"}
+[punto único]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion","dimensiones":{"normalizacion":"total"}}&nivel=pais
+GET /api/geom?cartografia=natural_earth&nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?cartografia=natural_earth
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion","dimensiones":{"normalizacion":"total"}}&nivel=pais
+GET /api/geom?cartografia=natural_earth&nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?cartografia=natural_earth
+GET /api/ubicaciones?nivel=-1
+
+## pais · natural_earth · pib per cápita
+# nivel=pais drill=[] fronteras=natural_earth asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=pib {"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}
+[punto único]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}}&nivel=pais
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion"}&nivel=pais
+GET /api/geom?cartografia=natural_earth&nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?cartografia=natural_earth
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}}&nivel=pais
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion"}&nivel=pais
+GET /api/geom?cartografia=natural_earth&nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?cartografia=natural_earth
+GET /api/ubicaciones?nivel=-1
+
+## pais · openhistoricalmap 1900 · poblacion total
+# nivel=pais drill=[] fronteras=openhistoricalmap asOf=1900 autocompletar=true eleccion=generales-2023-07-23 metrica=poblacion {"normalizacion":"total"}
+[punto único]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion","dimensiones":{"normalizacion":"total"}}&nivel=pais
+GET /api/geom?asOf=1900&cartografia=openhistoricalmap&nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion","dimensiones":{"normalizacion":"total"}}&nivel=pais
+GET /api/geom?asOf=1900&cartografia=openhistoricalmap&nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## pais · cliopatria 1500 · poblacion total
+# nivel=pais drill=[] fronteras=cliopatria asOf=1500 autocompletar=true eleccion=generales-2023-07-23 metrica=poblacion {"normalizacion":"total"}
+[punto único]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion","dimensiones":{"normalizacion":"total"}}&nivel=pais
+GET /api/geom?asOf=1500&cartografia=cliopatria&nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion","dimensiones":{"normalizacion":"total"}}&nivel=pais
+GET /api/geom?asOf=1500&cartografia=cliopatria&nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## subregion · null · pib per cápita
+# nivel=subregion drill=[] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=pib {"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}
+[punto único]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}}&nivel=subregion
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion"}&nivel=subregion
+GET /api/geom?nivel=-1
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}}&nivel=subregion
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion"}&nivel=subregion
+GET /api/geom?nivel=-1
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## nacion España · null · pib per cápita · autocompletar
+# nivel=nacion drill=[] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=pib {"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}
+[punto único]
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}}&nivel=nacional
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"poblacion"}&nivel=nacional
+GET /api/geom?ambito=id:281531&nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}}&nivel=nacional
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"poblacion"}&nivel=nacional
+GET /api/geom?ambito=id:281531&nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## nacion España · null · pib per cápita · sin autocompletar
+# nivel=nacion drill=[] fronteras=null asOf=null autocompletar=false eleccion=generales-2023-07-23 metrica=pib {"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}
+[punto único]
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"pib","dimensiones":{"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}}&nivel=nacional
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"poblacion"}&nivel=nacional
+GET /api/geom?ambito=id:281531&nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"pib","dimensiones":{"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}}&nivel=nacional
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"poblacion"}&nivel=nacional
+GET /api/geom?ambito=id:281531&nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## ccaa España · null · pib per cápita · autocompletar
+# nivel=ccaa drill=[] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=pib {"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}
+[punto único]
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}}&nivel=ccaa
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"poblacion"}&nivel=ccaa
+GET /api/geom?ambito=id:281531&nivel=0
+GET /api/geom?ambito=id:281531&nivel=1
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}}&nivel=ccaa
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"poblacion"}&nivel=ccaa
+GET /api/geom?ambito=id:281531&nivel=0
+GET /api/geom?ambito=id:281531&nivel=1
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## ccaa España · null · pib per cápita · sin autocompletar
+# nivel=ccaa drill=[] fronteras=null asOf=null autocompletar=false eleccion=generales-2023-07-23 metrica=pib {"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}
+[punto único]
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"pib","dimensiones":{"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}}&nivel=ccaa
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"poblacion"}&nivel=ccaa
+GET /api/geom?ambito=id:281531&nivel=0
+GET /api/geom?ambito=id:281531&nivel=1
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"pib","dimensiones":{"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}}&nivel=ccaa
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"poblacion"}&nivel=ccaa
+GET /api/geom?ambito=id:281531&nivel=0
+GET /api/geom?ambito=id:281531&nivel=1
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## provincia España · null · poblacion total
+# nivel=provincia drill=[] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=poblacion {"normalizacion":"total"}
+[punto único]
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"poblacion","dimensiones":{"normalizacion":"total"}}&nivel=provincia
+GET /api/geom?ambito=id:281531&nivel=1
+GET /api/geom?ambito=id:281531&nivel=2
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"poblacion","dimensiones":{"normalizacion":"total"}}&nivel=provincia
+GET /api/geom?ambito=id:281531&nivel=1
+GET /api/geom?ambito=id:281531&nivel=2
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## provincia España · null · deuda_pde_pib
+# nivel=provincia drill=[] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=deuda_pde_pib
+[punto único]
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"deuda_pde_pib"}&nivel=provincia
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"ninguna","moneda":"EUR","normalizacion":"total","precios":"corrientes"}}&nivel=provincia
+GET /api/geom?ambito=id:281531&nivel=1
+GET /api/geom?ambito=id:281531&nivel=2
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"deuda_pde_pib"}&nivel=provincia
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"ninguna","moneda":"EUR","normalizacion":"total","precios":"corrientes"}}&nivel=provincia
+GET /api/geom?ambito=id:281531&nivel=1
+GET /api/geom?ambito=id:281531&nivel=2
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## municipio provincia 09 · null · poblacion total
+# nivel=municipio drill=[{"nivel":"provincia","codigo":"id:283101"}] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=poblacion {"normalizacion":"total"}
+[punto único]
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"poblacion","dimensiones":{"normalizacion":"total"}}&nivel=municipio
+GET /api/geom?ambito=id:281531&nivel=2
+GET /api/geom?ambito=id:283101&nivel=3
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"poblacion","dimensiones":{"normalizacion":"total"}}&nivel=municipio
+GET /api/geom?ambito=id:281531&nivel=2
+GET /api/geom?ambito=id:283101&nivel=3
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## seccion municipio 09059 · null · renta
+# nivel=seccion drill=[{"nivel":"provincia","codigo":"id:283101"},{"nivel":"municipio","codigo":"id:283955"}] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=renta
+[punto único]
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"poblacion"}&nivel=seccion&u=id:283955
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"renta"}&nivel=seccion&u=id:283955
+GET /api/geom?ambito=id:283101&nivel=3
+GET /api/geom?ambito=id:283955&nivel=4
+GET /api/ubicaciones?ambito=id:283955
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"poblacion"}&nivel=seccion&u=id:283955
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"renta"}&nivel=seccion&u=id:283955
+GET /api/geom?ambito=id:283101&nivel=3
+GET /api/geom?ambito=id:283955&nivel=4
+GET /api/ubicaciones?ambito=id:283955
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## 1 FRA · null · pib per cápita
+# nivel=1 drill=[{"nivel":"pais","codigo":"id:281571"}] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=pib {"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}
+[punto único]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}}&nivel=adm1
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion"}&nivel=adm1
+GET /api/geom?ambito=id:281571&nivel=1
+GET /api/geom?nivel=0
+GET /api/ubicaciones?ambito=id:281571
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}}&nivel=adm1
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion"}&nivel=adm1
+GET /api/geom?ambito=id:281571&nivel=1
+GET /api/geom?nivel=0
+GET /api/ubicaciones?ambito=id:281571
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## 1 FRA · natural_earth · pib per cápita
+# nivel=1 drill=[{"nivel":"pais","codigo":"id:281571"}] fronteras=natural_earth asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=pib {"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}
+[punto único]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}}&nivel=adm1
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion"}&nivel=adm1
+GET /api/geom?ambito=id:281571&cartografia=natural_earth&nivel=1
+GET /api/geom?cartografia=natural_earth&nivel=0
+GET /api/ubicaciones?ambito=id:281571&cartografia=natural_earth
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}}&nivel=adm1
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion"}&nivel=adm1
+GET /api/geom?ambito=id:281571&cartografia=natural_earth&nivel=1
+GET /api/geom?cartografia=natural_earth&nivel=0
+GET /api/ubicaciones?ambito=id:281571&cartografia=natural_earth
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## 2 id:566721 · null · poblacion total
+# nivel=2 drill=[{"nivel":"pais","codigo":"id:281571"},{"nivel":"1","codigo":"id:566721"}] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=poblacion {"normalizacion":"total"}
+[punto único]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion","dimensiones":{"normalizacion":"total"}}&nivel=adm2
+GET /api/geom?ambito=id:566721&nivel=2
+GET /api/geom?nivel=0
+GET /api/ubicaciones?ambito=id:281571
+GET /api/ubicaciones?ambito=id:566721
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion","dimensiones":{"normalizacion":"total"}}&nivel=adm2
+GET /api/geom?ambito=id:566721&nivel=2
+GET /api/geom?nivel=0
+GET /api/ubicaciones?ambito=id:281571
+GET /api/ubicaciones?ambito=id:566721
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## circunscripcion DEU Bundestag · null · poblacion total
+# nivel=circunscripcion drill=[{"nivel":"pais","codigo":"id:281570"}] fronteras=null asOf=null autocompletar=true eleccion=de-bundestag-2025-02-23 metrica=poblacion {"normalizacion":"total"}
+[punto único]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion","dimensiones":{"normalizacion":"total"}}&nivel=circunscripcion
+GET /api/geom?ambito=id:281570&cartografia=electoral:de-bundestag-2025-02-23:1&nivel=2
+GET /api/geom?nivel=0
+GET /api/ubicaciones?ambito=id:281570
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion","dimensiones":{"normalizacion":"total"}}&nivel=circunscripcion
+GET /api/geom?ambito=id:281570&cartografia=electoral:de-bundestag-2025-02-23:1&nivel=2
+GET /api/geom?nivel=0
+GET /api/ubicaciones?ambito=id:281570
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## seccion municipio 09059 · null · sin métrica
+# nivel=seccion drill=[{"nivel":"provincia","codigo":"id:283101"},{"nivel":"municipio","codigo":"id:283955"}] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=resultado
+[punto único]
+GET /api/catalogo?dominio=electoral&partes=periodos,vocabulario,familias
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=provincia&t=2023-07-23
+GET /api/datos?ambito=id:283955&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=seccion&t=2023-07-23
+GET /api/geom?ambito=id:283101&nivel=3
+GET /api/geom?ambito=id:283955&nivel=4
+GET /api/ubicaciones?ambito=id:283955
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/catalogo?dominio=electoral&partes=periodos,vocabulario,familias
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=provincia&t=2023-07-23
+GET /api/datos?ambito=id:283955&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=seccion&t=2023-07-23
+GET /api/geom?ambito=id:283101&nivel=3
+GET /api/geom?ambito=id:283955&nivel=4
+GET /api/ubicaciones?ambito=id:283955
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## 1 FRA · null · sin métrica
+# nivel=1 drill=[{"nivel":"pais","codigo":"id:281571"}] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=resultado
+[punto único]
+GET /api/geom?ambito=id:281571&nivel=1
+GET /api/geom?nivel=0
+GET /api/ubicaciones?ambito=id:281571
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/geom?ambito=id:281571&nivel=1
+GET /api/geom?nivel=0
+GET /api/ubicaciones?ambito=id:281571
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## pais · null · pib per cápita · periodo 2020 · edición fijada
+# nivel=pais drill=[] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=pib {"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"} recorte={"periodo":"2020","fuente":"imf_weo_2026_10"}
+[punto único]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"},"fuente":"imf_weo_2026_10"}&nivel=pais&t=2020
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion"}&nivel=pais&t=2020
+GET /api/geom?nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"},"fuente":"imf_weo_2026_10"}&nivel=pais&t=2020
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion"}&nivel=pais&t=2020
+GET /api/geom?nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## provincia España · null · poblacion total · periodo 2021 · dataset y variante
+# nivel=provincia drill=[] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=poblacion {"normalizacion":"total"} recorte={"periodo":"2021","dataset":"ine_datos_abiertos","variante":{"sexo":"total"}}
+[punto único]
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"poblacion","dimensiones":{"normalizacion":"total"},"variante":{"sexo":"total"},"dataset":"ine_datos_abiertos"}&nivel=provincia&t=2021
+GET /api/geom?ambito=id:281531&nivel=1
+GET /api/geom?ambito=id:281531&nivel=2
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/datos?ambito=id:281531&cartografia=ign_es&completar=1&m={"indicador":"poblacion","dimensiones":{"normalizacion":"total"},"variante":{"sexo":"total"},"dataset":"ine_datos_abiertos"}&nivel=provincia&t=2021
+GET /api/geom?ambito=id:281531&nivel=1
+GET /api/geom?ambito=id:281531&nivel=2
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## municipio La Rioja con Burgos reasignada · null · sin métrica
+# nivel=municipio drill=[{"nivel":"ccaa","codigo":"id:283088"}] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=resultado reasignaciones=[[{"nivel":"provincia","codigo":"id:283101"},{"nivel":"ccaa","codigo":"id:283088"}]]
+[punto único]
+GET /api/catalogo?dominio=electoral&partes=periodos,vocabulario,familias
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=provincia&t=2023-07-23
+GET /api/datos?ambito=id:283088&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=municipio&t=2023-07-23
+GET /api/datos?ambito=id:283101&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=municipio&t=2023-07-23
+GET /api/geom/efectiva?con=id:283101&ubicacion=id:283088
+GET /api/geom/efectiva?sin=id:283101&ubicacion=id:283077
+GET /api/geom?ambito=id:281531&nivel=2
+GET /api/geom?ambito=id:283088&nivel=3
+GET /api/geom?ambito=id:283101&nivel=3
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/catalogo?dominio=electoral&partes=periodos,vocabulario,familias
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=provincia&t=2023-07-23
+GET /api/datos?ambito=id:283088&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=municipio&t=2023-07-23
+GET /api/datos?ambito=id:283101&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=municipio&t=2023-07-23
+GET /api/geom/efectiva?con=id:283101&ubicacion=id:283088
+GET /api/geom/efectiva?sin=id:283101&ubicacion=id:283077
+GET /api/geom?ambito=id:281531&nivel=2
+GET /api/geom?ambito=id:283088&nivel=3
+GET /api/geom?ambito=id:283101&nivel=3
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## municipio Álava con Treviño reasignado · null · sin métrica
+# nivel=municipio drill=[{"nivel":"provincia","codigo":"id:283136"}] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=resultado reasignaciones=[[{"nivel":"municipio","codigo":"id:283977"},{"nivel":"provincia","codigo":"id:283136"}]]
+[punto único]
+GET /api/catalogo?dominio=electoral&partes=periodos,vocabulario,familias
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=provincia&t=2023-07-23
+GET /api/datos?ambito=id:283101&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=municipio&t=2023-07-23
+GET /api/datos?ambito=id:283136&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=municipio&t=2023-07-23
+GET /api/geom/efectiva?con=id:283977&ubicacion=id:283095
+GET /api/geom/efectiva?con=id:283977&ubicacion=id:283136
+GET /api/geom/efectiva?sin=id:283977&ubicacion=id:283077
+GET /api/geom/efectiva?sin=id:283977&ubicacion=id:283101
+GET /api/geom?ambito=id:281531&nivel=2
+GET /api/geom?ambito=id:283101&nivel=3
+GET /api/geom?ambito=id:283136&nivel=3
+GET /api/ubicaciones?ambito=id:283977
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/catalogo?dominio=electoral&partes=periodos,vocabulario,familias
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=provincia&t=2023-07-23
+GET /api/datos?ambito=id:283101&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=municipio&t=2023-07-23
+GET /api/datos?ambito=id:283136&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=municipio&t=2023-07-23
+GET /api/geom/efectiva?con=id:283977&ubicacion=id:283095
+GET /api/geom/efectiva?con=id:283977&ubicacion=id:283136
+GET /api/geom/efectiva?sin=id:283977&ubicacion=id:283077
+GET /api/geom/efectiva?sin=id:283977&ubicacion=id:283101
+GET /api/geom?ambito=id:281531&nivel=2
+GET /api/geom?ambito=id:283101&nivel=3
+GET /api/geom?ambito=id:283136&nivel=3
+GET /api/ubicaciones?ambito=id:283977
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## aterrizaje · pais · sin dato · politico
+# nivel=pais drill=[] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=null
+[punto único]
+GET /api/geom?nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/geom?nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## sin dato · provincias de toda España · politico
+# nivel=provincia drill=[] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=null
+[punto único]
+GET /api/geom?ambito=id:281531&nivel=1
+GET /api/geom?ambito=id:281531&nivel=2
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/geom?ambito=id:281531&nivel=1
+GET /api/geom?ambito=id:281531&nivel=2
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## sin dato · comunidades · politico
+# nivel=ccaa drill=[] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=null
+[punto único]
+GET /api/geom?ambito=id:281531&nivel=0
+GET /api/geom?ambito=id:281531&nivel=1
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/geom?ambito=id:281531&nivel=0
+GET /api/geom?ambito=id:281531&nivel=1
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## guarda · provincias de toda España · sin métrica
+# nivel=provincia drill=[] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=resultado
+[punto único]
+GET /api/catalogo?dominio=electoral&partes=periodos,vocabulario,familias
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=provincia&t=2023-07-23
+GET /api/geom?ambito=id:281531&nivel=1
+GET /api/geom?ambito=id:281531&nivel=2
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/catalogo?dominio=electoral&partes=periodos,vocabulario,familias
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=provincia&t=2023-07-23
+GET /api/geom?ambito=id:281531&nivel=1
+GET /api/geom?ambito=id:281531&nivel=2
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## guarda · comunidades · sin métrica
+# nivel=ccaa drill=[] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=resultado
+[punto único]
+GET /api/catalogo?dominio=electoral&partes=periodos,vocabulario,familias
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=provincia&t=2023-07-23
+GET /api/geom?ambito=id:281531&nivel=0
+GET /api/geom?ambito=id:281531&nivel=1
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/catalogo?dominio=electoral&partes=periodos,vocabulario,familias
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=provincia&t=2023-07-23
+GET /api/geom?ambito=id:281531&nivel=0
+GET /api/geom?ambito=id:281531&nivel=1
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## guarda · municipios de Burgos · sin métrica
+# nivel=municipio drill=[{"nivel":"provincia","codigo":"id:283101"}] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=resultado
+[punto único]
+GET /api/catalogo?dominio=electoral&partes=periodos,vocabulario,familias
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=provincia&t=2023-07-23
+GET /api/datos?ambito=id:283101&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=municipio&t=2023-07-23
+GET /api/geom?ambito=id:281531&nivel=2
+GET /api/geom?ambito=id:283101&nivel=3
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/catalogo?dominio=electoral&partes=periodos,vocabulario,familias
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=provincia&t=2023-07-23
+GET /api/datos?ambito=id:283101&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=municipio&t=2023-07-23
+GET /api/geom?ambito=id:281531&nivel=2
+GET /api/geom?ambito=id:283101&nivel=3
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## guarda · el mundo por países · sin métrica
+# nivel=pais drill=[] fronteras=null asOf=null autocompletar=true eleccion=generales-2023-07-23 metrica=resultado
+[punto único]
+GET /api/catalogo?dominio=electoral&partes=periodos,vocabulario,familias
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=provincia&t=2023-07-23
+GET /api/geom?nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+[más mapa]
+GET /api/catalogo?dominio=electoral&partes=periodos,vocabulario,familias
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=provincia&t=2023-07-23
+GET /api/geom?nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## enlace frío · ?d=resultado&n=provincia
+# estado inicial (sin dato, vista pendiente) + punto único, mapa e Inspector; luego la URL
+[más Inspector]
+GET /api/catalogo?dominio=electoral&partes=periodos,vocabulario,familias
+GET /api/datos?ambito=id:281531&cartografia=ign_es&m={"indicador":"censo_electoral","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"escanos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"escanos_en_juego","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votantes","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos","dimensiones":{"jurisdiccion":"ES-CD"},"desglose":["partido"]}&m={"indicador":"votos_blancos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_nulos","dimensiones":{"jurisdiccion":"ES-CD"}}&m={"indicador":"votos_validos","dimensiones":{"jurisdiccion":"ES-CD"}}&nivel=provincia&t=2023-07-23
+GET /api/geom?ambito=id:281531&nivel=1
+GET /api/geom?ambito=id:281531&nivel=2
+GET /api/geom?nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## enlace frío · ?n=pais
+# estado inicial (sin dato, vista pendiente) + punto único, mapa e Inspector; luego la URL
+[más Inspector]
+GET /api/geom?nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## enlace frío · ?n=pais&sel=id:281531
+# estado inicial (sin dato, vista pendiente) + punto único, mapa e Inspector; luego la URL
+[más Inspector]
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"epa_tasa_paro"}&nivel=pais
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}}&nivel=pais
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"ppa","moneda":"int$","normalizacion":"per_capita","precios":"corrientes"}}&nivel=pais
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"pib","dimensiones":{"conversion":"ppa","moneda":"int$","normalizacion":"total","precios":"corrientes"}}&nivel=pais
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"pib"}&nivel=pais
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion","dimensiones":{"normalizacion":"por_km2"}}&nivel=pais
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"poblacion"}&nivel=pais
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"renta"}&nivel=pais
+GET /api/datos?ambito=mundo:WLD&cartografia=geoboundaries_cgaz&completar=1&m={"indicador":"superficie"}&nivel=pais
+GET /api/geom?nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1
+
+## enlace frío · ?n=subregion
+# estado inicial (sin dato, vista pendiente) + punto único, mapa e Inspector; luego la URL
+[más Inspector]
+GET /api/geom?nivel=-1
+GET /api/geom?nivel=0
+GET /api/ubicaciones?campos=padre&nivel=0&propios=2
+GET /api/ubicaciones?nivel=-1

@@ -1,0 +1,59 @@
+# peticion	ind-poblacion-adm1-usa-entidad
+# ruta	/api/indicadores?dim={"normalizacion":"total"}&entidad=1&indicador=poblacion&nivel=adm1&pais=USA
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	{"dataset":null,"fuente":null,"indicador":"poblacion","licencia":{"clasificacion":"inferida","comercial":true,"copyleft":false,"derivable":true,"fuente":"bea_regional","redistribuible":true},"nivel":"adm1","periodo":"2025"}
+## items	51
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+ADM:130						{"codigo_dato":"US-MS","entidad_id":564122,"serieId":641210,"valor":2954160}
+ADM:131						{"codigo_dato":"US-NC","entidad_id":564370,"serieId":641212,"valor":11197968}
+ADM:133						{"codigo_dato":"US-OK","entidad_id":561436,"serieId":641221,"valor":4123288}
+ADM:134						{"codigo_dato":"US-VA","entidad_id":561523,"serieId":641230,"valor":8880107}
+ADM:138						{"codigo_dato":"US-WV","entidad_id":565164,"serieId":641234,"valor":1766147}
+ADM:139						{"codigo_dato":"US-LA","entidad_id":562579,"serieId":641203,"valor":4618189}
+ADM:140						{"codigo_dato":"US-MI","entidad_id":564121,"serieId":641207,"valor":10127884}
+ADM:141						{"codigo_dato":"US-MA","entidad_id":561554,"serieId":641204,"valor":7154084}
+ADM:142						{"codigo_dato":"US-ID","entidad_id":567357,"serieId":641198,"valor":2029733}
+ADM:143						{"codigo_dato":"US-FL","entidad_id":564194,"serieId":641194,"valor":23462518}
+ADM:144						{"codigo_dato":"US-NE","entidad_id":561111,"serieId":641214,"valor":2018006}
+ADM:145						{"codigo_dato":"US-WA","entidad_id":566121,"serieId":641232,"valor":8001020}
+ADM:146						{"codigo_dato":"US-NM","entidad_id":564714,"serieId":641217,"valor":2125498}
+ADM:149						{"codigo_dato":"US-SD","entidad_id":567346,"serieId":641226,"valor":935094}
+ADM:150						{"codigo_dato":"US-TX","entidad_id":563949,"serieId":641228,"valor":31709821}
+ADM:151						{"codigo_dato":"US-CA","entidad_id":568414,"serieId":641189,"valor":39355309}
+ADM:152						{"codigo_dato":"US-AL","entidad_id":567948,"serieId":641186,"valor":5193088}
+ADM:153						{"codigo_dato":"US-GA","entidad_id":568500,"serieId":641195,"valor":11302748}
+ADM:154						{"codigo_dato":"US-PA","entidad_id":568095,"serieId":641223,"valor":13059432}
+ADM:156						{"codigo_dato":"US-MO","entidad_id":564087,"serieId":641209,"valor":6270541}
+ADM:158						{"codigo_dato":"US-TN","entidad_id":566709,"serieId":641227,"valor":7315076}
+ADM:159						{"codigo_dato":"US-WY","entidad_id":563964,"serieId":641235,"valor":588753}
+ADM:160						{"codigo_dato":"US-NY","entidad_id":564389,"serieId":641219,"valor":20002427}
+ADM:163						{"codigo_dato":"US-NV","entidad_id":564563,"serieId":641218,"valor":3282188}
+ADM:169						{"codigo_dato":"US-IL","entidad_id":563816,"serieId":641199,"valor":12719141}
+ADM:175						{"codigo_dato":"US-VT","entidad_id":567354,"serieId":641231,"valor":644663}
+ADM:176						{"codigo_dato":"US-MT","entidad_id":563732,"serieId":641211,"valor":1144694}
+ADM:181						{"codigo_dato":"US-IA","entidad_id":562503,"serieId":641197,"valor":3238387}
+ADM:182						{"codigo_dato":"US-SC","entidad_id":565627,"serieId":641225,"valor":5570274}
+ADM:183						{"codigo_dato":"US-NH","entidad_id":566299,"serieId":641215,"valor":1415342}
+ADM:184						{"codigo_dato":"US-AZ","entidad_id":567032,"serieId":641188,"valor":7623818}
+ADM:185						{"codigo_dato":"US-DC","entidad_id":562033,"serieId":641192,"valor":693645}
+ADM:195						{"codigo_dato":"US-NJ","entidad_id":562603,"serieId":641216,"valor":9548215}
+ADM:196						{"codigo_dato":"US-MD","entidad_id":561150,"serieId":641205,"valor":6265347}
+ADM:197						{"codigo_dato":"US-ME","entidad_id":562044,"serieId":641206,"valor":1414874}
+ADM:198						{"codigo_dato":"US-HI","entidad_id":563041,"serieId":641196,"valor":1432820}
+ADM:199						{"codigo_dato":"US-DE","entidad_id":566817,"serieId":641193,"valor":1059952}
+ADM:204						{"codigo_dato":"US-RI","entidad_id":564973,"serieId":641224,"valor":1114521}
+ADM:210						{"codigo_dato":"US-KY","entidad_id":562300,"serieId":641202,"valor":4606864}
+ADM:211						{"codigo_dato":"US-OH","entidad_id":566392,"serieId":641220,"valor":11900510}
+ADM:212						{"codigo_dato":"US-WI","entidad_id":566652,"serieId":641233,"valor":5972787}
+ADM:213						{"codigo_dato":"US-OR","entidad_id":567729,"serieId":641222,"valor":4273586}
+ADM:216						{"codigo_dato":"US-ND","entidad_id":566327,"serieId":641213,"valor":799358}
+ADM:219						{"codigo_dato":"US-AR","entidad_id":562705,"serieId":641187,"valor":3114791}
+ADM:221						{"codigo_dato":"US-IN","entidad_id":565606,"serieId":641200,"valor":6973333}
+ADM:222						{"codigo_dato":"US-MN","entidad_id":567468,"serieId":641208,"valor":5830405}
+ADM:223						{"codigo_dato":"US-CT","entidad_id":563282,"serieId":641191,"valor":3688496}
+ADM:60						{"codigo_dato":"US-CO","entidad_id":565715,"serieId":641190,"valor":6012561}
+ADM:75						{"codigo_dato":"US-UT","entidad_id":561633,"serieId":641229,"valor":3538904}
+ADM:97						{"codigo_dato":"US-KS","entidad_id":566582,"serieId":641201,"valor":2977220}
+ADM:98						{"codigo_dato":"US-AK","entidad_id":564689,"serieId":641185,"valor":737270}

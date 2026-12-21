@@ -1,0 +1,9 @@
+# peticion	geom-efectiva-general-ccaa-07-sin-provincia-09
+# ruta	/api/geom/efectiva?simplify=0.01&sin=id:283101&ubicacion=id:283077
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"cartografia":{"conFecha":false,"id":"ign_es"},"tolerancia":0.01,"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+id:283077	Castilla y León		310	79900	-7.077,40.082,-1.775,43.238	{"@id":283077,"con":0,"efectiva":true,"profundidad":1,"sin":1}

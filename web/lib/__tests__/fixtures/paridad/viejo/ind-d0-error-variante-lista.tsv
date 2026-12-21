@@ -1,0 +1,8 @@
+# peticion	ind-d0-error-variante-lista
+# ruta	/api/indicadores?entidad=1&indicador=poblacion&nivel=pais&variante=["total"]
+# resumen	dato
+# estado	400
+# content-type	application/json
+# cache-control	
+# dato.error	"bad_request"
+# dato.issues	[{"message":"variante debe ser un objeto JSON con valores de texto"}]

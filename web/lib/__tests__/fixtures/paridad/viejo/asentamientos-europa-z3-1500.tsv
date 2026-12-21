@@ -1,0 +1,111 @@
+# peticion	asentamientos-europa-z3-1500
+# ruta	/api/asentamientos?bbox=-22.5,33.75,45,67.5&zoom=3&asOf=1500
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"meta":{"limite":4000,"truncado":false},"type":"FeatureCollection"}
+## features	101
+#= n_puntos	1
+#= area_km2	0
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+ine_entidad_poblacion:08019000101	Barcelona				2.177,41.382,2.177,41.382	sha1:16d11a4fff6a
+ine_entidad_poblacion:28079000101	Madrid				-3.692,40.419,-3.692,40.419	sha1:bc06be833e86
+ine_entidad_poblacion:29067000502	Málaga				-4.415,36.720,-4.415,36.720	sha1:67f0d1a870c1
+ine_entidad_poblacion:46250001401	Valencia				-0.377,39.470,-0.377,39.470	sha1:245db270fa8b
+ine_entidad_poblacion:50297001701	Zaragoza				-0.877,41.656,-0.877,41.656	sha1:477d31970569
+wikidata:Q1055	Hamburg				10.000,53.550,10.000,53.550	sha1:3904cb910203
+wikidata:Q1085	Praga				14.421,50.087,14.421,50.087	sha1:c2aaaf1c9f3e
+wikidata:Q11194	Sarajevo				18.413,43.856,18.413,43.856	sha1:d2b8b8568822
+wikidata:Q122803	Erzurum				41.276,39.910,41.276,39.910	sha1:586f4bade5d8
+wikidata:Q126148	Tánger				-5.804,35.769,-5.804,35.769	sha1:0162dd47dac4
+wikidata:Q1295	Dortmund				7.465,51.514,7.465,51.514	sha1:37dab37f9796
+wikidata:Q131301	Homs				36.717,34.733,36.717,34.733	sha1:dff2aa314bbf
+wikidata:Q133118	Edesa				38.792,37.158,38.792,37.158	sha1:c720cae3a88a
+wikidata:Q134291	Mersin				34.617,36.800,34.617,36.800	sha1:e80498411a19
+wikidata:Q1435	Zagreb				15.977,45.813,15.977,45.813	sha1:5d6b54f2a6cb
+wikidata:Q1449	Génova				8.934,44.407,8.934,44.407	sha1:fe7ddf269f63
+wikidata:Q1524	Atenas				23.728,37.984,23.728,37.984	sha1:d1936e617a61
+wikidata:Q157835	Zaporiyia				35.117,47.850,35.117,47.850	sha1:c48496fdec9b
+wikidata:Q16665897	Metrópoli de Lyon				4.835,45.767,4.835,45.767	sha1:daab4d957608
+wikidata:Q170967	Denizli				29.096,37.783,29.096,37.783	sha1:46b405124fe3
+wikidata:Q1715	Hanover				9.739,52.374,9.739,52.374	sha1:e6a9f4e81180
+wikidata:Q1718	Düsseldorf				6.777,51.226,6.777,51.226	sha1:fb1250c553bc
+wikidata:Q1726	Munich				11.575,48.138,11.575,48.138	sha1:5dc53aead584
+wikidata:Q1731	Dresde				13.767,51.083,13.767,51.083	sha1:e0f02a4cfc45
+wikidata:Q173310	Kirkuk				44.400,35.467,44.400,35.467	sha1:258ffb55a7aa
+wikidata:Q173545	Hama				36.750,35.135,36.750,35.135	sha1:fd075d1b9dfb
+wikidata:Q1741	Viena				16.372,48.208,16.372,48.208	sha1:baa91003fb51
+wikidata:Q1748	Copenhague				12.569,55.676,12.569,55.676	sha1:abfbc3ceb22e
+wikidata:Q1754	Estocolmo				18.069,59.329,18.069,59.329	sha1:eda46f644b73
+wikidata:Q1761	Dublín				-6.260,53.350,-6.260,53.350	sha1:fc02fe36482c
+wikidata:Q1770	Tallinn				24.745,59.437,24.745,59.437	sha1:b59880a93cb3
+wikidata:Q1773	Riga				24.107,56.947,24.107,56.947	sha1:6b113d3404c1
+wikidata:Q1780	Bratislava				17.107,48.148,17.107,48.148	sha1:4e610f87b18a
+wikidata:Q1794	Fráncfort del Meno				8.682,50.111,8.682,50.111	sha1:fe7203a0590d
+wikidata:Q1842	Luxembourg				6.130,49.611,6.130,49.611	sha1:282d07e545ee
+wikidata:Q1848	San Marino				12.448,43.932,12.448,43.932	sha1:709e82a08030
+wikidata:Q1863	Andorra la Vieja				1.522,42.507,1.522,42.507	sha1:0d2d722c938e
+wikidata:Q1953	Ereván				44.514,40.181,44.514,40.181	sha1:72e6d853b11b
+wikidata:Q200030	Latakia				35.778,35.520,35.778,35.520	sha1:89b1cc08c99e
+wikidata:Q2066	Essen				7.013,51.451,7.013,51.451	sha1:6aa36d30740d
+wikidata:Q2079	Leipzig				12.371,51.340,12.371,51.340	sha1:ced9a6a83c9e
+wikidata:Q2090	Núremberg				11.078,49.454,11.078,49.454	sha1:ff837062f52e
+wikidata:Q2100	Duisburg				6.761,51.432,6.761,51.432	sha1:3602dfbf0579
+wikidata:Q21197	Chisináu				28.835,47.023,28.835,47.023	sha1:1f6a47df58ef
+wikidata:Q216	Vilna				25.280,54.687,25.280,54.687	sha1:1eab8f096220
+wikidata:Q220	Roma				12.483,41.893,12.483,41.893	sha1:fea108c6149e
+wikidata:Q2256	Birmingham				-1.903,52.480,-1.903,52.480	sha1:87bed4558006
+wikidata:Q2280	Minsk				27.562,53.902,27.562,53.902	sha1:7a3d552e8cd8
+wikidata:Q239	Bruselas				4.352,50.847,4.352,50.847	sha1:9e9dbe3dd059
+wikidata:Q2423	Yaroslavl				39.893,57.626,39.893,57.626	sha1:2b292c132d08
+wikidata:Q24826	Liverpool				-2.992,53.407,-2.992,53.407	sha1:666a9e2c6114
+wikidata:Q24879	Bremen				8.807,53.076,8.807,53.076	sha1:8ceacb5a7aa9
+wikidata:Q25270	Pristina				21.167,42.667,21.167,42.667	sha1:63529bd5afa9
+wikidata:Q2634	Nápoles				14.249,40.836,14.249,40.836	sha1:fe7ddf269f63
+wikidata:Q2656	Palermo				13.361,38.116,13.361,38.116	sha1:f75b06bd2e45
+wikidata:Q268	Poznań				16.934,52.408,16.934,52.408	sha1:01ff378d5797
+wikidata:Q270	Warsaw				21.011,52.230,21.011,52.230	sha1:9d751785431c
+wikidata:Q2746	Pereyaslavl-Ryazansky				39.742,54.630,39.742,54.630	sha1:7237e2cf4a2a
+wikidata:Q31487	Cracovia				19.937,50.061,19.937,50.061	sha1:49830a26333a
+wikidata:Q34370	Róterdam				4.480,51.920,4.480,51.920	sha1:1b3468f077d4
+wikidata:Q3551	Rabat				-6.841,34.021,-6.841,34.021	sha1:df0162228e6d
+wikidata:Q3561	Argel				3.059,36.776,3.059,36.776	sha1:e1774a2621ed
+wikidata:Q3572	Túnez				10.180,36.801,10.180,36.801	sha1:0a623e57b173
+wikidata:Q3640	Ankara				32.839,39.936,32.839,39.936	sha1:9bd3d8ffa0e0
+wikidata:Q365	Colonia				6.958,50.942,6.958,50.942	sha1:ebe6b750ca40
+wikidata:Q36600	La Haya				4.310,52.080,4.310,52.080	sha1:cfb95bcd3f5c
+wikidata:Q3711	Belgrado				20.457,44.818,20.457,44.818	sha1:7f29a95e8aa3
+wikidata:Q3820	Beirut				35.513,33.887,35.513,33.887	sha1:266061e4494a
+wikidata:Q38545	Adana				35.325,36.986,35.325,36.986	sha1:46b405124fe3
+wikidata:Q39121	Leeds				-1.544,53.797,-1.544,53.797	sha1:bdeb942a7cd2
+wikidata:Q406	Estambul				28.960,41.010,28.960,41.010	sha1:cde1005b2b0e
+wikidata:Q40738	Bursa				29.081,40.191,29.081,40.191	sha1:3e0bae1b5ec6
+wikidata:Q4093	Glasgow				-4.250,55.861,-4.250,55.861	sha1:99ffe06ed7e7
+wikidata:Q41183	Alepo				37.160,36.200,37.160,36.200	sha1:ab91937de739
+wikidata:Q42448	Sheffield				-1.470,53.381,-1.470,53.381	sha1:cc323e5c2a95
+wikidata:Q437	Liubliana				14.506,46.051,14.506,46.051	sha1:d0b0811c4d54
+wikidata:Q45301	Trebisonda				39.722,41.005,39.722,41.005	sha1:0dce257d50a5
+wikidata:Q46852	Iași				27.589,47.162,27.589,47.162	sha1:57250ea2f2b8
+wikidata:Q472	Sofía				23.322,42.698,23.322,42.698	sha1:45286b051ad3
+wikidata:Q48338	Kayseri				35.487,38.722,35.487,38.722	sha1:9999a9183692
+wikidata:Q490	Milán				9.190,45.467,9.190,45.467	sha1:536b9b727162
+wikidata:Q495	Turín				7.676,45.079,7.676,45.079	sha1:21d34518e223
+wikidata:Q580	Łódź				19.467,51.750,19.467,51.750	sha1:71ff5fbf679a
+wikidata:Q585	Oslo				10.739,59.913,10.739,59.913	sha1:a7b4e4741cb3
+wikidata:Q597	Lisboa				-9.133,38.709,-9.133,38.709	sha1:52ca54f04766
+wikidata:Q64	Berlin				13.383,52.517,13.383,52.517	sha1:ce6167e150d1
+wikidata:Q6487	Antalya				30.696,36.908,30.696,36.908	sha1:38bc60a30d46
+wikidata:Q649	Moscú				37.617,55.751,37.617,55.751	sha1:25a237688033
+wikidata:Q70	Berna				7.447,46.948,7.447,46.948	sha1:8a4b2f130b04
+wikidata:Q727	Ámsterdam				4.883,52.367,4.883,52.367	sha1:77e02555903e
+wikidata:Q7880	Toulouse				1.443,43.604,1.443,43.604	sha1:7fb0d799c8d4
+wikidata:Q79857	Konya				32.492,37.873,32.492,37.873	sha1:c720cae3a88a
+wikidata:Q80985	Fez				-5.003,34.043,-5.003,34.043	sha1:671d7ff97ed5
+wikidata:Q83061	Van				43.417,38.502,43.417,38.502	sha1:afee88e05146
+wikidata:Q83317	Mosul				43.129,36.342,43.129,36.342	sha1:fc3117dbf7ce
+wikidata:Q83387	Diyarbakır				40.237,37.911,40.237,37.911	sha1:e6f515d06387
+wikidata:Q84	Londres				-0.128,51.507,-0.128,51.507	sha1:29a6cb43b53d
+wikidata:Q891	Nizhni Nóvgorod				44.008,56.327,44.008,56.327	sha1:e363e611b73c
+wikidata:Q90	París				2.352,48.857,2.352,48.857	sha1:0b18401608a8
+wikidata:Q93338	Gaziantep				37.379,37.063,37.379,37.063	sha1:c720cae3a88a
+wikidata:Q994	Tiflis				44.792,41.722,44.792,41.722	sha1:49ee27881236

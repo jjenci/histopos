@@ -1,0 +1,21 @@
+# peticion	ind-d0-poblacion-provincia-2021-dataset
+# ruta	/api/indicadores?completar=1&dataset=ine_datos_abiertos&dim={"normalizacion":"total"}&entidad=1&indicador=poblacion&nivel=provincia&periodo=2021&variante={"sexo":"total"}
+# resumen	dato
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# dato.dataset	"ine_datos_abiertos"
+# dato.fuente	null
+# dato.indicador	"poblacion"
+# dato.licencia	{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"ine_datos_abiertos","redistribuible":true}
+# dato.nivel	"provincia"
+# dato.periodo	"2021"
+# dato.resolucion.alternativas	[]
+# dato.resolucion.anio	2021
+# dato.resolucion.explicita	true
+# dato.resolucion.preferida	{"dataset":"ine_datos_abiertos","nombre":"INEbase y API datos abiertos","servible":true,"sourceId":"ine_datos_abiertos","vintage":"continuo"}
+# dato.resolucion.sinDato	true
+# dato.resolucion.sustitucion	null
+# dato.resolucion.usada	null
+## items	0
+clave	nombre	padre	n_puntos	area_km2	bbox	resto

@@ -1,0 +1,5767 @@
+{
+  "comentario": "Generado por lib/__tests__/vistasComparar.test.ts (vitest -u): las vistas que abre e2e/comparar.mjs en los dos builds.",
+  "ventana": {
+    "width": 1440,
+    "height": 900
+  },
+  "equivalenciasA": {
+    "ES": "281531"
+  },
+  "vistas": [
+    {
+      "id": "pais · null · poblacion total",
+      "url": "/?d=ind%3Apoblacion&dm=%7B%22normalizacion%22%3A%22total%22%7D&n=pais",
+      "origen": "dorado de URLs",
+      "identidad": "nombre"
+    },
+    {
+      "id": "pais · null · pib per cápita",
+      "url": "/?d=ind%3Apib&dm=%7B%22conversion%22%3A%22mercado%22%2C%22moneda%22%3A%22USD%22%2C%22normalizacion%22%3A%22per_capita%22%2C%22precios%22%3A%22corrientes%22%7D&n=pais",
+      "origen": "dorado de URLs",
+      "identidad": "nombre"
+    },
+    {
+      "id": "pais · natural_earth · poblacion total",
+      "url": "/?d=ind%3Apoblacion&dm=%7B%22normalizacion%22%3A%22total%22%7D&n=pais&fr=natural_earth",
+      "origen": "dorado de URLs",
+      "identidad": "nombre"
+    },
+    {
+      "id": "pais · natural_earth · pib per cápita",
+      "url": "/?d=ind%3Apib&dm=%7B%22conversion%22%3A%22mercado%22%2C%22moneda%22%3A%22USD%22%2C%22normalizacion%22%3A%22per_capita%22%2C%22precios%22%3A%22corrientes%22%7D&n=pais&fr=natural_earth",
+      "origen": "dorado de URLs",
+      "identidad": "nombre"
+    },
+    {
+      "id": "pais · openhistoricalmap 1900 · poblacion total",
+      "url": "/?d=ind%3Apoblacion&dm=%7B%22normalizacion%22%3A%22total%22%7D&n=pais&fr=openhistoricalmap&as=1900",
+      "origen": "dorado de URLs",
+      "identidad": "nombre"
+    },
+    {
+      "id": "pais · cliopatria 1500 · poblacion total",
+      "url": "/?d=ind%3Apoblacion&dm=%7B%22normalizacion%22%3A%22total%22%7D&n=pais&fr=cliopatria&as=1500",
+      "origen": "dorado de URLs",
+      "identidad": "nombre"
+    },
+    {
+      "id": "subregion · null · pib per cápita",
+      "url": "/?d=ind%3Apib&dm=%7B%22conversion%22%3A%22mercado%22%2C%22moneda%22%3A%22USD%22%2C%22normalizacion%22%3A%22per_capita%22%2C%22precios%22%3A%22corrientes%22%7D&n=subregion",
+      "origen": "dorado de URLs",
+      "identidad": "nombre"
+    },
+    {
+      "id": "nacion España · null · pib per cápita · autocompletar",
+      "url": "/?d=ind%3Apib&dm=%7B%22conversion%22%3A%22ninguna%22%2C%22moneda%22%3A%22EUR%22%2C%22normalizacion%22%3A%22per_capita%22%2C%22precios%22%3A%22corrientes%22%7D&n=nacion",
+      "origen": "dorado de URLs"
+    },
+    {
+      "id": "nacion España · null · pib per cápita · sin autocompletar",
+      "url": "/?d=ind%3Apib&dm=%7B%22conversion%22%3A%22ninguna%22%2C%22moneda%22%3A%22EUR%22%2C%22normalizacion%22%3A%22per_capita%22%2C%22precios%22%3A%22corrientes%22%7D&n=nacion&ac=0",
+      "origen": "dorado de URLs"
+    },
+    {
+      "id": "ccaa España · null · pib per cápita · autocompletar",
+      "url": "/?d=ind%3Apib&dm=%7B%22conversion%22%3A%22ninguna%22%2C%22moneda%22%3A%22EUR%22%2C%22normalizacion%22%3A%22per_capita%22%2C%22precios%22%3A%22corrientes%22%7D&n=ccaa",
+      "origen": "dorado de URLs",
+      "identidad": "nombre"
+    },
+    {
+      "id": "ccaa España · null · pib per cápita · sin autocompletar",
+      "url": "/?d=ind%3Apib&dm=%7B%22conversion%22%3A%22ninguna%22%2C%22moneda%22%3A%22EUR%22%2C%22normalizacion%22%3A%22per_capita%22%2C%22precios%22%3A%22corrientes%22%7D&n=ccaa&ac=0",
+      "origen": "dorado de URLs",
+      "identidad": "nombre"
+    },
+    {
+      "id": "provincia España · null · poblacion total",
+      "url": "/?d=ind%3Apoblacion&dm=%7B%22normalizacion%22%3A%22total%22%7D&n=provincia",
+      "origen": "dorado de URLs"
+    },
+    {
+      "id": "provincia España · null · deuda_pde_pib",
+      "url": "/?d=ind%3Adeuda_pde_pib&n=provincia",
+      "origen": "dorado de URLs"
+    },
+    {
+      "id": "municipio provincia 09 · null · poblacion total",
+      "url": "/?d=ind%3Apoblacion&dm=%7B%22normalizacion%22%3A%22total%22%7D&n=municipio&a=provincia%3Aid%3A283101",
+      "origen": "dorado de URLs"
+    },
+    {
+      "id": "seccion municipio 09059 · null · renta",
+      "url": "/?d=ind%3Arenta&n=seccion&a=provincia%3Aid%3A283101%2Fmunicipio%3Aid%3A283955",
+      "origen": "dorado de URLs"
+    },
+    {
+      "id": "1 FRA · null · pib per cápita",
+      "url": "/?d=ind%3Apib&dm=%7B%22conversion%22%3A%22mercado%22%2C%22moneda%22%3A%22USD%22%2C%22normalizacion%22%3A%22per_capita%22%2C%22precios%22%3A%22corrientes%22%7D&n=1&a=pais%3Aid%3A281571",
+      "origen": "dorado de URLs",
+      "identidad": "nombre"
+    },
+    {
+      "id": "1 FRA · natural_earth · pib per cápita",
+      "url": "/?d=ind%3Apib&dm=%7B%22conversion%22%3A%22mercado%22%2C%22moneda%22%3A%22USD%22%2C%22normalizacion%22%3A%22per_capita%22%2C%22precios%22%3A%22corrientes%22%7D&n=1&a=pais%3Aid%3A281571&fr=natural_earth",
+      "origen": "dorado de URLs",
+      "identidad": "nombre"
+    },
+    {
+      "id": "2 id:566721 · null · poblacion total",
+      "url": "/?d=ind%3Apoblacion&dm=%7B%22normalizacion%22%3A%22total%22%7D&n=2&a=pais%3Aid%3A281571%2F1%3Aid%3A566721",
+      "origen": "dorado de URLs",
+      "identidad": "nombre"
+    },
+    {
+      "id": "circunscripcion DEU Bundestag · null · poblacion total",
+      "url": "/?d=ind%3Apoblacion&dm=%7B%22normalizacion%22%3A%22total%22%7D&el=de-bundestag-2025-02-23&n=circunscripcion&a=pais%3Aid%3A281570",
+      "origen": "dorado de URLs",
+      "identidad": "nombre"
+    },
+    {
+      "id": "seccion municipio 09059 · null · sin métrica",
+      "url": "/?d=resultado&n=seccion&a=provincia%3Aid%3A283101%2Fmunicipio%3Aid%3A283955&l=politico",
+      "origen": "dorado de URLs"
+    },
+    {
+      "id": "1 FRA · null · sin métrica",
+      "url": "/?d=resultado&n=1&a=pais%3Aid%3A281571&l=politico",
+      "origen": "dorado de URLs",
+      "identidad": "nombre"
+    },
+    {
+      "id": "pais · null · pib per cápita · periodo 2020 · edición fijada",
+      "url": "/?d=ind%3Apib&dm=%7B%22conversion%22%3A%22mercado%22%2C%22moneda%22%3A%22USD%22%2C%22normalizacion%22%3A%22per_capita%22%2C%22precios%22%3A%22corrientes%22%7D&t=2020&fx=imf_weo_2026_10&n=pais",
+      "origen": "dorado de URLs",
+      "identidad": "nombre"
+    },
+    {
+      "id": "provincia España · null · poblacion total · periodo 2021 · dataset y variante",
+      "url": "/?d=ind%3Apoblacion&var=%7B%22sexo%22%3A%22total%22%7D&dm=%7B%22normalizacion%22%3A%22total%22%7D&t=2021&ds=ine_datos_abiertos&n=provincia",
+      "origen": "dorado de URLs"
+    },
+    {
+      "id": "aterrizaje · pais · sin dato · politico",
+      "url": "/?n=pais",
+      "origen": "dorado de URLs",
+      "identidad": "nombre"
+    },
+    {
+      "id": "sin dato · provincias de toda España · politico",
+      "url": "/?n=provincia",
+      "origen": "dorado de URLs"
+    },
+    {
+      "id": "sin dato · comunidades · politico",
+      "url": "/?n=ccaa",
+      "origen": "dorado de URLs",
+      "identidad": "nombre"
+    },
+    {
+      "id": "enlace frío · ?d=resultado&n=provincia",
+      "url": "/?d=resultado&n=provincia",
+      "origen": "enlace frío"
+    },
+    {
+      "id": "enlace frío · ?n=pais",
+      "url": "/?n=pais",
+      "origen": "enlace frío",
+      "identidad": "nombre"
+    },
+    {
+      "id": "enlace frío · ?n=pais&sel=id:281531",
+      "url": "/?n=pais&sel=id:281531",
+      "origen": "enlace frío",
+      "identidad": "nombre"
+    },
+    {
+      "id": "enlace frío · ?n=subregion",
+      "url": "/?n=subregion",
+      "origen": "enlace frío",
+      "identidad": "nombre"
+    },
+    {
+      "id": "zoom 1 · provincias de España, alejado",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Minus"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "zoom 2 · provincias de España, +3",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zoom 3 · provincias de España, +4",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zoom 4 · provincias de España, +3 y al norte",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "Equal",
+            "Equal",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zoom 5 · provincias de España, +6",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inspector · Madrid, población por provincias",
+      "url": "/?d=ind:poblacion&n=provincia&sel=id:283130",
+      "origen": "navegador"
+    },
+    {
+      "id": "inspector · Burgos, población por provincias de Castilla y León",
+      "url": "/?d=ind:poblacion&n=provincia&a=ccaa:id:283077&sel=id:283101",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "tabla · renta por provincias",
+      "url": "/?d=ind:renta&n=provincia&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      }
+    },
+    {
+      "id": "ver por · provincias de España",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "granularidad"
+        }
+      ]
+    },
+    {
+      "id": "ver por · regiones de Francia",
+      "url": "/?n=1&a=pais:id:281571",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "granularidad"
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "divisiones · departamentos de Bretaña",
+      "url": "/?d=ind:poblacion&n=2&a=pais:id:281571/1:id:564216",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "divisiones · distritos de Analamanga",
+      "url": "/?n=2&a=pais:id:281419/1:id:566324",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "divisiones · comunas de Ambohidratrimo",
+      "url": "/?n=3&a=pais:id:281419/1:id:566324/2:id:593855",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "divisiones · fokontany de Mahitsy",
+      "url": "/?n=4&a=pais:id:281419/1:id:566324/2:id:593855/3:id:681172",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "divisiones · aldeas de Medipalli (India)",
+      "url": "/?n=5&a=pais:id:281498/1:id:564154/2:id:587425/3:id:668327/4:id:753325",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "divisiones · Francia con Bretaña y Finistère desplegados",
+      "url": "/?n=1&a=pais:id:281571&ex=id:564216,2:id:583897",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "divisiones · el mundo con Francia y Bretaña desplegadas",
+      "url": "/?n=pais&ex=id:281571,1:id:564216",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "divisiones · comunas de Francia (nivel 5, por padres)",
+      "url": "/?n=5&a=pais:id:281571",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "divisiones · regiones de Francia, +2",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281571",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "divisiones · departamentos de Bretaña, +4 al oeste",
+      "url": "/?d=ind:poblacion&n=2&a=pais:id:281571/1:id:564216",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal",
+            "ArrowLeft",
+            "ArrowLeft",
+            "ArrowLeft"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "divisiones · inspector de Île-de-France",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281571&sel=id:564274",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "divisiones · ADM3 de la India",
+      "url": "/?n=3&a=pais:id:281498",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "divisiones · ADM4 de la India",
+      "url": "/?n=4&a=pais:id:281498",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "divisiones · aldeas de la India (nivel 5, por el encuadre)",
+      "url": "/?n=5&a=pais:id:281498",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "divisiones · aldeas de la India, +6 (las de la pantalla)",
+      "url": "/?n=5&a=pais:id:281498",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "divisiones · estados de EE. UU., población",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281473",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "divisiones · estados de EE. UU. en Natural Earth, población",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281473&fr=natural_earth",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "divisiones · inspector de California, población",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281473&sel=id:568414",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "divisiones · departamentos de Francia en Natural Earth",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281571&fr=natural_earth",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "ver por · Alemania",
+      "url": "/?n=1&a=pais:id:281570",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "granularidad"
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "países · España seleccionada en el mundo",
+      "url": "/?d=ind:poblacion&n=pais&sel=id:281531",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "países · España desplegada en sus comunidades",
+      "url": "/?d=ind:poblacion&n=pais&ex=id:281531",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "países · dentro de España, sus comunidades",
+      "url": "/?d=ind:poblacion&n=ccaa&a=pais:id:281531",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "países · Francia desplegada desde el mundo",
+      "url": "/?d=ind:poblacion&n=pais&ex=id:281571",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "países · EE. UU. desplegado desde el mundo",
+      "url": "/?d=ind:poblacion&n=pais&ex=id:281473",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "países · inspector de Francia",
+      "url": "/?d=ind:poblacion&n=pais&sel=id:281571",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "países · tabla por países",
+      "url": "/?d=ind:poblacion&n=pais&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      },
+      "identidad": "nombre"
+    },
+    {
+      "id": "países · Europa Meridional agrupada",
+      "url": "/?d=ind:poblacion&n=pais&co=id:281387",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "histórico · OHM 1900 con España seleccionada",
+      "url": "/?d=ind:poblacion&n=pais&fr=openhistoricalmap&as=1900&sel=id:281531",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "histórico · OHM 1600 con el fondo",
+      "url": "/?n=pais&fr=openhistoricalmap&as=1600",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "histórico · OHM 1800 con el fondo",
+      "url": "/?d=ind:poblacion&n=pais&fr=openhistoricalmap&as=1800",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "histórico · OHM 1900 con la Guayana británica seleccionada",
+      "url": "/?n=pais&fr=openhistoricalmap&as=1900&sel=id:282508",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "histórico · Cliopatria 1500 con Ayutthaya seleccionada",
+      "url": "/?n=pais&fr=cliopatria&as=1500&sel=cliopatria%3AAyutthaya%20Kingdom",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "explorador · el enlace al mapa de Finistère",
+      "url": "/?n=2&a=pais%3Aid%3A281571%2F1%3Aid%3A564216&sel=id%3A583897",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "subregiones · el mundo por subregiones, población",
+      "url": "/?d=ind:poblacion&n=subregion",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "subregiones · el mundo por subregiones, sin dato",
+      "url": "/?n=subregion",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "subregiones · en inglés",
+      "url": "/en?d=ind:poblacion&n=subregion",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "subregiones · en inglés, Europa Meridional agrupada",
+      "url": "/en?d=ind:poblacion&n=pais&co=id:281387",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "subregiones · dentro de Europa Meridional",
+      "url": "/?d=ind:poblacion&n=pais&a=subregion:id:281387",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "subregiones · en inglés, dentro de Europa Meridional",
+      "url": "/en?d=ind:poblacion&n=pais&a=subregion:id:281387",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "subregiones · inspector de Europa Meridional",
+      "url": "/?d=ind:poblacion&n=subregion&sel=AGG:subregion:id:281387",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "subregiones · inspector de Europa Meridional agrupada",
+      "url": "/?d=ind:poblacion&n=pais&co=id:281387&sel=AGG:subregion:id:281387",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "subregiones · tabla por subregiones",
+      "url": "/?d=ind:poblacion&n=subregion&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      },
+      "identidad": "nombre"
+    },
+    {
+      "id": "escenario · Portugal a Europa Occidental, por subregiones",
+      "url": "/?d=ind:poblacion&n=subregion",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c4-prt\",\"hijo\":{\"nivel\":\"pais\",\"codigo\":\"id:281539\"},\"padre\":{\"nivel\":\"subregion\",\"codigo\":\"id:281390\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "escenario · Portugal a Europa Occidental, las dos agrupadas",
+      "url": "/?d=ind:poblacion&n=pais&co=id:281390,id:281387",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c4-prt\",\"hijo\":{\"nivel\":\"pais\",\"codigo\":\"id:281539\"},\"padre\":{\"nivel\":\"subregion\",\"codigo\":\"id:281390\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "escenario · Portugal a Europa Occidental, dentro de ella",
+      "url": "/?d=ind:poblacion&n=pais&a=subregion:id:281390",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c4-prt\",\"hijo\":{\"nivel\":\"pais\",\"codigo\":\"id:281539\"},\"padre\":{\"nivel\":\"subregion\",\"codigo\":\"id:281390\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "escenario · Portugal a Europa Occidental, tabla por subregiones",
+      "url": "/?d=ind:poblacion&n=subregion&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      },
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c4-prt\",\"hijo\":{\"nivel\":\"pais\",\"codigo\":\"id:281539\"},\"padre\":{\"nivel\":\"subregion\",\"codigo\":\"id:281390\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "escenario · Portugal a Europa Occidental, inspector",
+      "url": "/?d=ind:poblacion&n=subregion&sel=AGG:subregion:id:281390",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c4-prt\",\"hijo\":{\"nivel\":\"pais\",\"codigo\":\"id:281539\"},\"padre\":{\"nivel\":\"subregion\",\"codigo\":\"id:281390\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "comunidades · población (suma)",
+      "url": "/?d=ind:poblacion&n=ccaa",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "comunidades · renta per cápita (ponderada)",
+      "url": "/?d=ind:renta&n=ccaa",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "comunidades · paro registrado (por provincia, completado)",
+      "url": "/?d=ind:paro_registrado&n=ccaa",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "comunidades · resultado electoral",
+      "url": "/?d=resultado&n=ccaa",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "comunidades · tabla por comunidades",
+      "url": "/?d=ind:poblacion&n=ccaa&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      },
+      "identidad": "nombre"
+    },
+    {
+      "id": "comunidades · inspector de Castilla y León",
+      "url": "/?d=ind:poblacion&n=ccaa&sel=id:283077",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "comunidades · en inglés",
+      "url": "/en?d=ind:poblacion&n=ccaa",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "comunidades · Castilla y León desplegada",
+      "url": "/?d=ind:poblacion&n=ccaa&ex=id:283077",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "comunidades · agrupada entre provincias",
+      "url": "/?d=ind:poblacion&n=provincia&co=id:283077",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "comunidades · inspector de una agrupada",
+      "url": "/?d=ind:poblacion&n=provincia&co=id:283077&sel=AGG:ccaa:id:283077",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "comunidades · municipios de La Rioja",
+      "url": "/?d=ind:poblacion&n=municipio&a=ccaa:id:283088",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "escenario · Burgos a La Rioja, por comunidades",
+      "url": "/?d=ind:poblacion&n=ccaa",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-burgos\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283088\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "escenario · Burgos a La Rioja, por provincias",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-burgos\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283088\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "escenario · Burgos a La Rioja, tabla por comunidades",
+      "url": "/?d=ind:poblacion&n=ccaa&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      },
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-burgos\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283088\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "escenario · Burgos a La Rioja, inspector de La Rioja",
+      "url": "/?d=ind:poblacion&n=ccaa&sel=id:283088",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-burgos\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283088\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "escenario · Burgos a La Rioja, resultado electoral por comunidades",
+      "url": "/?d=resultado&n=ccaa",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-burgos\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283088\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "escenario · León independiente, por comunidades",
+      "url": "/?d=ind:poblacion&n=ccaa",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-leon\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283121\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c5a-leon\"}}],\"virtuales\":[{\"id\":\"c5a-leon\",\"nivel\":\"ccaa\",\"label\":\"León\",\"color\":\"#7a5195\",\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281531\"}}]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "escenario · León independiente, por provincias",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-leon\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283121\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c5a-leon\"}}],\"virtuales\":[{\"id\":\"c5a-leon\",\"nivel\":\"ccaa\",\"label\":\"León\",\"color\":\"#7a5195\",\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281531\"}}]},\"version\":10}"
+    },
+    {
+      "id": "escenario · León independiente, inspector",
+      "url": "/?d=ind:poblacion&n=ccaa&sel=VIR:c5a-leon",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-leon\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283121\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c5a-leon\"}}],\"virtuales\":[{\"id\":\"c5a-leon\",\"nivel\":\"ccaa\",\"label\":\"León\",\"color\":\"#7a5195\",\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281531\"}}]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "escenario · un país virtual de tres comunidades, el mundo",
+      "url": "/?d=ind:poblacion&n=pais",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-pc-09\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283089\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}},{\"id\":\"c5a-pc-10\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283091\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}},{\"id\":\"c5a-pc-04\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283086\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}}],\"virtuales\":[{\"id\":\"c5a-pc\",\"nivel\":\"pais\",\"label\":\"Països Catalans\",\"color\":\"#ef5675\",\"padre\":{\"nivel\":\"subregion\",\"codigo\":\"id:281387\"}}]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "escenario · un país virtual de tres comunidades, por comunidades",
+      "url": "/?d=ind:poblacion&n=ccaa",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-pc-09\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283089\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}},{\"id\":\"c5a-pc-10\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283091\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}},{\"id\":\"c5a-pc-04\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283086\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}}],\"virtuales\":[{\"id\":\"c5a-pc\",\"nivel\":\"pais\",\"label\":\"Països Catalans\",\"color\":\"#ef5675\",\"padre\":{\"nivel\":\"subregion\",\"codigo\":\"id:281387\"}}]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "hecho cuando · Francia por su código, CGAZ, nivel 1",
+      "url": "/?a=iso_3166_1_alpha3:FRA&fr=geoboundaries_cgaz&n=1",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "hecho cuando · España por su clave, nivel 1",
+      "url": "/?a=id:281531&n=1",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "enlace · Castilla y León por su clave, nivel 2",
+      "url": "/?d=ind:poblacion&a=id:283077&n=2",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "enlace · Castilla y León por su clave, nivel 3",
+      "url": "/?d=ind:poblacion&a=id:283077&n=3",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · resultado por comunidades, generales 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=ccaa",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · resultado por comunidades, generales 2019-11",
+      "url": "/?d=resultado&el=generales-2019-11-10&n=ccaa",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · tabla del resultado por comunidades, generales 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=ccaa&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      },
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · tabla del resultado por comunidades, generales 2019-11",
+      "url": "/?d=resultado&el=generales-2019-11-10&n=ccaa&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      },
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · inspector de Castilla y León, resultado 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=ccaa&sel=id:283077",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · inspector de Andalucía, resultado 2019-11",
+      "url": "/?d=resultado&el=generales-2019-11-10&n=ccaa&sel=id:283082",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · simulación abierta por comunidades (Sainte-Laguë)",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=ccaa&sel=id:283077",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "elegir": {
+            "nombre": "Método",
+            "valor": "sainte_lague"
+          }
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · simulación abierta por comunidades, 2019-11 (Sainte-Laguë)",
+      "url": "/?d=resultado&el=generales-2019-11-10&n=ccaa&sel=id:283082",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "elegir": {
+            "nombre": "Método",
+            "valor": "sainte_lague"
+          }
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · escenario · Burgos a La Rioja, tabla del resultado por comunidades",
+      "url": "/?d=resultado&n=ccaa&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      },
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-burgos\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283088\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · escenario · Burgos a La Rioja, inspector de La Rioja con el resultado",
+      "url": "/?d=resultado&n=ccaa&sel=id:283088",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-burgos\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283088\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · escenario · Burgos a La Rioja, simulación abierta por comunidades",
+      "url": "/?d=resultado&n=ccaa&sel=id:283088",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "elegir": {
+            "nombre": "Método",
+            "valor": "sainte_lague"
+          }
+        }
+      ],
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-burgos\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283088\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · escenario · León independiente, resultado por comunidades",
+      "url": "/?d=resultado&n=ccaa",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-leon\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283121\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c5a-leon\"}}],\"virtuales\":[{\"id\":\"c5a-leon\",\"nivel\":\"ccaa\",\"label\":\"León\",\"color\":\"#7a5195\",\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281531\"}}]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · escenario · León independiente, tabla del resultado por comunidades",
+      "url": "/?d=resultado&n=ccaa&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      },
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-leon\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283121\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c5a-leon\"}}],\"virtuales\":[{\"id\":\"c5a-leon\",\"nivel\":\"ccaa\",\"label\":\"León\",\"color\":\"#7a5195\",\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281531\"}}]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · escenario · León independiente, inspector con el resultado",
+      "url": "/?d=resultado&n=ccaa&sel=VIR:c5a-leon",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-leon\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283121\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c5a-leon\"}}],\"virtuales\":[{\"id\":\"c5a-leon\",\"nivel\":\"ccaa\",\"label\":\"León\",\"color\":\"#7a5195\",\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281531\"}}]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · escenario · un país virtual de tres comunidades, resultado por comunidades",
+      "url": "/?d=resultado&n=ccaa",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-pc-09\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283089\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}},{\"id\":\"c5a-pc-10\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283091\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}},{\"id\":\"c5a-pc-04\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283086\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}}],\"virtuales\":[{\"id\":\"c5a-pc\",\"nivel\":\"pais\",\"label\":\"Països Catalans\",\"color\":\"#ef5675\",\"padre\":{\"nivel\":\"subregion\",\"codigo\":\"id:281387\"}}]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · escenario · un país virtual de tres comunidades, tabla del resultado",
+      "url": "/?d=resultado&n=ccaa&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      },
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-pc-09\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283089\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}},{\"id\":\"c5a-pc-10\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283091\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}},{\"id\":\"c5a-pc-04\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283086\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}}],\"virtuales\":[{\"id\":\"c5a-pc\",\"nivel\":\"pais\",\"label\":\"Països Catalans\",\"color\":\"#ef5675\",\"padre\":{\"nivel\":\"subregion\",\"codigo\":\"id:281387\"}}]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · escenario · un país virtual de tres comunidades, el mundo con el resultado",
+      "url": "/?d=resultado&n=pais",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-pc-09\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283089\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}},{\"id\":\"c5a-pc-10\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283091\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}},{\"id\":\"c5a-pc-04\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283086\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}}],\"virtuales\":[{\"id\":\"c5a-pc\",\"nivel\":\"pais\",\"label\":\"Països Catalans\",\"color\":\"#ef5675\",\"padre\":{\"nivel\":\"subregion\",\"codigo\":\"id:281387\"}}]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · comunidad agrupada entre provincias, resultado",
+      "url": "/?d=resultado&n=provincia&co=id:283077&sel=AGG:ccaa:id:283077",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · España desplegada en sus comunidades, resultado",
+      "url": "/?d=resultado&n=pais&ex=id:281531",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · provincias de Castilla y León, resultado",
+      "url": "/?d=resultado&n=provincia&a=ccaa:id:283077",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · en inglés, resultado por comunidades",
+      "url": "/en?d=resultado&n=ccaa",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · en inglés, tabla del resultado por comunidades",
+      "url": "/en?d=resultado&n=ccaa&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      },
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · en inglés, inspector de Castilla y León",
+      "url": "/en?d=ind:poblacion&n=ccaa&sel=id:283077",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C5b · en inglés, provincias de Castilla y León",
+      "url": "/en?d=ind:poblacion&n=provincia&a=ccaa:id:283077",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C6a · provincias · PIB per cápita en euros (ponderado)",
+      "url": "/?d=ind:pib&dm=%7B%22conversion%22%3A%22ninguna%22%2C%22moneda%22%3A%22EUR%22%2C%22normalizacion%22%3A%22per_capita%22%2C%22precios%22%3A%22corrientes%22%7D&n=provincia",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6a · provincias · renta per cápita (completada)",
+      "url": "/?d=ind:renta&dm=%7B%22normalizacion%22%3A%22per_capita%22%7D&n=provincia",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6a · provincias · paro registrado",
+      "url": "/?d=ind:paro_registrado&n=provincia",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6a · resultado por provincias, generales 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6a · resultado por provincias, generales 2019-11",
+      "url": "/?d=resultado&el=generales-2019-11-10&n=provincia",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6a · tabla del resultado por provincias, generales 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      }
+    },
+    {
+      "id": "C6a · tabla del resultado por provincias, generales 2019-11",
+      "url": "/?d=resultado&el=generales-2019-11-10&n=provincia&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      }
+    },
+    {
+      "id": "C6a · inspector de Burgos, resultado 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia&sel=id:283101",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6a · inspector de Madrid, resultado 2019-11",
+      "url": "/?d=resultado&el=generales-2019-11-10&n=provincia&sel=id:283130",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6a · simulación abierta por provincias (Sainte-Laguë)",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia&sel=id:283130",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "elegir": {
+            "nombre": "Método",
+            "valor": "sainte_lague"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C6a · tabla de población por provincias",
+      "url": "/?d=ind:poblacion&n=provincia&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      }
+    },
+    {
+      "id": "C6a · dos fuentes por provincias, tabla",
+      "url": "/?d=ind:poblacion&n=provincia&t=2021&ds=eurostat_dissemination&fs=d:ine_datos_abiertos&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      }
+    },
+    {
+      "id": "C6a · dos fuentes por comunidades, tabla",
+      "url": "/?d=ind:poblacion&n=ccaa&t=2021&ds=eurostat_dissemination&fs=d:ine_datos_abiertos&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      },
+      "identidad": "nombre"
+    },
+    {
+      "id": "C6a · inspector de Burgos, población",
+      "url": "/?d=ind:poblacion&n=provincia&sel=id:283101",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6a · drill de Andalucía a provincias, población",
+      "url": "/?d=ind:poblacion&n=provincia&a=ccaa:id:283082",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C6a · drill de Andalucía a provincias, resultado",
+      "url": "/?d=resultado&n=provincia&a=ccaa:id:283082",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C6a · en inglés, provincias",
+      "url": "/en?d=ind:poblacion&n=provincia",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6a · en inglés, resultado por provincias",
+      "url": "/en?d=resultado&n=provincia",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6a · en inglés, inspector de Burgos",
+      "url": "/en?d=ind:poblacion&n=provincia&sel=id:283101",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6a · escenario · Burgos a La Rioja, resultado por provincias",
+      "url": "/?d=resultado&n=provincia",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-burgos\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283088\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C6a · escenario · Burgos a La Rioja, inspector de Burgos",
+      "url": "/?d=ind:poblacion&n=provincia&sel=id:283101",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-burgos\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283088\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C6a · escenario · Burgos a La Rioja, tabla por provincias",
+      "url": "/?d=ind:poblacion&n=provincia&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      },
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-burgos\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283088\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C6a · escenario · León independiente, resultado por provincias",
+      "url": "/?d=resultado&n=provincia",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-leon\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283121\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c5a-leon\"}}],\"virtuales\":[{\"id\":\"c5a-leon\",\"nivel\":\"ccaa\",\"label\":\"León\",\"color\":\"#7a5195\",\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281531\"}}]},\"version\":10}"
+    },
+    {
+      "id": "C6a · escenario · León independiente, inspector de León",
+      "url": "/?d=ind:poblacion&n=provincia&sel=id:283121",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-leon\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283121\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c5a-leon\"}}],\"virtuales\":[{\"id\":\"c5a-leon\",\"nivel\":\"ccaa\",\"label\":\"León\",\"color\":\"#7a5195\",\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281531\"}}]},\"version\":10}"
+    },
+    {
+      "id": "C6a · escenario · virtual de provincias, por provincias",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6a-ebro-09\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c6a-ebro\"}},{\"id\":\"c6a-ebro-26\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283124\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c6a-ebro\"}},{\"id\":\"c6a-ebro-42\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283135\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c6a-ebro\"}}],\"virtuales\":[{\"id\":\"c6a-ebro\",\"nivel\":\"ccaa\",\"label\":\"Alto Ebro\",\"color\":\"#2f4b7c\",\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281531\"}}]},\"version\":10}"
+    },
+    {
+      "id": "C6a · escenario · virtual de provincias, por comunidades",
+      "url": "/?d=ind:poblacion&n=ccaa",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6a-ebro-09\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c6a-ebro\"}},{\"id\":\"c6a-ebro-26\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283124\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c6a-ebro\"}},{\"id\":\"c6a-ebro-42\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283135\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c6a-ebro\"}}],\"virtuales\":[{\"id\":\"c6a-ebro\",\"nivel\":\"ccaa\",\"label\":\"Alto Ebro\",\"color\":\"#2f4b7c\",\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281531\"}}]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C6a · escenario · virtual de provincias, resultado por comunidades",
+      "url": "/?d=resultado&n=ccaa",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6a-ebro-09\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c6a-ebro\"}},{\"id\":\"c6a-ebro-26\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283124\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c6a-ebro\"}},{\"id\":\"c6a-ebro-42\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283135\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c6a-ebro\"}}],\"virtuales\":[{\"id\":\"c6a-ebro\",\"nivel\":\"ccaa\",\"label\":\"Alto Ebro\",\"color\":\"#2f4b7c\",\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281531\"}}]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C6a · escenario · virtual de provincias, inspector",
+      "url": "/?d=ind:poblacion&n=ccaa&sel=VIR:c6a-ebro",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6a-ebro-09\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c6a-ebro\"}},{\"id\":\"c6a-ebro-26\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283124\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c6a-ebro\"}},{\"id\":\"c6a-ebro-42\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283135\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c6a-ebro\"}}],\"virtuales\":[{\"id\":\"c6a-ebro\",\"nivel\":\"ccaa\",\"label\":\"Alto Ebro\",\"color\":\"#2f4b7c\",\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281531\"}}]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C6a · escenario · virtual de provincias, tabla por comunidades",
+      "url": "/?d=ind:poblacion&n=ccaa&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      },
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6a-ebro-09\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c6a-ebro\"}},{\"id\":\"c6a-ebro-26\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283124\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c6a-ebro\"}},{\"id\":\"c6a-ebro-42\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283135\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c6a-ebro\"}}],\"virtuales\":[{\"id\":\"c6a-ebro\",\"nivel\":\"ccaa\",\"label\":\"Alto Ebro\",\"color\":\"#2f4b7c\",\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281531\"}}]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C6a · escenario · fusión de dos provincias, por provincias",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[],\"virtuales\":[],\"fusiones\":[{\"id\":\"c6a-fus\",\"label\":\"Burgos y Palencia\",\"color\":\"#d45087\",\"nivel\":\"provincia\",\"codigos\":[\"id:283101\",\"id:283139\"]}]},\"version\":10}"
+    },
+    {
+      "id": "C6a · escenario · fusión de dos provincias, resultado",
+      "url": "/?d=resultado&n=provincia",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[],\"virtuales\":[],\"fusiones\":[{\"id\":\"c6a-fus\",\"label\":\"Burgos y Palencia\",\"color\":\"#d45087\",\"nivel\":\"provincia\",\"codigos\":[\"id:283101\",\"id:283139\"]}]},\"version\":10}"
+    },
+    {
+      "id": "C6a · escenario · fusión de dos provincias, tabla",
+      "url": "/?d=ind:poblacion&n=provincia&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      },
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[],\"virtuales\":[],\"fusiones\":[{\"id\":\"c6a-fus\",\"label\":\"Burgos y Palencia\",\"color\":\"#d45087\",\"nivel\":\"provincia\",\"codigos\":[\"id:283101\",\"id:283139\"]}]},\"version\":10}"
+    },
+    {
+      "id": "C6a · escenario · fusión de dos provincias, inspector",
+      "url": "/?d=ind:poblacion&n=provincia&sel=FUS:c6a-fus",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[],\"virtuales\":[],\"fusiones\":[{\"id\":\"c6a-fus\",\"label\":\"Burgos y Palencia\",\"color\":\"#d45087\",\"nivel\":\"provincia\",\"codigos\":[\"id:283101\",\"id:283139\"]}]},\"version\":10}"
+    },
+    {
+      "id": "C6b · resultado por provincias, generales 2016",
+      "url": "/?d=resultado&el=generales-2016-06-26&n=provincia",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6b · resultado por comunidades, generales 2016",
+      "url": "/?d=resultado&el=generales-2016-06-26&n=ccaa",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C6b · tabla del resultado por comunidades, generales 2016",
+      "url": "/?d=resultado&el=generales-2016-06-26&n=ccaa&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      },
+      "identidad": "nombre"
+    },
+    {
+      "id": "C6b · España en el Inspector, por provincias, resultado 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6b · España en el mundo, seleccionada, resultado 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=pais&sel=id:281531",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C6b · España en el Inspector, por provincias, resultado 2019-11",
+      "url": "/?d=resultado&el=generales-2019-11-10&n=provincia",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6b · España en el mundo, seleccionada, resultado 2019-11",
+      "url": "/?d=resultado&el=generales-2019-11-10&n=pais&sel=id:281531",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C6b · España en el Inspector, por provincias, resultado 2016",
+      "url": "/?d=resultado&el=generales-2016-06-26&n=provincia",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6b · España en el mundo, seleccionada, resultado 2016",
+      "url": "/?d=resultado&el=generales-2016-06-26&n=pais&sel=id:281531",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C6b · simulación abierta por provincias (D'Hondt, barrera)",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia&sel=id:283130",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C6b · simulación abierta por comunidades (D'Hondt, barrera)",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=ccaa&sel=id:283077",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C6b · simulación abierta por provincias, 2019-11 (D'Hondt, barrera)",
+      "url": "/?d=resultado&el=generales-2019-11-10&n=provincia&sel=id:283101",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C6b · comparar 2023 con 2019-11 por provincias (lado a lado)",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia&cmp=t:generales-2019-11-10&cmm=lado_a_lado&sel=id:283130",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6b · comparar 2023 con 2019-11 por comunidades (diferencia)",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=ccaa&cmp=t:generales-2019-11-10&cmm=delta",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C6b · escenario · Treviño a Álava, resultado por provincias",
+      "url": "/?d=resultado&n=provincia",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C6b · escenario · Treviño a Álava, inspector de Álava",
+      "url": "/?d=resultado&n=provincia&sel=id:283136",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C6b · escenario · Treviño a Álava, tabla del resultado por provincias",
+      "url": "/?d=resultado&n=provincia&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      },
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C6b · escenario · Treviño a Álava, resultado por comunidades",
+      "url": "/?d=resultado&n=ccaa",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C6b · grupos · dos provincias, resultado",
+      "url": "/?d=resultado&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Space",
+            "ArrowRight",
+            "Space",
+            "Escape"
+          ]
+        },
+        {
+          "pulsar": {
+            "nombre": "Grupos",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "C6b · grupos · dos provincias, población",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Space",
+            "ArrowRight",
+            "Space",
+            "Escape"
+          ]
+        },
+        {
+          "pulsar": {
+            "nombre": "Grupos",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "C6b · grupos · dos municipios de Burgos, población",
+      "url": "/?d=ind:poblacion&n=municipio&a=provincia:id:283101",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Space",
+            "ArrowRight",
+            "Space",
+            "Escape"
+          ]
+        },
+        {
+          "pulsar": {
+            "nombre": "Grupos",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "C6b · grupos · dos municipios de Burgos, resultado",
+      "url": "/?d=resultado&n=municipio&a=provincia:id:283101",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Space",
+            "ArrowRight",
+            "Space",
+            "Escape"
+          ]
+        },
+        {
+          "pulsar": {
+            "nombre": "Grupos",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "C6b · municipios de Burgos, resultado (el Inspector: Burgos)",
+      "url": "/?d=resultado&n=municipio&a=provincia:id:283101",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6b · inspector de un municipio de Burgos, resultado 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=municipio&a=provincia:id:283101&sel=id:283955",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6b · inspector de una sección de Burgos, resultado 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=seccion&a=provincia:id:283101/municipio:id:283955&sel=id:298610",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6b · inspector de un municipio de Burgos, población",
+      "url": "/?d=ind:poblacion&n=municipio&a=provincia:id:283101&sel=id:283955",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6b · depurador, resultado por provincias",
+      "url": "/?d=resultado&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "JSON"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C6b · depurador, población por comunidades",
+      "url": "/?d=ind:poblacion&n=ccaa",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "JSON"
+          }
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C6b · en inglés, España en el Inspector, resultado por provincias",
+      "url": "/en?d=resultado&n=provincia",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6b · en inglés, España en el mundo, resultado",
+      "url": "/en?d=resultado&n=pais&sel=id:281531",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C6b · en inglés, inspector de un municipio de Burgos, resultado",
+      "url": "/en?d=resultado&n=municipio&a=provincia:id:283101&sel=id:283955",
+      "origen": "navegador"
+    },
+    {
+      "id": "C6b · inspector de Francia, población",
+      "url": "/?d=ind:poblacion&n=pais&sel=id:281571",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C7 · municipios de Burgos, sin dato",
+      "url": "/?n=municipio&a=provincia:id:283101",
+      "origen": "navegador"
+    },
+    {
+      "id": "C7 · municipios de Burgos, renta per cápita (ponderada)",
+      "url": "/?d=ind:renta&dm=%7B%22normalizacion%22%3A%22per_capita%22%7D&n=municipio&a=provincia:id:283101",
+      "origen": "navegador"
+    },
+    {
+      "id": "C7 · municipios de Burgos, mapa político",
+      "url": "/?n=municipio&a=provincia:id:283101&l=politico",
+      "origen": "navegador"
+    },
+    {
+      "id": "C7 · tabla de la renta por municipios de Burgos",
+      "url": "/?d=ind:renta&n=municipio&a=provincia:id:283101&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      }
+    },
+    {
+      "id": "C7 · municipios de Castilla y León, población",
+      "url": "/?d=ind:poblacion&n=municipio&a=ccaa:id:283077",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C7 · municipios de España, resultado",
+      "url": "/?d=resultado&n=municipio",
+      "origen": "navegador"
+    },
+    {
+      "id": "C7 · escenario · Treviño a Álava, municipios de Álava",
+      "url": "/?d=ind:poblacion&n=municipio&a=provincia:id:283136",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C7 · escenario · Treviño a Álava, resultado por municipios de Álava",
+      "url": "/?d=resultado&n=municipio&a=provincia:id:283136",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C7 · escenario · Treviño a Álava, municipios de Burgos",
+      "url": "/?d=ind:poblacion&n=municipio&a=provincia:id:283101",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C7 · escenario · Treviño a Álava, municipios del País Vasco",
+      "url": "/?d=ind:poblacion&n=municipio&a=ccaa:id:283095",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C7 · escenario · Treviño a Álava, inspector de Treviño",
+      "url": "/?d=ind:poblacion&n=municipio&a=provincia:id:283136&sel=id:283977",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C7 · escenario · Treviño a Álava, Álava desplegada por provincias",
+      "url": "/?d=ind:poblacion&n=provincia&ex=id:283136",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C7 · provincias con Burgos desplegada en sus municipios",
+      "url": "/?d=ind:poblacion&n=provincia&ex=id:283101",
+      "origen": "navegador"
+    },
+    {
+      "id": "C7 · grupos · dos municipios de Burgos, renta",
+      "url": "/?d=ind:renta&n=municipio&a=provincia:id:283101",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Space",
+            "ArrowRight",
+            "Space",
+            "Escape"
+          ]
+        },
+        {
+          "pulsar": {
+            "nombre": "Grupos",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "C7 · inspector de Madrid (municipio), población",
+      "url": "/?d=ind:poblacion&n=municipio&a=provincia:id:283130&sel=id:286011",
+      "origen": "navegador"
+    },
+    {
+      "id": "C7 · secciones de Burgos (municipio) con sus fronteras superiores",
+      "url": "/?d=ind:renta&n=seccion&a=provincia:id:283101/municipio:id:283955",
+      "origen": "navegador"
+    },
+    {
+      "id": "C7 · enlace · un municipio por su clave, sus secciones",
+      "url": "/?d=ind:renta&n=seccion&a=id:283955",
+      "origen": "navegador"
+    },
+    {
+      "id": "C7 · en inglés, municipios de Burgos",
+      "url": "/en?d=ind:poblacion&n=municipio&a=provincia:id:283101",
+      "origen": "navegador"
+    },
+    {
+      "id": "C7 · en inglés, municipios de Burgos, resultado",
+      "url": "/en?d=resultado&n=municipio&a=provincia:id:283101",
+      "origen": "navegador"
+    },
+    {
+      "id": "C8 · secciones de Burgos (municipio), sin dato",
+      "url": "/?n=seccion&a=provincia:id:283101/municipio:id:283955",
+      "origen": "navegador"
+    },
+    {
+      "id": "C8 · secciones de Burgos (municipio), población",
+      "url": "/?d=ind:poblacion&n=seccion&a=provincia:id:283101/municipio:id:283955",
+      "origen": "navegador"
+    },
+    {
+      "id": "C8 · secciones de Burgos (municipio), resultado 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=seccion&a=provincia:id:283101/municipio:id:283955",
+      "origen": "navegador"
+    },
+    {
+      "id": "C8 · secciones de Burgos (municipio), mapa político",
+      "url": "/?n=seccion&a=provincia:id:283101/municipio:id:283955&l=politico",
+      "origen": "navegador"
+    },
+    {
+      "id": "C8 · tabla de la renta por secciones de Burgos (municipio)",
+      "url": "/?d=ind:renta&n=seccion&a=provincia:id:283101/municipio:id:283955&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      }
+    },
+    {
+      "id": "C8 · secciones de Madrid (municipio), resultado",
+      "url": "/?d=resultado&n=seccion&a=provincia:id:283130/municipio:id:286011",
+      "origen": "navegador"
+    },
+    {
+      "id": "C8 · secciones de la provincia de Burgos, población",
+      "url": "/?d=ind:poblacion&n=seccion&a=provincia:id:283101",
+      "origen": "navegador"
+    },
+    {
+      "id": "C8 · secciones de la provincia de Madrid, resultado",
+      "url": "/?d=resultado&n=seccion&a=provincia:id:283130",
+      "origen": "navegador"
+    },
+    {
+      "id": "C8 · secciones de La Rioja (comunidad), población",
+      "url": "/?d=ind:poblacion&n=seccion&a=ccaa:id:283088",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C8 · secciones de España, población",
+      "url": "/?d=ind:poblacion&n=seccion",
+      "origen": "navegador"
+    },
+    {
+      "id": "C8 · zoom 6 · provincias de España hasta las secciones de Madrid, resultado",
+      "url": "/?d=resultado&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C8 · escenario · una sección de Burgos a Abajas, secciones de Burgos (resultado)",
+      "url": "/?d=resultado&n=seccion&a=provincia:id:283101/municipio:id:283955",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c8-sec\",\"hijo\":{\"nivel\":\"seccion\",\"codigo\":\"id:298610\"},\"padre\":{\"nivel\":\"municipio\",\"codigo\":\"id:283925\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C8 · escenario · una sección de Burgos a Abajas, secciones de Abajas (población)",
+      "url": "/?d=ind:poblacion&n=seccion&a=provincia:id:283101/municipio:id:283925",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c8-sec\",\"hijo\":{\"nivel\":\"seccion\",\"codigo\":\"id:298610\"},\"padre\":{\"nivel\":\"municipio\",\"codigo\":\"id:283925\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C8 · escenario · una sección de Burgos a Abajas, municipios de Burgos (resultado)",
+      "url": "/?d=resultado&n=municipio&a=provincia:id:283101",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c8-sec\",\"hijo\":{\"nivel\":\"seccion\",\"codigo\":\"id:298610\"},\"padre\":{\"nivel\":\"municipio\",\"codigo\":\"id:283925\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C8 · escenario · fusión de dos secciones de Burgos, población",
+      "url": "/?d=ind:poblacion&n=seccion&a=provincia:id:283101/municipio:id:283955",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[],\"virtuales\":[],\"fusiones\":[{\"id\":\"c8-fus\",\"label\":\"Centro de Burgos\",\"color\":\"#d45087\",\"nivel\":\"seccion\",\"codigos\":[\"id:298610\",\"id:298611\"]}]},\"version\":10}"
+    },
+    {
+      "id": "C8 · escenario · fusión de dos secciones de Burgos, resultado",
+      "url": "/?d=resultado&n=seccion&a=provincia:id:283101/municipio:id:283955",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[],\"virtuales\":[],\"fusiones\":[{\"id\":\"c8-fus\",\"label\":\"Centro de Burgos\",\"color\":\"#d45087\",\"nivel\":\"seccion\",\"codigos\":[\"id:298610\",\"id:298611\"]}]},\"version\":10}"
+    },
+    {
+      "id": "C8 · grupos · dos secciones de Burgos, resultado",
+      "url": "/?d=resultado&n=seccion&a=provincia:id:283101/municipio:id:283955",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Space",
+            "ArrowRight",
+            "Space",
+            "Escape"
+          ]
+        },
+        {
+          "pulsar": {
+            "nombre": "Grupos",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "C8 · grupos · dos secciones de Burgos, población",
+      "url": "/?d=ind:poblacion&n=seccion&a=provincia:id:283101/municipio:id:283955",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Space",
+            "ArrowRight",
+            "Space",
+            "Escape"
+          ]
+        },
+        {
+          "pulsar": {
+            "nombre": "Grupos",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "C8 · inspector de una sección de Burgos, población",
+      "url": "/?d=ind:poblacion&n=seccion&a=provincia:id:283101/municipio:id:283955&sel=id:298610",
+      "origen": "navegador"
+    },
+    {
+      "id": "C8 · enlace · una sección por su clave",
+      "url": "/?d=ind:renta&n=seccion&a=id:298610",
+      "origen": "navegador"
+    },
+    {
+      "id": "C8 · en inglés, secciones de Burgos, población",
+      "url": "/en?d=ind:poblacion&n=seccion&a=provincia:id:283101/municipio:id:283955",
+      "origen": "navegador"
+    },
+    {
+      "id": "C8 · en inglés, secciones de Burgos, resultado",
+      "url": "/en?d=resultado&n=seccion&a=provincia:id:283101/municipio:id:283955",
+      "origen": "navegador"
+    },
+    {
+      "id": "C9a · la nación, sin dato",
+      "url": "/?n=nacion",
+      "origen": "navegador"
+    },
+    {
+      "id": "C9a · la nación, mapa político",
+      "url": "/?n=nacion&l=politico",
+      "origen": "navegador"
+    },
+    {
+      "id": "C9a · la nación, población",
+      "url": "/?d=ind:poblacion&n=nacion",
+      "origen": "navegador"
+    },
+    {
+      "id": "C9a · la nación, tasa de paro de la EPA",
+      "url": "/?d=ind:epa_tasa_paro&n=nacion",
+      "origen": "navegador"
+    },
+    {
+      "id": "C9a · la nación, IPC",
+      "url": "/?d=ind:ipc&n=nacion",
+      "origen": "navegador"
+    },
+    {
+      "id": "C9a · la nación, resultado 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=nacion",
+      "origen": "navegador"
+    },
+    {
+      "id": "C9a · la nación, resultado 2019-11",
+      "url": "/?d=resultado&el=generales-2019-11-10&n=nacion",
+      "origen": "navegador"
+    },
+    {
+      "id": "C9a · tabla de la nación, población",
+      "url": "/?d=ind:poblacion&n=nacion&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      }
+    },
+    {
+      "id": "C9a · tabla de la nación, resultado",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=nacion&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      }
+    },
+    {
+      "id": "C9a · inspector de la nación, población",
+      "url": "/?d=ind:poblacion&n=nacion&sel=id:281531",
+      "origen": "navegador"
+    },
+    {
+      "id": "C9a · series de la nación, población",
+      "url": "/?d=ind:poblacion&n=nacion&panel=series",
+      "origen": "navegador"
+    },
+    {
+      "id": "C9a · series del total por comunidades, población",
+      "url": "/?d=ind:poblacion&n=ccaa&panel=series",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9a · España seleccionada en el mundo, sin dato",
+      "url": "/?n=pais&sel=id:281531",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9a · España desplegada en el mundo, sin dato",
+      "url": "/?n=pais&ex=id:281531",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9a · España desplegada en el mundo, mapa político",
+      "url": "/?n=pais&ex=id:281531&l=politico",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9a · España desplegada en el mundo de Natural Earth, población",
+      "url": "/?d=ind:poblacion&n=pais&fr=natural_earth&ex=id:281531",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9a · España y Francia desplegadas, población",
+      "url": "/?d=ind:poblacion&n=pais&ex=id:281531,id:281571",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9a · tabla del mundo con España desplegada, resultado",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=pais&ex=id:281531&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      },
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9a · una comunidad de España desplegada en el mundo, inspector",
+      "url": "/?d=ind:poblacion&n=pais&ex=id:281531&sel=id:283077",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9a · distrito único con una edición, por comunidades",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=ccaa",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Editar",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "×",
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            }
+          }
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9a · distrito único con una edición, la nación",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=nacion",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Editar",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "×",
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "C9a · escenario · Treviño a Álava, la nación, resultado",
+      "url": "/?d=resultado&n=nacion",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C9a · escenario · Treviño a Álava, la nación, población",
+      "url": "/?d=ind:poblacion&n=nacion",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C9a · escenario · Treviño a Álava, España en el Inspector por comunidades, resultado",
+      "url": "/?d=resultado&n=ccaa",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9a · escenario · León independiente, la nación, resultado",
+      "url": "/?d=resultado&n=nacion",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-leon\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283121\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c5a-leon\"}}],\"virtuales\":[{\"id\":\"c5a-leon\",\"nivel\":\"ccaa\",\"label\":\"León\",\"color\":\"#7a5195\",\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281531\"}}]},\"version\":10}"
+    },
+    {
+      "id": "C9a · escenario guardado antes de C9a · León colgado de ES, por comunidades, resultado",
+      "url": "/?d=resultado&n=ccaa",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-leon\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283121\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c5a-leon\"}}],\"virtuales\":[{\"id\":\"c5a-leon\",\"nivel\":\"ccaa\",\"label\":\"León\",\"color\":\"#7a5195\",\"padre\":{\"nivel\":\"pais\",\"codigo\":\"ES\"}}]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9a · escenario · un país virtual de tres comunidades, la nación, población",
+      "url": "/?d=ind:poblacion&n=nacion",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-pc-09\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283089\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}},{\"id\":\"c5a-pc-10\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283091\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}},{\"id\":\"c5a-pc-04\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283086\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}}],\"virtuales\":[{\"id\":\"c5a-pc\",\"nivel\":\"pais\",\"label\":\"Països Catalans\",\"color\":\"#ef5675\",\"padre\":{\"nivel\":\"subregion\",\"codigo\":\"id:281387\"}}]},\"version\":10}"
+    },
+    {
+      "id": "C9a · en inglés, la nación, población",
+      "url": "/en?d=ind:poblacion&n=nacion",
+      "origen": "navegador"
+    },
+    {
+      "id": "C9a · en inglés, la nación, resultado",
+      "url": "/en?d=resultado&n=nacion",
+      "origen": "navegador"
+    },
+    {
+      "id": "C9a · en inglés, España desplegada en el mundo",
+      "url": "/en?d=ind:poblacion&n=pais&ex=id:281531",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9b · ver por · el mundo",
+      "url": "/?n=pais",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "granularidad"
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9b · ver por · comunidades de España",
+      "url": "/?d=ind:poblacion&n=ccaa",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "granularidad"
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9b · ver por · la nación",
+      "url": "/?n=nacion",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "granularidad"
+        }
+      ]
+    },
+    {
+      "id": "C9b · ver por · Francia en Natural Earth",
+      "url": "/?n=1&a=pais:id:281571&fr=natural_earth",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "granularidad"
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9b · Francia, nivel 2 (CGAZ)",
+      "url": "/?d=ind:poblacion&n=2&a=pais:id:281571",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9b · Francia, nivel 2 en Natural Earth (no lo sirve)",
+      "url": "/?n=2&fr=natural_earth&a=iso_3166_1_alpha3:FRA",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9b · EE. UU., nivel 2",
+      "url": "/?d=ind:poblacion&n=2&a=pais:id:281473",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9b · un país sin niveles (Aruba), seleccionado en el mundo",
+      "url": "/?n=pais&sel=id:281639",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "granularidad"
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9b · un país sin niveles (Aruba), su nivel 1 por enlace",
+      "url": "/?a=id:281639&n=1",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C10 · escenario · Bretaña a Portugal, el mundo",
+      "url": "/?d=ind:poblacion&n=pais",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c10-bre\",\"hijo\":{\"nivel\":\"1\",\"codigo\":\"id:564216\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281539\"},\"origen\":{\"nivel\":\"pais\",\"codigo\":\"id:281571\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C10 · escenario · Bretaña a Portugal, por subregiones",
+      "url": "/?d=ind:poblacion&n=subregion",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c10-bre\",\"hijo\":{\"nivel\":\"1\",\"codigo\":\"id:564216\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281539\"},\"origen\":{\"nivel\":\"pais\",\"codigo\":\"id:281571\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C10 · escenario · Bretaña a Portugal, regiones de Francia",
+      "url": "/?n=1&a=pais:id:281571",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c10-bre\",\"hijo\":{\"nivel\":\"1\",\"codigo\":\"id:564216\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281539\"},\"origen\":{\"nivel\":\"pais\",\"codigo\":\"id:281571\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C10 · escenario · Bretaña a Portugal, el mundo con Natural Earth",
+      "url": "/?d=ind:poblacion&n=pais&fr=natural_earth",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c10-bre\",\"hijo\":{\"nivel\":\"1\",\"codigo\":\"id:564216\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281539\"},\"origen\":{\"nivel\":\"pais\",\"codigo\":\"id:281571\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C10 · escenario · Bretaña a España, el mundo",
+      "url": "/?d=ind:poblacion&n=pais",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c10-bre\",\"hijo\":{\"nivel\":\"1\",\"codigo\":\"id:564216\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281531\"},\"origen\":{\"nivel\":\"pais\",\"codigo\":\"id:281571\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C10 · escenario · Burgos a La Rioja, comunidades con Natural Earth",
+      "url": "/?d=ind:poblacion&n=ccaa&fr=natural_earth",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-burgos\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283088\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C10 · escenario · Burgos a La Rioja, comunidades en 1900",
+      "url": "/?d=ind:poblacion&n=ccaa&fr=openhistoricalmap&as=1900",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-burgos\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283088\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C10 · escenario · Portugal a Europa Occidental, por subregiones con Natural Earth",
+      "url": "/?d=ind:poblacion&n=subregion&fr=natural_earth",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c4-prt\",\"hijo\":{\"nivel\":\"pais\",\"codigo\":\"id:281539\"},\"padre\":{\"nivel\":\"subregion\",\"codigo\":\"id:281390\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C10 · escenario · Portugal a Europa Occidental, el mundo en 1900",
+      "url": "/?n=pais&fr=openhistoricalmap&as=1900",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c4-prt\",\"hijo\":{\"nivel\":\"pais\",\"codigo\":\"id:281539\"},\"padre\":{\"nivel\":\"subregion\",\"codigo\":\"id:281390\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C10 · escenario · un país virtual de tres comunidades, el mundo con Natural Earth",
+      "url": "/?d=ind:poblacion&n=pais&fr=natural_earth",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-pc-09\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283089\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}},{\"id\":\"c5a-pc-10\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283091\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}},{\"id\":\"c5a-pc-04\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283086\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}}],\"virtuales\":[{\"id\":\"c5a-pc\",\"nivel\":\"pais\",\"label\":\"Països Catalans\",\"color\":\"#ef5675\",\"padre\":{\"nivel\":\"subregion\",\"codigo\":\"id:281387\"}}]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C10 · escenario · fusión de dos municipios de Burgos, población",
+      "url": "/?d=ind:poblacion&n=municipio&a=provincia:id:283101",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[],\"virtuales\":[],\"fusiones\":[{\"id\":\"c10-fus\",\"label\":\"Burgos y Abajas\",\"color\":\"#d45087\",\"nivel\":\"municipio\",\"codigos\":[\"id:283955\",\"id:283925\"]}]},\"version\":10}"
+    },
+    {
+      "id": "C10 · escenario · fusión de dos municipios de Burgos, resultado",
+      "url": "/?d=resultado&n=municipio&a=provincia:id:283101",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[],\"virtuales\":[],\"fusiones\":[{\"id\":\"c10-fus\",\"label\":\"Burgos y Abajas\",\"color\":\"#d45087\",\"nivel\":\"municipio\",\"codigos\":[\"id:283955\",\"id:283925\"]}]},\"version\":10}"
+    },
+    {
+      "id": "C10 · escenario · en inglés, un país virtual de tres comunidades, el mundo",
+      "url": "/en?d=ind:poblacion&n=pais",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-pc-09\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283089\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}},{\"id\":\"c5a-pc-10\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283091\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}},{\"id\":\"c5a-pc-04\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283086\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c5a-pc\"}}],\"virtuales\":[{\"id\":\"c5a-pc\",\"nivel\":\"pais\",\"label\":\"Països Catalans\",\"color\":\"#ef5675\",\"padre\":{\"nivel\":\"subregion\",\"codigo\":\"id:281387\"}}]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C10 · escenario · en inglés, Treviño a Álava, provincias",
+      "url": "/en?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C10 · escenario · en inglés, Bretaña a Portugal, el mundo",
+      "url": "/en?d=ind:poblacion&n=pais",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c10-bre\",\"hijo\":{\"nivel\":\"1\",\"codigo\":\"id:564216\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281539\"},\"origen\":{\"nivel\":\"pais\",\"codigo\":\"id:281571\"}}],\"virtuales\":[]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12a · ámbito · el mundo",
+      "url": "/?n=pais",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "ambito"
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12a · ámbito · comunidades de España",
+      "url": "/?n=ccaa",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "ambito"
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12a · ámbito · provincias de España",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "ambito"
+        }
+      ]
+    },
+    {
+      "id": "C12a · ámbito · provincias de Castilla y León",
+      "url": "/?d=ind:poblacion&n=provincia&a=ccaa:id:283077",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "ambito"
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12a · ámbito · municipios de Burgos",
+      "url": "/?d=ind:poblacion&n=municipio&a=provincia:id:283101",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "ambito"
+        }
+      ]
+    },
+    {
+      "id": "C12a · ámbito · secciones de Burgos",
+      "url": "/?d=ind:poblacion&n=seccion&a=provincia:id:283101/municipio:id:283955",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "ambito"
+        }
+      ]
+    },
+    {
+      "id": "C12a · ámbito · la nación",
+      "url": "/?d=ind:poblacion&n=nacion",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "ambito"
+        }
+      ]
+    },
+    {
+      "id": "C12a · ámbito · regiones de Francia",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281571",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "ambito"
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12a · ámbito · departamentos de Bretaña",
+      "url": "/?d=ind:poblacion&n=2&a=pais:id:281571/1:id:564216",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "ambito"
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12a · ámbito · OHM 1900 con España seleccionada",
+      "url": "/?d=ind:poblacion&n=pais&fr=openhistoricalmap&as=1900&sel=id:281531",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "ambito"
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12a · ámbito · OHM 1900 por comunidades",
+      "url": "/?d=ind:poblacion&n=ccaa&fr=openhistoricalmap&as=1900",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "ambito"
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12a · ámbito · OHM 1900 por provincias",
+      "url": "/?d=ind:poblacion&n=provincia&fr=openhistoricalmap&as=1900",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "ambito"
+        }
+      ]
+    },
+    {
+      "id": "C12a · ámbito · OHM 1900 con Francia en el drill",
+      "url": "/?d=ind:poblacion&n=pais&fr=openhistoricalmap&as=1900&a=pais:id:281571",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "ambito"
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12a · ámbito · OHM 1800, el mundo",
+      "url": "/?n=pais&fr=openhistoricalmap&as=1800",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "ambito"
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12a · ámbito · Cliopatria 1500 con España seleccionada",
+      "url": "/?d=ind:poblacion&n=pais&fr=cliopatria&as=1500&sel=id:281531",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "ambito"
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12a · menú · una comunidad",
+      "url": "/?n=ccaa&sel=id:283077",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Shift+F10"
+          ]
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12a · menú · una provincia",
+      "url": "/?d=ind:poblacion&n=provincia&sel=id:283101",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Shift+F10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C12a · menú · un municipio de Burgos",
+      "url": "/?d=ind:poblacion&n=municipio&a=provincia:id:283101&sel=id:283955",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Shift+F10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C12a · menú · una sección de Burgos",
+      "url": "/?d=ind:poblacion&n=seccion&a=provincia:id:283101/municipio:id:283955&sel=id:298610",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Shift+F10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C12a · menú · un país",
+      "url": "/?d=ind:poblacion&n=pais&sel=id:281571",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Shift+F10"
+          ]
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12a · menú · una región de Francia",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281571&sel=id:564216",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Shift+F10"
+          ]
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12a · escenario · Treviño a Álava, municipios de Álava con Treviño en el Inspector",
+      "url": "/?d=ind:poblacion&n=municipio&a=provincia:id:283136&sel=id:283977",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C12a · escenario · Treviño a Álava, ámbito de los municipios de Álava",
+      "url": "/?d=ind:poblacion&n=municipio&a=provincia:id:283136",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "ambito"
+        }
+      ],
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C12a · escenario · Treviño a Álava, enlace por la clave de Treviño",
+      "url": "/?d=ind:poblacion&n=seccion&a=id:283977",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C12a · comparar · otra ubicación, provincias de España",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Comparar: —. Pulsa para cambiarlo"
+          }
+        },
+        {
+          "elegir": {
+            "nombre": "Eje de comparación",
+            "valor": "ubicacion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12a · comparar · otra ubicación, municipios de Burgos",
+      "url": "/?d=ind:poblacion&n=municipio&a=provincia:id:283101",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Comparar: —. Pulsa para cambiarlo"
+          }
+        },
+        {
+          "elegir": {
+            "nombre": "Eje de comparación",
+            "valor": "ubicacion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12a · comparar · otra ubicación, regiones de Francia",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281571",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Comparar: —. Pulsa para cambiarlo"
+          }
+        },
+        {
+          "elegir": {
+            "nombre": "Eje de comparación",
+            "valor": "ubicacion"
+          }
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12a · comparar · municipios de Burgos con los de Soria",
+      "url": "/?d=ind:poblacion&n=municipio&a=provincia:id:283101",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Comparar: —. Pulsa para cambiarlo"
+          }
+        },
+        {
+          "elegir": {
+            "nombre": "Eje de comparación",
+            "valor": "ubicacion"
+          }
+        },
+        {
+          "elegir": {
+            "nombre": "Ubicación B",
+            "valor": "provincia:id:283135"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12a · en inglés · ámbito de las regiones de Francia",
+      "url": "/en?d=ind:poblacion&n=1&a=pais:id:281571",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "abrir": "ambito"
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12a · en inglés · menú de una provincia",
+      "url": "/en?d=ind:poblacion&n=provincia&sel=id:283101",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Shift+F10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C12b · la nación, sin selección, población",
+      "url": "/?d=ind:poblacion&n=nacion",
+      "origen": "navegador",
+      "inspector": true
+    },
+    {
+      "id": "C12b · la nación, España seleccionada, población",
+      "url": "/?d=ind:poblacion&n=nacion&sel=id:281531",
+      "origen": "navegador",
+      "inspector": true
+    },
+    {
+      "id": "C12b · comunidades, España por defecto, población",
+      "url": "/?d=ind:poblacion&n=ccaa",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · comunidades, España por defecto, resultado",
+      "url": "/?d=resultado&n=ccaa",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · comunidades, Castilla y León, población",
+      "url": "/?d=ind:poblacion&n=ccaa&sel=id:283077",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · comunidades, Castilla y León, resultado",
+      "url": "/?d=resultado&n=ccaa&sel=id:283077",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · provincias, España por defecto, población",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "inspector": true
+    },
+    {
+      "id": "C12b · provincias, España por defecto, resultado",
+      "url": "/?d=resultado&n=provincia",
+      "origen": "navegador",
+      "inspector": true
+    },
+    {
+      "id": "C12b · provincias, Burgos, población",
+      "url": "/?d=ind:poblacion&n=provincia&sel=id:283101",
+      "origen": "navegador",
+      "inspector": true
+    },
+    {
+      "id": "C12b · provincias, Burgos, resultado",
+      "url": "/?d=resultado&n=provincia&sel=id:283101",
+      "origen": "navegador",
+      "inspector": true
+    },
+    {
+      "id": "C12b · provincias de Castilla y León, la comunidad por defecto (gobierno por su clave)",
+      "url": "/?d=ind:poblacion&n=provincia&a=ccaa:id:283077",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · municipios de Burgos, la provincia por defecto, población",
+      "url": "/?d=ind:poblacion&n=municipio&a=provincia:id:283101",
+      "origen": "navegador",
+      "inspector": true
+    },
+    {
+      "id": "C12b · municipios de Burgos, la provincia por defecto, resultado",
+      "url": "/?d=resultado&n=municipio&a=provincia:id:283101",
+      "origen": "navegador",
+      "inspector": true
+    },
+    {
+      "id": "C12b · municipios de Burgos, Burgos, población",
+      "url": "/?d=ind:poblacion&n=municipio&a=provincia:id:283101&sel=id:283955",
+      "origen": "navegador",
+      "inspector": true
+    },
+    {
+      "id": "C12b · municipios de Burgos, Burgos, resultado",
+      "url": "/?d=resultado&n=municipio&a=provincia:id:283101&sel=id:283955",
+      "origen": "navegador",
+      "inspector": true
+    },
+    {
+      "id": "C12b · secciones de Burgos, el municipio por defecto, población",
+      "url": "/?d=ind:poblacion&n=seccion&a=provincia:id:283101/municipio:id:283955",
+      "origen": "navegador",
+      "inspector": true
+    },
+    {
+      "id": "C12b · secciones de Burgos, el municipio por defecto, resultado",
+      "url": "/?d=resultado&n=seccion&a=provincia:id:283101/municipio:id:283955",
+      "origen": "navegador",
+      "inspector": true
+    },
+    {
+      "id": "C12b · secciones de Burgos, una sección, renta",
+      "url": "/?d=ind:renta&n=seccion&a=provincia:id:283101/municipio:id:283955&sel=id:298610",
+      "origen": "navegador",
+      "inspector": true
+    },
+    {
+      "id": "C12b · secciones de Burgos, una sección, resultado",
+      "url": "/?d=resultado&n=seccion&a=provincia:id:283101/municipio:id:283955&sel=id:298610",
+      "origen": "navegador",
+      "inspector": true
+    },
+    {
+      "id": "C12b · países, sin selección, población",
+      "url": "/?d=ind:poblacion&n=pais",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · países, Francia, población",
+      "url": "/?d=ind:poblacion&n=pais&sel=id:281571",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · países, Francia, resultado",
+      "url": "/?d=resultado&n=pais&sel=id:281571",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · países, España, población",
+      "url": "/?d=ind:poblacion&n=pais&sel=id:281531",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · países, España, resultado",
+      "url": "/?d=resultado&n=pais&sel=id:281531",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · subregiones, Europa Meridional, población",
+      "url": "/?d=ind:poblacion&n=subregion&sel=AGG:subregion:id:281387",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · dentro de Europa Meridional, por defecto, población",
+      "url": "/?d=ind:poblacion&n=pais&a=subregion:id:281387",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · regiones de Francia, sin selección, población",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281571",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · regiones de Francia, Île-de-France, población",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281571&sel=id:564274",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · regiones de Francia, Île-de-France, resultado",
+      "url": "/?d=resultado&n=1&a=pais:id:281571&sel=id:564274",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · departamentos de Île-de-France, sin selección, población",
+      "url": "/?d=ind:poblacion&n=2&a=pais:id:281571/1:id:564274",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · departamentos de Île-de-France, París, población",
+      "url": "/?d=ind:poblacion&n=2&a=pais:id:281571/1:id:564274&sel=id:583939",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · estados de EE. UU., sin selección, población",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281473",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · estados de EE. UU., California, población",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281473&sel=id:568414",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · escenario · Treviño a Álava, Álava, población",
+      "url": "/?d=ind:poblacion&n=provincia&sel=id:283136",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}",
+      "inspector": true
+    },
+    {
+      "id": "C12b · escenario · Treviño a Álava, Álava, resultado",
+      "url": "/?d=resultado&n=provincia&sel=id:283136",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}",
+      "inspector": true
+    },
+    {
+      "id": "C12b · histórico · OHM 1900, una entidad sin ISO-3",
+      "url": "/?n=pais&fr=openhistoricalmap&as=1900&sel=id:282508",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · histórico · OHM 1900, España, población",
+      "url": "/?d=ind:poblacion&n=pais&fr=openhistoricalmap&as=1900&sel=id:281531",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · en inglés, provincias, Burgos, población",
+      "url": "/en?d=ind:poblacion&n=provincia&sel=id:283101",
+      "origen": "navegador",
+      "inspector": true
+    },
+    {
+      "id": "C12b · en inglés, países, Francia, población",
+      "url": "/en?d=ind:poblacion&n=pais&sel=id:281571",
+      "origen": "navegador",
+      "inspector": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "C12b · en inglés, secciones de Burgos, resultado",
+      "url": "/en?d=resultado&n=seccion&a=provincia:id:283101/municipio:id:283955",
+      "origen": "navegador",
+      "inspector": true
+    },
+    {
+      "id": "C12c · un municipio (Treviño)",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "Treviño",
+            "elegir": "Condado de Treviño"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12c · Madrid, la provincia",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "Madrid",
+            "elegir": "Madrid",
+            "detalle": "Provincia"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12c · Madrid, el municipio",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "Madrid",
+            "elegir": "Madrid",
+            "detalle": "Municipio"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12c · Madrid, la comunidad",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "Madrid",
+            "elegir": "Comunidad de Madrid"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12c · una provincia (Burgos)",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "Burgos",
+            "elegir": "Burgos",
+            "detalle": "Provincia"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12c · una comunidad (Castilla y León)",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "Castilla y",
+            "elegir": "Castilla y León"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12c · un país (Francia)",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "Francia",
+            "elegir": "Francia"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12c · una región de Francia (Bretagne)",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "Bretagne",
+            "elegir": "Bretagne"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12c · un estado de EE. UU. (California)",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "California",
+            "elegir": "California"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12c · una subregión (Europa Meridional)",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "Europa Meridional",
+            "elegir": "Europa Meridional"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12c · sin resultados",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "zzqx"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12c · por código (28)",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "28"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12c · por código (09059)",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "09059",
+            "elegir": "Burgos"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12c · muchos (san)",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "san"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12c · un indicador (paro)",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "paro registrado",
+            "elegir": "Paro registrado"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12c · España",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "España",
+            "elegir": "España"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12c · en inglés, Spain",
+      "url": "/en?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "Spain",
+            "elegir": "Spain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12c · en inglés, un municipio (Treviño)",
+      "url": "/en?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "Treviño",
+            "elegir": "Condado de Treviño"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12c · en inglés, France",
+      "url": "/en?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "France",
+            "elegir": "France"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12c · en inglés, population",
+      "url": "/en?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "population"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C12c · en inglés, sin resultados",
+      "url": "/en?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "buscar": {
+            "texto": "zzqx"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C9c · histórico · OHM 1900 con Francia seleccionada",
+      "url": "/?d=ind:poblacion&n=pais&fr=openhistoricalmap&as=1900&sel=id:281571",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9c · histórico · Cliopatria 1500 con España seleccionada",
+      "url": "/?d=ind:poblacion&n=pais&fr=cliopatria&as=1500&sel=id:281531",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9c · procedencia · la renta de Castilla y León en el Inspector",
+      "url": "/?d=ind:renta&n=ccaa&sel=id:283077",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9c · histórico · OHM 1900 por comunidades",
+      "url": "/?d=ind:poblacion&n=ccaa&fr=openhistoricalmap&as=1900",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C9c · histórico · OHM 1900 por provincias",
+      "url": "/?d=ind:poblacion&n=provincia&fr=openhistoricalmap&as=1900",
+      "origen": "navegador"
+    },
+    {
+      "id": "C9c · histórico · OHM 1900 sin nivel",
+      "url": "/?d=ind:poblacion&fr=openhistoricalmap&as=1900",
+      "origen": "navegador"
+    },
+    {
+      "id": "C9c · histórico · Cliopatria 1500 por provincias",
+      "url": "/?d=ind:poblacion&n=provincia&fr=cliopatria&as=1500",
+      "origen": "navegador"
+    },
+    {
+      "id": "C9c · topo · Francia en el drill en OHM 1900",
+      "url": "/?d=ind:poblacion&n=pais&fr=openhistoricalmap&as=1900&a=pais:id:281571",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C11 · zoom · provincias sobre Madrid, ~5,7",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C11 · zoom · provincias sobre Madrid, ~7,7",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C11 · zoom · provincias sobre Madrid, ~11,7",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C11 · zoom · provincias sobre Burgos, ~3,7",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "Minus",
+            "Minus"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C11 · zoom · provincias sobre Burgos, ~5,7",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C11 · zoom · provincias sobre Burgos, ~7,7",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C11 · zoom · provincias sobre Burgos, ~10,7",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C11 · zoom · provincias sobre Burgos, ~11,7",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C11 · zoom · regiones de Francia, −1",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281571",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Minus"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C11 · zoom · regiones de Francia, +1",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281571",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C11 · zoom · regiones de Francia, +3 al norte",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281571",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "Equal",
+            "Equal",
+            "ArrowUp"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C11 · zoom · regiones de Francia, +4 sobre París",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281571",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal",
+            "ArrowUp",
+            "ArrowUp"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C11 · zoom · estados de EE. UU., +1",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281473",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C11 · zoom · estados de EE. UU., +3",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281473",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C11 · zoom · estados de EE. UU., +5",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281473",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C11 · zoom · comunidades, +2",
+      "url": "/?d=ind:poblacion&n=ccaa",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C11 · zoom · comunidades, +4",
+      "url": "/?d=ind:poblacion&n=ccaa",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C11 · zoom · municipios de España hasta las secciones de Madrid",
+      "url": "/?d=ind:poblacion&n=municipio",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C11 · zoom · municipios de Burgos, +3",
+      "url": "/?d=ind:poblacion&n=municipio&a=provincia:id:283101",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C11 · frontera · provincias de Castilla y León con Burgos desplegada",
+      "url": "/?d=ind:poblacion&n=provincia&a=ccaa:id:283077&ex=id:283101",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C11 · frontera · comunidades con Castilla y León desplegada",
+      "url": "/?d=ind:poblacion&n=ccaa&ex=id:283077",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C11 · frontera · municipios de Burgos con Burgos desplegado",
+      "url": "/?d=ind:poblacion&n=municipio&a=provincia:id:283101&ex=id:283955",
+      "origen": "navegador"
+    },
+    {
+      "id": "C11 · frontera · municipios de Burgos con Burgos desplegado, resultado",
+      "url": "/?d=resultado&n=municipio&a=provincia:id:283101&ex=id:283955",
+      "origen": "navegador"
+    },
+    {
+      "id": "C11 · modo libre · dos provincias aisladas",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Space",
+            "ArrowRight",
+            "Space",
+            "Escape"
+          ]
+        },
+        {
+          "pulsar": {
+            "nombre": "Grupos",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "⊞ Aislar en mapa"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C11 · modo libre · dos regiones de Francia aisladas",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281571",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Space",
+            "ArrowRight",
+            "Space",
+            "Escape"
+          ]
+        },
+        {
+          "pulsar": {
+            "nombre": "Grupos",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "⊞ Aislar en mapa"
+          }
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C11 · modo libre · dos municipios de Burgos aislados",
+      "url": "/?d=ind:poblacion&n=municipio&a=provincia:id:283101",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Space",
+            "ArrowRight",
+            "Space",
+            "Escape"
+          ]
+        },
+        {
+          "pulsar": {
+            "nombre": "Grupos",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "⊞ Aislar en mapa"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C11 · modo libre · dos países aislados",
+      "url": "/?d=ind:poblacion&n=pais",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Space",
+            "ArrowRight",
+            "Space",
+            "Escape"
+          ]
+        },
+        {
+          "pulsar": {
+            "nombre": "Grupos",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "⊞ Aislar en mapa"
+          }
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "C11 · escenario · Burgos a La Rioja, provincias sobre Burgos, ~7,7",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ],
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-burgos\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283088\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C11b · secciones de la provincia de Barcelona, población",
+      "url": "/?d=ind:poblacion&n=seccion&a=provincia:id:283100",
+      "origen": "navegador"
+    },
+    {
+      "id": "C11b · secciones de la provincia de Madrid, mapa político",
+      "url": "/?n=seccion&a=provincia:id:283130&l=politico",
+      "origen": "navegador"
+    },
+    {
+      "id": "C11b · encuadre · estados de EE. UU.",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281473",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C11b · encuadre · divisiones de Rusia",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281551",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C11b · encuadre · divisiones de Fiyi",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281578",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C11b · encuadre · divisiones de Nueva Zelanda",
+      "url": "/?d=ind:poblacion&n=1&a=pais:id:281577",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "C11b · escenario · Treviño a Álava, municipios de Burgos",
+      "url": "/?d=ind:poblacion&n=municipio&a=provincia:id:283101",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}"
+    },
+    {
+      "id": "C11b · escenario · Cataluña a un país virtual, por comunidades",
+      "url": "/?d=ind:poblacion&n=ccaa",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c11b-cat\",\"hijo\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283089\"},\"padre\":{\"nivel\":\"pais\",\"codigo\":\"VIR:c11b-cat\"}}],\"virtuales\":[{\"id\":\"c11b-cat\",\"nivel\":\"pais\",\"label\":\"Catalunya\",\"color\":\"#ef5675\",\"padre\":{\"nivel\":\"subregion\",\"codigo\":\"id:281387\"}}]},\"version\":10}",
+      "identidad": "nombre"
+    },
+    {
+      "id": "D13a · fórmula PIB / población, por países",
+      "url": "/?almacen=1",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"formulas\":[{\"id\":\"fx-d13a\",\"nombre\":\"\",\"raiz\":{\"tipo\":\"op\",\"op\":\"cociente\",\"a\":{\"tipo\":\"dato\",\"codigo\":\"pib\"},\"b\":{\"tipo\":\"dato\",\"codigo\":\"poblacion\"}},\"plantilla\":\"per_capita\"}],\"dato\":{\"metrica\":{\"kind\":\"formula\",\"formula\":{\"id\":\"fx-d13a\",\"nombre\":\"\",\"raiz\":{\"tipo\":\"op\",\"op\":\"cociente\",\"a\":{\"tipo\":\"dato\",\"codigo\":\"pib\"},\"b\":{\"tipo\":\"dato\",\"codigo\":\"poblacion\"}},\"plantilla\":\"per_capita\"}},\"variante\":null,\"dimensiones\":null,\"periodo\":null,\"dataset\":null,\"vintage\":{\"modo\":\"vigente\"}}},\"version\":10}"
+    },
+    {
+      "id": "D13a · fórmula PIB / población, por provincias de España",
+      "url": "/?almacen=1",
+      "origen": "navegador",
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"formulas\":[{\"id\":\"fx-d13a\",\"nombre\":\"\",\"raiz\":{\"tipo\":\"op\",\"op\":\"cociente\",\"a\":{\"tipo\":\"dato\",\"codigo\":\"pib\"},\"b\":{\"tipo\":\"dato\",\"codigo\":\"poblacion\"}},\"plantilla\":\"per_capita\"}],\"dato\":{\"metrica\":{\"kind\":\"formula\",\"formula\":{\"id\":\"fx-d13a\",\"nombre\":\"\",\"raiz\":{\"tipo\":\"op\",\"op\":\"cociente\",\"a\":{\"tipo\":\"dato\",\"codigo\":\"pib\"},\"b\":{\"tipo\":\"dato\",\"codigo\":\"poblacion\"}},\"plantilla\":\"per_capita\"}},\"variante\":null,\"dimensiones\":null,\"periodo\":null,\"dataset\":null,\"vintage\":{\"modo\":\"vigente\"}}},\"version\":10}",
+      "acciones": [
+        {
+          "abrir": "granularidad"
+        },
+        {
+          "pulsar": {
+            "nombre": "Provincias"
+          }
+        }
+      ]
+    },
+    {
+      "id": "D13b · puntos · OHM 1500, población",
+      "url": "/?d=ind:poblacion&n=pais&fr=openhistoricalmap&as=1500&rp=puntos",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "D13b · puntos · OHM 1800, sin dato",
+      "url": "/?n=pais&fr=openhistoricalmap&as=1800&rp=puntos",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "D13b · puntos · OHM 1900, PIB",
+      "url": "/?d=ind:pib&n=pais&fr=openhistoricalmap&as=1900&rp=puntos",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "D13b · puntos · Cliopatria 500 a. C., población",
+      "url": "/?d=ind:poblacion&n=pais&fr=cliopatria&as=-500&rp=puntos",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "D13b · puntos · hoy, el mundo, población",
+      "url": "/?d=ind:poblacion&n=pais&rp=puntos",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "D13b · puntos · hoy, provincias de España, sin dato",
+      "url": "/?n=provincia&rp=puntos",
+      "origen": "navegador"
+    },
+    {
+      "id": "D13b · puntos · hoy, provincias de España, población",
+      "url": "/?d=ind:poblacion&n=provincia&rp=puntos",
+      "origen": "navegador"
+    },
+    {
+      "id": "D13b · puntos · hoy, sobre Madrid +3, población",
+      "url": "/?d=ind:poblacion&n=provincia&rp=puntos",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D13b · puntos · hoy, sobre Madrid +6, población",
+      "url": "/?d=ind:poblacion&n=provincia&rp=puntos",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D13b · puntos · hoy, sobre Madrid +6, renta per cápita",
+      "url": "/?d=ind:renta&dm=%7B%22normalizacion%22%3A%22per_capita%22%7D&n=provincia&rp=puntos",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D13b · puntos · OHM 1900 por provincias, población",
+      "url": "/?d=ind:poblacion&n=provincia&fr=openhistoricalmap&as=1900&rp=puntos",
+      "origen": "navegador"
+    },
+    {
+      "id": "D13b · puntos · en inglés, hoy, el mundo, población",
+      "url": "/en?d=ind:poblacion&n=pais&rp=puntos",
+      "origen": "navegador",
+      "identidad": "nombre"
+    },
+    {
+      "id": "H0 · gobierno · países, 1990",
+      "url": "/?n=pais&l=gobierno&ae=1990",
+      "origen": "navegador",
+      "mapa": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "H0 · gobierno · en inglés, países, 1990",
+      "url": "/en?n=pais&l=gobierno&ae=1990",
+      "origen": "navegador",
+      "mapa": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "H0 · gobierno · comunidades de España, 2020",
+      "url": "/?n=ccaa&l=gobierno&ae=2020",
+      "origen": "navegador",
+      "mapa": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "H0 · gobierno · provincias de España, 2020",
+      "url": "/?n=provincia&l=gobierno&ae=2020",
+      "origen": "navegador",
+      "mapa": true
+    },
+    {
+      "id": "H0 · gobierno · estados de EE. UU., 2020",
+      "url": "/?n=1&a=pais:id:281473&l=gobierno&ae=2020",
+      "origen": "navegador",
+      "mapa": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "H0 · gobierno · OHM 1950",
+      "url": "/?n=pais&fr=openhistoricalmap&as=1950&l=gobierno",
+      "origen": "navegador",
+      "mapa": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "H0 · inspector · España hoy, sección Gobierno",
+      "url": "/?n=pais&l=gobierno&ae=2020&sel=id:281531",
+      "origen": "navegador",
+      "inspector": true,
+      "acciones": [
+        {
+          "control": {
+            "selector": "aside.h-full select:has(option[value=\"rel:gobierno\"])",
+            "valor": "rel:gobierno"
+          }
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "H0 · inspector · Burgos hoy, sección Gobierno",
+      "url": "/?n=provincia&l=gobierno&ae=2020&sel=id:283101",
+      "origen": "navegador",
+      "inspector": true,
+      "acciones": [
+        {
+          "control": {
+            "selector": "aside.h-full select:has(option[value=\"rel:gobierno\"])",
+            "valor": "rel:gobierno"
+          }
+        }
+      ]
+    },
+    {
+      "id": "H0 · inspector · España en OHM 1500, Historia y Pertenencias",
+      "url": "/?n=pais&fr=openhistoricalmap&as=1500&sel=id:281531",
+      "origen": "navegador",
+      "inspector": true,
+      "acciones": [
+        {
+          "control": {
+            "selector": "aside.h-full select:has(option[value=\"rel:pertenencias\"])",
+            "valor": "rel:pertenencias"
+          }
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "H0 · inspector · Imperio francés en OHM 1810, Historia y Pertenencias",
+      "url": "/?n=pais&fr=openhistoricalmap&as=1810&sel=id:281666",
+      "origen": "navegador",
+      "inspector": true,
+      "acciones": [
+        {
+          "control": {
+            "selector": "aside.h-full select:has(option[value=\"rel:pertenencias\"])",
+            "valor": "rel:pertenencias"
+          }
+        }
+      ],
+      "identidad": "nombre"
+    },
+    {
+      "id": "H0 · segunda opinión · OHM y Cliopatria, 1500",
+      "url": "/?n=pais&fr=openhistoricalmap&as=1500&fr2=cliopatria",
+      "origen": "navegador",
+      "mapa": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "H0 · época · OHM 1900, PIB, España",
+      "url": "/?d=ind:pib&n=pais&fr=openhistoricalmap&as=1900&sel=id:281531",
+      "origen": "navegador",
+      "inspector": true,
+      "mapa": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "P0b · lente ganador · provincias, 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia&l=ganador",
+      "origen": "navegador",
+      "mapa": true
+    },
+    {
+      "id": "P0b · lente ganador-gradual · provincias, 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia&l=ganador-gradual",
+      "origen": "navegador",
+      "mapa": true
+    },
+    {
+      "id": "P0b · lente participacion · provincias, 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia&l=participacion",
+      "origen": "navegador",
+      "mapa": true
+    },
+    {
+      "id": "P0b · lente podio:2 · provincias, 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia&l=podio:2",
+      "origen": "navegador",
+      "mapa": true
+    },
+    {
+      "id": "P0b · lente podio:3 · provincias, 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia&l=podio:3",
+      "origen": "navegador",
+      "mapa": true
+    },
+    {
+      "id": "P0b · lente ganador · provincias, 2011",
+      "url": "/?d=resultado&el=generales-2011-11-20&n=provincia&l=ganador",
+      "origen": "navegador",
+      "mapa": true
+    },
+    {
+      "id": "P0b · lente ganador-gradual · provincias, 2011",
+      "url": "/?d=resultado&el=generales-2011-11-20&n=provincia&l=ganador-gradual",
+      "origen": "navegador",
+      "mapa": true
+    },
+    {
+      "id": "P0b · lente participacion · provincias, 2011",
+      "url": "/?d=resultado&el=generales-2011-11-20&n=provincia&l=participacion",
+      "origen": "navegador",
+      "mapa": true
+    },
+    {
+      "id": "P0b · lente podio:2 · provincias, 2011",
+      "url": "/?d=resultado&el=generales-2011-11-20&n=provincia&l=podio:2",
+      "origen": "navegador",
+      "mapa": true
+    },
+    {
+      "id": "P0b · lente ganador · municipios de la provincia de Madrid, 2019-11",
+      "url": "/?d=resultado&el=generales-2019-11-10&n=municipio&a=provincia:id:283130&l=ganador",
+      "origen": "navegador",
+      "mapa": true
+    },
+    {
+      "id": "P0b · lente ganador-gradual · municipios de la provincia de Madrid, 2019-11",
+      "url": "/?d=resultado&el=generales-2019-11-10&n=municipio&a=provincia:id:283130&l=ganador-gradual",
+      "origen": "navegador",
+      "mapa": true
+    },
+    {
+      "id": "P0b · lente participacion · municipios de la provincia de Madrid, 2019-11",
+      "url": "/?d=resultado&el=generales-2019-11-10&n=municipio&a=provincia:id:283130&l=participacion",
+      "origen": "navegador",
+      "mapa": true
+    },
+    {
+      "id": "P0b · lente podio:2 · municipios de la provincia de Madrid, 2019-11",
+      "url": "/?d=resultado&el=generales-2019-11-10&n=municipio&a=provincia:id:283130&l=podio:2",
+      "origen": "navegador",
+      "mapa": true
+    },
+    {
+      "id": "P0b · lente ganador · secciones del municipio de Madrid, 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=seccion&a=provincia:id:283130/municipio:id:286011&l=ganador",
+      "origen": "navegador",
+      "mapa": true
+    },
+    {
+      "id": "P0b · lente ganador-gradual · secciones del municipio de Madrid, 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=seccion&a=provincia:id:283130/municipio:id:286011&l=ganador-gradual",
+      "origen": "navegador",
+      "mapa": true
+    },
+    {
+      "id": "P0b · lente participacion · secciones del municipio de Madrid, 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=seccion&a=provincia:id:283130/municipio:id:286011&l=participacion",
+      "origen": "navegador",
+      "mapa": true
+    },
+    {
+      "id": "P0b · lente podio:3 · secciones del municipio de Madrid, 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=seccion&a=provincia:id:283130/municipio:id:286011&l=podio:3",
+      "origen": "navegador",
+      "mapa": true
+    },
+    {
+      "id": "P0b · lente participacion · comunidades, 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=ccaa&l=participacion",
+      "origen": "navegador",
+      "mapa": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "P0b · lente ganador-gradual · España en el mundo, 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=pais&sel=id:281531&l=ganador-gradual",
+      "origen": "navegador",
+      "mapa": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "P0b · % de votos del PSOE · provincias, 2023",
+      "url": "/?d=pct_votos:PSOE&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador",
+      "mapa": true
+    },
+    {
+      "id": "P0b · Reparto · 2023, sin selección",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Reparto",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        }
+      ],
+      "paneles": true
+    },
+    {
+      "id": "P0b · Reparto · 2023, Madrid seleccionada",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia&sel=id:283130",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Reparto",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        }
+      ],
+      "paneles": true
+    },
+    {
+      "id": "P0b · Reparto · 2011, sin selección",
+      "url": "/?d=resultado&el=generales-2011-11-20&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Reparto",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        }
+      ],
+      "paneles": true
+    },
+    {
+      "id": "P0b · Pactos · 2023, sin coalición",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Pactos",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        }
+      ],
+      "paneles": true
+    },
+    {
+      "id": "P0b · Pactos · 2023, PSOE, SUMAR y ERC a favor",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Pactos",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "li",
+            "conTexto": "PSOE",
+            "dentro": "button"
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "li",
+            "conTexto": "SUMAR",
+            "dentro": "button"
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "li",
+            "conTexto": "ERC",
+            "dentro": "button"
+          }
+        }
+      ],
+      "paneles": true
+    },
+    {
+      "id": "P0b · Series electoral · España, 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia&panel=series",
+      "origen": "navegador",
+      "paneles": true
+    },
+    {
+      "id": "P0b · Series electoral · Castilla y León, 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia&a=ccaa:id:283077&panel=series",
+      "origen": "navegador",
+      "paneles": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "P0b · Series electoral · Burgos, 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=municipio&a=provincia:id:283101&panel=series",
+      "origen": "navegador",
+      "paneles": true
+    },
+    {
+      "id": "P0b · Series electoral · Castilla y León y Burgos, 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia&a=ccaa:id:283077&panel=series&sel=id:283101",
+      "origen": "navegador",
+      "paneles": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "P0b · Series electoral · España, Burgos y Madrid, % de votos, 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia&panel=series&sel=id:283101",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "select",
+            "n": 0,
+            "valor": "Madrid"
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "select",
+            "n": 1,
+            "valor": "pct_votos"
+          }
+        }
+      ],
+      "paneles": true
+    },
+    {
+      "id": "P0b · Inspector · Madrid (provincia), 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia&sel=id:283130",
+      "origen": "navegador",
+      "inspector": true,
+      "paneles": true
+    },
+    {
+      "id": "P0b · Inspector · Madrid (municipio), 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=municipio&a=provincia:id:283130&sel=id:286011",
+      "origen": "navegador",
+      "inspector": true,
+      "paneles": true
+    },
+    {
+      "id": "P0b · Inspector · una sección de Burgos con sus mesas, 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=seccion&a=provincia:id:283101/municipio:id:283955&sel=id:298610",
+      "origen": "navegador",
+      "inspector": true,
+      "paneles": true
+    },
+    {
+      "id": "P0b · Tabla · municipios de la provincia de Madrid, 2023",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=municipio&a=provincia:id:283130&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      },
+      "paneles": true
+    },
+    {
+      "id": "P0b · escenario · swing PSOE +2",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Reparto",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "li:has(input[type=range])",
+            "conTexto": "PSOE",
+            "dentro": "input[type=range]",
+            "valor": "2"
+          }
+        }
+      ],
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P0b · escenario · trasvase PP → VOX",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Reparto",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "select",
+            "n": 1,
+            "valor": "PP"
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "select",
+            "n": 2,
+            "valor": "VOX"
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "button[title='Añadir trasvase']"
+          }
+        }
+      ],
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P0b · escenario · votos del PP en Madrid editados",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "buscar": {
+            "texto": "Madrid",
+            "elegir": "Madrid",
+            "detalle": "Provincia"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Editar",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "li:has(input[type=number])",
+            "conTexto": "PP",
+            "dentro": "input[type=number]",
+            "valor": "500000"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Reparto",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        }
+      ],
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P7b · Editar · Madrid, swing PSOE +2 y votos del PP editados",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Reparto",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "li:has(input[type=range])",
+            "conTexto": "PSOE",
+            "dentro": "input[type=range]",
+            "valor": "2"
+          }
+        },
+        {
+          "buscar": {
+            "texto": "Madrid",
+            "elegir": "Madrid",
+            "detalle": "Provincia"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Editar",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "li:has(input[type=number])",
+            "conTexto": "PP",
+            "dentro": "input[type=number]",
+            "valor": "500000"
+          }
+        }
+      ],
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P7b · Pactos · trasvase PP → VOX, PSOE, SUMAR y ERC a favor",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Reparto",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "select",
+            "n": 1,
+            "valor": "PP"
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "select",
+            "n": 2,
+            "valor": "VOX"
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "button[title='Añadir trasvase']"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Pactos",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "li",
+            "conTexto": "PSOE",
+            "dentro": "button"
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "li",
+            "conTexto": "SUMAR",
+            "dentro": "button"
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "li",
+            "conTexto": "ERC",
+            "dentro": "button"
+          }
+        }
+      ],
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P0b · escenario · Sainte-Laguë",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "elegir": {
+            "nombre": "Método",
+            "valor": "sainte_lague"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Reparto",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        }
+      ],
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P0b · escenario · barrera del 5 %",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Reparto",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "input[type=range]",
+            "n": 0,
+            "valor": "5"
+          }
+        }
+      ],
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P0b · escenario · distrito único de un grupo de dos provincias",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Space",
+            "ArrowRight",
+            "Space",
+            "Escape"
+          ]
+        },
+        {
+          "pulsar": {
+            "nombre": "Grupos",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Distrito único"
+          }
+        }
+      ],
+      "inspector": true,
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P0b · escenario · Burgos a La Rioja, Reparto",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=ccaa",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Reparto",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        }
+      ],
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-burgos\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283088\"}}],\"virtuales\":[]},\"version\":10}",
+      "paneles": true,
+      "mapa": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "P0b · escenario · Treviño a Álava, Reparto",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Reparto",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        }
+      ],
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}",
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P0b · escenario · fusión de Burgos y Palencia, Reparto",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Reparto",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        }
+      ],
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[],\"virtuales\":[],\"fusiones\":[{\"id\":\"c6a-fus\",\"label\":\"Burgos y Palencia\",\"color\":\"#d45087\",\"nivel\":\"provincia\",\"codigos\":[\"id:283101\",\"id:283139\"]}]},\"version\":10}",
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P7c · escenario · distrito único de un grupo de dos provincias, Sainte-Laguë y barrera del 5 %",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Space",
+            "ArrowRight",
+            "Space",
+            "Escape"
+          ]
+        },
+        {
+          "pulsar": {
+            "nombre": "Grupos",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Distrito único"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "elegir": {
+            "nombre": "Método",
+            "valor": "sainte_lague"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Reparto",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "input[type=range]",
+            "n": 0,
+            "valor": "5"
+          }
+        }
+      ],
+      "inspector": true,
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P7c · escenario · Burgos a La Rioja, swing PSOE +2, Reparto",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=ccaa",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Reparto",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "li:has(input[type=range])",
+            "conTexto": "PSOE",
+            "dentro": "input[type=range]",
+            "valor": "2"
+          }
+        }
+      ],
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-burgos\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283101\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"id:283088\"}}],\"virtuales\":[]},\"version\":10}",
+      "paneles": true,
+      "mapa": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "P7c · escenario · León independiente, swing PSOE +2, Reparto",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=ccaa",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Reparto",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "li:has(input[type=range])",
+            "conTexto": "PSOE",
+            "dentro": "input[type=range]",
+            "valor": "2"
+          }
+        }
+      ],
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c5a-leon\",\"hijo\":{\"nivel\":\"provincia\",\"codigo\":\"id:283121\"},\"padre\":{\"nivel\":\"ccaa\",\"codigo\":\"VIR:c5a-leon\"}}],\"virtuales\":[{\"id\":\"c5a-leon\",\"nivel\":\"ccaa\",\"label\":\"León\",\"color\":\"#7a5195\",\"padre\":{\"nivel\":\"pais\",\"codigo\":\"id:281531\"}}]},\"version\":10}",
+      "paneles": true,
+      "mapa": true,
+      "identidad": "nombre"
+    },
+    {
+      "id": "P7c · escenario · Treviño a Álava, swing PSOE +2, Reparto",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Reparto",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "li:has(input[type=range])",
+            "conTexto": "PSOE",
+            "dentro": "input[type=range]",
+            "valor": "2"
+          }
+        }
+      ],
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[{\"id\":\"c6b-trevino\",\"hijo\":{\"nivel\":\"municipio\",\"codigo\":\"id:283977\"},\"padre\":{\"nivel\":\"provincia\",\"codigo\":\"id:283136\"}}],\"virtuales\":[]},\"version\":10}",
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P7c · escenario · fusión de Burgos y Palencia en distrito único, swing PSOE +2",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "u",
+            "Space",
+            "ArrowRight",
+            "Space",
+            "Escape"
+          ]
+        },
+        {
+          "pulsar": {
+            "nombre": "Grupos",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Distrito único"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Reparto",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        },
+        {
+          "control": {
+            "en": {
+              "rol": "complementary",
+              "nombre": "Panel de datos"
+            },
+            "selector": "li:has(input[type=range])",
+            "conTexto": "PSOE",
+            "dentro": "input[type=range]",
+            "valor": "2"
+          }
+        }
+      ],
+      "inspector": true,
+      "almacen": "{\"state\":{\"onboardingDismissed\":true,\"reasignaciones\":[],\"virtuales\":[],\"fusiones\":[{\"id\":\"c6a-fus\",\"label\":\"Burgos y Palencia\",\"color\":\"#d45087\",\"nivel\":\"provincia\",\"codigos\":[\"id:283101\",\"id:283139\"]}]},\"version\":10}",
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P0b · simulación sin cambios · 2015-12-20, Navarra, Reparto",
+      "url": "/?d=resultado&el=generales-2015-12-20&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "buscar": {
+            "texto": "Navarra",
+            "elegir": "Navarra",
+            "detalle": "Provincia"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Reparto",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        }
+      ],
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P0b · simulación sin cambios · 2015-12-20, Navarra, Inspector",
+      "url": "/?d=resultado&el=generales-2015-12-20&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "buscar": {
+            "texto": "Navarra",
+            "elegir": "Navarra",
+            "detalle": "Provincia"
+          }
+        }
+      ],
+      "inspector": true,
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P0b · simulación sin cambios · 2019-04-28, Navarra, Reparto",
+      "url": "/?d=resultado&el=generales-2019-04-28&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "buscar": {
+            "texto": "Navarra",
+            "elegir": "Navarra",
+            "detalle": "Provincia"
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "Reparto",
+            "en": {
+              "rol": "group",
+              "nombre": "Ubicación"
+            }
+          }
+        }
+      ],
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P0b · simulación sin cambios · 2019-04-28, Navarra, Inspector",
+      "url": "/?d=resultado&el=generales-2019-04-28&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Escenarios",
+            "en": {
+              "rol": "navigation",
+              "nombre": "Secciones de análisis"
+            }
+          }
+        },
+        {
+          "pulsar": {
+            "nombre": "+ Nueva simulación"
+          }
+        },
+        {
+          "buscar": {
+            "texto": "Navarra",
+            "elegir": "Navarra",
+            "detalle": "Provincia"
+          }
+        }
+      ],
+      "inspector": true,
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P0b · comparar 2023 con 2019-11 · provincias, diferencia",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia&cmp=t:generales-2019-11-10&cmm=delta",
+      "origen": "navegador",
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P0b · comparar 2023 con 2019-11 · lado a lado, Madrid en el Inspector",
+      "url": "/?d=resultado&el=generales-2023-07-23&n=provincia&cmp=t:generales-2019-11-10&cmm=lado_a_lado&sel=id:283130",
+      "origen": "navegador",
+      "inspector": true,
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P0b · Dispersión · % de votos del PSOE, provincias, 2023",
+      "url": "/?d=pct_votos:PSOE&el=generales-2023-07-23&n=provincia&panel=scatter",
+      "origen": "navegador",
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P0b · en inglés · lente participacion · provincias, 2023",
+      "url": "/en?d=resultado&el=generales-2023-07-23&n=provincia&l=participacion",
+      "origen": "navegador",
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P0b · en inglés · Reparto · 2023",
+      "url": "/en?d=resultado&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Apportionment",
+            "en": {
+              "rol": "group",
+              "nombre": "Location"
+            }
+          }
+        }
+      ],
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P0b · en inglés · Pactos · 2023",
+      "url": "/en?d=resultado&el=generales-2023-07-23&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "pulsar": {
+            "nombre": "Pacts",
+            "en": {
+              "rol": "group",
+              "nombre": "Location"
+            }
+          }
+        }
+      ],
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "P0b · en inglés · Series electoral · España, 2023",
+      "url": "/en?d=resultado&el=generales-2023-07-23&n=provincia&panel=series",
+      "origen": "navegador",
+      "paneles": true,
+      "mapa": true
+    },
+    {
+      "id": "municipios · España, población",
+      "url": "/?d=ind:poblacion&n=municipio",
+      "origen": "navegador"
+    },
+    {
+      "id": "tabla · población por municipios de Burgos",
+      "url": "/?d=ind:poblacion&n=municipio&a=provincia:id:283101&panel=tabla",
+      "origen": "navegador",
+      "ventana": {
+        "width": 1440,
+        "height": 2400
+      }
+    },
+    {
+      "id": "inspector · una sección de Burgos, renta",
+      "url": "/?d=ind:renta&n=seccion&a=provincia:id:283101/municipio:id:283955&sel=id:298562",
+      "origen": "navegador"
+    },
+    {
+      "id": "zoom 6 · provincias de España hasta las secciones de Madrid",
+      "url": "/?d=ind:poblacion&n=provincia",
+      "origen": "navegador",
+      "acciones": [
+        {
+          "teclas": [
+            "Equal",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowRight",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "ArrowUp",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal",
+            "Equal"
+          ]
+        },
+        {
+          "teclas": [
+            "ArrowLeft",
+            "ArrowRight"
+          ]
+        }
+      ]
+    }
+  ],
+  "omitidas": [
+    {
+      "id": "municipio La Rioja con Burgos reasignada · null · sin métrica",
+      "motivo": "las reasignaciones del escenario no viajan en la URL"
+    },
+    {
+      "id": "municipio Álava con Treviño reasignado · null · sin métrica",
+      "motivo": "las reasignaciones del escenario no viajan en la URL"
+    }
+  ]
+}

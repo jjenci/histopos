@@ -1,0 +1,60 @@
+# peticion	geom-cartografia-circunscripcion-generales-2023
+# ruta	/api/geom?ambito=id:281531&cartografia=electoral:generales-2023-07-23:1&nivel=2
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"cartografia":{"conFecha":false,"id":"electoral:generales-2023-07-23:1"},"nivel":"2","tolerancia":0.002,"type":"FeatureCollection"}
+## features	52
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+01	Araba/Álava		246	2990	-3.287,42.472,-2.235,43.217	{"@id":283136,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+02	Albacete		192	15000	-2.883,38.023,-0.916,39.423	{"@id":283144,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+03	Alacant/Alicante		135	5830	-1.094,37.844,0.233,38.887	{"@id":283147,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+04	Almería		153	8800	-3.138,36.681,-1.630,37.917	{"@id":283134,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+05	Ávila		216	8070	-5.738,40.083,-4.160,41.164	{"@id":283146,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+06	Badajoz		324	22000	-7.335,37.941,-4.649,39.452	{"@id":283148,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+07	Illes Balears		367	4890	1.214,38.831,4.327,40.090	{"@id":283102,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+08	Barcelona		296	7720	1.360,41.196,2.778,42.323	{"@id":283100,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+09	Burgos		421	14300	-4.335,41.451,-2.517,43.197	{"@id":283101,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+10	Cáceres		238	20300	-7.545,39.032,-4.953,40.487	{"@id":283103,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+11	Cádiz		194	7440	-6.440,36.000,-5.087,37.050	{"@id":283105,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+12	Castelló/Castellón		147	6650	-0.846,39.715,0.515,40.789	{"@id":283109,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+13	Ciudad Real		263	19900	-5.047,38.343,-2.641,39.577	{"@id":283104,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+14	Córdoba		297	13800	-5.585,37.184,-4.001,38.729	{"@id":283112,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+15	A Coruña		435	7940	-9.299,42.518,-7.662,43.790	{"@id":283106,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+16	Cuenca		224	17200	-3.170,39.227,-1.145,40.659	{"@id":283114,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+17	Girona		286	5910	1.725,41.649,3.320,42.495	{"@id":283107,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+18	Granada		183	12700	-4.328,36.693,-2.208,38.084	{"@id":283115,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+19	Guadalajara		274	12200	-3.541,40.153,-1.536,41.328	{"@id":283108,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+20	Gipuzkoa		140	2000	-2.602,42.895,-1.729,43.394	{"@id":283110,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+21	Huelva		222	10200	-7.530,36.795,-6.122,38.208	{"@id":283116,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+22	Huesca		268	15700	-0.934,41.348,0.772,42.920	{"@id":283118,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+23	Jaén		189	13500	-4.287,37.378,-2.435,38.533	{"@id":283111,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+24	León		306	15600	-7.077,42.031,-4.734,43.237	{"@id":283121,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+25	Lleida		305	12200	0.320,41.276,1.855,42.861	{"@id":283122,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+26	La Rioja		223	5050	-3.134,41.919,-1.679,42.644	{"@id":283124,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+27	Lugo		255	9860	-8.000,42.326,-6.815,43.753	{"@id":283128,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+28	Madrid		290	8040	-4.579,39.885,-3.053,41.166	{"@id":283130,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+29	Málaga		165	7330	-5.610,36.311,-3.766,37.278	{"@id":283119,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+30	Murcia		163	11300	-2.342,37.374,-0.689,38.755	{"@id":283120,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+31	Navarra		301	10400	-2.499,41.910,-0.726,43.314	{"@id":283137,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+32	Ourense		175	7390	-8.367,41.809,-6.734,42.579	{"@id":283138,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+33	Asturias		285	10600	-7.182,42.883,-4.511,43.659	{"@id":283123,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+34	Palencia		272	8050	-5.032,41.758,-3.891,43.061	{"@id":283139,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+35	Las Palmas		172	4050	-15.834,27.735,-13.420,29.289	{"@id":283113,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+36	Pontevedra		244	4480	-8.944,41.871,-7.861,42.860	{"@id":283125,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+37	Salamanca		215	12500	-6.931,40.239,-5.090,41.294	{"@id":283126,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+38	Santa Cruz de Tenerife		159	3390	-18.160,27.640,-16.120,28.855	{"@id":283132,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+39	Cantabria		286	5310	-4.852,42.758,-3.150,43.514	{"@id":283127,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+40	Segovia		171	6920	-4.725,40.633,-3.207,41.586	{"@id":283140,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+41	Sevilla		309	14000	-6.538,36.842,-4.653,38.197	{"@id":283141,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+42	Soria		214	10300	-3.550,41.057,-1.775,42.145	{"@id":283135,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+43	Tarragona		207	6300	0.159,40.523,1.654,41.583	{"@id":283142,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+44	Teruel		276	14800	-1.806,39.847,0.293,41.354	{"@id":283129,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+45	Toledo		290	15400	-5.406,39.258,-2.908,40.317	{"@id":283143,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+46	València/Valencia		236	10800	-1.529,38.687,-0.025,40.211	{"@id":283145,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+47	Valladolid		267	8110	-5.521,41.094,-3.981,42.312	{"@id":283117,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+48	Bizkaia		156	2200	-3.449,42.982,-2.412,43.457	{"@id":283097,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+49	Zamora		231	10700	-7.051,41.117,-5.229,42.254	{"@id":283131,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+50	Zaragoza		369	17300	-2.174,40.939,0.386,42.744	{"@id":283133,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+51	Ceuta		13	19.3	-5.379,35.873,-5.279,35.917	{"@id":283098,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}
+52	Melilla		10	11.3	-2.970,35.267,-2.923,35.320	{"@id":283099,"codigo":null,"esquema":null,"nHijos":0,"profundidad":null}

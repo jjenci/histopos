@@ -1,0 +1,9 @@
+# peticion	asentamientos-madrid-z12-1200
+# ruta	/api/asentamientos?bbox=-3.779,40.352,-3.604,40.474&zoom=12&asOf=1200
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"meta":{"limite":4000,"truncado":false},"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+ine_entidad_poblacion:28079000101	Madrid		1	0	-3.692,40.419,-3.692,40.419	sha1:c43063dbe693

@@ -1,0 +1,338 @@
+# Red de paridad de la API (generalización, fase 3, § A.3): las peticiones GET cuyo resumen se graba
+# en lib/__tests__/fixtures/paridad/{viejo,nuevo}/<id>.tsv con scripts/nucleo/paridad.mjs.
+# Una por línea: id<TAB>ruta[<TAB>vieja[<TAB>opciones]]. La consulta va sin codificar (el script la codifica); el id
+# es el nombre del fichero. `viejo/` se grabó en S1 contra datamaps-web-prod (prod-249e254) y no se
+# toca. `vieja`: la misma pregunta en la forma de antes, con la que se graba `viejo/`; `opciones`, cómo se
+# comparan (`clave-sin-prefijo`; ver paridad.mjs).
+# Las de /api/indicadores y /api/results son las del dorado de URLs (urls-punto-unico.txt).
+id	ruta
+jerarquia	/api/hierarchy
+comunidades	/api/ccaa
+subregiones	/api/subregiones
+subregiones-natural_earth	/api/subregiones?fuente=natural_earth
+subregiones-geoboundaries_cgaz	/api/subregiones?fuente=geoboundaries_cgaz
+geom-fuentes-subregion	/api/geom/fuentes?nivel=subregion
+ind-poblacion-pais	/api/indicadores?completar=1&dim={"normalizacion":"total"}&indicador=poblacion&nivel=pais
+ind-pib-pc-usd-pais	/api/indicadores?completar=1&dim={"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}&indicador=pib&nivel=pais
+ind-pib-pc-usd-pais-2020-weo	/api/indicadores?completar=1&dim={"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}&fuente=imf_weo_2026_10&indicador=pib&nivel=pais&periodo=2020
+ind-pib-pc-usd-subregion	/api/indicadores?completar=1&dim={"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}&indicador=pib&nivel=subregion	-	sin-filas
+ind-pib-pc-eur-nacion	/api/indicadores?completar=1&dim={"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}&indicador=pib&nivel=nacion
+ind-pib-pc-eur-nacion-sin-completar	/api/indicadores?dim={"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}&indicador=pib&nivel=nacion	-	sin-filas
+ind-pib-pc-eur-ccaa	/api/indicadores?completar=1&dim={"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}&indicador=pib&nivel=ccaa
+ind-pib-pc-eur-ccaa-sin-completar	/api/indicadores?dim={"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}&indicador=pib&nivel=ccaa
+ind-poblacion-provincia	/api/indicadores?completar=1&dim={"normalizacion":"total"}&indicador=poblacion&nivel=provincia
+ind-poblacion-provincia-2021-dataset	/api/indicadores?completar=1&dataset=ine_datos_abiertos&dim={"normalizacion":"total"}&indicador=poblacion&nivel=provincia&periodo=2021&variante={"sexo":"total"}	-	sin-filas
+ind-deuda_pde_pib-provincia	/api/indicadores?completar=1&indicador=deuda_pde_pib&nivel=provincia	-	sin-filas
+ind-poblacion-municipio	/api/indicadores?completar=1&dim={"normalizacion":"total"}&indicador=poblacion&nivel=municipio	-	sin-filas
+ind-renta-seccion	/api/indicadores?completar=1&indicador=renta&nivel=seccion	-	sin-filas
+ind-pib-pc-usd-adm1	/api/indicadores?completar=1&dim={"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}&indicador=pib&nivel=adm1	-	sin-filas
+ind-pib-pc-usd-adm1-natural_earth	/api/indicadores?completar=1&dim={"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}&fronteras=natural_earth&indicador=pib&nivel=adm1	-	sin-filas
+ind-poblacion-adm2	/api/indicadores?completar=1&dim={"normalizacion":"total"}&indicador=poblacion&nivel=adm2	-	sin-filas
+ind-poblacion-circunscripcion	/api/indicadores?completar=1&dim={"normalizacion":"total"}&indicador=poblacion&nivel=circunscripcion	-	sin-filas
+# Añadidas tras la revisión de S1: indicadores que SÍ traen dato (las de arriba en adm1, sección,
+# subregión… vuelven vacías en esta BD) y que calculan: autocompletar (completar=1) en coordenadas del
+# dorado de agregación (suma y media ponderada; S7 tiene que reproducirlas), una densidad (por_km2) y
+# una PPA, y los dos contornos efectivos del dorado de URLs. Sin sección: la BD no tiene ninguna
+# observación a ese nivel.
+ind-poblacion-adm1-usa	/api/indicadores?dim={"normalizacion":"total"}&indicador=poblacion&nivel=adm1&pais=USA
+ind-renta_personal-pc-adm1	/api/indicadores?dim={"normalizacion":"per_capita"}&indicador=renta_personal&nivel=adm1
+ind-deuda_externa-nacion	/api/indicadores?dim={"normalizacion":"total"}&indicador=deuda_externa&nivel=nacion
+ind-deuda_pde_pib-ccaa	/api/indicadores?dim={"normalizacion":"pct_del_pib"}&indicador=deuda_pde_pib&nivel=ccaa
+ind-poblacion-ccaa-completar	/api/indicadores?completar=1&dim={"normalizacion":"total"}&indicador=poblacion&nivel=ccaa
+ind-poblacion-nacion-completar	/api/indicadores?completar=1&dim={"normalizacion":"total"}&indicador=poblacion&nivel=nacion
+ind-renta-pc-provincia-completar	/api/indicadores?completar=1&dim={"normalizacion":"per_capita"}&indicador=renta&nivel=provincia
+ind-paro_registrado-provincia-completar	/api/indicadores?completar=1&dim={"normalizacion":"total"}&indicador=paro_registrado&nivel=provincia
+ind-poblacion-por_km2-pais	/api/indicadores?completar=1&dim={"normalizacion":"por_km2"}&indicador=poblacion&nivel=pais
+ind-pib-pc-ppa-pais	/api/indicadores?completar=1&dim={"conversion":"ppa","moneda":"int$","normalizacion":"per_capita","precios":"corrientes"}&indicador=pib&nivel=pais
+geom-efectiva-ccaa-07-sin-provincia-09	/api/geom/efectiva?codigo=07&nivel=ccaa&simplify=0.01&sin=provincia:09
+geom-efectiva-ccaa-17-con-provincia-09	/api/geom/efectiva?codigo=17&con=provincia:09&nivel=ccaa&simplify=0.01
+# Añadidas en S6: el ámbito por clave (ambito=<clave>, lib/territorios/ambitoViejo.ts) da lo mismo que
+# el par de antes. viejo/ se grabó con la tercera columna contra datamaps-web-prod (prod-892d7af).
+# entidad=1 (S6, opt-in): la entidad de cada fila. Sin entidad=1 la respuesta es la de antes, byte a
+# byte. Estas son nuevas en S6 y prod no las sirve: viejo/ se grabó contra el build de S6, cuya
+# entidad comprobó el verificador fila a fila contra la BD; desde aquí la red la vigila.
+ind-poblacion-ccaa-completar-entidad	/api/indicadores?completar=1&dim={"normalizacion":"total"}&entidad=1&indicador=poblacion&nivel=ccaa
+ind-poblacion-adm1-usa-entidad	/api/indicadores?dim={"normalizacion":"total"}&entidad=1&indicador=poblacion&nivel=adm1&pais=USA
+# La raíz (S6): el país de la elección como ámbito vale lo mismo que no traerlo.
+# Añadidas en S7 (autocompletado por la escalera de la BD): media ponderada de municipios a la
+# nación (cuatro saltos y la cobertura del peso), una suma a CCAA y a nación (la nación cuenta 19
+# comunidades, no las 20 de geo.ubicacion_nivel), una no agregable (no se autocompleta) y la entidad
+# de lo reconstruido desde municipios. viejo/ se grabó contra datamaps-web-prod (prod-351477a).
+ind-renta-pc-nacion-completar	/api/indicadores?completar=1&dim={"normalizacion":"per_capita"}&indicador=renta&nivel=nacion
+ind-paro_registrado-ccaa-completar	/api/indicadores?completar=1&dim={"normalizacion":"total"}&indicador=paro_registrado&nivel=ccaa
+ind-paro_registrado-nacion-completar	/api/indicadores?completar=1&dim={"normalizacion":"total"}&indicador=paro_registrado&nivel=nacion
+ind-deuda_pde-ccaa-completar	/api/indicadores?completar=1&indicador=deuda_pde&nivel=ccaa
+ind-paro_registrado-provincia-completar-entidad	/api/indicadores?completar=1&dim={"normalizacion":"total"}&entidad=1&indicador=paro_registrado&nivel=provincia
+# Añadidas en S3: /api/geom por el camino general (ámbito, cartografía y nivel = profundidad declarada;
+# lib/territorios/geometria.ts) frente a la misma pregunta en la forma vieja. viejo/ se grabó con la
+# tercera columna contra datamaps-web-prod. La forma general identifica cada unidad por el código de su
+# esquema (01, 27673) y la vieja con prefijo (CA:01, ADM:27673): esas se comparan sin prefijo. En todas
+# (forma-general) el padre id:N se traduce al código de su entidad con las claves de estas mismas
+# peticiones (geom-general-adm1-fra da el de los departamentos) y `resto` se compara campo a campo. Lo
+# que difiere por forma (campos nuevos, la cabecera con cartografía, nivel y tolerancia, el padre donde
+# la vieja no lo daba) y por geometría (GEOS 3.14, secciones de una provincia a 0,0002) está en
+# aprobadas.tsv con su motivo y su huella.
+geom-general-ign-1	/api/geom?ambito=id:281531&nivel=1	/api/geom?nivel=ccaa	clave-sin-prefijo,forma-general
+geom-general-ign-2	/api/geom?ambito=id:281531&nivel=2	/api/geom?nivel=provincia	forma-general
+geom-general-ign-3	/api/geom?ambito=id:281531&nivel=3	/api/geom?nivel=municipio	forma-general
+geom-general-seccion-padre-28	/api/geom?ambito=id:281531&nivel=4&padre=ine_provincia:28	/api/geom?nivel=seccion&ambitoNivel=provincia&ambitoCodigo=28	forma-general
+geom-general-seccion-padre-09059	/api/geom?ambito=id:281531&nivel=4&padre=ine_municipio:09059	/api/geom?nivel=seccion&ambitoNivel=municipio&ambitoCodigo=09059	forma-general
+geom-general-seccion-bbox-madrid	/api/geom?ambito=id:281531&nivel=4&bbox=-3.8,40.35,-3.6,40.5	/api/geom?nivel=seccion&bbox=-3.8,40.35,-3.6,40.5	forma-general
+geom-general-pais-cgaz	/api/geom?cartografia=geoboundaries_cgaz&nivel=0	/api/geom?nivel=pais	forma-general
+geom-general-adm1-fra	/api/geom?ambito=iso_3166_1_alpha3:FRA&cartografia=geoboundaries_cgaz&nivel=1	/api/geom?nivel=adm1&ambitoNivel=pais&ambitoCodigo=FRA	clave-sin-prefijo,forma-general
+geom-general-adm2-fra	/api/geom?ambito=iso_3166_1_alpha3:FRA&cartografia=geoboundaries_cgaz&nivel=2	/api/geom?nivel=adm2&ambitoNivel=pais&ambitoCodigo=FRA	clave-sin-prefijo,forma-general
+# Añadidas en S4a (las ramas del mundo de /api/geom como adaptador del camino general,
+# lib/territorios/geometriaVieja.ts): ADM2 de un país, ADM3-ADM5 de gbOpen por país y por un
+# antepasado de división (con los parámetros `pais=` y `adm2=` de siempre), ADM3 de la India y de
+# Vanuatu (los dos tenían divisiones con la arista de geo desfasada hasta la resincronización del
+# 2026-11-12) y las ADM1 de EE. UU. en Natural Earth. viejo/ se grabó contra datamaps-web-prod
+# (prod-4890589) antes de tocar nada.
+# Añadidas en la revisión de S4a: `simplify=` a mano (ningún cliente lo manda; el adaptador simplifica
+# desde la resolución del catálogo y no desde la columna precalculada de la vieja) y las divisiones
+# del mundo de España (el cliente no las pide: España baja a sus comunidades), donde la entidad está
+# fundida con la del IGN. viejo/ se grabó contra datamaps-web-prod (prod-4890589).
+# Añadidas en S4b (las ramas de España de /api/geom, nacion, ccaa y provincia, como adaptador del camino
+# general, lib/territorios/geometriaVieja.ts): simplify= del catálogo y fuera de él (ningún cliente lo
+# manda), las provincias con un ámbito por par, por parámetro y por clave (la vieja no acotaba: siempre
+# las 52; las de clave, con su forma vieja en la tercera columna, como las de S6) y con una fuente de
+# otra cartografía (la vieja la ignoraba). viejo/ se grabó contra datamaps-web-prod (prod-cf7c9b1)
+# antes de tocar nada.
+# Añadidas en S10 (/api/geom/efectiva por entidad y cartografía): los contornos efectivos que pinta un
+# escenario. Con las dos de S1: una provincia sin un municipio (Burgos sin el Condado de Treviño), una
+# virtual (León independiente), una fusión (una virtual de tres provincias de dos comunidades) y la
+# frontera servida de otra cartografía (Francia en Natural Earth sin Córcega). Para cubrir cada camino
+# de la consulta: una provincia con un municipio de otra (Treviño en Álava), una subregión sin un país,
+# un país sin una división en CGAZ, la nación sin una comunidad y un municipio sin una sección.
+# viejo/ se grabó contra datamaps-web-prod (prod-9ca6341) antes de tocar nada.
+geom-efectiva-provincia-09-sin-municipio-09109	/api/geom/efectiva?codigo=09&nivel=provincia&simplify=0.005&sin=municipio:09109
+geom-efectiva-virtual-ccaa-con-provincia-24	/api/geom/efectiva?codigo=VIR:leon&con=provincia:24&nivel=ccaa&simplify=0.01
+geom-efectiva-virtual-ccaa-fusion-09-26-42	/api/geom/efectiva?codigo=VIR:fusion&con=provincia:09,provincia:26,provincia:42&nivel=ccaa&simplify=0.01
+geom-efectiva-pais-fra-natural_earth-sin-corcega	/api/geom/efectiva?codigo=FRA&fuente=natural_earth&nivel=pais&simplify=0.05&sin=adm1:ADM:5155,adm1:ADM:5161
+geom-efectiva-provincia-01-con-municipio-09109	/api/geom/efectiva?codigo=01&con=municipio:09109&nivel=provincia&simplify=0.005
+geom-efectiva-subregion-039-sin-pais-prt	/api/geom/efectiva?codigo=039&nivel=subregion&simplify=0.05&sin=pais:PRT
+geom-efectiva-pais-fra-sin-adm1-505	/api/geom/efectiva?codigo=FRA&nivel=pais&simplify=0.05&sin=adm1:ADM:505
+geom-efectiva-nacion-es-sin-ccaa-09	/api/geom/efectiva?codigo=ES&nivel=nacion&simplify=0.02&sin=ccaa:09
+geom-efectiva-municipio-09059-sin-seccion-0905901001	/api/geom/efectiva?codigo=09059&nivel=municipio&simplify=0.0008&sin=seccion:0905901001
+# La forma general de S10 (por clave y cartografía): prod no la sirve, así que viejo/ se grabó contra el
+# build de S10 tras comprobar que su geometría es, coordenada a coordenada, la de la misma pregunta en la
+# forma de antes en datamaps-web-prod (prod-9ca6341). Desde aquí la red la vigila.
+geom-efectiva-general-ccaa-07-sin-provincia-09	/api/geom/efectiva?simplify=0.01&sin=id:283101&ubicacion=id:283077
+geom-efectiva-general-virtual-con-provincia-24	/api/geom/efectiva?con=id:283121&nivel=1&simplify=0.01&ubicacion=VIR:leon
+geom-efectiva-general-pais-fra-natural_earth-sin-corcega	/api/geom/efectiva?cartografia=natural_earth&simplify=0.05&sin=id:568387,id:561070&ubicacion=id:281571
+geom-efectiva-general-subregion-039-sin-pais-prt	/api/geom/efectiva?cartografia=geoboundaries_cgaz&simplify=0.05&sin=id:281539&ubicacion=id:281387
+# Añadidas en C5a (las comunidades por su clave): lo que el cliente pide ahora de ellas, con su forma de
+# antes, que es lo que pedía prod. Su dato por entidad (`entidad=1`) y autocompletado (S7): los mismos
+# valores fila a fila que sin entidad (la paridad no compara `entidad_id`); los municipios de una
+# comunidad por su clave (el servidor la traduce a su par: la misma respuesta); y el
+# contorno de una comunidad o de la raíz por la forma general con una pieza por su token (`sin=provincia:09`)
+# o una comunidad por su clave. viejo/ se grabó contra datamaps-web-prod (prod-41199d4).
+ind-pib-pc-eur-ccaa-completar-entidad	/api/indicadores?completar=1&dim={"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}&entidad=1&indicador=pib&nivel=ccaa	/api/indicadores?completar=1&dim={"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}&indicador=pib&nivel=ccaa
+ind-pib-pc-eur-ccaa-entidad	/api/indicadores?dim={"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}&entidad=1&indicador=pib&nivel=ccaa	/api/indicadores?dim={"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}&indicador=pib&nivel=ccaa
+ind-renta-ccaa-completar-entidad	/api/indicadores?completar=1&entidad=1&indicador=renta&nivel=ccaa	/api/indicadores?completar=1&indicador=renta&nivel=ccaa
+ind-paro_registrado-ccaa-completar-entidad	/api/indicadores?completar=1&dim={"normalizacion":"total"}&entidad=1&indicador=paro_registrado&nivel=ccaa	/api/indicadores?completar=1&dim={"normalizacion":"total"}&indicador=paro_registrado&nivel=ccaa
+ind-deuda_pde-ccaa-completar-entidad	/api/indicadores?completar=1&entidad=1&indicador=deuda_pde&nivel=ccaa	/api/indicadores?completar=1&indicador=deuda_pde&nivel=ccaa
+geom-efectiva-general-ccaa-07-sin-provincia-09-token	/api/geom/efectiva?simplify=0.01&sin=provincia:09&ubicacion=id:283077
+geom-efectiva-general-ccaa-17-con-provincia-09-token	/api/geom/efectiva?con=provincia:09&simplify=0.01&ubicacion=id:283088
+geom-efectiva-general-nacion-sin-ccaa-09-clave	/api/geom/efectiva?simplify=0.02&sin=id:283089&ubicacion=id:281531
+geom-efectiva-general-virtual-con-ccaa-09-10-clave	/api/geom/efectiva?con=id:283089,id:283091&simplify=0.02&ubicacion=VIR:pc
+# Añadidas en C6a (las provincias por su clave y bajo demanda): lo que el cliente pide ahora de ellas,
+# con su forma de antes en la tercera columna cuando la había (la de prod). Su dato por entidad
+# (`entidad=1`; sumable, ponderado y completado): los mismos valores fila a fila que sin ella; su base
+# electoral por entidad (los resultados por provincias de dos elecciones y la baseline del simulador:
+# la misma respuesta más la entidad de cada fila; su geometría, geom-general-ign-2, ya estaba); los
+# municipios y las secciones de una provincia por su clave (el servidor la traduce a su par: la misma
+# respuesta); y el contorno efectivo con una provincia por su clave, de padre (Treviño entre Burgos y
+# Álava) o de pieza (Burgos a La Rioja, León independiente, una virtual de tres provincias), que prod ya
+# servía: que es, coordenada a coordenada, el de la forma de antes se comprobó aparte. viejo/ se grabó
+# contra datamaps-web-prod (prod-a39454a).
+ind-poblacion-provincia-entidad	/api/indicadores?completar=1&dim={"normalizacion":"total"}&entidad=1&indicador=poblacion&nivel=provincia	/api/indicadores?completar=1&dim={"normalizacion":"total"}&indicador=poblacion&nivel=provincia
+ind-pib-pc-eur-provincia-entidad	/api/indicadores?completar=1&dim={"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}&entidad=1&indicador=pib&nivel=provincia	/api/indicadores?completar=1&dim={"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}&indicador=pib&nivel=provincia
+ind-renta-pc-provincia-completar-entidad	/api/indicadores?completar=1&dim={"normalizacion":"per_capita"}&entidad=1&indicador=renta&nivel=provincia	/api/indicadores?completar=1&dim={"normalizacion":"per_capita"}&indicador=renta&nivel=provincia
+geom-efectiva-general-ccaa-17-con-provincia-09-clave	/api/geom/efectiva?con=id:283101&simplify=0.01&ubicacion=id:283088
+geom-efectiva-general-provincia-01-con-municipio-09109-clave	/api/geom/efectiva?con=municipio:09109&simplify=0.005&ubicacion=id:283136
+geom-efectiva-general-provincia-09-sin-municipio-09109-clave	/api/geom/efectiva?simplify=0.005&sin=municipio:09109&ubicacion=id:283101
+geom-efectiva-general-virtual-con-provincia-24-clave	/api/geom/efectiva?con=id:283121&simplify=0.01&ubicacion=VIR:leon
+geom-efectiva-general-virtual-fusion-09-26-42-clave	/api/geom/efectiva?con=id:283101,id:283124,id:283135&simplify=0.01&ubicacion=VIR:fusion
+# Añadidas en C10 (el contorno efectivo por clave: el cliente pide toda unidad por la forma general, sin
+# tolerancia —la del nivel del dato de la ubicación la pone el servidor— y con la cartografía de sus
+# piezas). Cada una es lo que pide ahora el cliente en un escenario, y en la tercera columna lo que pedía
+# antes (con la tolerancia de su nivel en el cliente), que es como se grabó viejo/ contra
+# datamaps-web-prod (prod-8014f96, C8): el mismo contorno. Salvo, a propósito: España y un país virtual
+# de comunidades (la tolerancia de un país, 0,05, y no la de la nación, 0,02), España con una región de
+# Francia (antes, 400; ahora en la cartografía de la región, la misma geometría que con ella pedida) y la
+# nación con una sección (antes, 503 tras más de 60 s).
+geom-efectiva-defecto-ccaa-07-sin-provincia-09	/api/geom/efectiva?sin=id:283101&ubicacion=id:283077	/api/geom/efectiva?simplify=0.01&sin=id:283101&ubicacion=id:283077
+geom-efectiva-defecto-ccaa-17-con-provincia-09	/api/geom/efectiva?con=id:283101&ubicacion=id:283088	/api/geom/efectiva?con=id:283101&simplify=0.01&ubicacion=id:283088
+geom-efectiva-defecto-ccaa-16-con-municipio-09109	/api/geom/efectiva?con=id:283977&ubicacion=id:283095	/api/geom/efectiva?con=id:283977&simplify=0.01&ubicacion=id:283095
+geom-efectiva-defecto-provincia-09-sin-municipio-09109	/api/geom/efectiva?sin=id:283977&ubicacion=id:283101	/api/geom/efectiva?simplify=0.005&sin=id:283977&ubicacion=id:283101
+geom-efectiva-defecto-provincia-01-con-municipio-09109	/api/geom/efectiva?con=id:283977&ubicacion=id:283136	/api/geom/efectiva?con=id:283977&simplify=0.005&ubicacion=id:283136
+geom-efectiva-defecto-municipio-09059-sin-seccion	/api/geom/efectiva?sin=id:298610&ubicacion=id:283955	/api/geom/efectiva?simplify=0.0008&sin=id:298610&ubicacion=id:283955
+geom-efectiva-defecto-municipio-09001-con-seccion	/api/geom/efectiva?con=id:298610&ubicacion=id:283925	/api/geom/efectiva?con=id:298610&simplify=0.0008&ubicacion=id:283925
+geom-efectiva-defecto-virtual-ccaa-con-provincia-24	/api/geom/efectiva?con=id:283121&nivel=1&ubicacion=VIR:leon	/api/geom/efectiva?con=id:283121&simplify=0.01&ubicacion=VIR:leon
+geom-efectiva-defecto-virtual-pais-con-ccaa-09-10	/api/geom/efectiva?con=id:283089,id:283091&nivel=0&ubicacion=VIR:pc	/api/geom/efectiva?con=id:283089,id:283091&simplify=0.02&ubicacion=VIR:pc
+geom-efectiva-defecto-nacion-sin-ccaa-09	/api/geom/efectiva?sin=id:283089&ubicacion=id:281531	/api/geom/efectiva?simplify=0.02&sin=id:283089&ubicacion=id:281531
+geom-efectiva-defecto-pais-fra-sin-bretagne	/api/geom/efectiva?sin=id:564216&ubicacion=id:281571	/api/geom/efectiva?simplify=0.05&sin=id:564216&ubicacion=id:281571
+geom-efectiva-defecto-pais-fra-natural_earth-sin-corcega	/api/geom/efectiva?cartografia=natural_earth&sin=id:568387,id:561070&ubicacion=id:281571	/api/geom/efectiva?cartografia=natural_earth&simplify=0.05&sin=id:568387,id:561070&ubicacion=id:281571
+geom-efectiva-defecto-subregion-039-sin-pais-prt	/api/geom/efectiva?sin=id:281539&ubicacion=id:281387	/api/geom/efectiva?simplify=0.05&sin=id:281539&ubicacion=id:281387
+geom-efectiva-defecto-subregion-155-con-pais-prt	/api/geom/efectiva?con=id:281539&ubicacion=id:281390	/api/geom/efectiva?con=id:281539&simplify=0.05&ubicacion=id:281390
+geom-efectiva-defecto-virtual-subregion-con-pais-prt	/api/geom/efectiva?con=id:281539&nivel=-1&ubicacion=VIR:s1	/api/geom/efectiva?con=id:281539&nivel=-1&simplify=0.05&ubicacion=VIR:s1
+geom-efectiva-defecto-division-bretagne-sin-finistere	/api/geom/efectiva?sin=id:583897&ubicacion=id:564216	/api/geom/efectiva?simplify=0.01&sin=id:583897&ubicacion=id:564216
+geom-efectiva-defecto-espana-con-bretagne	/api/geom/efectiva?con=id:564216&ubicacion=id:281531	/api/geom/efectiva?cartografia=geoboundaries_cgaz&con=id:564216&simplify=0.05&ubicacion=id:281531
+geom-efectiva-defecto-nacion-con-seccion	/api/geom/efectiva?con=id:298610&ubicacion=id:281531	/api/geom/efectiva?con=id:298610&simplify=0.02&ubicacion=id:281531
+# Añadidas en C9a (la nación es el país España, por su clave): la raíz como una sola unidad por el
+# camino general (el ámbito a su propia profundidad: /api/geom?ambito=<raíz>&nivel=0) frente a la feature
+# `ES` de /api/geom?nivel=nacion, y el dato de nivel nacional por entidad (entidad=1, como lo pide ahora el
+# cliente) frente al de siempre: los mismos valores fila a fila, con la entidad de cada una. viejo/ se
+# grabó con la tercera columna contra datamaps-web-prod (prod-8014f96).
+geom-general-raiz-unidad	/api/geom?ambito=id:281531&nivel=0	/api/geom?nivel=nacion	forma-general
+ind-pib-pc-eur-nacion-completar-entidad	/api/indicadores?completar=1&dim={"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}&entidad=1&indicador=pib&nivel=nacion	/api/indicadores?completar=1&dim={"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}&indicador=pib&nivel=nacion
+ind-poblacion-nacion-completar-entidad	/api/indicadores?completar=1&dim={"normalizacion":"total"}&entidad=1&indicador=poblacion&nivel=nacion	/api/indicadores?completar=1&dim={"normalizacion":"total"}&indicador=poblacion&nivel=nacion
+ind-epa_tasa_paro-nacion-completar-entidad	/api/indicadores?completar=1&entidad=1&indicador=epa_tasa_paro&nivel=nacion	/api/indicadores?completar=1&indicador=epa_tasa_paro&nivel=nacion
+ind-ipc-nacion-entidad	/api/indicadores?entidad=1&indicador=ipc&nivel=nacion	/api/indicadores?indicador=ipc&nivel=nacion
+ind-deuda_externa-nacion-entidad	/api/indicadores?dim={"normalizacion":"total"}&entidad=1&indicador=deuda_externa&nivel=nacion	/api/indicadores?dim={"normalizacion":"total"}&indicador=deuda_externa&nivel=nacion
+# Fase 3, C14a: lo que la red vigilaba por la forma vieja de /api/geom (países, subregiones, divisiones y
+# circunscripciones con su cartografía), ahora por la general; `viejo/` grabado contra prod `ad5d3c1`.
+geom-cartografia-pais-natural_earth	/api/geom?cartografia=natural_earth&nivel=0
+geom-cartografia-pais-openhistoricalmap-1900	/api/geom?asOf=1900&cartografia=openhistoricalmap&nivel=0
+geom-cartografia-pais-openhistoricalmap-1900-en	/api/geom?asOf=1900&cartografia=openhistoricalmap&lang=en&nivel=0
+geom-cartografia-pais-cliopatria-1500	/api/geom?asOf=1500&cartografia=cliopatria&nivel=0
+geom-cartografia-pais-cshapes-1938	/api/geom?asOf=1938&cartografia=cshapes_2_0&nivel=0
+geom-cartografia-subregion	/api/geom?nivel=-1
+geom-cartografia-subregion-natural_earth	/api/geom?cartografia=natural_earth&nivel=-1
+geom-cartografia-adm1-usa	/api/geom?ambito=iso_3166_1_alpha3:USA&nivel=1
+geom-cartografia-circunscripcion-bundestag	/api/geom?ambito=id:281570&cartografia=electoral:de-bundestag-2025-02-23:1&nivel=2
+geom-cartografia-circunscripcion-generales-2023	/api/geom?ambito=id:281531&cartografia=electoral:generales-2023-07-23:1&nivel=2
+# Añadidas en la fase 4, D0 (la red de la ruta de datos, antes de que D3 convierta /api/indicadores en
+# adaptador de /api/datos). Se resumen en la forma del DATO (`# resumen dato`, paridad.mjs): cada campo
+# del cuerpo en su cabecera y cada fila con su valor a 12 cifras y su procedencia. viejo/ y nuevo/ se
+# grabaron a la vez contra datamaps-web-prod (prod-b89c143) el 2026-11-27; para D3 la prueba buena es
+# `paridad.mjs cruzar` contra la build de main de antes del cambio, en el mismo momento (la BD deriva).
+# Los ids no acaban en `-entidad` a propósito: las reglas de aprobadas.tsv con comodín (`ind-*-…-entidad`)
+# no deben casar con estas. Todas las del dorado de URLs (urls-punto-unico.txt) tal cual las pide el
+# cliente hoy (con entidad=1 y la expresión en el orden en que la manda):
+ind-d0-poblacion-provincia-2021-dataset	/api/indicadores?completar=1&dataset=ine_datos_abiertos&dim={"normalizacion":"total"}&entidad=1&indicador=poblacion&nivel=provincia&periodo=2021&variante={"sexo":"total"}	-	sin-filas
+ind-d0-pib-pc-usd-pais-2020-weo	/api/indicadores?completar=1&dim={"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}&entidad=1&fuente=imf_weo_2026_10&indicador=pib&nivel=pais&periodo=2020
+ind-d0-pib-pc-usd-adm1	/api/indicadores?completar=1&dim={"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}&entidad=1&indicador=pib&nivel=adm1	-	sin-filas
+ind-d0-pib-pc-usd-pais	/api/indicadores?completar=1&dim={"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}&entidad=1&indicador=pib&nivel=pais
+ind-d0-pib-pc-usd-subregion	/api/indicadores?completar=1&dim={"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}&entidad=1&indicador=pib&nivel=subregion	-	sin-filas
+ind-d0-pib-pc-ppa-pais	/api/indicadores?completar=1&dim={"conversion":"ppa","moneda":"int$","normalizacion":"per_capita","precios":"corrientes"}&entidad=1&indicador=pib&nivel=pais
+ind-d0-pib-ppa-total-pais	/api/indicadores?completar=1&dim={"conversion":"ppa","moneda":"int$","normalizacion":"total","precios":"corrientes"}&entidad=1&indicador=pib&nivel=pais
+ind-d0-pib-pc-usd-pais-dim-sin-ordenar	/api/indicadores?completar=1&dim={"normalizacion":"per_capita","conversion":"mercado","precios":"corrientes","moneda":"USD"}&entidad=1&indicador=pib&nivel=pais
+ind-d0-poblacion-por_km2-pais	/api/indicadores?completar=1&dim={"normalizacion":"por_km2"}&entidad=1&indicador=poblacion&nivel=pais
+ind-d0-pib-total-eur-provincia	/api/indicadores?completar=1&dim={"normalizacion":"total","conversion":"ninguna","precios":"corrientes","moneda":"EUR"}&entidad=1&indicador=pib&nivel=provincia
+ind-d0-poblacion-adm2	/api/indicadores?completar=1&dim={"normalizacion":"total"}&entidad=1&indicador=poblacion&nivel=adm2	-	sin-filas
+ind-d0-poblacion-municipio	/api/indicadores?completar=1&dim={"normalizacion":"total"}&entidad=1&indicador=poblacion&nivel=municipio	-	sin-filas
+ind-d0-poblacion-pais	/api/indicadores?completar=1&dim={"normalizacion":"total"}&entidad=1&indicador=poblacion&nivel=pais
+ind-d0-deuda_pde_pib-provincia	/api/indicadores?completar=1&entidad=1&indicador=deuda_pde_pib&nivel=provincia	-	sin-filas
+ind-d0-epa_tasa_paro-pais	/api/indicadores?completar=1&entidad=1&indicador=epa_tasa_paro&nivel=pais	-	sin-filas
+ind-d0-pib-pais-sin-dim	/api/indicadores?completar=1&entidad=1&indicador=pib&nivel=pais
+ind-d0-poblacion-adm1-sin-dim	/api/indicadores?completar=1&entidad=1&indicador=poblacion&nivel=adm1
+ind-d0-poblacion-ccaa-sin-dim-completar	/api/indicadores?completar=1&entidad=1&indicador=poblacion&nivel=ccaa
+ind-d0-poblacion-nacion-sin-dim-completar	/api/indicadores?completar=1&entidad=1&indicador=poblacion&nivel=nacion
+ind-d0-poblacion-pais-sin-dim	/api/indicadores?completar=1&entidad=1&indicador=poblacion&nivel=pais
+ind-d0-poblacion-pais-2020	/api/indicadores?completar=1&entidad=1&indicador=poblacion&nivel=pais&periodo=2020
+ind-d0-poblacion-seccion	/api/indicadores?completar=1&entidad=1&indicador=poblacion&nivel=seccion	-	sin-filas
+ind-d0-poblacion-subregion	/api/indicadores?completar=1&entidad=1&indicador=poblacion&nivel=subregion	-	sin-filas
+ind-d0-renta-pais	/api/indicadores?completar=1&entidad=1&indicador=renta&nivel=pais	-	sin-filas
+ind-d0-renta-seccion	/api/indicadores?completar=1&entidad=1&indicador=renta&nivel=seccion	-	sin-filas
+ind-d0-superficie-pais	/api/indicadores?completar=1&entidad=1&indicador=superficie&nivel=pais
+ind-d0-pib-pc-eur-nacion-sin-completar	/api/indicadores?dim={"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}&entidad=1&indicador=pib&nivel=nacion	-	sin-filas
+ind-d0-poblacion-ccaa-sin-dim-sin-completar	/api/indicadores?entidad=1&indicador=poblacion&nivel=ccaa
+ind-d0-poblacion-nacion-sin-dim-sin-completar	/api/indicadores?entidad=1&indicador=poblacion&nivel=nacion
+# Y los casos del § 5 del plan de la fase 4 que el dorado no tiene. La edición fijada RETIRADA: el WEO de
+# abril (dataset_version.estado = historico; la vigente es la de octubre), con y sin periodo, y una edición
+# que no existe (la preferencia no casa con nada: se sirve la de defecto). El dataset preferido (wb_wdi
+# frente al WEO, que manda por prioridad), con y sin periodo.
+ind-d0-pib-pc-usd-pais-weo-retirada	/api/indicadores?completar=1&dim={"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}&entidad=1&fuente=imf_weo_2026_04&indicador=pib&nivel=pais
+ind-d0-pib-pc-usd-pais-2020-weo-retirada	/api/indicadores?completar=1&dim={"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}&entidad=1&fuente=imf_weo_2026_04&indicador=pib&nivel=pais&periodo=2020
+ind-d0-pib-pc-usd-pais-2020-edicion-inexistente	/api/indicadores?completar=1&dim={"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}&entidad=1&fuente=imf_weo_2025_10&indicador=pib&nivel=pais&periodo=2020
+ind-d0-pib-pc-usd-pais-dataset-wdi	/api/indicadores?completar=1&dataset=wb_wdi&dim={"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}&entidad=1&indicador=pib&nivel=pais
+ind-d0-pib-pc-usd-pais-2020-dataset-wdi	/api/indicadores?completar=1&dataset=wb_wdi&dim={"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}&entidad=1&indicador=pib&nivel=pais&periodo=2020
+# referencia=epoca (143): con series repartidas (la población de Maddison en 1900, filas `repartido` con
+# sus orígenes) y sin ellas (el PIB del WEO: se sirven las fronteras actuales y `referencia` lo dice),
+# con y sin periodo.
+ind-d0-poblacion-pais-1900-epoca	/api/indicadores?completar=1&dim={"metodo":"estimacion_historica","normalizacion":"total","referencia":"epoca"}&entidad=1&indicador=poblacion&nivel=pais&periodo=1900
+ind-d0-pib-pc-usd-pais-2000-epoca-sin-serie	/api/indicadores?completar=1&dim={"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes","referencia":"epoca"}&entidad=1&indicador=pib&nivel=pais&periodo=2000
+ind-d0-pib-pc-usd-pais-epoca-sin-serie	/api/indicadores?completar=1&dim={"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes","referencia":"epoca"}&entidad=1&indicador=pib&nivel=pais
+# Periodos no anuales (un trimestre de la EPA, un mes del paro registrado) y los mapas municipales con
+# `completar` (los lentos de la puerta de tiempos: renta per cápita 2023 y paro de junio de 2025), más
+# el paro de las provincias reconstruido desde los municipios.
+ind-d0-epa_tasa_paro-ccaa-2026T3	/api/indicadores?entidad=1&indicador=epa_tasa_paro&nivel=ccaa&periodo=2026-T3
+ind-d0-paro_registrado-municipio-2025M06-completar	/api/indicadores?completar=1&dim={"normalizacion":"total"}&entidad=1&indicador=paro_registrado&nivel=municipio&periodo=2025-M06
+ind-d0-paro_registrado-provincia-2025M06-completar	/api/indicadores?completar=1&dim={"normalizacion":"total"}&entidad=1&indicador=paro_registrado&nivel=provincia&periodo=2025-M06
+ind-d0-renta-pc-municipio-2023-completar	/api/indicadores?completar=1&dim={"normalizacion":"per_capita"}&entidad=1&indicador=renta&nivel=municipio&periodo=2023
+# nivel=mundo (la entidad Mundo, un precio internacional del WEO, con y sin periodo) y nivel=nacional (el
+# código ES del esquema de los indicadores; el cliente pide `nacion`).
+ind-d0-precio_platano-mundo	/api/indicadores?entidad=1&indicador=precio_platano&nivel=mundo
+ind-d0-precio_platano-mundo-2020	/api/indicadores?entidad=1&indicador=precio_platano&nivel=mundo&periodo=2020
+ind-d0-poblacion-nacional	/api/indicadores?dim={"normalizacion":"total"}&entidad=1&indicador=poblacion&nivel=nacional
+# procedencia=1: la lista `fuentes` de quien sirve la consulta.
+ind-d0-poblacion-pais-procedencia	/api/indicadores?completar=1&dim={"normalizacion":"total"}&entidad=1&indicador=poblacion&nivel=pais&procedencia=1
+# Un 451 REAL: las series de efectivos militares del WMEAT (wmeat_state_gov) no tienen la redistribución
+# clasificada (redistribuible NULL en fuente_serie y en raw.raw_sources: SELECT del 2026-11-27), así que
+# decidirServicio niega con flag `redistribuible`. Tal cual y como lo pide el mapa (completar, entidad).
+ind-d0-efectivos_militares-pais-451	/api/indicadores?indicador=efectivos_militares&nivel=pais
+ind-d0-efectivos_militares-pais-451-completar	/api/indicadores?completar=1&entidad=1&indicador=efectivos_militares&nivel=pais
+# Errores: indicador y nivel que no existen (hoy, 200 vacío), `dim` que no es un objeto JSON de textos
+# (400, mal formado y lista) y `indicador` sin `nivel` (400).
+ind-d0-error-indicador-inexistente	/api/indicadores?entidad=1&indicador=no_existe_d0&nivel=pais	-	sin-filas
+ind-d0-error-nivel-inexistente	/api/indicadores?entidad=1&indicador=poblacion&nivel=no_existe_d0	-	sin-filas
+ind-d0-error-dim-mal-formado	/api/indicadores?dim={normalizacion:total}&entidad=1&indicador=poblacion&nivel=pais
+ind-d0-error-dim-lista	/api/indicadores?dim=["total"]&entidad=1&indicador=poblacion&nivel=pais
+ind-d0-error-sin-nivel	/api/indicadores?indicador=poblacion
+# Añadidas en la ronda 1 de D0 (la revisión de la red). Alias retirados de indicador (indicador_alias:
+# la ruta traduce el código viejo a su código vivo y su expresión, rama `esAlias`).
+ind-d0-alias-pib_ppp-pais	/api/indicadores?completar=1&entidad=1&indicador=pib_ppp&nivel=pais
+ind-d0-alias-pib_per_capita_eur-ccaa	/api/indicadores?entidad=1&indicador=pib_per_capita_eur&nivel=ccaa
+ind-d0-alias-densidad-pais	/api/indicadores?completar=1&entidad=1&indicador=densidad&nivel=pais
+# `variante` mal formada (400), como `dim`.
+ind-d0-error-variante-mal-formada	/api/indicadores?entidad=1&indicador=poblacion&nivel=pais&variante={sexo:total}
+ind-d0-error-variante-lista	/api/indicadores?entidad=1&indicador=poblacion&nivel=pais&variante=["total"]
+# El catálogo (D3 lo ordena con orden_fuentes): entero, la ficha de un indicador y la de un alias, y los
+# metadatos del dato en JSON y como script de arranque.
+indicadores-catalogo	/api/indicadores
+indicadores-ficha-pib	/api/indicadores?catalogo=1&indicador=pib
+indicadores-ficha-alias-pib_ppp	/api/indicadores?catalogo=1&indicador=pib_ppp
+indicadores-meta	/api/indicadores?meta=1
+indicadores-meta-js	/api/indicadores?meta=js
+# adm1 con filas (las del dorado vuelven vacías: pib per cápita no se publica a ese nivel): el PIB total
+# de los estados de EE. UU. (BEA) y una serie mensual (BLS). Municipio ya tiene filas (renta 2023 y paro
+# de junio de 2025); adm2 y sección no tienen ninguna serie en el catálogo.
+ind-d0-pib-total-usd-adm1	/api/indicadores?completar=1&dim={"conversion":"mercado","moneda":"USD","normalizacion":"total","precios":"corrientes"}&entidad=1&indicador=pib&nivel=adm1
+ind-d0-tasa_paro_mensual-adm1	/api/indicadores?entidad=1&indicador=tasa_paro_mensual&nivel=adm1
+# Los puntos del mapa (D13b): desde D13b /api/asentamientos no trae la población de la serie (la sirve
+# /api/datos); la geometría, el nombre, el rango y lo demás, igual. Encuadres de la rejilla de `bboxDePuntos`.
+asentamientos-europa-z3-1500	/api/asentamientos?bbox=-22.5,33.75,45,67.5&zoom=3&asOf=1500
+asentamientos-espana-z6-1900	/api/asentamientos?bbox=-11.25,33.75,5.625,45&zoom=6&asOf=1900
+asentamientos-roma-z6--500	/api/asentamientos?bbox=11.25,40.781,14.063,42.188&zoom=6&asOf=-500
+asentamientos-madrid-z12-2020	/api/asentamientos?bbox=-3.779,40.352,-3.604,40.474&zoom=12&asOf=2020
+# Fase 5, P0 (la red de lo electoral): las generales por provincias con su entidad y la baseline del simulador,
+# por `/api/results` y `/api/simulador-baseline`, salieron con esas rutas en P11 (ver abajo); su «antes» queda en
+# el dorado electoral (`fixtures/electoral/`, `doradoElectoral.test.ts`).
+# Fase 5, P3a: el catálogo de los dominios (`/api/catalogo`). Ruta nueva, sin forma vieja: viejo/ y nuevo/ de la
+# build del paso, para que los pasos siguientes no la cambien sin querer. (`/api/elections`, su adaptador, se
+# borró en P11: la lista de elecciones sale de la parte `periodos`, que gana `eleccion` por jurisdicción y
+# `posicion` por periodo; `catalogo` y `catalogo-periodos` regrabados con ellas en P11.)
+catalogo	/api/catalogo
+catalogo-periodos	/api/catalogo?partes=periodos
+catalogo-partidos	/api/catalogo?partes=partidos
+# Fase 5, P10b: las reglas de familia de siglas (`elections.familia_sigla`, 183), de la build del paso; `catalogo` y
+# `catalogo-periodos` regrabados con ella (cada jurisdicción lleva `consulta_defecto`).
+catalogo-familias	/api/catalogo?partes=familias
+# Fase 6, H0 (la red de la fase: histórico, gobierno y cartografías con fecha): viejo/ y nuevo/ grabados contra
+# producción (prod-f4e2fe2).
+# (Las de /api/gobierno salieron con su ruta en H7: quién gobierna es la medida `gobierno` de /api/datos; su
+# equivalencia con lo de antes la vigilan los casos de lib/__tests__/lenteGobierno.test.ts y la comprobación
+# «se ve como hoy» de H7 contra la BD real.)
+# (Las de /api/hist/polity salieron con su ruta en H8: la ficha de la entidad son tres facetas de /api/agentes, y
+# su equivalencia la vigilan los casos de lib/dominios/historico/__tests__/.)
+hist-anios	/api/hist/anios
+geom-fuentes-pais	/api/geom/fuentes?nivel=pais
+procedencia-geom-pais	/api/procedencia?kind=geom&nivel=pais
+procedencia-geom-provincia	/api/procedencia?kind=geom&nivel=provincia
+geom-cartografia-pais-openhistoricalmap-1500	/api/geom?asOf=1500&cartografia=openhistoricalmap&nivel=0
+geom-cartografia-pais-openhistoricalmap--44	/api/geom?asOf=-44&cartografia=openhistoricalmap&nivel=0
+geom-cartografia-pais-openhistoricalmap-1950	/api/geom?asOf=1950&cartografia=openhistoricalmap&nivel=0
+geom-cartografia-pais-openhistoricalmap-2020	/api/geom?asOf=2020&cartografia=openhistoricalmap&nivel=0
+geom-cartografia-pais-openhistoricalmap-1950-en	/api/geom?asOf=1950&cartografia=openhistoricalmap&lang=en&nivel=0
+asentamientos-madrid-z12-1200	/api/asentamientos?bbox=-3.779,40.352,-3.604,40.474&zoom=12&asOf=1200

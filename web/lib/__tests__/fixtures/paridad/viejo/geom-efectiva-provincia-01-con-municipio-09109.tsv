@@ -1,0 +1,9 @@
+# peticion	geom-efectiva-provincia-01-con-municipio-09109
+# ruta	/api/geom/efectiva?codigo=01&con=municipio:09109&nivel=provincia&simplify=0.005
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+01	Araba/Álava		207	3300	-3.287,42.473,-2.235,43.217	{"con":1,"efectiva":true,"sin":0}

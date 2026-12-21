@@ -1,0 +1,102 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`identidad de la salida del punto único (D6a: igual que por la ruta vieja) > comunidades: cargar, arrastrar el año, cambiar de dato, conmutar el autocompletado, repintar 1`] = `
+[
+  {
+    "datoActivoPeriodos": 3,
+    "inspector": 3,
+    "mapa": 3,
+    "tablaPeriodos": 3,
+    "tablaValores": 3,
+  },
+  {
+    "datoActivoPeriodos": 5,
+    "inspector": 5,
+    "mapa": 5,
+    "tablaPeriodos": 3,
+    "tablaValores": 3,
+  },
+  {
+    "datoActivoPeriodos": 7,
+    "inspector": 7,
+    "mapa": 7,
+    "tablaPeriodos": 3,
+    "tablaValores": 3,
+  },
+  {
+    "datoActivoPeriodos": 8,
+    "inspector": 8,
+    "mapa": 8,
+    "tablaPeriodos": 3,
+    "tablaValores": 3,
+  },
+  {
+    "datoActivoPeriodos": 9,
+    "inspector": 9,
+    "mapa": 9,
+    "tablaPeriodos": 3,
+    "tablaValores": 3,
+  },
+  {
+    "datoActivoPeriodos": 11,
+    "inspector": 11,
+    "mapa": 11,
+    "tablaPeriodos": 5,
+    "tablaValores": 5,
+  },
+  {
+    "datoActivoPeriodos": 12,
+    "inspector": 12,
+    "mapa": 12,
+    "tablaPeriodos": 6,
+    "tablaValores": 6,
+  },
+  {
+    "datoActivoPeriodos": 12,
+    "inspector": 12,
+    "mapa": 12,
+    "tablaPeriodos": 6,
+    "tablaValores": 6,
+  },
+]
+`;
+
+exports[`identidad de la salida del punto único (D6a: igual que por la ruta vieja) > el mundo por países: cargar, arrastrar el año, cambiar de dato, repintar 1`] = `
+[
+  {
+    "datoActivoPeriodos": 3,
+    "inspector": 3,
+    "mapa": 3,
+    "tablaPeriodos": 3,
+    "tablaValores": 3,
+  },
+  {
+    "datoActivoPeriodos": 5,
+    "inspector": 5,
+    "mapa": 5,
+    "tablaPeriodos": 3,
+    "tablaValores": 3,
+  },
+  {
+    "datoActivoPeriodos": 7,
+    "inspector": 7,
+    "mapa": 7,
+    "tablaPeriodos": 3,
+    "tablaValores": 3,
+  },
+  {
+    "datoActivoPeriodos": 8,
+    "inspector": 8,
+    "mapa": 8,
+    "tablaPeriodos": 3,
+    "tablaValores": 3,
+  },
+  {
+    "datoActivoPeriodos": 8,
+    "inspector": 8,
+    "mapa": 8,
+    "tablaPeriodos": 3,
+    "tablaValores": 3,
+  },
+]
+`;

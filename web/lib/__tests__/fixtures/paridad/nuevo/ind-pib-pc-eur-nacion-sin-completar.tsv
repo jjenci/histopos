@@ -1,0 +1,8 @@
+# peticion	ind-pib-pc-eur-nacion-sin-completar
+# ruta	/api/indicadores?dim={"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}&indicador=pib&nivel=nacion
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	{"dataset":null,"fuente":null,"indicador":"pib","licencia":{"clasificacion":"evidencia","comercial":false,"copyleft":false,"derivable":true,"fuente":null,"redistribuible":true},"nivel":"nacion","periodo":null}
+## items	0
+clave	nombre	padre	n_puntos	area_km2	bbox	resto

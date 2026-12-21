@@ -1,0 +1,65 @@
+# peticion	geom-cartografia-adm1-usa
+# ruta	/api/geom?ambito=iso_3166_1_alpha3:USA&nivel=1
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	sha1:04625863d3d8
+## features	56
+#= padre	id:281473
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+189	American Samoa		24	125	-170.847,-14.369,-169.449,-14.158	{"@id":565134,"clave":"id:565134","esquema":"world_admin_area","nHijos":3,"profundidad":1}
+194	United States Virgin Islands		17	263	-65.042,17.680,-64.577,18.365	{"@id":568364,"clave":"id:568364","esquema":"world_admin_area","nHijos":3,"profundidad":1}
+202	Guam		19	557	144.619,13.253,144.955,13.649	{"@id":565311,"clave":"id:565311","esquema":"world_admin_area","nHijos":1,"profundidad":1}
+203	Commonwealth of the Northern Mariana Islands		56	366	145.127,14.115,145.851,19.684	{"@id":564530,"clave":"id:564530","esquema":"world_admin_area","nHijos":4,"profundidad":1}
+4147	Wisconsin		203	145000	-92.884,42.493,-86.824,47.077	{"@id":566652,"clave":"id:566652","esquema":"world_admin_area","nHijos":72,"profundidad":1}
+4152	Illinois		127	146000	-91.495,36.980,-87.496,42.508	{"@id":563816,"clave":"id:563816","esquema":"world_admin_area","nHijos":102,"profundidad":1}
+4153	Kentucky		133	105000	-89.567,36.497,-81.968,39.147	{"@id":562300,"clave":"id:562300","esquema":"world_admin_area","nHijos":120,"profundidad":1}
+4159	Arkansas		120	138000	-94.618,33.004,-89.645,36.499	{"@id":562705,"clave":"id:562705","esquema":"world_admin_area","nHijos":75,"profundidad":1}
+4162	Tennessee		87	109000	-90.310,34.988,-81.647,36.678	{"@id":566709,"clave":"id:566709","esquema":"world_admin_area","nHijos":95,"profundidad":1}
+4163	West Virginia		136	62800	-82.637,37.201,-77.720,40.639	{"@id":565164,"clave":"id:565164","esquema":"world_admin_area","nHijos":55,"profundidad":1}
+4164	Indiana		96	93800	-88.095,37.775,-84.788,41.760	{"@id":565606,"clave":"id:565606","esquema":"world_admin_area","nHijos":92,"profundidad":1}
+4378	Utah		7	220000	-114.051,36.999,-109.045,42.002	{"@id":561633,"clave":"id:561633","esquema":"world_admin_area","nHijos":29,"profundidad":1}
+4379	Wyoming		5	254000	-111.055,40.998,-104.053,45.001	{"@id":563964,"clave":"id:563964","esquema":"world_admin_area","nHijos":23,"profundidad":1}
+4382	Nevada		25	288000	-120.001,35.002,-114.041,41.995	{"@id":564563,"clave":"id:564563","esquema":"world_admin_area","nHijos":17,"profundidad":1}
+4383	Colorado		5	270000	-109.050,36.993,-102.042,41.002	{"@id":565715,"clave":"id:565715","esquema":"world_admin_area","nHijos":64,"profundidad":1}
+4385	South Dakota		48	200000	-104.053,42.483,-96.439,45.945	{"@id":567346,"clave":"id:567346","esquema":"world_admin_area","nHijos":66,"profundidad":1}
+4388	Nebraska		66	201000	-104.053,40.000,-95.308,43.001	{"@id":561111,"clave":"id:561111","esquema":"world_admin_area","nHijos":93,"profundidad":1}
+4391	Kansas		23	214000	-102.052,36.993,-94.588,40.003	{"@id":566582,"clave":"id:566582","esquema":"world_admin_area","nHijos":105,"profundidad":1}
+4397	Oklahoma		92	182000	-103.002,33.616,-94.431,37.000	{"@id":561436,"clave":"id:561436","esquema":"world_admin_area","nHijos":77,"profundidad":1}
+4398	Iowa		88	146000	-96.640,40.378,-90.140,43.501	{"@id":562503,"clave":"id:562503","esquema":"world_admin_area","nHijos":99,"profundidad":1}
+4399	Missouri		115	181000	-95.766,35.996,-89.100,40.614	{"@id":564087,"clave":"id:564087","esquema":"world_admin_area","nHijos":115,"profundidad":1}
+5031	Puerto Rico		55	8940	-67.945,17.930,-65.244,18.513	{"@id":562920,"clave":"id:562920","esquema":"world_admin_area","nHijos":78,"profundidad":1}
+5923	Louisiana		469	119000	-94.043,28.932,-88.817,33.019	{"@id":562579,"clave":"id:562579","esquema":"world_admin_area","nHijos":64,"profundidad":1}
+5925	Mississippi		185	124000	-91.654,30.182,-88.098,34.996	{"@id":564122,"clave":"id:564122","esquema":"world_admin_area","nHijos":82,"profundidad":1}
+5926	Alabama		83	134000	-88.473,30.224,-84.889,35.008	{"@id":567948,"clave":"id:567948","esquema":"world_admin_area","nHijos":67,"profundidad":1}
+5927	Florida		732	147000	-87.635,24.546,-80.033,31.001	{"@id":564194,"clave":"id:564194","esquema":"world_admin_area","nHijos":67,"profundidad":1}
+5928	Georgia		222	152000	-85.605,30.359,-80.842,35.001	{"@id":568500,"clave":"id:568500","esquema":"world_admin_area","nHijos":159,"profundidad":1}
+5929	South Carolina		142	80200	-83.353,32.036,-78.543,35.215	{"@id":565627,"clave":"id:565627","esquema":"world_admin_area","nHijos":46,"profundidad":1}
+5930	North Carolina		400	128000	-84.322,33.843,-75.462,36.588	{"@id":564370,"clave":"id:564370","esquema":"world_admin_area","nHijos":100,"profundidad":1}
+5931	Virginia		354	103000	-83.675,36.543,-75.242,39.466	{"@id":561523,"clave":"id:561523","esquema":"world_admin_area","nHijos":133,"profundidad":1}
+5933	Delaware		45	5000	-75.789,38.451,-75.049,39.834	{"@id":566817,"clave":"id:566817","esquema":"world_admin_area","nHijos":3,"profundidad":1}
+5934	Connecticut		52	12900	-73.728,40.988,-71.798,42.050	{"@id":563282,"clave":"id:563282","esquema":"world_admin_area","nHijos":8,"profundidad":1}
+5936	New Jersey		192	19700	-75.559,38.940,-73.903,41.357	{"@id":562603,"clave":"id:562603","esquema":"world_admin_area","nHijos":21,"profundidad":1}
+5939	Rhode Island		56	2760	-71.860,41.306,-71.121,42.019	{"@id":564973,"clave":"id:564973","esquema":"world_admin_area","nHijos":5,"profundidad":1}
+5943	Massachusetts		194	20800	-73.508,41.238,-69.934,42.872	{"@id":561554,"clave":"id:561554","esquema":"world_admin_area","nHijos":14,"profundidad":1}
+6051	Oregon		126	251000	-124.559,41.998,-116.464,46.267	{"@id":567729,"clave":"id:567729","esquema":"world_admin_area","nHijos":36,"profundidad":1}
+6067	Alaska		6092	1500000	-179.143,51.229,179.771,71.352	{"@id":564689,"clave":"id:564689","esquema":"world_admin_area","nHijos":29,"profundidad":1}
+6130	Hawaii		109	16400	-160.246,18.912,-154.807,22.223	{"@id":563041,"clave":"id:563041","esquema":"world_admin_area","nHijos":5,"profundidad":1}
+6679	District of Columbia		6	178	-77.120,38.792,-76.909,38.995	{"@id":562033,"clave":"id:562033","esquema":"world_admin_area","nHijos":1,"profundidad":1}
+6680	Maryland		368	25700	-79.477,37.923,-75.049,39.722	{"@id":561150,"clave":"id:561150","esquema":"world_admin_area","nHijos":24,"profundidad":1}
+6864	Washington		362	175000	-124.732,45.548,-116.916,49.002	{"@id":566121,"clave":"id:566121","esquema":"world_admin_area","nHijos":39,"profundidad":1}
+6866	Idaho		138	216000	-117.243,42.000,-111.047,49.001	{"@id":567357,"clave":"id:567357","esquema":"world_admin_area","nHijos":44,"profundidad":1}
+6868	Montana		105	381000	-116.049,44.358,-104.040,49.001	{"@id":563732,"clave":"id:563732","esquema":"world_admin_area","nHijos":56,"profundidad":1}
+6881	North Dakota		23	183000	-104.049,45.935,-96.554,49.000	{"@id":566327,"clave":"id:566327","esquema":"world_admin_area","nHijos":53,"profundidad":1}
+6886	Minnesota		120	218000	-97.234,43.500,-89.581,49.384	{"@id":567468,"clave":"id:567468","esquema":"world_admin_area","nHijos":87,"profundidad":1}
+6888	Michigan		370	151000	-90.418,41.696,-82.417,48.191	{"@id":564121,"clave":"id:564121","esquema":"world_admin_area","nHijos":83,"profundidad":1}
+6891	Ohio		86	107000	-84.820,38.405,-80.519,41.978	{"@id":566392,"clave":"id:566392","esquema":"world_admin_area","nHijos":88,"profundidad":1}
+6894	Pennsylvania		45	117000	-80.519,39.721,-74.691,42.270	{"@id":568095,"clave":"id:568095","esquema":"world_admin_area","nHijos":67,"profundidad":1}
+6895	New York		231	126000	-79.762,40.508,-71.856,45.016	{"@id":564389,"clave":"id:564389","esquema":"world_admin_area","nHijos":62,"profundidad":1}
+6898	Vermont		52	24900	-73.438,42.727,-71.496,45.015	{"@id":567354,"clave":"id:567354","esquema":"world_admin_area","nHijos":14,"profundidad":1}
+6901	New Hampshire		54	24000	-72.557,42.697,-70.712,45.305	{"@id":566299,"clave":"id:566299","esquema":"world_admin_area","nHijos":10,"profundidad":1}
+6902	Maine		353	83500	-71.084,43.070,-66.977,47.460	{"@id":562044,"clave":"id:562044","esquema":"world_admin_area","nHijos":16,"profundidad":1}
+6908	Arizona		52	296000	-114.814,31.332,-109.045,37.000	{"@id":567032,"clave":"id:567032","esquema":"world_admin_area","nHijos":15,"profundidad":1}
+6911	California		227	410000	-124.409,32.534,-114.131,41.998	{"@id":568414,"clave":"id:568414","esquema":"world_admin_area","nHijos":58,"profundidad":1}
+6913	New Mexico		12	316000	-109.050,31.332,-103.002,37.000	{"@id":564714,"clave":"id:564714","esquema":"world_admin_area","nHijos":33,"profundidad":1}
+6915	Texas		686	688000	-106.636,25.840,-93.519,36.500	{"@id":563949,"clave":"id:563949","esquema":"world_admin_area","nHijos":254,"profundidad":1}

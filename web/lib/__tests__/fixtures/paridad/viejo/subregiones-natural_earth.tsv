@@ -1,0 +1,31 @@
+# peticion	subregiones-natural_earth
+# ruta	/api/subregiones?fuente=natural_earth
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	null
+## .	23
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+005	América del Sur					sha1:ecc8ec981762
+010	Antártida					{"nPaises":1,"nombresPaises":["Antártida"],"paises":["ATA"],"region":"Antártida"}
+011	África Occidental					sha1:f2f9aa52e4ca
+013	América Central					sha1:e93db47d698a
+014	África Oriental					sha1:c4e56a249d40
+015	África Septentrional					sha1:cca6c5568c46
+017	África Central					sha1:9e309d12991a
+018	África Meridional					{"nPaises":5,"nombresPaises":["Botsuana","Lesoto","Namibia","Esuatini","Sudáfrica"],"paises":["BWA","LSO","NAM","SWZ","ZAF"],"region":"África"}
+021	América del Norte					sha1:969add56d857
+029	Caribe					sha1:ad014ddfc2c6
+030	Asia Oriental					sha1:9993cace0fea
+034	Asia Meridional					sha1:fea806889df3
+035	Sudeste Asiático					sha1:7373b9c0c97b
+039	Europa Meridional					sha1:b5f2e692dd62
+053	Australia y Nueva Zelanda					{"nPaises":3,"nombresPaises":["Australia","Isla Norfolk","Nueva Zelanda"],"paises":["AUS","NFK","NZL"],"region":"Oceanía"}
+054	Melanesia					sha1:0e6b13582517
+057	Micronesia					sha1:861236fb98d3
+061	Polinesia					sha1:02176d7e5ae3
+143	Asia Central					{"nPaises":5,"nombresPaises":["Kazajistán","Kirguistán","Tayikistán","Turkmenistán","Uzbekistán"],"paises":["KAZ","KGZ","TJK","TKM","UZB"],"region":"Asia"}
+145	Asia Occidental					sha1:aad01496e666
+151	Europa Oriental					sha1:453d0927f423
+154	Europa Septentrional					sha1:94baef8d61f6
+155	Europa Occidental					sha1:339401e55040

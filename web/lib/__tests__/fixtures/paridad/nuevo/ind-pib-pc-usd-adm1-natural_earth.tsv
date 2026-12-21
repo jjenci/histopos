@@ -1,0 +1,8 @@
+# peticion	ind-pib-pc-usd-adm1-natural_earth
+# ruta	/api/indicadores?completar=1&dim={"conversion":"mercado","moneda":"USD","normalizacion":"per_capita","precios":"corrientes"}&fronteras=natural_earth&indicador=pib&nivel=adm1
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	{"dataset":null,"fuente":null,"indicador":"pib","licencia":{"clasificacion":"evidencia","comercial":false,"copyleft":false,"derivable":true,"fuente":"imf_weo_2026_10","redistribuible":true},"nivel":"adm1","periodo":null}
+## items	0
+clave	nombre	padre	n_puntos	area_km2	bbox	resto

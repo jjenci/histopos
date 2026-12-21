@@ -1,0 +1,27 @@
+# peticion	ind-pib-pc-eur-ccaa-entidad
+# ruta	/api/indicadores?dim={"conversion":"ninguna","moneda":"EUR","normalizacion":"per_capita","precios":"corrientes"}&entidad=1&indicador=pib&nivel=ccaa
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	{"dataset":null,"fuente":null,"indicador":"pib","licencia":{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"eurostat_dissemination","redistribuible":true},"nivel":"ccaa","periodo":"2024"}
+## items	19
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+01						{"entidad_id":283082,"serieId":113399,"valor":24500}
+02						{"entidad_id":283083,"serieId":113364,"valor":36700}
+03						{"entidad_id":283084,"serieId":113352,"valor":29700}
+04						{"entidad_id":283086,"serieId":113398,"valor":36100}
+05						{"entidad_id":283096,"serieId":113414,"valor":25900}
+06						{"entidad_id":283087,"serieId":113354,"valor":29900}
+07						{"entidad_id":283077,"serieId":113370,"valor":30900}
+08						{"entidad_id":283093,"serieId":113380,"valor":26300}
+09						{"entidad_id":283089,"serieId":113389,"valor":37500}
+10						{"entidad_id":283091,"serieId":113394,"valor":27600}
+11						{"entidad_id":283092,"serieId":113386,"valor":25200}
+12						{"entidad_id":283078,"serieId":113347,"valor":30200}
+13						{"entidad_id":283081,"serieId":113368,"valor":44700}
+14						{"entidad_id":283085,"serieId":113408,"valor":26900}
+15						{"entidad_id":283094,"serieId":113360,"valor":39100}
+16						{"entidad_id":283095,"serieId":113356,"valor":41000}
+17						{"entidad_id":283088,"serieId":113362,"valor":34100}
+18						{"entidad_id":283090,"serieId":113410,"valor":23100}
+19						{"entidad_id":283079,"serieId":113412,"valor":21100}

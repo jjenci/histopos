@@ -1,0 +1,60 @@
+# peticion	ind-poblacion-provincia-entidad
+# ruta	/api/indicadores?completar=1&dim={"normalizacion":"total"}&entidad=1&indicador=poblacion&nivel=provincia
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	{"dataset":null,"fuente":null,"indicador":"poblacion","licencia":{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"ine_datos_abiertos","redistribuible":true},"nivel":"provincia","periodo":"2021"}
+## items	52
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+01						{"entidad_id":283136,"valor":333626}
+02						{"entidad_id":283144,"valor":386464}
+03						{"entidad_id":283147,"valor":1881762}
+04						{"entidad_id":283134,"valor":731792}
+05						{"entidad_id":283146,"valor":158421}
+06						{"entidad_id":283148,"valor":669943}
+07						{"entidad_id":283102,"valor":1173008}
+08						{"entidad_id":283100,"valor":5714730}
+09						{"entidad_id":283101,"valor":356055}
+10						{"entidad_id":283103,"valor":389558}
+11						{"entidad_id":283105,"valor":1245960}
+12						{"entidad_id":283109,"valor":587064}
+13						{"entidad_id":283104,"valor":492591}
+14						{"entidad_id":283112,"valor":776789}
+15						{"entidad_id":283106,"valor":1120134}
+16						{"entidad_id":283114,"valor":195516}
+17						{"entidad_id":283107,"valor":786596}
+18						{"entidad_id":283115,"valor":921338}
+19						{"entidad_id":283108,"valor":265588}
+20						{"entidad_id":283110,"valor":726033}
+21						{"entidad_id":283116,"valor":525835}
+22						{"entidad_id":283118,"valor":224264}
+23						{"entidad_id":283111,"valor":627190}
+24						{"entidad_id":283121,"valor":451706}
+25						{"entidad_id":283122,"valor":439727}
+26						{"entidad_id":283124,"valor":319796}
+27						{"entidad_id":283128,"valor":326013}
+28						{"entidad_id":283130,"valor":6751251}
+29						{"entidad_id":283119,"valor":1695651}
+30						{"entidad_id":283120,"valor":1518486}
+31						{"entidad_id":283137,"valor":661537}
+32						{"entidad_id":283138,"valor":305223}
+33						{"entidad_id":283123,"valor":1011792}
+34						{"entidad_id":283139,"valor":159123}
+35						{"entidad_id":283113,"valor":1128539}
+36						{"entidad_id":283125,"valor":944275}
+37						{"entidad_id":283126,"valor":327338}
+38						{"entidad_id":283132,"valor":1044405}
+39						{"entidad_id":283127,"valor":584507}
+40						{"entidad_id":283140,"valor":153663}
+41						{"entidad_id":283141,"valor":1947852}
+42						{"entidad_id":283135,"valor":88747}
+43						{"entidad_id":283142,"valor":822309}
+44						{"entidad_id":283129,"valor":134545}
+45						{"entidad_id":283143,"valor":709403}
+46						{"entidad_id":283145,"valor":2589312}
+47						{"entidad_id":283117,"valor":519361}
+48						{"entidad_id":283097,"valor":1154334}
+49						{"entidad_id":283131,"valor":168725}
+50						{"entidad_id":283133,"valor":967452}
+51						{"entidad_id":283098,"valor":83517}
+52						{"entidad_id":283099,"valor":86261}

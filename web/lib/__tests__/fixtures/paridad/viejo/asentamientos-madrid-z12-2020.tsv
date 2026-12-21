@@ -1,0 +1,14 @@
+# peticion	asentamientos-madrid-z12-2020
+# ruta	/api/asentamientos?bbox=-3.779,40.352,-3.604,40.474&zoom=12&asOf=2020
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"meta":{"limite":4000,"truncado":false},"type":"FeatureCollection"}
+## features	4
+#= n_puntos	1
+#= area_km2	0
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+ine_entidad_poblacion:28074000602	Cerro del Castañar				-3.726,40.358,-3.726,40.358	sha1:e83b9da10ff5
+ine_entidad_poblacion:28074000699	Butarque				-3.743,40.354,-3.743,40.354	sha1:b39511d44758
+ine_entidad_poblacion:28079000101	Madrid				-3.692,40.419,-3.692,40.419	sha1:feadf3ed546a
+ine_entidad_poblacion:28115000101	Los Ángeles				-3.779,40.405,-3.779,40.405	sha1:cdb8726c05ab

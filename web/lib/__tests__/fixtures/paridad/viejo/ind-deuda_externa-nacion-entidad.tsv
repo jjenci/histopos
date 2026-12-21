@@ -1,0 +1,9 @@
+# peticion	ind-deuda_externa-nacion-entidad
+# ruta	/api/indicadores?dim={"normalizacion":"total"}&indicador=deuda_externa&nivel=nacion
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	{"dataset":null,"fuente":null,"indicador":"deuda_externa","licencia":{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"bde_estadisticas","redistribuible":true},"nivel":"nacion","periodo":"2026-T1"}
+## items	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+ES						{"valor":6903230000}

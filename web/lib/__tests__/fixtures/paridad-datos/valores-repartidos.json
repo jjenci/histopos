@@ -1,0 +1,153 @@
+{
+ "ruta": "/api/indicadores?completar=1&dim={\"metodo\":\"estimacion_historica\",\"normalizacion\":\"total\",\"referencia\":\"epoca\"}&entidad=1&indicador=poblacion&nivel=pais&periodo=1900",
+ "estado": 200,
+ "cabeceras": {
+  "content-type": "application/json",
+  "cache-control": "public, max-age=300, s-maxage=86400"
+ },
+ "cuerpo": {
+  "indicador": "poblacion",
+  "nivel": "pais",
+  "periodo": "1900",
+  "fuente": null,
+  "dataset": null,
+  "items": [
+   {
+    "clave": "entidad:id:281502",
+    "entidad_id": 281502,
+    "valor": 10639.944000000001,
+    "procedencia": {
+     "tipo": "repartido",
+     "metodo": "area",
+     "cobertura": 0.217493,
+     "nOrigenes": 1,
+     "origenes": [
+      {
+       "entidadId": 281624,
+       "codigo": "MYS",
+       "nombre": "Malasia",
+       "peso": 0.004767,
+       "valor": 2232000,
+       "metodo": "area"
+      }
+     ]
+    }
+   },
+   {
+    "clave": "entidad:id:281529",
+    "entidad_id": 281529,
+    "valor": 2543.8099999999995,
+    "procedencia": {
+     "tipo": "repartido",
+     "metodo": "mixto",
+     "cobertura": 0.126987,
+     "nOrigenes": 2,
+     "origenes": [
+      {
+       "entidadId": 281571,
+       "codigo": "FRA",
+       "nombre": "Francia",
+       "peso": 5.9e-05,
+       "valor": 40598000,
+       "metodo": "area"
+      },
+      {
+       "entidadId": 281531,
+       "codigo": "ESP",
+       "nombre": "España",
+       "peso": 8e-06,
+       "valor": 18566000,
+       "metodo": "proxy"
+      }
+     ],
+     "proxy": {
+      "clave": "pob_eurostat_prov_2014",
+      "rotulo": "población de 2014 (Eurostat)",
+      "periodo": "fijo:2014",
+      "sourceId": "eurostat_dissemination"
+     }
+    }
+   },
+   {
+    "clave": "entidad:id:281531",
+    "entidad_id": 281531,
+    "valor": 18526755.509999998,
+    "procedencia": {
+     "tipo": "repartido",
+     "metodo": "mixto",
+     "cobertura": 0.999804,
+     "nOrigenes": 3,
+     "origenes": [
+      {
+       "entidadId": 281531,
+       "codigo": "ESP",
+       "nombre": "España",
+       "peso": 0.997463,
+       "valor": 18566000,
+       "metodo": "proxy"
+      },
+      {
+       "entidadId": 281539,
+       "codigo": "PRT",
+       "nombre": "Portugal",
+       "peso": 0.000853,
+       "valor": 5404000,
+       "metodo": "area"
+      },
+      {
+       "entidadId": 281571,
+       "codigo": "FRA",
+       "nombre": "Francia",
+       "peso": 8e-05,
+       "valor": 40598000,
+       "metodo": "area"
+      }
+     ],
+     "proxy": {
+      "clave": "pob_eurostat_prov_2014",
+      "rotulo": "población de 2014 (Eurostat)",
+      "periodo": "fijo:2014",
+      "sourceId": "eurostat_dissemination",
+      "imputacion": {
+       "metodo": "densidad_media",
+       "piezas": [
+        "07",
+        "35",
+        "38"
+       ]
+      }
+     }
+    }
+   }
+  ],
+  "licencia": {
+   "fuente": "ggdc_mpd_2023",
+   "redistribuible": true,
+   "derivable": true,
+   "comercial": true,
+   "copyleft": false,
+   "clasificacion": "evidencia"
+  },
+  "resolucion": {
+   "anio": 1900,
+   "usada": {
+    "sourceId": "ggdc_mpd_2023",
+    "dataset": "ggdc_mpd",
+    "nombre": "Maddison Project Database",
+    "vintage": "2023",
+    "servible": true
+   },
+   "preferida": {
+    "sourceId": "ggdc_mpd_2023",
+    "dataset": "ggdc_mpd",
+    "nombre": "Maddison Project Database",
+    "vintage": "2023",
+    "servible": true
+   },
+   "explicita": false,
+   "sustitucion": null,
+   "alternativas": [],
+   "sinDato": false
+  }
+ }
+}

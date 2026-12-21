@@ -1,0 +1,25 @@
+# peticion	ind-deuda_pde-ccaa-completar-entidad
+# ruta	/api/indicadores?completar=1&entidad=1&indicador=deuda_pde&nivel=ccaa
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	{"dataset":null,"fuente":null,"indicador":"deuda_pde","licencia":{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"bde_estadisticas","redistribuible":true},"nivel":"ccaa","periodo":"2026-T1"}
+## items	17
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+01						{"entidad_id":283082,"serieId":452292,"valor":44408310}
+02						{"entidad_id":283083,"serieId":452277,"valor":647200000}
+03						{"entidad_id":283084,"serieId":452298,"valor":311451450}
+04						{"entidad_id":283086,"serieId":452273,"valor":0}
+05						{"entidad_id":283096,"serieId":452274,"valor":0}
+06						{"entidad_id":283087,"serieId":452284,"valor":3175757490}
+07						{"entidad_id":283077,"serieId":452289,"valor":7544045850}
+08						{"entidad_id":283093,"serieId":452339,"valor":357702000}
+09						{"entidad_id":283089,"serieId":452303,"valor":794926240}
+10						{"entidad_id":283091,"serieId":452295,"valor":458534740}
+11						{"entidad_id":283092,"serieId":452304,"valor":6230420}
+12						{"entidad_id":283078,"serieId":452279,"valor":3225000000}
+13						{"entidad_id":283081,"serieId":452391,"valor":2812285360}
+14						{"entidad_id":283085,"serieId":452385,"valor":14168435570}
+15						{"entidad_id":283094,"serieId":452275,"valor":0}
+16						{"entidad_id":283095,"serieId":452290,"valor":2499584950}
+17						{"entidad_id":283088,"serieId":452311,"valor":1284387200}

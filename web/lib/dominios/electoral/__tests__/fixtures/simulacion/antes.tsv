@@ -1,0 +1,962 @@
+# Lo que veían los lectores ANTES de P7b (camino viejo: resolveScenario y la baseline de /api/simulador-baseline), grabado el 2026-12-07
+# con f5/p7b/grabarAntesP7b.test.ts sobre el commit 05a45401. eleccion · caso · lector · sha256 (16) de su huella canónica · el de la misma sin empates (`sinEmpates`). NO regenerar.
+generales-1996-03-03	real	provincias	ddd2a949109240cb	2e6a402fc155ceb2
+generales-1996-03-03	real	debajo	ddd2a949109240cb	2e6a402fc155ceb2
+generales-1996-03-03	real	editor	063b6179fbef8e32	4887d91f93ed7b80
+generales-1996-03-03	real	paneles	5bef558d57db8e65	5c5b205f77137cf1
+generales-1996-03-03	sin cambios	provincias	ffec378dd7adb385	d675cf6008449e4e
+generales-1996-03-03	sin cambios	debajo	4d4beac12cae3d3b	9ddc8541f1b582af
+generales-1996-03-03	sin cambios	editor	063b6179fbef8e32	4887d91f93ed7b80
+generales-1996-03-03	sin cambios	paneles	5bef558d57db8e65	5c5b205f77137cf1
+generales-1996-03-03	votos en una provincia	provincias	babcd075701e60e1	1349f39199ed980c
+generales-1996-03-03	votos en una provincia	debajo	ff1dd90c68235c34	5f5e56c0a0b0bb76
+generales-1996-03-03	votos en una provincia	editor	2d26ee1a1f3608ab	ed32c109522831bb
+generales-1996-03-03	votos en una provincia	paneles	be76a5c4ea743eeb	af02a874e6b5a8b4
+generales-1996-03-03	participación	provincias	baad5cf87cad80ac	26ebae780be735c8
+generales-1996-03-03	participación	debajo	af844ac98819c1fa	6efcbb9b70842312
+generales-1996-03-03	participación	editor	064b4dadccb4b4da	bcf4d9892307f7e8
+generales-1996-03-03	participación	paneles	5bef558d57db8e65	5c5b205f77137cf1
+generales-1996-03-03	censo	provincias	6da03e054732dddb	011009b289f39ae7
+generales-1996-03-03	censo	debajo	140ddaae16f1f684	363512e1b4ae2a31
+generales-1996-03-03	censo	editor	84f85125226fa6b4	541b456e837ce58e
+generales-1996-03-03	censo	paneles	5bef558d57db8e65	5c5b205f77137cf1
+generales-1996-03-03	trasvase	provincias	4334f1774d0f8963	03c7d85aa317d4d2
+generales-1996-03-03	trasvase	debajo	d9ac3a8423d43ad6	f5adf43e71bf6a66
+generales-1996-03-03	trasvase	editor	063b6179fbef8e32	4887d91f93ed7b80
+generales-1996-03-03	trasvase	paneles	1e1bf012cce0d2fc	9a6c0df569cf9c79
+generales-1996-03-03	swing nacional	provincias	64655eefaee0c4cb	9352a9bd0a119df7
+generales-1996-03-03	swing nacional	debajo	26c764a9d458cdfd	62d28409bc6d3c4e
+generales-1996-03-03	swing nacional	editor	063b6179fbef8e32	4887d91f93ed7b80
+generales-1996-03-03	swing nacional	paneles	c93e90b2ab675070	a7388cdfe9012e42
+generales-1996-03-03	Sainte-Laguë y 5 %	provincias	c5280738af5e2741	1fe580666026a810
+generales-1996-03-03	Sainte-Laguë y 5 %	debajo	4d4beac12cae3d3b	9ddc8541f1b582af
+generales-1996-03-03	Sainte-Laguë y 5 %	editor	063b6179fbef8e32	4887d91f93ed7b80
+generales-1996-03-03	Sainte-Laguë y 5 %	paneles	386f5d3eacf8eb79	d1193b39fdde9690
+generales-1996-03-03	escaños editados y partido oculto	provincias	45954d786215d9a2	22d342c5bc62c74e
+generales-1996-03-03	escaños editados y partido oculto	debajo	fea2b38e7cea8410	b6b7a2f6824d5ecd
+generales-1996-03-03	escaños editados y partido oculto	editor	2ee1022d64775eda	a7584d3a2edae3b7
+generales-1996-03-03	escaños editados y partido oculto	paneles	d9abef3ae11eb6f6	691e5fcf419ca4a7
+generales-1996-03-03	fusión	provincias	0483664c504fd6c1	293630d3959ba2cc
+generales-1996-03-03	fusión	debajo	9c350f5bb116bac2	42140f70116e9de2
+generales-1996-03-03	fusión	editor	171745f07769f3ad	33e0e63519fee601
+generales-1996-03-03	fusión	paneles	012e6b59a09fc49f	4d7568eb3621b3ab
+generales-1996-03-03	cadena de tres que hereda y pisa	provincias	160f47ed438dcaeb	2bf62cbadd5a14b0
+generales-1996-03-03	cadena de tres que hereda y pisa	debajo	1a03c9f973426ad3	8489009e32d008e8
+generales-1996-03-03	cadena de tres que hereda y pisa	editor	bb8dcc172ebb963a	230daeb59cf8baa9
+generales-1996-03-03	cadena de tres que hereda y pisa	paneles	d4fb6dd3be6745bf	46a799b3a0481dc5
+generales-1996-03-03	hija sin operaciones de una con swing	provincias	54c3d8f2ab32b553	b33ecbdb4691f549
+generales-1996-03-03	hija sin operaciones de una con swing	debajo	d5e4dab5644ff0da	1e9b841ee186e4c4
+generales-1996-03-03	hija sin operaciones de una con swing	editor	1fb5dd72a24ebfed	e6ad7da20d7f67cb
+generales-1996-03-03	hija sin operaciones de una con swing	paneles	666b3d856852433b	a3672bd8c5738260
+generales-1996-03-03	real con reasignación	provincias	3967f0675c38bec6	ab3e8216519098d6
+generales-1996-03-03	real con reasignación	debajo	ddd2a949109240cb	2e6a402fc155ceb2
+generales-1996-03-03	real con reasignación	editor	95d16502a7225765	374a7813a8a65481
+generales-1996-03-03	real con reasignación	paneles	5bef558d57db8e65	5c5b205f77137cf1
+generales-1996-03-03	sin cambios con reasignación	provincias	9c044c41f3ac9602	461a9d78b5ba6f5b
+generales-1996-03-03	sin cambios con reasignación	debajo	4d4beac12cae3d3b	9ddc8541f1b582af
+generales-1996-03-03	sin cambios con reasignación	editor	95d16502a7225765	374a7813a8a65481
+generales-1996-03-03	sin cambios con reasignación	paneles	5bef558d57db8e65	5c5b205f77137cf1
+generales-1996-03-03	votos en una provincia con reasignación	provincias	6527d6e21c54bc6f	7700013c827bad78
+generales-1996-03-03	votos en una provincia con reasignación	debajo	ff1dd90c68235c34	5f5e56c0a0b0bb76
+generales-1996-03-03	votos en una provincia con reasignación	editor	bb09f14dda6fedf5	7afed533a5301fdf
+generales-1996-03-03	votos en una provincia con reasignación	paneles	be76a5c4ea743eeb	af02a874e6b5a8b4
+generales-1996-03-03	participación con reasignación	provincias	607c6112ac4bfd60	39407852aeab3d7a
+generales-1996-03-03	participación con reasignación	debajo	af844ac98819c1fa	6efcbb9b70842312
+generales-1996-03-03	participación con reasignación	editor	5f0a311de24d8283	84b73f2dadd630a1
+generales-1996-03-03	participación con reasignación	paneles	5bef558d57db8e65	5c5b205f77137cf1
+generales-1996-03-03	censo con reasignación	provincias	9e2c566e6682faf6	78b2350a5abe38d2
+generales-1996-03-03	censo con reasignación	debajo	140ddaae16f1f684	363512e1b4ae2a31
+generales-1996-03-03	censo con reasignación	editor	2dbc5332220475f5	ae1d03a9217a509c
+generales-1996-03-03	censo con reasignación	paneles	5bef558d57db8e65	5c5b205f77137cf1
+generales-1996-03-03	trasvase con reasignación	provincias	9442fef121780fb2	0f839d7bb93290e7
+generales-1996-03-03	trasvase con reasignación	debajo	d9ac3a8423d43ad6	f5adf43e71bf6a66
+generales-1996-03-03	trasvase con reasignación	editor	95d16502a7225765	374a7813a8a65481
+generales-1996-03-03	trasvase con reasignación	paneles	1e1bf012cce0d2fc	9a6c0df569cf9c79
+generales-1996-03-03	swing nacional con reasignación	provincias	1ae3931f3b309825	5eef95c85d4ce939
+generales-1996-03-03	swing nacional con reasignación	debajo	26c764a9d458cdfd	62d28409bc6d3c4e
+generales-1996-03-03	swing nacional con reasignación	editor	95d16502a7225765	374a7813a8a65481
+generales-1996-03-03	swing nacional con reasignación	paneles	bdfecdee09af3b21	70ae6de88bae1780
+generales-1996-03-03	Sainte-Laguë y 5 % con reasignación	provincias	43b0e017f3349734	3626f4ce6bfcb20e
+generales-1996-03-03	Sainte-Laguë y 5 % con reasignación	debajo	4d4beac12cae3d3b	9ddc8541f1b582af
+generales-1996-03-03	Sainte-Laguë y 5 % con reasignación	editor	95d16502a7225765	374a7813a8a65481
+generales-1996-03-03	Sainte-Laguë y 5 % con reasignación	paneles	386f5d3eacf8eb79	d1193b39fdde9690
+generales-1996-03-03	escaños editados y partido oculto con reasignación	provincias	b6f5707d8d1fb383	a066fd7fcc933be3
+generales-1996-03-03	escaños editados y partido oculto con reasignación	debajo	fea2b38e7cea8410	b6b7a2f6824d5ecd
+generales-1996-03-03	escaños editados y partido oculto con reasignación	editor	bed989b72917e185	3df4c3768dcf7022
+generales-1996-03-03	escaños editados y partido oculto con reasignación	paneles	d9abef3ae11eb6f6	691e5fcf419ca4a7
+generales-1996-03-03	fusión con reasignación	provincias	b6fdfa09c6c51511	0cbcc2df2b37af9c
+generales-1996-03-03	fusión con reasignación	debajo	9c350f5bb116bac2	42140f70116e9de2
+generales-1996-03-03	fusión con reasignación	editor	656932561e4ebc7c	5b297704a1196a31
+generales-1996-03-03	fusión con reasignación	paneles	012e6b59a09fc49f	4d7568eb3621b3ab
+generales-1996-03-03	cadena de tres que hereda y pisa con reasignación	provincias	5e047d0f691af88d	91b1a47b4ad74c6b
+generales-1996-03-03	cadena de tres que hereda y pisa con reasignación	debajo	1a03c9f973426ad3	8489009e32d008e8
+generales-1996-03-03	cadena de tres que hereda y pisa con reasignación	editor	ba103e76889fd059	477a204edfd385c3
+generales-1996-03-03	cadena de tres que hereda y pisa con reasignación	paneles	2e9e88aff13c0edb	73ad412f353f778d
+generales-1996-03-03	hija sin operaciones de una con swing con reasignación	provincias	0aefc3d7fbb9ae5c	73b32428e253a81b
+generales-1996-03-03	hija sin operaciones de una con swing con reasignación	debajo	d5e4dab5644ff0da	1e9b841ee186e4c4
+generales-1996-03-03	hija sin operaciones de una con swing con reasignación	editor	8f926dceb91d4f7d	28d54e24906a8d88
+generales-1996-03-03	hija sin operaciones de una con swing con reasignación	paneles	8703d41223d90060	4ec8af05737ad818
+generales-2000-03-12	real	provincias	e39b7928a9ac6645	9052ba9ab0de5fae
+generales-2000-03-12	real	debajo	e39b7928a9ac6645	9052ba9ab0de5fae
+generales-2000-03-12	real	editor	95527014479b5e47	606aecbb40bcf940
+generales-2000-03-12	real	paneles	c9f2491aa87ddc23	b86df9d85c110f10
+generales-2000-03-12	sin cambios	provincias	5d7df4f68d299adb	544fe8d7698adf30
+generales-2000-03-12	sin cambios	debajo	4d4e86a879858813	b115408831538cd9
+generales-2000-03-12	sin cambios	editor	7123be174900b3d9	cca05654d5e512bc
+generales-2000-03-12	sin cambios	paneles	c9f2491aa87ddc23	b86df9d85c110f10
+generales-2000-03-12	votos en una provincia	provincias	9c5894a905e2983e	3d6b513f43f2e96e
+generales-2000-03-12	votos en una provincia	debajo	55620f50b234639d	8a51cf7ca10b01ff
+generales-2000-03-12	votos en una provincia	editor	aea20f7edfa07931	dd68d78ffe063d09
+generales-2000-03-12	votos en una provincia	paneles	6c6f9d1dbee808d9	4d3a897b71694c7f
+generales-2000-03-12	participación	provincias	32d33d75639765a8	65ce73b69b35b46c
+generales-2000-03-12	participación	debajo	774db0cd6325c401	acb816e604b9720e
+generales-2000-03-12	participación	editor	3b4c0ee88bfb5e5d	2a8a126691ab6588
+generales-2000-03-12	participación	paneles	c9f2491aa87ddc23	b86df9d85c110f10
+generales-2000-03-12	censo	provincias	99c3d736148b3ddc	8686d8635caffff0
+generales-2000-03-12	censo	debajo	cc6e24c7bc15b872	5ec681890a4ce115
+generales-2000-03-12	censo	editor	0da159784131622b	171041ba4ca55238
+generales-2000-03-12	censo	paneles	c9f2491aa87ddc23	b86df9d85c110f10
+generales-2000-03-12	trasvase	provincias	ce49df49be679093	1e0fdcafc5b766dd
+generales-2000-03-12	trasvase	debajo	10cdb34c761582fe	9e8cb6b204f7717b
+generales-2000-03-12	trasvase	editor	7123be174900b3d9	cca05654d5e512bc
+generales-2000-03-12	trasvase	paneles	a2bd908e722257bd	8a291f771f4e37d4
+generales-2000-03-12	swing nacional	provincias	93d6356e39aa175a	f1d94bf0e3b2646b
+generales-2000-03-12	swing nacional	debajo	e52ba3005bfa9930	72b75cd70626ecd3
+generales-2000-03-12	swing nacional	editor	7123be174900b3d9	cca05654d5e512bc
+generales-2000-03-12	swing nacional	paneles	a976683e4829d170	4e8913c71ae93293
+generales-2000-03-12	Sainte-Laguë y 5 %	provincias	86c2973fa61b50e3	5c831c88199fc763
+generales-2000-03-12	Sainte-Laguë y 5 %	debajo	4d4e86a879858813	b115408831538cd9
+generales-2000-03-12	Sainte-Laguë y 5 %	editor	7123be174900b3d9	cca05654d5e512bc
+generales-2000-03-12	Sainte-Laguë y 5 %	paneles	841eb4bdaf677bc1	df33715ccd7d2c94
+generales-2000-03-12	escaños editados y partido oculto	provincias	e010bdd38403dec2	637c429be1fe8a82
+generales-2000-03-12	escaños editados y partido oculto	debajo	ed8c8ebc298f1da2	8da1c0c5e305b284
+generales-2000-03-12	escaños editados y partido oculto	editor	5921338a82798b4e	b718c90403b75620
+generales-2000-03-12	escaños editados y partido oculto	paneles	4e67c46f2749c81c	b0ed025dacd22bf1
+generales-2000-03-12	fusión	provincias	02ed96157566a017	38ebf95bbd2659f1
+generales-2000-03-12	fusión	debajo	515270b769025d57	f88add4ddac7db5b
+generales-2000-03-12	fusión	editor	28f054fee78a0541	6c852d81611fafaa
+generales-2000-03-12	fusión	paneles	724668e43e057f9e	712a654de688642b
+generales-2000-03-12	cadena de tres que hereda y pisa	provincias	5b77b64df961ff8d	4f682c131fab8b1f
+generales-2000-03-12	cadena de tres que hereda y pisa	debajo	0ebf2471354fc90f	3749978bb06f1082
+generales-2000-03-12	cadena de tres que hereda y pisa	editor	07ca08e82c96659b	53c681a88d8691af
+generales-2000-03-12	cadena de tres que hereda y pisa	paneles	a88a68f35088114a	0ec2a95fa75ad82c
+generales-2000-03-12	hija sin operaciones de una con swing	provincias	f2cc213ad0aabb37	71444d1b460aa5bd
+generales-2000-03-12	hija sin operaciones de una con swing	debajo	c3b2a7206cbea12f	607367b773d4e85d
+generales-2000-03-12	hija sin operaciones de una con swing	editor	83b0e4fd67cd531c	370570415ac935c1
+generales-2000-03-12	hija sin operaciones de una con swing	paneles	7c4b90061cc428ee	3b5686fcd834103c
+generales-2000-03-12	real con reasignación	provincias	9dc45dc49603f00a	4e4c04e4afac1dec
+generales-2000-03-12	real con reasignación	debajo	e39b7928a9ac6645	9052ba9ab0de5fae
+generales-2000-03-12	real con reasignación	editor	b45588f6f98fd4df	a257eddfa19aa5cd
+generales-2000-03-12	real con reasignación	paneles	c9f2491aa87ddc23	b86df9d85c110f10
+generales-2000-03-12	sin cambios con reasignación	provincias	eb4a1f9139d425e9	af1524523c0c62bc
+generales-2000-03-12	sin cambios con reasignación	debajo	4d4e86a879858813	b115408831538cd9
+generales-2000-03-12	sin cambios con reasignación	editor	1f332911bb072d46	40ed278bbcb34d20
+generales-2000-03-12	sin cambios con reasignación	paneles	c9f2491aa87ddc23	b86df9d85c110f10
+generales-2000-03-12	votos en una provincia con reasignación	provincias	5760c5180f2baac2	627ec90ed2d79190
+generales-2000-03-12	votos en una provincia con reasignación	debajo	55620f50b234639d	8a51cf7ca10b01ff
+generales-2000-03-12	votos en una provincia con reasignación	editor	d43f3725d0387b28	598abacaf7bb57ba
+generales-2000-03-12	votos en una provincia con reasignación	paneles	6c6f9d1dbee808d9	4d3a897b71694c7f
+generales-2000-03-12	participación con reasignación	provincias	83c215656dfbe1fb	f611bd5923304eee
+generales-2000-03-12	participación con reasignación	debajo	774db0cd6325c401	acb816e604b9720e
+generales-2000-03-12	participación con reasignación	editor	db16acc2e8eb92b8	afebf5dd30ec1c4f
+generales-2000-03-12	participación con reasignación	paneles	c9f2491aa87ddc23	b86df9d85c110f10
+generales-2000-03-12	censo con reasignación	provincias	18f107d552487157	9cbd230e1f65d6a2
+generales-2000-03-12	censo con reasignación	debajo	cc6e24c7bc15b872	5ec681890a4ce115
+generales-2000-03-12	censo con reasignación	editor	85cc45ced41c3096	a7333e1325e40d9c
+generales-2000-03-12	censo con reasignación	paneles	c9f2491aa87ddc23	b86df9d85c110f10
+generales-2000-03-12	trasvase con reasignación	provincias	e470344fa63d75c8	8532cb90c4d27b22
+generales-2000-03-12	trasvase con reasignación	debajo	10cdb34c761582fe	9e8cb6b204f7717b
+generales-2000-03-12	trasvase con reasignación	editor	1f332911bb072d46	40ed278bbcb34d20
+generales-2000-03-12	trasvase con reasignación	paneles	a2bd908e722257bd	8a291f771f4e37d4
+generales-2000-03-12	swing nacional con reasignación	provincias	36d10719b1a943b2	1a2581869019b374
+generales-2000-03-12	swing nacional con reasignación	debajo	e52ba3005bfa9930	72b75cd70626ecd3
+generales-2000-03-12	swing nacional con reasignación	editor	1f332911bb072d46	40ed278bbcb34d20
+generales-2000-03-12	swing nacional con reasignación	paneles	4b6d294e4fc8b984	29e5eefac57a2067
+generales-2000-03-12	Sainte-Laguë y 5 % con reasignación	provincias	99323c6dc038436e	568a481ca1448332
+generales-2000-03-12	Sainte-Laguë y 5 % con reasignación	debajo	4d4e86a879858813	b115408831538cd9
+generales-2000-03-12	Sainte-Laguë y 5 % con reasignación	editor	1f332911bb072d46	40ed278bbcb34d20
+generales-2000-03-12	Sainte-Laguë y 5 % con reasignación	paneles	841eb4bdaf677bc1	df33715ccd7d2c94
+generales-2000-03-12	escaños editados y partido oculto con reasignación	provincias	3ac0f0ee48bddc49	927545ea346bd432
+generales-2000-03-12	escaños editados y partido oculto con reasignación	debajo	ed8c8ebc298f1da2	8da1c0c5e305b284
+generales-2000-03-12	escaños editados y partido oculto con reasignación	editor	99738908eae4b863	a7def8186a136604
+generales-2000-03-12	escaños editados y partido oculto con reasignación	paneles	4e67c46f2749c81c	b0ed025dacd22bf1
+generales-2000-03-12	fusión con reasignación	provincias	3f49cb0e7bf94080	5aab7b93532cda9b
+generales-2000-03-12	fusión con reasignación	debajo	515270b769025d57	f88add4ddac7db5b
+generales-2000-03-12	fusión con reasignación	editor	f50662dbfa99b8c0	483518cf6e930a77
+generales-2000-03-12	fusión con reasignación	paneles	724668e43e057f9e	712a654de688642b
+generales-2000-03-12	cadena de tres que hereda y pisa con reasignación	provincias	a05d319da8b5df87	35e123bb11e3efa3
+generales-2000-03-12	cadena de tres que hereda y pisa con reasignación	debajo	0ebf2471354fc90f	3749978bb06f1082
+generales-2000-03-12	cadena de tres que hereda y pisa con reasignación	editor	a53a05cb2c8591c4	1f22b03d61f08057
+generales-2000-03-12	cadena de tres que hereda y pisa con reasignación	paneles	186037c725e12561	3c743b19d21044af
+generales-2000-03-12	hija sin operaciones de una con swing con reasignación	provincias	b46da74582bf4347	3e64dc05231069ca
+generales-2000-03-12	hija sin operaciones de una con swing con reasignación	debajo	c3b2a7206cbea12f	607367b773d4e85d
+generales-2000-03-12	hija sin operaciones de una con swing con reasignación	editor	074895f35888baf7	1c51f778d260fd02
+generales-2000-03-12	hija sin operaciones de una con swing con reasignación	paneles	ee6af9144ac7ab9a	5f65e5024f232b05
+generales-2004-03-14	real	provincias	0b5b0141b5201d23	f2238a5b2aaf2c8c
+generales-2004-03-14	real	debajo	0b5b0141b5201d23	f2238a5b2aaf2c8c
+generales-2004-03-14	real	editor	0fe96e786eb1019b	5404b91672d18198
+generales-2004-03-14	real	paneles	7a8ab5b0fad12250	a9f055638cbaa3fb
+generales-2004-03-14	sin cambios	provincias	c7f14d17fdf925da	05a041d175e4f38d
+generales-2004-03-14	sin cambios	debajo	4f0e164035e617b9	8e5cde20a33790a8
+generales-2004-03-14	sin cambios	editor	0fe96e786eb1019b	5404b91672d18198
+generales-2004-03-14	sin cambios	paneles	7a8ab5b0fad12250	a9f055638cbaa3fb
+generales-2004-03-14	votos en una provincia	provincias	48f7df229709c122	c0f788e6118e980a
+generales-2004-03-14	votos en una provincia	debajo	026fd7dacdab73c0	56c8292a46cfc682
+generales-2004-03-14	votos en una provincia	editor	39f4f0f2b4c17fcf	0537c258ca5b8b70
+generales-2004-03-14	votos en una provincia	paneles	ec865140f2a362cf	11b71a78c9e1c7be
+generales-2004-03-14	participación	provincias	faf3eed2b241b272	5ad4bbd6825e3235
+generales-2004-03-14	participación	debajo	91f39829aacae401	af0676403568ac5d
+generales-2004-03-14	participación	editor	e2e7413ae37346f8	339a1249511e8021
+generales-2004-03-14	participación	paneles	7a8ab5b0fad12250	a9f055638cbaa3fb
+generales-2004-03-14	censo	provincias	ae9349e466af8853	15f6e842d147d1c4
+generales-2004-03-14	censo	debajo	3fa0bd38aab3e7ca	9d507c4c15a53ebc
+generales-2004-03-14	censo	editor	ef348ce55fe79faa	c516492c0f0e26f7
+generales-2004-03-14	censo	paneles	7a8ab5b0fad12250	a9f055638cbaa3fb
+generales-2004-03-14	trasvase	provincias	c5e1212f5493ba81	ce31ed083d248d5b
+generales-2004-03-14	trasvase	debajo	fd5eb6a194d0d1ce	90edfcc8966fc565
+generales-2004-03-14	trasvase	editor	0fe96e786eb1019b	5404b91672d18198
+generales-2004-03-14	trasvase	paneles	e1d4283c6e701276	1cfc03233f163276
+generales-2004-03-14	swing nacional	provincias	6f880239211bbb2c	7dcc0956b576075a
+generales-2004-03-14	swing nacional	debajo	38def148ee3cb7c3	5cf9c1960a937476
+generales-2004-03-14	swing nacional	editor	0fe96e786eb1019b	5404b91672d18198
+generales-2004-03-14	swing nacional	paneles	7d09ff58c24b5dda	d0aa2e5c26adbc76
+generales-2004-03-14	Sainte-Laguë y 5 %	provincias	5241292aa5c55a8c	feeab74e136dc0a9
+generales-2004-03-14	Sainte-Laguë y 5 %	debajo	4f0e164035e617b9	8e5cde20a33790a8
+generales-2004-03-14	Sainte-Laguë y 5 %	editor	0fe96e786eb1019b	5404b91672d18198
+generales-2004-03-14	Sainte-Laguë y 5 %	paneles	78777f92aaa25a5a	53b405a2436b19e8
+generales-2004-03-14	escaños editados y partido oculto	provincias	40bdab3c6b141a6a	8f44623284924dd3
+generales-2004-03-14	escaños editados y partido oculto	debajo	fc2ca535215dfaba	1be31fd9d1ce97ca
+generales-2004-03-14	escaños editados y partido oculto	editor	603947f1e401417e	e4a2315f67712207
+generales-2004-03-14	escaños editados y partido oculto	paneles	149b8b463db13ae0	07b32488aa15280f
+generales-2004-03-14	fusión	provincias	c08a425bbc2d4008	40116ae879562bdb
+generales-2004-03-14	fusión	debajo	72fbd8da20b30549	678102567e983aea
+generales-2004-03-14	fusión	editor	380c2e4e9148db4f	3daf5dee9c930f3e
+generales-2004-03-14	fusión	paneles	bbc74ccac7e404a2	f4a7f1f4089a735b
+generales-2004-03-14	cadena de tres que hereda y pisa	provincias	5853e1749dc246c0	6c5f102185f8bb26
+generales-2004-03-14	cadena de tres que hereda y pisa	debajo	0393f860c6609c7a	a3a5cd1b3383c76b
+generales-2004-03-14	cadena de tres que hereda y pisa	editor	49288980f1451d48	b55ee10a764bffd2
+generales-2004-03-14	cadena de tres que hereda y pisa	paneles	e828c851b8dbfb62	af0c774ecb89d6c5
+generales-2004-03-14	hija sin operaciones de una con swing	provincias	91edd0c977761a48	440ed97b309b16a0
+generales-2004-03-14	hija sin operaciones de una con swing	debajo	9298bf2ec9d76eb0	46a076ba021d334f
+generales-2004-03-14	hija sin operaciones de una con swing	editor	4749663ee790b4f6	48d658b6561a6840
+generales-2004-03-14	hija sin operaciones de una con swing	paneles	b9fcce60df8a1055	c9b1ccfac7cf7a45
+generales-2004-03-14	real con reasignación	provincias	af44f8820150c258	f733d19d3030bf99
+generales-2004-03-14	real con reasignación	debajo	0b5b0141b5201d23	f2238a5b2aaf2c8c
+generales-2004-03-14	real con reasignación	editor	8b6ce3f8128fc7cb	04777ecbf21cda1a
+generales-2004-03-14	real con reasignación	paneles	7a8ab5b0fad12250	a9f055638cbaa3fb
+generales-2004-03-14	sin cambios con reasignación	provincias	c13b97700886d39b	73c061a4ff22c4f5
+generales-2004-03-14	sin cambios con reasignación	debajo	4f0e164035e617b9	8e5cde20a33790a8
+generales-2004-03-14	sin cambios con reasignación	editor	073a1a7561b8fe25	9a8debc1ace6d41b
+generales-2004-03-14	sin cambios con reasignación	paneles	7a8ab5b0fad12250	a9f055638cbaa3fb
+generales-2004-03-14	votos en una provincia con reasignación	provincias	1175e655970273c6	985d3948fd759e09
+generales-2004-03-14	votos en una provincia con reasignación	debajo	026fd7dacdab73c0	56c8292a46cfc682
+generales-2004-03-14	votos en una provincia con reasignación	editor	9316974dfe892ee8	06990e645ba0222e
+generales-2004-03-14	votos en una provincia con reasignación	paneles	ec865140f2a362cf	11b71a78c9e1c7be
+generales-2004-03-14	participación con reasignación	provincias	df945baed274265d	dc379b4bd4c9dce6
+generales-2004-03-14	participación con reasignación	debajo	91f39829aacae401	af0676403568ac5d
+generales-2004-03-14	participación con reasignación	editor	364319122aed73bc	70be4ed269cb8e6e
+generales-2004-03-14	participación con reasignación	paneles	7a8ab5b0fad12250	a9f055638cbaa3fb
+generales-2004-03-14	censo con reasignación	provincias	5a4f7d987a0f501e	f21cb5bca5dcf7d3
+generales-2004-03-14	censo con reasignación	debajo	3fa0bd38aab3e7ca	9d507c4c15a53ebc
+generales-2004-03-14	censo con reasignación	editor	04afc843ee3efdc8	c09d22b6dcdccb72
+generales-2004-03-14	censo con reasignación	paneles	7a8ab5b0fad12250	a9f055638cbaa3fb
+generales-2004-03-14	trasvase con reasignación	provincias	62ab1bc9f07ec1a6	717e44edb6376bd8
+generales-2004-03-14	trasvase con reasignación	debajo	fd5eb6a194d0d1ce	90edfcc8966fc565
+generales-2004-03-14	trasvase con reasignación	editor	073a1a7561b8fe25	9a8debc1ace6d41b
+generales-2004-03-14	trasvase con reasignación	paneles	e1d4283c6e701276	1cfc03233f163276
+generales-2004-03-14	swing nacional con reasignación	provincias	447980285fd2c206	91379d7cd93b28c5
+generales-2004-03-14	swing nacional con reasignación	debajo	38def148ee3cb7c3	5cf9c1960a937476
+generales-2004-03-14	swing nacional con reasignación	editor	073a1a7561b8fe25	9a8debc1ace6d41b
+generales-2004-03-14	swing nacional con reasignación	paneles	41f7347c751911b9	27d7df89ed334677
+generales-2004-03-14	Sainte-Laguë y 5 % con reasignación	provincias	36615fe1defa53fe	7233425cd7bdd053
+generales-2004-03-14	Sainte-Laguë y 5 % con reasignación	debajo	4f0e164035e617b9	8e5cde20a33790a8
+generales-2004-03-14	Sainte-Laguë y 5 % con reasignación	editor	073a1a7561b8fe25	9a8debc1ace6d41b
+generales-2004-03-14	Sainte-Laguë y 5 % con reasignación	paneles	78777f92aaa25a5a	53b405a2436b19e8
+generales-2004-03-14	escaños editados y partido oculto con reasignación	provincias	13bd836fa9bb9c21	efcb40d27569423a
+generales-2004-03-14	escaños editados y partido oculto con reasignación	debajo	fc2ca535215dfaba	1be31fd9d1ce97ca
+generales-2004-03-14	escaños editados y partido oculto con reasignación	editor	dad3f3278d2bf8c4	a709891fe0a09050
+generales-2004-03-14	escaños editados y partido oculto con reasignación	paneles	149b8b463db13ae0	07b32488aa15280f
+generales-2004-03-14	fusión con reasignación	provincias	bf0f870a3f52899d	ff80f33635518012
+generales-2004-03-14	fusión con reasignación	debajo	72fbd8da20b30549	678102567e983aea
+generales-2004-03-14	fusión con reasignación	editor	a5bd3f59a5f7e691	1324e49e3842beff
+generales-2004-03-14	fusión con reasignación	paneles	bbc74ccac7e404a2	f4a7f1f4089a735b
+generales-2004-03-14	cadena de tres que hereda y pisa con reasignación	provincias	e85a2da32ccfe2ec	8375bf510e8f48e4
+generales-2004-03-14	cadena de tres que hereda y pisa con reasignación	debajo	0393f860c6609c7a	a3a5cd1b3383c76b
+generales-2004-03-14	cadena de tres que hereda y pisa con reasignación	editor	6dd7d72eaa1c8953	816a22948e6fe095
+generales-2004-03-14	cadena de tres que hereda y pisa con reasignación	paneles	e5af308c171da5f0	dfe69bc973f3e880
+generales-2004-03-14	hija sin operaciones de una con swing con reasignación	provincias	c53999cc5bbe6e68	22630fed794d42b5
+generales-2004-03-14	hija sin operaciones de una con swing con reasignación	debajo	9298bf2ec9d76eb0	46a076ba021d334f
+generales-2004-03-14	hija sin operaciones de una con swing con reasignación	editor	09513dfe9f4b349e	1291ace1f28fb4a8
+generales-2004-03-14	hija sin operaciones de una con swing con reasignación	paneles	215476aa4ad98338	3557d5309886077a
+generales-2008-03-09	real	provincias	561381c0a1eaff28	17e38fdafd5fe069
+generales-2008-03-09	real	debajo	561381c0a1eaff28	17e38fdafd5fe069
+generales-2008-03-09	real	editor	33a4f8201d3af328	e2977f49fcb1239c
+generales-2008-03-09	real	paneles	946d770a2d9165aa	7305d48142530473
+generales-2008-03-09	sin cambios	provincias	2d68d6a3b0e676c2	f115d77811bd632a
+generales-2008-03-09	sin cambios	debajo	f2ce2e705c088d67	5f1ee747a7c4d372
+generales-2008-03-09	sin cambios	editor	dbb0899f8c3af951	99f442aa6b238464
+generales-2008-03-09	sin cambios	paneles	946d770a2d9165aa	7305d48142530473
+generales-2008-03-09	votos en una provincia	provincias	bd413219a3fad1af	638ce9e05ee988c6
+generales-2008-03-09	votos en una provincia	debajo	c27bbb6934325b29	158901769fcf1e3f
+generales-2008-03-09	votos en una provincia	editor	c40d0d245de14d3c	e52ee7feba4a7fa0
+generales-2008-03-09	votos en una provincia	paneles	e98c5bdcd8737583	2434dae5868e1e87
+generales-2008-03-09	participación	provincias	f24a78ca4bcd9276	d244a90e61d95455
+generales-2008-03-09	participación	debajo	275fbaff3742a506	f5281ffc46d5135e
+generales-2008-03-09	participación	editor	87257cd3189e14b1	1164d8a043d77480
+generales-2008-03-09	participación	paneles	946d770a2d9165aa	7305d48142530473
+generales-2008-03-09	censo	provincias	62f11cbb146f9499	a2fd0b138eefc86f
+generales-2008-03-09	censo	debajo	c057f67242f07165	7d51bcde49184413
+generales-2008-03-09	censo	editor	28a3e32404f8e74f	9e7cbd8942a91920
+generales-2008-03-09	censo	paneles	946d770a2d9165aa	7305d48142530473
+generales-2008-03-09	trasvase	provincias	66611bf44a9b8980	1a50f5b6f9fca0d8
+generales-2008-03-09	trasvase	debajo	84ff9c658d121973	6ca13309a80566a1
+generales-2008-03-09	trasvase	editor	dbb0899f8c3af951	99f442aa6b238464
+generales-2008-03-09	trasvase	paneles	6a032313688bca89	4a4e79d22711ab5c
+generales-2008-03-09	swing nacional	provincias	b59580d9514cc261	36b2108e74625f9c
+generales-2008-03-09	swing nacional	debajo	0876492df634fb8f	71a5a81055714f20
+generales-2008-03-09	swing nacional	editor	dbb0899f8c3af951	99f442aa6b238464
+generales-2008-03-09	swing nacional	paneles	c4abb75ecded8ecf	5702cd9f2ab029e4
+generales-2008-03-09	Sainte-Laguë y 5 %	provincias	c36e3dade09c9224	7fb0309c9d2279b2
+generales-2008-03-09	Sainte-Laguë y 5 %	debajo	f2ce2e705c088d67	5f1ee747a7c4d372
+generales-2008-03-09	Sainte-Laguë y 5 %	editor	dbb0899f8c3af951	99f442aa6b238464
+generales-2008-03-09	Sainte-Laguë y 5 %	paneles	26e7d6af6f10b883	9f043b742e60081b
+generales-2008-03-09	escaños editados y partido oculto	provincias	c61d1d36e8bf93c9	3b37f6f03dd9570d
+generales-2008-03-09	escaños editados y partido oculto	debajo	52a08001e8215fdd	2bffe9dacf73ba8f
+generales-2008-03-09	escaños editados y partido oculto	editor	c3eef3a050f85f62	5e0945cb3b9a59d9
+generales-2008-03-09	escaños editados y partido oculto	paneles	64607256b8740c14	a1a0fa77c1a7a369
+generales-2008-03-09	fusión	provincias	75ffa0bed456f57b	dc80fbc562a169cb
+generales-2008-03-09	fusión	debajo	3ec6eff1d0f86858	3b1c8ba138de0a86
+generales-2008-03-09	fusión	editor	522e1dbce519d654	455e4c12e135010d
+generales-2008-03-09	fusión	paneles	b3da46fade82fb68	952d8d8eae44bda4
+generales-2008-03-09	cadena de tres que hereda y pisa	provincias	c2770cf5a95131a6	a9228aedbbab609e
+generales-2008-03-09	cadena de tres que hereda y pisa	debajo	9b321c9e7442f87e	b7bd8ba5e1a1b16d
+generales-2008-03-09	cadena de tres que hereda y pisa	editor	687e52174d0e418c	d9e7fe416d94ffff
+generales-2008-03-09	cadena de tres que hereda y pisa	paneles	1cc7eef8ce97b9ff	964b24e8af1f357b
+generales-2008-03-09	hija sin operaciones de una con swing	provincias	9de3b8d491c01205	16d6e7fdef59ac6e
+generales-2008-03-09	hija sin operaciones de una con swing	debajo	b3f93b0ef8ad878b	294d72d65edbb592
+generales-2008-03-09	hija sin operaciones de una con swing	editor	1f6457b18557593e	2c441a99ccbb83b7
+generales-2008-03-09	hija sin operaciones de una con swing	paneles	e42090328ece4e49	c1bb594de7f516cc
+generales-2008-03-09	real con reasignación	provincias	a5446494e7eb7973	195518442b58b5a9
+generales-2008-03-09	real con reasignación	debajo	561381c0a1eaff28	17e38fdafd5fe069
+generales-2008-03-09	real con reasignación	editor	77bd50edb6d4cd0e	adc3733223cd5764
+generales-2008-03-09	real con reasignación	paneles	946d770a2d9165aa	7305d48142530473
+generales-2008-03-09	sin cambios con reasignación	provincias	5ca6d786a15877ea	316cc0caf5454d27
+generales-2008-03-09	sin cambios con reasignación	debajo	f2ce2e705c088d67	5f1ee747a7c4d372
+generales-2008-03-09	sin cambios con reasignación	editor	c6209bea0edd9fbf	fd85629e3aa525db
+generales-2008-03-09	sin cambios con reasignación	paneles	946d770a2d9165aa	7305d48142530473
+generales-2008-03-09	votos en una provincia con reasignación	provincias	7e8c89386255e9eb	c4abe4be82df4f1f
+generales-2008-03-09	votos en una provincia con reasignación	debajo	c27bbb6934325b29	158901769fcf1e3f
+generales-2008-03-09	votos en una provincia con reasignación	editor	507befdcae0e5b55	dcb216447ecb5349
+generales-2008-03-09	votos en una provincia con reasignación	paneles	e98c5bdcd8737583	2434dae5868e1e87
+generales-2008-03-09	participación con reasignación	provincias	87b5af3346f1874f	31f00622f7461cc7
+generales-2008-03-09	participación con reasignación	debajo	275fbaff3742a506	f5281ffc46d5135e
+generales-2008-03-09	participación con reasignación	editor	aae65fcbda8d263a	cc539a8e2d942779
+generales-2008-03-09	participación con reasignación	paneles	946d770a2d9165aa	7305d48142530473
+generales-2008-03-09	censo con reasignación	provincias	89ca27d629f04bcd	26ab5e9608fb5a0d
+generales-2008-03-09	censo con reasignación	debajo	c057f67242f07165	7d51bcde49184413
+generales-2008-03-09	censo con reasignación	editor	6001be482c86a896	7b5cd255b9cab998
+generales-2008-03-09	censo con reasignación	paneles	946d770a2d9165aa	7305d48142530473
+generales-2008-03-09	trasvase con reasignación	provincias	28493e2b15ed6079	d1f1625536b866a7
+generales-2008-03-09	trasvase con reasignación	debajo	84ff9c658d121973	6ca13309a80566a1
+generales-2008-03-09	trasvase con reasignación	editor	c6209bea0edd9fbf	fd85629e3aa525db
+generales-2008-03-09	trasvase con reasignación	paneles	6a032313688bca89	4a4e79d22711ab5c
+generales-2008-03-09	swing nacional con reasignación	provincias	06ea9cf309e4a2d4	a5abc4bcc3d313ef
+generales-2008-03-09	swing nacional con reasignación	debajo	0876492df634fb8f	71a5a81055714f20
+generales-2008-03-09	swing nacional con reasignación	editor	c6209bea0edd9fbf	fd85629e3aa525db
+generales-2008-03-09	swing nacional con reasignación	paneles	bdee830d5aee935f	85d19fea2d3718f1
+generales-2008-03-09	Sainte-Laguë y 5 % con reasignación	provincias	0ee6340ac8b12cf3	f97c9e7f27c8867e
+generales-2008-03-09	Sainte-Laguë y 5 % con reasignación	debajo	f2ce2e705c088d67	5f1ee747a7c4d372
+generales-2008-03-09	Sainte-Laguë y 5 % con reasignación	editor	c6209bea0edd9fbf	fd85629e3aa525db
+generales-2008-03-09	Sainte-Laguë y 5 % con reasignación	paneles	26e7d6af6f10b883	9f043b742e60081b
+generales-2008-03-09	escaños editados y partido oculto con reasignación	provincias	14d52c2bb113639e	e83a5cd846d853e6
+generales-2008-03-09	escaños editados y partido oculto con reasignación	debajo	52a08001e8215fdd	2bffe9dacf73ba8f
+generales-2008-03-09	escaños editados y partido oculto con reasignación	editor	323a8739e033466d	2e3dc57ff74ca7fd
+generales-2008-03-09	escaños editados y partido oculto con reasignación	paneles	64607256b8740c14	a1a0fa77c1a7a369
+generales-2008-03-09	fusión con reasignación	provincias	53d962fb25346807	b7fb651950336193
+generales-2008-03-09	fusión con reasignación	debajo	3ec6eff1d0f86858	3b1c8ba138de0a86
+generales-2008-03-09	fusión con reasignación	editor	801981b414acf7b4	f3497d7bf5ffe85d
+generales-2008-03-09	fusión con reasignación	paneles	b3da46fade82fb68	952d8d8eae44bda4
+generales-2008-03-09	cadena de tres que hereda y pisa con reasignación	provincias	d74732fa2a108d0c	1cbdb3a0e4705384
+generales-2008-03-09	cadena de tres que hereda y pisa con reasignación	debajo	9b321c9e7442f87e	b7bd8ba5e1a1b16d
+generales-2008-03-09	cadena de tres que hereda y pisa con reasignación	editor	7f1d0c8ca0610a56	a3c8c9a2eb64931f
+generales-2008-03-09	cadena de tres que hereda y pisa con reasignación	paneles	f2c70f692730f208	845f714bd1a957cd
+generales-2008-03-09	hija sin operaciones de una con swing con reasignación	provincias	7748dd6f06ed1637	1ca33928296d0f25
+generales-2008-03-09	hija sin operaciones de una con swing con reasignación	debajo	b3f93b0ef8ad878b	294d72d65edbb592
+generales-2008-03-09	hija sin operaciones de una con swing con reasignación	editor	bee203557a3d4671	536ee10987a123f5
+generales-2008-03-09	hija sin operaciones de una con swing con reasignación	paneles	facf81d8e547239d	bd5d9ab8f7a457b9
+generales-2011-11-20	real	provincias	64dab8f5ca7e8248	741e6875d1e94ce0
+generales-2011-11-20	real	debajo	64dab8f5ca7e8248	741e6875d1e94ce0
+generales-2011-11-20	real	editor	cdeeeb08d9a4097c	cdeeeb08d9a4097c
+generales-2011-11-20	real	paneles	1acb61701596528b	1acb61701596528b
+generales-2011-11-20	sin cambios	provincias	b8eea1946508a96a	48f2403b03199e04
+generales-2011-11-20	sin cambios	debajo	7d8e1af4ee7b0df8	0abda2b5b2feb701
+generales-2011-11-20	sin cambios	editor	cdeeeb08d9a4097c	cdeeeb08d9a4097c
+generales-2011-11-20	sin cambios	paneles	1acb61701596528b	1acb61701596528b
+generales-2011-11-20	votos en una provincia	provincias	8fdb00b5d210b553	df9921655381a1fe
+generales-2011-11-20	votos en una provincia	debajo	cbce290339ac7cba	f33cbc850e4afba2
+generales-2011-11-20	votos en una provincia	editor	20017f8af796da7b	20017f8af796da7b
+generales-2011-11-20	votos en una provincia	paneles	718887b5699b39e4	718887b5699b39e4
+generales-2011-11-20	participación	provincias	1b01aabc3edb135d	3ed1f0eb82c9eb97
+generales-2011-11-20	participación	debajo	c020ec958497db1d	56ee203d508737a5
+generales-2011-11-20	participación	editor	fe043d770ba0dc2c	fe043d770ba0dc2c
+generales-2011-11-20	participación	paneles	1acb61701596528b	1acb61701596528b
+generales-2011-11-20	censo	provincias	0b302ec0ab134147	c30a12ae215ee922
+generales-2011-11-20	censo	debajo	65ee259e6bcc6b14	7926df784549784a
+generales-2011-11-20	censo	editor	b7b108a0dfe1c689	b7b108a0dfe1c689
+generales-2011-11-20	censo	paneles	1acb61701596528b	1acb61701596528b
+generales-2011-11-20	trasvase	provincias	9780aa846172faaa	fc826eab92f197ca
+generales-2011-11-20	trasvase	debajo	fc2562a012fc0677	38210ab119ba6a4d
+generales-2011-11-20	trasvase	editor	cdeeeb08d9a4097c	cdeeeb08d9a4097c
+generales-2011-11-20	trasvase	paneles	a9de20955b6081b5	c3ecb4c3b64ebf32
+generales-2011-11-20	swing nacional	provincias	c6a893b0c7e5ef9a	49293f3e563bbf17
+generales-2011-11-20	swing nacional	debajo	e8369099bd8ac8c1	6052d90b9bb8462b
+generales-2011-11-20	swing nacional	editor	cdeeeb08d9a4097c	cdeeeb08d9a4097c
+generales-2011-11-20	swing nacional	paneles	2143412398eb3053	49276c61838bae49
+generales-2011-11-20	Sainte-Laguë y 5 %	provincias	226cfe91bd723825	8821a08a99d3a2ba
+generales-2011-11-20	Sainte-Laguë y 5 %	debajo	7d8e1af4ee7b0df8	0abda2b5b2feb701
+generales-2011-11-20	Sainte-Laguë y 5 %	editor	cdeeeb08d9a4097c	cdeeeb08d9a4097c
+generales-2011-11-20	Sainte-Laguë y 5 %	paneles	89087520aeb66737	46f4ae6b6e63ce58
+generales-2011-11-20	escaños editados y partido oculto	provincias	dd57487e00d925ce	b2ac47e8bca0ba77
+generales-2011-11-20	escaños editados y partido oculto	debajo	2f4358a93c2f0147	71e2d7887c556322
+generales-2011-11-20	escaños editados y partido oculto	editor	67525b5b23abb3e3	67525b5b23abb3e3
+generales-2011-11-20	escaños editados y partido oculto	paneles	927b7834b64d2977	927b7834b64d2977
+generales-2011-11-20	fusión	provincias	c8497e00f853e345	e383a86fda9e0746
+generales-2011-11-20	fusión	debajo	ca6d34406f15b47d	8f07b9507ee68ebf
+generales-2011-11-20	fusión	editor	89b424c21110ddfb	89b424c21110ddfb
+generales-2011-11-20	fusión	paneles	c66f84ed9d20d67f	e59b4f8e875fc23b
+generales-2011-11-20	cadena de tres que hereda y pisa	provincias	d8b1d4abefcbf10c	9cb459a2aeee8244
+generales-2011-11-20	cadena de tres que hereda y pisa	debajo	b1f821396f64a86d	4d9820a30c50cf2f
+generales-2011-11-20	cadena de tres que hereda y pisa	editor	c58b97176d9e5efc	2818fe39850ab24b
+generales-2011-11-20	cadena de tres que hereda y pisa	paneles	e4e4eb9a7883a4f4	05f81a50a3a22d81
+generales-2011-11-20	hija sin operaciones de una con swing	provincias	fe12a1661e4ac9b3	2a0761b616120dde
+generales-2011-11-20	hija sin operaciones de una con swing	debajo	7282d7bd7ff1dd8b	f51fc2f84b2ede8d
+generales-2011-11-20	hija sin operaciones de una con swing	editor	6748aca2f740a718	1ef0abe0a7421c42
+generales-2011-11-20	hija sin operaciones de una con swing	paneles	4462223a727f5a30	5a1e5d1b65a6cc4b
+generales-2011-11-20	real con reasignación	provincias	9cacf2da270247c9	509bae981dd361d2
+generales-2011-11-20	real con reasignación	debajo	64dab8f5ca7e8248	741e6875d1e94ce0
+generales-2011-11-20	real con reasignación	editor	afaa2638c829a707	afaa2638c829a707
+generales-2011-11-20	real con reasignación	paneles	1acb61701596528b	1acb61701596528b
+generales-2011-11-20	sin cambios con reasignación	provincias	c04f7dccd59b6659	ef6a587ce7399f69
+generales-2011-11-20	sin cambios con reasignación	debajo	7d8e1af4ee7b0df8	0abda2b5b2feb701
+generales-2011-11-20	sin cambios con reasignación	editor	afaa2638c829a707	afaa2638c829a707
+generales-2011-11-20	sin cambios con reasignación	paneles	1acb61701596528b	1acb61701596528b
+generales-2011-11-20	votos en una provincia con reasignación	provincias	b0c5b0e0555e5f5e	ef980621eec6d2d6
+generales-2011-11-20	votos en una provincia con reasignación	debajo	cbce290339ac7cba	f33cbc850e4afba2
+generales-2011-11-20	votos en una provincia con reasignación	editor	48421c21a8d3c024	48421c21a8d3c024
+generales-2011-11-20	votos en una provincia con reasignación	paneles	718887b5699b39e4	718887b5699b39e4
+generales-2011-11-20	participación con reasignación	provincias	4110841f51a6ef8e	0459993fba7bf8b2
+generales-2011-11-20	participación con reasignación	debajo	c020ec958497db1d	56ee203d508737a5
+generales-2011-11-20	participación con reasignación	editor	4d2e738112693515	4d2e738112693515
+generales-2011-11-20	participación con reasignación	paneles	1acb61701596528b	1acb61701596528b
+generales-2011-11-20	censo con reasignación	provincias	cd83be524edbffa1	fd32779c9a130b66
+generales-2011-11-20	censo con reasignación	debajo	65ee259e6bcc6b14	7926df784549784a
+generales-2011-11-20	censo con reasignación	editor	9e43668c2faf2636	9e43668c2faf2636
+generales-2011-11-20	censo con reasignación	paneles	1acb61701596528b	1acb61701596528b
+generales-2011-11-20	trasvase con reasignación	provincias	36fc0673421e8331	788dcbced3ca0df9
+generales-2011-11-20	trasvase con reasignación	debajo	fc2562a012fc0677	38210ab119ba6a4d
+generales-2011-11-20	trasvase con reasignación	editor	afaa2638c829a707	afaa2638c829a707
+generales-2011-11-20	trasvase con reasignación	paneles	a9de20955b6081b5	c3ecb4c3b64ebf32
+generales-2011-11-20	swing nacional con reasignación	provincias	f7706305340e3e17	e19be538f247521a
+generales-2011-11-20	swing nacional con reasignación	debajo	e8369099bd8ac8c1	6052d90b9bb8462b
+generales-2011-11-20	swing nacional con reasignación	editor	afaa2638c829a707	afaa2638c829a707
+generales-2011-11-20	swing nacional con reasignación	paneles	90ceda1cae484899	3a7b9a4cbde6f110
+generales-2011-11-20	Sainte-Laguë y 5 % con reasignación	provincias	4712733159c96e02	1076a229f63f0694
+generales-2011-11-20	Sainte-Laguë y 5 % con reasignación	debajo	7d8e1af4ee7b0df8	0abda2b5b2feb701
+generales-2011-11-20	Sainte-Laguë y 5 % con reasignación	editor	afaa2638c829a707	afaa2638c829a707
+generales-2011-11-20	Sainte-Laguë y 5 % con reasignación	paneles	89087520aeb66737	46f4ae6b6e63ce58
+generales-2011-11-20	escaños editados y partido oculto con reasignación	provincias	63a824d8e08e73a9	940712d310e53a71
+generales-2011-11-20	escaños editados y partido oculto con reasignación	debajo	2f4358a93c2f0147	71e2d7887c556322
+generales-2011-11-20	escaños editados y partido oculto con reasignación	editor	e87619aaf1fde39b	e87619aaf1fde39b
+generales-2011-11-20	escaños editados y partido oculto con reasignación	paneles	927b7834b64d2977	927b7834b64d2977
+generales-2011-11-20	fusión con reasignación	provincias	31badea976f525bf	164ba46e7a88ee51
+generales-2011-11-20	fusión con reasignación	debajo	ca6d34406f15b47d	8f07b9507ee68ebf
+generales-2011-11-20	fusión con reasignación	editor	c5a9e3a9bbb167f0	c5a9e3a9bbb167f0
+generales-2011-11-20	fusión con reasignación	paneles	c66f84ed9d20d67f	e59b4f8e875fc23b
+generales-2011-11-20	cadena de tres que hereda y pisa con reasignación	provincias	abc7c1d45e8f3052	1e26e4baddc2831d
+generales-2011-11-20	cadena de tres que hereda y pisa con reasignación	debajo	b1f821396f64a86d	4d9820a30c50cf2f
+generales-2011-11-20	cadena de tres que hereda y pisa con reasignación	editor	e6ad75a9697c35b4	bda59c0c124f23fd
+generales-2011-11-20	cadena de tres que hereda y pisa con reasignación	paneles	c22f91923c1edc3d	6e7df73085a76249
+generales-2011-11-20	hija sin operaciones de una con swing con reasignación	provincias	80e7a37df116f0a7	a0fa05235ce18f07
+generales-2011-11-20	hija sin operaciones de una con swing con reasignación	debajo	7282d7bd7ff1dd8b	f51fc2f84b2ede8d
+generales-2011-11-20	hija sin operaciones de una con swing con reasignación	editor	5dbd1b4de0d046f4	b61c2df0e6f76a4b
+generales-2011-11-20	hija sin operaciones de una con swing con reasignación	paneles	e6601ea6eb7aba9f	a0bfbb309d6cc120
+generales-2015-12-20	real	provincias	dfecfeb90c0691e8	7c9251f439f9e512
+generales-2015-12-20	real	debajo	dfecfeb90c0691e8	7c9251f439f9e512
+generales-2015-12-20	real	editor	77d32d6517e6ccf6	77d32d6517e6ccf6
+generales-2015-12-20	real	paneles	7d6620b23fbf2fa0	7d6620b23fbf2fa0
+generales-2015-12-20	sin cambios	provincias	41a17ee0681300ca	707701be5da907c7
+generales-2015-12-20	sin cambios	debajo	4ec6f117540212c9	ec97645ce9958d98
+generales-2015-12-20	sin cambios	editor	77d32d6517e6ccf6	77d32d6517e6ccf6
+generales-2015-12-20	sin cambios	paneles	7d6620b23fbf2fa0	7d6620b23fbf2fa0
+generales-2015-12-20	votos en una provincia	provincias	4425b5ab43c83124	b5bc586d498ec7d5
+generales-2015-12-20	votos en una provincia	debajo	c8327de8c0a40833	099e511db410e556
+generales-2015-12-20	votos en una provincia	editor	abb23b0940c710d9	abb23b0940c710d9
+generales-2015-12-20	votos en una provincia	paneles	0a84715fac182308	0a84715fac182308
+generales-2015-12-20	participación	provincias	673679e469ca287c	2f88956530a20b4c
+generales-2015-12-20	participación	debajo	6509c43ccae7acc5	c6465432fec50e3f
+generales-2015-12-20	participación	editor	9ec8e297986ff02b	9ec8e297986ff02b
+generales-2015-12-20	participación	paneles	7d6620b23fbf2fa0	7d6620b23fbf2fa0
+generales-2015-12-20	censo	provincias	0cf0df9ccb73e1eb	f1a6f50541a347f4
+generales-2015-12-20	censo	debajo	75c2b354b8154201	d08d1a627954cc10
+generales-2015-12-20	censo	editor	1c0ec269fc19bc64	1c0ec269fc19bc64
+generales-2015-12-20	censo	paneles	7d6620b23fbf2fa0	7d6620b23fbf2fa0
+generales-2015-12-20	trasvase	provincias	ae7da8d106d77a5e	ea518f267b19edfe
+generales-2015-12-20	trasvase	debajo	f28972767b543350	7e86dbe8add69935
+generales-2015-12-20	trasvase	editor	77d32d6517e6ccf6	77d32d6517e6ccf6
+generales-2015-12-20	trasvase	paneles	4aa04866b1b518dd	4aa04866b1b518dd
+generales-2015-12-20	swing nacional	provincias	49f027bc66cf4af6	ceb25f8fec8f99c0
+generales-2015-12-20	swing nacional	debajo	ab375f7252f00e5d	5fb9824604e724cf
+generales-2015-12-20	swing nacional	editor	77d32d6517e6ccf6	77d32d6517e6ccf6
+generales-2015-12-20	swing nacional	paneles	76ed83cff92b8e94	9cd30bd3c7574d2d
+generales-2015-12-20	Sainte-Laguë y 5 %	provincias	c7c32de3c61a52c2	904c0db22f742ca6
+generales-2015-12-20	Sainte-Laguë y 5 %	debajo	4ec6f117540212c9	ec97645ce9958d98
+generales-2015-12-20	Sainte-Laguë y 5 %	editor	77d32d6517e6ccf6	77d32d6517e6ccf6
+generales-2015-12-20	Sainte-Laguë y 5 %	paneles	853d0c83b4142e5b	9e31c74af4373279
+generales-2015-12-20	escaños editados y partido oculto	provincias	98540db539ab4993	727f36d21ffd9a9f
+generales-2015-12-20	escaños editados y partido oculto	debajo	cd461ffbcfe4ae61	c5c9c104916ba2c4
+generales-2015-12-20	escaños editados y partido oculto	editor	0bd70ad256dc8549	0bd70ad256dc8549
+generales-2015-12-20	escaños editados y partido oculto	paneles	70ece271ad2aafe0	70ece271ad2aafe0
+generales-2015-12-20	fusión	provincias	8f30242b8a3a8159	b17824c099644dde
+generales-2015-12-20	fusión	debajo	29db8e07823130ad	a35f7e01e4566ac9
+generales-2015-12-20	fusión	editor	20a167b54674b136	20a167b54674b136
+generales-2015-12-20	fusión	paneles	0be28b82123be0ac	0be28b82123be0ac
+generales-2015-12-20	cadena de tres que hereda y pisa	provincias	277c46c0446f333e	91983572cf46354f
+generales-2015-12-20	cadena de tres que hereda y pisa	debajo	6be2516753e09d0b	3a977e15b1d00f08
+generales-2015-12-20	cadena de tres que hereda y pisa	editor	b1d3054d441cbfcd	e286c2b297958bb0
+generales-2015-12-20	cadena de tres que hereda y pisa	paneles	6f8ac0b2bcde8b96	985aa1758d4d6722
+generales-2015-12-20	hija sin operaciones de una con swing	provincias	86345f5bdd523011	1f182bbf90dba4d7
+generales-2015-12-20	hija sin operaciones de una con swing	debajo	45975aa70acd0765	8e0d2fd88641ea3f
+generales-2015-12-20	hija sin operaciones de una con swing	editor	7cfc0934fe2e645b	eb518f008504a099
+generales-2015-12-20	hija sin operaciones de una con swing	paneles	45b9630a6e973ab6	7cc395df8cf9e087
+generales-2015-12-20	real con reasignación	provincias	6e267d7af1c3c30f	31177c40a49e78c5
+generales-2015-12-20	real con reasignación	debajo	dfecfeb90c0691e8	7c9251f439f9e512
+generales-2015-12-20	real con reasignación	editor	de593f155726467d	de593f155726467d
+generales-2015-12-20	real con reasignación	paneles	7d6620b23fbf2fa0	7d6620b23fbf2fa0
+generales-2015-12-20	sin cambios con reasignación	provincias	7a70892699507a5e	1b1a3c18121edd60
+generales-2015-12-20	sin cambios con reasignación	debajo	4ec6f117540212c9	ec97645ce9958d98
+generales-2015-12-20	sin cambios con reasignación	editor	de593f155726467d	de593f155726467d
+generales-2015-12-20	sin cambios con reasignación	paneles	7d6620b23fbf2fa0	7d6620b23fbf2fa0
+generales-2015-12-20	votos en una provincia con reasignación	provincias	36b55e90a6fb1848	36fe97c4dc4210fd
+generales-2015-12-20	votos en una provincia con reasignación	debajo	c8327de8c0a40833	099e511db410e556
+generales-2015-12-20	votos en una provincia con reasignación	editor	ee05c056c184e7a6	ee05c056c184e7a6
+generales-2015-12-20	votos en una provincia con reasignación	paneles	0a84715fac182308	0a84715fac182308
+generales-2015-12-20	participación con reasignación	provincias	9d2e0d45902aa7a6	6beeb86810064aac
+generales-2015-12-20	participación con reasignación	debajo	6509c43ccae7acc5	c6465432fec50e3f
+generales-2015-12-20	participación con reasignación	editor	158fa9bbabd93749	158fa9bbabd93749
+generales-2015-12-20	participación con reasignación	paneles	7d6620b23fbf2fa0	7d6620b23fbf2fa0
+generales-2015-12-20	censo con reasignación	provincias	045c6920ba942b7d	afa8326cee69c748
+generales-2015-12-20	censo con reasignación	debajo	75c2b354b8154201	d08d1a627954cc10
+generales-2015-12-20	censo con reasignación	editor	332ca2673e9c7b84	332ca2673e9c7b84
+generales-2015-12-20	censo con reasignación	paneles	7d6620b23fbf2fa0	7d6620b23fbf2fa0
+generales-2015-12-20	trasvase con reasignación	provincias	afdbde7b2a4a55e1	82ab9b08414f4a6c
+generales-2015-12-20	trasvase con reasignación	debajo	f28972767b543350	7e86dbe8add69935
+generales-2015-12-20	trasvase con reasignación	editor	de593f155726467d	de593f155726467d
+generales-2015-12-20	trasvase con reasignación	paneles	4aa04866b1b518dd	4aa04866b1b518dd
+generales-2015-12-20	swing nacional con reasignación	provincias	ee89c3577f2d4187	317b0dd46d16b391
+generales-2015-12-20	swing nacional con reasignación	debajo	ab375f7252f00e5d	5fb9824604e724cf
+generales-2015-12-20	swing nacional con reasignación	editor	de593f155726467d	de593f155726467d
+generales-2015-12-20	swing nacional con reasignación	paneles	7c26700b12e7be4d	aa6af6b55a8f8176
+generales-2015-12-20	Sainte-Laguë y 5 % con reasignación	provincias	75df40a438adfa0c	eb0707ea42fcf036
+generales-2015-12-20	Sainte-Laguë y 5 % con reasignación	debajo	4ec6f117540212c9	ec97645ce9958d98
+generales-2015-12-20	Sainte-Laguë y 5 % con reasignación	editor	de593f155726467d	de593f155726467d
+generales-2015-12-20	Sainte-Laguë y 5 % con reasignación	paneles	853d0c83b4142e5b	9e31c74af4373279
+generales-2015-12-20	escaños editados y partido oculto con reasignación	provincias	b90e276a73d1ae77	73ae32dfdee5228a
+generales-2015-12-20	escaños editados y partido oculto con reasignación	debajo	cd461ffbcfe4ae61	c5c9c104916ba2c4
+generales-2015-12-20	escaños editados y partido oculto con reasignación	editor	ed4651401c774fcf	ed4651401c774fcf
+generales-2015-12-20	escaños editados y partido oculto con reasignación	paneles	70ece271ad2aafe0	70ece271ad2aafe0
+generales-2015-12-20	fusión con reasignación	provincias	12c4fd6da7bc225b	2c476598177276b8
+generales-2015-12-20	fusión con reasignación	debajo	29db8e07823130ad	a35f7e01e4566ac9
+generales-2015-12-20	fusión con reasignación	editor	e5f72d221fff1edb	e5f72d221fff1edb
+generales-2015-12-20	fusión con reasignación	paneles	0be28b82123be0ac	0be28b82123be0ac
+generales-2015-12-20	cadena de tres que hereda y pisa con reasignación	provincias	f62f0d4a0159cd4f	24ddcdddb672a7ec
+generales-2015-12-20	cadena de tres que hereda y pisa con reasignación	debajo	6be2516753e09d0b	3a977e15b1d00f08
+generales-2015-12-20	cadena de tres que hereda y pisa con reasignación	editor	24448ea751a9e583	bfcb217220c637e5
+generales-2015-12-20	cadena de tres que hereda y pisa con reasignación	paneles	c0c93e758afab0cd	c8e754baebf4f38b
+generales-2015-12-20	hija sin operaciones de una con swing con reasignación	provincias	b59c02f31558b8d5	eb59de0d2b984b9a
+generales-2015-12-20	hija sin operaciones de una con swing con reasignación	debajo	45975aa70acd0765	8e0d2fd88641ea3f
+generales-2015-12-20	hija sin operaciones de una con swing con reasignación	editor	906563219555c5df	a8e9b0abbc99c9ca
+generales-2015-12-20	hija sin operaciones de una con swing con reasignación	paneles	7d514e84ab441155	0594aa8528743eb7
+generales-2016-06-26	real	provincias	3ece1dddb231c328	55b86385b3720210
+generales-2016-06-26	real	debajo	3ece1dddb231c328	55b86385b3720210
+generales-2016-06-26	real	editor	1e25ecfe986e7406	1e25ecfe986e7406
+generales-2016-06-26	real	paneles	23dd4244c4202474	23dd4244c4202474
+generales-2016-06-26	sin cambios	provincias	2bfea8dedd17f98d	b307d2ad0d3d8ab1
+generales-2016-06-26	sin cambios	debajo	400a5366cda2d205	40eaa0ea1180c7b0
+generales-2016-06-26	sin cambios	editor	1e25ecfe986e7406	1e25ecfe986e7406
+generales-2016-06-26	sin cambios	paneles	23dd4244c4202474	23dd4244c4202474
+generales-2016-06-26	votos en una provincia	provincias	592a1f769e9bb20b	5457db0e130c9bb8
+generales-2016-06-26	votos en una provincia	debajo	ecb998ec5a577f43	fa4e14a74c74ce65
+generales-2016-06-26	votos en una provincia	editor	c08fb5ef5231344c	c08fb5ef5231344c
+generales-2016-06-26	votos en una provincia	paneles	be9b19318749cb2f	be9b19318749cb2f
+generales-2016-06-26	participación	provincias	0dd6b262deb9335c	6d3b6d779682807a
+generales-2016-06-26	participación	debajo	7b314431b6e4850b	e4d8674d4cfeaf76
+generales-2016-06-26	participación	editor	2228d9aed2241043	2228d9aed2241043
+generales-2016-06-26	participación	paneles	23dd4244c4202474	23dd4244c4202474
+generales-2016-06-26	censo	provincias	9c2f44be68047940	a2d10d641e1a60d8
+generales-2016-06-26	censo	debajo	46a8c4382e236d6b	de6f483f2bac418d
+generales-2016-06-26	censo	editor	5f43bf0b308d2065	5f43bf0b308d2065
+generales-2016-06-26	censo	paneles	23dd4244c4202474	23dd4244c4202474
+generales-2016-06-26	trasvase	provincias	d48d6f900e4e75de	2b1ee289715f68f2
+generales-2016-06-26	trasvase	debajo	669612023ab547b7	3c040fd98cfd51fb
+generales-2016-06-26	trasvase	editor	1e25ecfe986e7406	1e25ecfe986e7406
+generales-2016-06-26	trasvase	paneles	7248ef9ca432866a	7248ef9ca432866a
+generales-2016-06-26	swing nacional	provincias	6963bdafd06e888c	3037c880f0b0fe26
+generales-2016-06-26	swing nacional	debajo	a6b06c4cdf61a275	1ad0b4ccb03261a7
+generales-2016-06-26	swing nacional	editor	1e25ecfe986e7406	1e25ecfe986e7406
+generales-2016-06-26	swing nacional	paneles	1ec36f7a452c83c9	8ade1716f7896bcc
+generales-2016-06-26	Sainte-Laguë y 5 %	provincias	a1ae6323edb24f5e	6ce53f55e3cd5f25
+generales-2016-06-26	Sainte-Laguë y 5 %	debajo	400a5366cda2d205	40eaa0ea1180c7b0
+generales-2016-06-26	Sainte-Laguë y 5 %	editor	1e25ecfe986e7406	1e25ecfe986e7406
+generales-2016-06-26	Sainte-Laguë y 5 %	paneles	da6e27abc3500e60	da6e27abc3500e60
+generales-2016-06-26	escaños editados y partido oculto	provincias	ebce67238d621bab	545380263dca0967
+generales-2016-06-26	escaños editados y partido oculto	debajo	16a0a8ee32c2c3ba	176b2f5e43c033c0
+generales-2016-06-26	escaños editados y partido oculto	editor	0596ca76d2145b63	0596ca76d2145b63
+generales-2016-06-26	escaños editados y partido oculto	paneles	f725efa55e87d52a	f725efa55e87d52a
+generales-2016-06-26	fusión	provincias	3e697d253d626e9f	7edb2b524fb194e4
+generales-2016-06-26	fusión	debajo	02067afbbbc2680a	9488796e7aa9530d
+generales-2016-06-26	fusión	editor	ee1d38bc39844075	ee1d38bc39844075
+generales-2016-06-26	fusión	paneles	2104e5f0691b713a	2104e5f0691b713a
+generales-2016-06-26	cadena de tres que hereda y pisa	provincias	91e731cea8458331	67243c790173d040
+generales-2016-06-26	cadena de tres que hereda y pisa	debajo	94744fc04610ed70	8e3079768e0da66e
+generales-2016-06-26	cadena de tres que hereda y pisa	editor	0b1608bb7d8f67bc	318da33df22105d4
+generales-2016-06-26	cadena de tres que hereda y pisa	paneles	1f976611ea8fd143	710484cbe82adec9
+generales-2016-06-26	hija sin operaciones de una con swing	provincias	116400bbe71581c5	62a0aa93cf7d2bf5
+generales-2016-06-26	hija sin operaciones de una con swing	debajo	e925a9ba86c1640f	9109a4c4bc00f084
+generales-2016-06-26	hija sin operaciones de una con swing	editor	29b8557358b14d78	aa422b525234c2e8
+generales-2016-06-26	hija sin operaciones de una con swing	paneles	1b475c32aa10ada4	1fd6b9b36e7d72ec
+generales-2016-06-26	real con reasignación	provincias	a3c8cb068d9cb1ae	f78f134ebfe1207d
+generales-2016-06-26	real con reasignación	debajo	3ece1dddb231c328	55b86385b3720210
+generales-2016-06-26	real con reasignación	editor	53d2659166ef4d94	53d2659166ef4d94
+generales-2016-06-26	real con reasignación	paneles	23dd4244c4202474	23dd4244c4202474
+generales-2016-06-26	sin cambios con reasignación	provincias	0875d5f25108bcd2	c98876b9052059b5
+generales-2016-06-26	sin cambios con reasignación	debajo	400a5366cda2d205	40eaa0ea1180c7b0
+generales-2016-06-26	sin cambios con reasignación	editor	38c385a802300af7	38c385a802300af7
+generales-2016-06-26	sin cambios con reasignación	paneles	23dd4244c4202474	23dd4244c4202474
+generales-2016-06-26	votos en una provincia con reasignación	provincias	0629042ea8f6d2fe	f2e37902278237a3
+generales-2016-06-26	votos en una provincia con reasignación	debajo	ecb998ec5a577f43	fa4e14a74c74ce65
+generales-2016-06-26	votos en una provincia con reasignación	editor	17b5599f6aff7e1b	17b5599f6aff7e1b
+generales-2016-06-26	votos en una provincia con reasignación	paneles	be9b19318749cb2f	be9b19318749cb2f
+generales-2016-06-26	participación con reasignación	provincias	cc1a9cb3dbb9ebfa	6ebcf4f2f197c64f
+generales-2016-06-26	participación con reasignación	debajo	7b314431b6e4850b	e4d8674d4cfeaf76
+generales-2016-06-26	participación con reasignación	editor	10b04a04c761d02c	10b04a04c761d02c
+generales-2016-06-26	participación con reasignación	paneles	23dd4244c4202474	23dd4244c4202474
+generales-2016-06-26	censo con reasignación	provincias	b308bb63a6bcda43	0018fb11b0e2680c
+generales-2016-06-26	censo con reasignación	debajo	46a8c4382e236d6b	de6f483f2bac418d
+generales-2016-06-26	censo con reasignación	editor	0224fe648b075eca	0224fe648b075eca
+generales-2016-06-26	censo con reasignación	paneles	23dd4244c4202474	23dd4244c4202474
+generales-2016-06-26	trasvase con reasignación	provincias	73bbc853129f6985	82888b86748e8a5c
+generales-2016-06-26	trasvase con reasignación	debajo	669612023ab547b7	3c040fd98cfd51fb
+generales-2016-06-26	trasvase con reasignación	editor	38c385a802300af7	38c385a802300af7
+generales-2016-06-26	trasvase con reasignación	paneles	7248ef9ca432866a	7248ef9ca432866a
+generales-2016-06-26	swing nacional con reasignación	provincias	968a9d494499d459	997a7b95f4499548
+generales-2016-06-26	swing nacional con reasignación	debajo	a6b06c4cdf61a275	1ad0b4ccb03261a7
+generales-2016-06-26	swing nacional con reasignación	editor	38c385a802300af7	38c385a802300af7
+generales-2016-06-26	swing nacional con reasignación	paneles	9591f235f16e65f1	f140ea2d073d769e
+generales-2016-06-26	Sainte-Laguë y 5 % con reasignación	provincias	9d2362afe05496af	6f1b232b40b4089f
+generales-2016-06-26	Sainte-Laguë y 5 % con reasignación	debajo	400a5366cda2d205	40eaa0ea1180c7b0
+generales-2016-06-26	Sainte-Laguë y 5 % con reasignación	editor	38c385a802300af7	38c385a802300af7
+generales-2016-06-26	Sainte-Laguë y 5 % con reasignación	paneles	da6e27abc3500e60	da6e27abc3500e60
+generales-2016-06-26	escaños editados y partido oculto con reasignación	provincias	a2edd5532c1bc907	4e09660b0b115479
+generales-2016-06-26	escaños editados y partido oculto con reasignación	debajo	16a0a8ee32c2c3ba	176b2f5e43c033c0
+generales-2016-06-26	escaños editados y partido oculto con reasignación	editor	d8d6a19f15e78bf5	d8d6a19f15e78bf5
+generales-2016-06-26	escaños editados y partido oculto con reasignación	paneles	f725efa55e87d52a	f725efa55e87d52a
+generales-2016-06-26	fusión con reasignación	provincias	4ef7441ec4b3b5c3	d16c2473cb45d4d2
+generales-2016-06-26	fusión con reasignación	debajo	02067afbbbc2680a	9488796e7aa9530d
+generales-2016-06-26	fusión con reasignación	editor	cf07ec96be80a096	cf07ec96be80a096
+generales-2016-06-26	fusión con reasignación	paneles	2104e5f0691b713a	2104e5f0691b713a
+generales-2016-06-26	cadena de tres que hereda y pisa con reasignación	provincias	3a0d6559f37067e8	f5fae8a445fc1e74
+generales-2016-06-26	cadena de tres que hereda y pisa con reasignación	debajo	94744fc04610ed70	8e3079768e0da66e
+generales-2016-06-26	cadena de tres que hereda y pisa con reasignación	editor	b0dbf15e0b92a0d5	8332d8a8c9fe3f54
+generales-2016-06-26	cadena de tres que hereda y pisa con reasignación	paneles	dbedf99e62fa97e1	b65237e86f63ce15
+generales-2016-06-26	hija sin operaciones de una con swing con reasignación	provincias	b620b8e4554aeb13	e744263343539dd2
+generales-2016-06-26	hija sin operaciones de una con swing con reasignación	debajo	e925a9ba86c1640f	9109a4c4bc00f084
+generales-2016-06-26	hija sin operaciones de una con swing con reasignación	editor	953a51d8d3b69ec1	38eff9b46049852f
+generales-2016-06-26	hija sin operaciones de una con swing con reasignación	paneles	957c5aa7710d3fe9	0943846f9eb5cce2
+generales-2019-04-28	real	provincias	76e9fba3e454a06a	8834f2c848621495
+generales-2019-04-28	real	debajo	76e9fba3e454a06a	8834f2c848621495
+generales-2019-04-28	real	editor	ea567111fd23cc39	ea567111fd23cc39
+generales-2019-04-28	real	paneles	9d5be5e66791b079	d88216e5520fa4d3
+generales-2019-04-28	sin cambios	provincias	b7a9dc991d174502	b23522957fa12ffb
+generales-2019-04-28	sin cambios	debajo	52372835ec9c2643	52ea5b9c37c08fec
+generales-2019-04-28	sin cambios	editor	ea567111fd23cc39	ea567111fd23cc39
+generales-2019-04-28	sin cambios	paneles	9d5be5e66791b079	d88216e5520fa4d3
+generales-2019-04-28	votos en una provincia	provincias	99731268ae846791	6c6c9cbb72404d55
+generales-2019-04-28	votos en una provincia	debajo	7fc6b618ac2456c8	546ca5ca3459c983
+generales-2019-04-28	votos en una provincia	editor	1d5ce7e39ba8553d	1d5ce7e39ba8553d
+generales-2019-04-28	votos en una provincia	paneles	148568b5e97ee655	16a99a43c8c67028
+generales-2019-04-28	participación	provincias	f110358a2cd4de18	bb8b488afc91b872
+generales-2019-04-28	participación	debajo	e171209654aebed1	c59ac92450e4cf34
+generales-2019-04-28	participación	editor	88638745dcdb6cc4	88638745dcdb6cc4
+generales-2019-04-28	participación	paneles	9d5be5e66791b079	d88216e5520fa4d3
+generales-2019-04-28	censo	provincias	9cbad42568275e46	bd6ec9b733b645a8
+generales-2019-04-28	censo	debajo	d7faad2d63d8d67e	ece42fc0668e6e3e
+generales-2019-04-28	censo	editor	cf4525569f59f9e7	cf4525569f59f9e7
+generales-2019-04-28	censo	paneles	9d5be5e66791b079	d88216e5520fa4d3
+generales-2019-04-28	trasvase	provincias	8c3359a05222e9c3	eaf9d25c2b033474
+generales-2019-04-28	trasvase	debajo	3de169ea229c6b89	8575f885ea4950e5
+generales-2019-04-28	trasvase	editor	ea567111fd23cc39	ea567111fd23cc39
+generales-2019-04-28	trasvase	paneles	aa6a6f409b6a4068	ba0279f9ed5ec624
+generales-2019-04-28	swing nacional	provincias	a706ca5f0c1a3c23	04efbd5b89272ec0
+generales-2019-04-28	swing nacional	debajo	8c5e710e39d59cf9	5090a292cd9b671e
+generales-2019-04-28	swing nacional	editor	ea567111fd23cc39	ea567111fd23cc39
+generales-2019-04-28	swing nacional	paneles	2cf50d75673e062e	57271fafe624deb6
+generales-2019-04-28	Sainte-Laguë y 5 %	provincias	ea422189ae22d9d9	cb46a8556b675109
+generales-2019-04-28	Sainte-Laguë y 5 %	debajo	52372835ec9c2643	52ea5b9c37c08fec
+generales-2019-04-28	Sainte-Laguë y 5 %	editor	ea567111fd23cc39	ea567111fd23cc39
+generales-2019-04-28	Sainte-Laguë y 5 %	paneles	dab2ef519da2d362	04a7904d46e16258
+generales-2019-04-28	escaños editados y partido oculto	provincias	fce75f93d48e9606	341838b7a7cb4af1
+generales-2019-04-28	escaños editados y partido oculto	debajo	f0cb061406d7c69a	176c5a0167ca4c3c
+generales-2019-04-28	escaños editados y partido oculto	editor	10b5bfbb343464a6	10b5bfbb343464a6
+generales-2019-04-28	escaños editados y partido oculto	paneles	0707fb1cf9c07ecc	025efba1f7c74c71
+generales-2019-04-28	fusión	provincias	ca20d147d05efe26	e31d37d3a654a655
+generales-2019-04-28	fusión	debajo	67376613c5db97f6	ae9b93d5ed20b94a
+generales-2019-04-28	fusión	editor	a389c588253cdb66	a389c588253cdb66
+generales-2019-04-28	fusión	paneles	1818f34f1d715c2c	31773d8c1051e371
+generales-2019-04-28	cadena de tres que hereda y pisa	provincias	716400776c35d21e	d8b8acaf17b157eb
+generales-2019-04-28	cadena de tres que hereda y pisa	debajo	b2384990a6b8b1f1	59206cadb70788e1
+generales-2019-04-28	cadena de tres que hereda y pisa	editor	101d699c192da3f8	17a8093a7038e703
+generales-2019-04-28	cadena de tres que hereda y pisa	paneles	8eaf82c988f84e4e	316300567cf90341
+generales-2019-04-28	hija sin operaciones de una con swing	provincias	45b77ba11a9e96bd	8abe08e5ede26011
+generales-2019-04-28	hija sin operaciones de una con swing	debajo	fbaea61c689d5432	6fd82053dd437c48
+generales-2019-04-28	hija sin operaciones de una con swing	editor	2518e344392f3cd9	f3959c3182b35f83
+generales-2019-04-28	hija sin operaciones de una con swing	paneles	b51244aacc6f2266	244b782b98509607
+generales-2019-04-28	real con reasignación	provincias	0e6f28f0bd043b2d	d5261d8866bb8d0f
+generales-2019-04-28	real con reasignación	debajo	76e9fba3e454a06a	8834f2c848621495
+generales-2019-04-28	real con reasignación	editor	3ecc47322bb963d2	3ecc47322bb963d2
+generales-2019-04-28	real con reasignación	paneles	9d5be5e66791b079	d88216e5520fa4d3
+generales-2019-04-28	sin cambios con reasignación	provincias	37d6f54a020bc819	af0c3d9da420e4a1
+generales-2019-04-28	sin cambios con reasignación	debajo	52372835ec9c2643	52ea5b9c37c08fec
+generales-2019-04-28	sin cambios con reasignación	editor	867d215c288ef5e7	867d215c288ef5e7
+generales-2019-04-28	sin cambios con reasignación	paneles	9d5be5e66791b079	d88216e5520fa4d3
+generales-2019-04-28	votos en una provincia con reasignación	provincias	5f1e15da12c1db00	ec3cad502fc4d2b8
+generales-2019-04-28	votos en una provincia con reasignación	debajo	7fc6b618ac2456c8	546ca5ca3459c983
+generales-2019-04-28	votos en una provincia con reasignación	editor	d79fdd3c10e2a08c	d79fdd3c10e2a08c
+generales-2019-04-28	votos en una provincia con reasignación	paneles	148568b5e97ee655	16a99a43c8c67028
+generales-2019-04-28	participación con reasignación	provincias	618a4c122b7d51ba	82d0f6fcb414ec44
+generales-2019-04-28	participación con reasignación	debajo	e171209654aebed1	c59ac92450e4cf34
+generales-2019-04-28	participación con reasignación	editor	f48f79449936c480	f48f79449936c480
+generales-2019-04-28	participación con reasignación	paneles	9d5be5e66791b079	d88216e5520fa4d3
+generales-2019-04-28	censo con reasignación	provincias	8ea70a6ab80b8596	5d1ff130c8e3062f
+generales-2019-04-28	censo con reasignación	debajo	d7faad2d63d8d67e	ece42fc0668e6e3e
+generales-2019-04-28	censo con reasignación	editor	5369e2cbf6e61a62	5369e2cbf6e61a62
+generales-2019-04-28	censo con reasignación	paneles	9d5be5e66791b079	d88216e5520fa4d3
+generales-2019-04-28	trasvase con reasignación	provincias	14275a9be75dd146	62392cfe5fddb887
+generales-2019-04-28	trasvase con reasignación	debajo	3de169ea229c6b89	8575f885ea4950e5
+generales-2019-04-28	trasvase con reasignación	editor	867d215c288ef5e7	867d215c288ef5e7
+generales-2019-04-28	trasvase con reasignación	paneles	aa6a6f409b6a4068	ba0279f9ed5ec624
+generales-2019-04-28	swing nacional con reasignación	provincias	5176fb88b686cb29	964aff840d41331a
+generales-2019-04-28	swing nacional con reasignación	debajo	8c5e710e39d59cf9	5090a292cd9b671e
+generales-2019-04-28	swing nacional con reasignación	editor	867d215c288ef5e7	867d215c288ef5e7
+generales-2019-04-28	swing nacional con reasignación	paneles	203173e9504d9d5a	a2d5ce69c9124c00
+generales-2019-04-28	Sainte-Laguë y 5 % con reasignación	provincias	8582df774e909a99	0ff4541a87a01a08
+generales-2019-04-28	Sainte-Laguë y 5 % con reasignación	debajo	52372835ec9c2643	52ea5b9c37c08fec
+generales-2019-04-28	Sainte-Laguë y 5 % con reasignación	editor	867d215c288ef5e7	867d215c288ef5e7
+generales-2019-04-28	Sainte-Laguë y 5 % con reasignación	paneles	dab2ef519da2d362	04a7904d46e16258
+generales-2019-04-28	escaños editados y partido oculto con reasignación	provincias	e77c5cb60bbe758e	9e8d640a78e66ade
+generales-2019-04-28	escaños editados y partido oculto con reasignación	debajo	f0cb061406d7c69a	176c5a0167ca4c3c
+generales-2019-04-28	escaños editados y partido oculto con reasignación	editor	e059d79264168e4d	e059d79264168e4d
+generales-2019-04-28	escaños editados y partido oculto con reasignación	paneles	0707fb1cf9c07ecc	025efba1f7c74c71
+generales-2019-04-28	fusión con reasignación	provincias	81aeb0e4da69b596	a5091c957a50b4c0
+generales-2019-04-28	fusión con reasignación	debajo	67376613c5db97f6	ae9b93d5ed20b94a
+generales-2019-04-28	fusión con reasignación	editor	96c57ac45df22790	96c57ac45df22790
+generales-2019-04-28	fusión con reasignación	paneles	1818f34f1d715c2c	31773d8c1051e371
+generales-2019-04-28	cadena de tres que hereda y pisa con reasignación	provincias	f19a284876095404	bb34a2f5887701b7
+generales-2019-04-28	cadena de tres que hereda y pisa con reasignación	debajo	b2384990a6b8b1f1	59206cadb70788e1
+generales-2019-04-28	cadena de tres que hereda y pisa con reasignación	editor	4c20257c16b94045	e7a922c56f1cb3dc
+generales-2019-04-28	cadena de tres que hereda y pisa con reasignación	paneles	145621f84575cdb1	3beb61da670ee456
+generales-2019-04-28	hija sin operaciones de una con swing con reasignación	provincias	ec1f05bd5e2fe319	d59b857ebe94289b
+generales-2019-04-28	hija sin operaciones de una con swing con reasignación	debajo	fbaea61c689d5432	6fd82053dd437c48
+generales-2019-04-28	hija sin operaciones de una con swing con reasignación	editor	73ba7172252f2fb9	d47dbc344b4b35c4
+generales-2019-04-28	hija sin operaciones de una con swing con reasignación	paneles	b47a55d74bfc2923	ad675ca81bf28acb
+generales-2019-11-10	real	provincias	0d537f0016f2d2e0	92fae496991af84b
+generales-2019-11-10	real	debajo	0d537f0016f2d2e0	92fae496991af84b
+generales-2019-11-10	real	editor	64737dfb39184433	64737dfb39184433
+generales-2019-11-10	real	paneles	921db93ce10350e0	405855c38c4b90b9
+generales-2019-11-10	sin cambios	provincias	1fb4910c009a810f	22fc216b1a68003f
+generales-2019-11-10	sin cambios	debajo	3a2153149f98edad	6419def6d1a7ce8a
+generales-2019-11-10	sin cambios	editor	64737dfb39184433	64737dfb39184433
+generales-2019-11-10	sin cambios	paneles	921db93ce10350e0	405855c38c4b90b9
+generales-2019-11-10	votos en una provincia	provincias	7dd43f5b96125aee	ed6b088088a47080
+generales-2019-11-10	votos en una provincia	debajo	69846a8df7c25763	7c8c603a308d824f
+generales-2019-11-10	votos en una provincia	editor	13f038721b7220b2	13f038721b7220b2
+generales-2019-11-10	votos en una provincia	paneles	8e001161175f5e8b	fa2b4956690a7ef6
+generales-2019-11-10	participación	provincias	1a1d85637f104b2a	e6cc1e507d7104fe
+generales-2019-11-10	participación	debajo	fa6dae1dbe4492e0	c544f08f26e7ba77
+generales-2019-11-10	participación	editor	d90dd81e8bbeddb4	d90dd81e8bbeddb4
+generales-2019-11-10	participación	paneles	921db93ce10350e0	405855c38c4b90b9
+generales-2019-11-10	censo	provincias	ced9829da3b08320	721f1540033e732b
+generales-2019-11-10	censo	debajo	dfe8a7adf7a911f0	0468459f9c7b3cb8
+generales-2019-11-10	censo	editor	b7c920eeb89bab17	b7c920eeb89bab17
+generales-2019-11-10	censo	paneles	921db93ce10350e0	405855c38c4b90b9
+generales-2019-11-10	trasvase	provincias	fd36a065135025db	a2b33d9a833d3a5a
+generales-2019-11-10	trasvase	debajo	c9852d211186b16b	248624aa09cf7c3d
+generales-2019-11-10	trasvase	editor	64737dfb39184433	64737dfb39184433
+generales-2019-11-10	trasvase	paneles	9b4196cfbba0c967	988c46dc0bd8a64e
+generales-2019-11-10	swing nacional	provincias	b972247982086118	2a8f83ec447d6942
+generales-2019-11-10	swing nacional	debajo	d8bca88b52e1dfb3	e50de366281c7d2f
+generales-2019-11-10	swing nacional	editor	64737dfb39184433	64737dfb39184433
+generales-2019-11-10	swing nacional	paneles	aa11458895cc2376	80aec2b8ce58ed07
+generales-2019-11-10	Sainte-Laguë y 5 %	provincias	e4c51feb0a5807b5	4284d88c53cfd1c7
+generales-2019-11-10	Sainte-Laguë y 5 %	debajo	3a2153149f98edad	6419def6d1a7ce8a
+generales-2019-11-10	Sainte-Laguë y 5 %	editor	64737dfb39184433	64737dfb39184433
+generales-2019-11-10	Sainte-Laguë y 5 %	paneles	21b92082a45a0fbc	c1371149fc6c9ea0
+generales-2019-11-10	escaños editados y partido oculto	provincias	ac5c6830ebf0eee3	78a8260514e55cbe
+generales-2019-11-10	escaños editados y partido oculto	debajo	1645b6d9039099f6	1ddf73e70daa6f76
+generales-2019-11-10	escaños editados y partido oculto	editor	e0e89a314d7afaa9	e0e89a314d7afaa9
+generales-2019-11-10	escaños editados y partido oculto	paneles	87681c16826d0cf0	7f3ebae9c0bd5b30
+generales-2019-11-10	fusión	provincias	df6d37667371785e	6dc11059b26ce983
+generales-2019-11-10	fusión	debajo	f0febced8e73b371	1bf2ee30a054f05d
+generales-2019-11-10	fusión	editor	06342855b304ddc8	06342855b304ddc8
+generales-2019-11-10	fusión	paneles	bdf946c3eb6d008f	edbbdb63985faabb
+generales-2019-11-10	cadena de tres que hereda y pisa	provincias	ee653d5aa648d66e	19c4db7251a5e932
+generales-2019-11-10	cadena de tres que hereda y pisa	debajo	5d7f808bc7b464ba	e7cdeec6e9efcc31
+generales-2019-11-10	cadena de tres que hereda y pisa	editor	53fb031dcb27e017	26ea42c648b8a26f
+generales-2019-11-10	cadena de tres que hereda y pisa	paneles	39789ce3186a1e4f	5343bf976cbadc9f
+generales-2019-11-10	hija sin operaciones de una con swing	provincias	9eb893a30b2a6939	68f5b2b0e5ced5d8
+generales-2019-11-10	hija sin operaciones de una con swing	debajo	6dbd99542c235801	c01cb20fe72d3c56
+generales-2019-11-10	hija sin operaciones de una con swing	editor	07583ae4b257bb00	33317f08deb57a41
+generales-2019-11-10	hija sin operaciones de una con swing	paneles	df3b92833d9da0e6	372177505c6780cd
+generales-2019-11-10	real con reasignación	provincias	ba9b0c9d43d7da5e	e9026d2a2a0e10e1
+generales-2019-11-10	real con reasignación	debajo	0d537f0016f2d2e0	92fae496991af84b
+generales-2019-11-10	real con reasignación	editor	56fa6dd0a577addb	56fa6dd0a577addb
+generales-2019-11-10	real con reasignación	paneles	921db93ce10350e0	405855c38c4b90b9
+generales-2019-11-10	sin cambios con reasignación	provincias	fe1c7e9791d6cecf	422fd76451ce7c80
+generales-2019-11-10	sin cambios con reasignación	debajo	3a2153149f98edad	6419def6d1a7ce8a
+generales-2019-11-10	sin cambios con reasignación	editor	43d256c22c0a3a28	43d256c22c0a3a28
+generales-2019-11-10	sin cambios con reasignación	paneles	921db93ce10350e0	405855c38c4b90b9
+generales-2019-11-10	votos en una provincia con reasignación	provincias	8705bf282f0d6d57	20a4c490c9221bc8
+generales-2019-11-10	votos en una provincia con reasignación	debajo	69846a8df7c25763	7c8c603a308d824f
+generales-2019-11-10	votos en una provincia con reasignación	editor	6475490ea059c07d	6475490ea059c07d
+generales-2019-11-10	votos en una provincia con reasignación	paneles	8e001161175f5e8b	fa2b4956690a7ef6
+generales-2019-11-10	participación con reasignación	provincias	c9ddfcbd9c7e6e6e	6fd6ef188f69dad4
+generales-2019-11-10	participación con reasignación	debajo	fa6dae1dbe4492e0	c544f08f26e7ba77
+generales-2019-11-10	participación con reasignación	editor	8d6be0f8cb63d71f	8d6be0f8cb63d71f
+generales-2019-11-10	participación con reasignación	paneles	921db93ce10350e0	405855c38c4b90b9
+generales-2019-11-10	censo con reasignación	provincias	4a2d1e421ff3a715	ab96f2d2816dda01
+generales-2019-11-10	censo con reasignación	debajo	dfe8a7adf7a911f0	0468459f9c7b3cb8
+generales-2019-11-10	censo con reasignación	editor	37d5fd972c36d987	37d5fd972c36d987
+generales-2019-11-10	censo con reasignación	paneles	921db93ce10350e0	405855c38c4b90b9
+generales-2019-11-10	trasvase con reasignación	provincias	11217960f30b169b	5c4a84d1d4ce1c91
+generales-2019-11-10	trasvase con reasignación	debajo	c9852d211186b16b	248624aa09cf7c3d
+generales-2019-11-10	trasvase con reasignación	editor	43d256c22c0a3a28	43d256c22c0a3a28
+generales-2019-11-10	trasvase con reasignación	paneles	9b4196cfbba0c967	988c46dc0bd8a64e
+generales-2019-11-10	swing nacional con reasignación	provincias	badd67332ec6c8ec	e9d4170184e01d27
+generales-2019-11-10	swing nacional con reasignación	debajo	d8bca88b52e1dfb3	e50de366281c7d2f
+generales-2019-11-10	swing nacional con reasignación	editor	43d256c22c0a3a28	43d256c22c0a3a28
+generales-2019-11-10	swing nacional con reasignación	paneles	cfaba01f2a1d9f92	62e7280550fd1bbe
+generales-2019-11-10	Sainte-Laguë y 5 % con reasignación	provincias	ab047c8665395601	0691079537c33dd5
+generales-2019-11-10	Sainte-Laguë y 5 % con reasignación	debajo	3a2153149f98edad	6419def6d1a7ce8a
+generales-2019-11-10	Sainte-Laguë y 5 % con reasignación	editor	43d256c22c0a3a28	43d256c22c0a3a28
+generales-2019-11-10	Sainte-Laguë y 5 % con reasignación	paneles	21b92082a45a0fbc	c1371149fc6c9ea0
+generales-2019-11-10	escaños editados y partido oculto con reasignación	provincias	1ad4e28018a76239	acb199035b9834af
+generales-2019-11-10	escaños editados y partido oculto con reasignación	debajo	1645b6d9039099f6	1ddf73e70daa6f76
+generales-2019-11-10	escaños editados y partido oculto con reasignación	editor	98c8bb0d50bc66a0	98c8bb0d50bc66a0
+generales-2019-11-10	escaños editados y partido oculto con reasignación	paneles	87681c16826d0cf0	7f3ebae9c0bd5b30
+generales-2019-11-10	fusión con reasignación	provincias	083e92a0102a54c0	261fc129b61c2f6e
+generales-2019-11-10	fusión con reasignación	debajo	f0febced8e73b371	1bf2ee30a054f05d
+generales-2019-11-10	fusión con reasignación	editor	5baecb53593b1282	5baecb53593b1282
+generales-2019-11-10	fusión con reasignación	paneles	bdf946c3eb6d008f	edbbdb63985faabb
+generales-2019-11-10	cadena de tres que hereda y pisa con reasignación	provincias	d730b8b67cbe1d3b	899dfb8524871d4e
+generales-2019-11-10	cadena de tres que hereda y pisa con reasignación	debajo	5d7f808bc7b464ba	e7cdeec6e9efcc31
+generales-2019-11-10	cadena de tres que hereda y pisa con reasignación	editor	26be1ba7957bfc7a	a86b930531a804ea
+generales-2019-11-10	cadena de tres que hereda y pisa con reasignación	paneles	510adb438cb224aa	4817685fe2c19271
+generales-2019-11-10	hija sin operaciones de una con swing con reasignación	provincias	c0ab672c31b8207c	697015ef2da0ef77
+generales-2019-11-10	hija sin operaciones de una con swing con reasignación	debajo	6dbd99542c235801	c01cb20fe72d3c56
+generales-2019-11-10	hija sin operaciones de una con swing con reasignación	editor	bcd1d3e4c291aec5	73007c006e670c0d
+generales-2019-11-10	hija sin operaciones de una con swing con reasignación	paneles	e00f230a863895c2	a079e9bc8bb18f55
+generales-2023-07-23	real	provincias	2a5d589d1e9efbee	0f0ec6628fdf5a00
+generales-2023-07-23	real	debajo	2a5d589d1e9efbee	0f0ec6628fdf5a00
+generales-2023-07-23	real	editor	33c02f2c5b22344b	ba18bbedd05c30e8
+generales-2023-07-23	real	paneles	3eb97c94b6a822f1	420eaace97eba650
+generales-2023-07-23	sin cambios	provincias	9ce840545f09f382	834b8e3563919d7c
+generales-2023-07-23	sin cambios	debajo	cf4f26ba63b5c8c5	1fa798d40c96d7c1
+generales-2023-07-23	sin cambios	editor	33c02f2c5b22344b	ba18bbedd05c30e8
+generales-2023-07-23	sin cambios	paneles	3eb97c94b6a822f1	420eaace97eba650
+generales-2023-07-23	votos en una provincia	provincias	58cdc29365f7a4a8	e0c477646b81e685
+generales-2023-07-23	votos en una provincia	debajo	49fedef4fbe2c57c	186c7c77ba61a871
+generales-2023-07-23	votos en una provincia	editor	3280f165e97ee51d	786d61da8b258a1a
+generales-2023-07-23	votos en una provincia	paneles	4be2b1c02102b6a9	f735f176f296c84e
+generales-2023-07-23	participación	provincias	93376d042e0287ec	f774115a675754a0
+generales-2023-07-23	participación	debajo	cfdc90c50d96baa7	f28e7c2c538a56fd
+generales-2023-07-23	participación	editor	a74ada9890d5ba7a	43477e188837fd5f
+generales-2023-07-23	participación	paneles	3eb97c94b6a822f1	420eaace97eba650
+generales-2023-07-23	censo	provincias	19cfaf5e857befb2	358f6c32d7f1bdfb
+generales-2023-07-23	censo	debajo	7e1daa07ce1d016c	ad52e52809db2f65
+generales-2023-07-23	censo	editor	c121a58b62515cb1	24ccf9ae2859d12c
+generales-2023-07-23	censo	paneles	3eb97c94b6a822f1	420eaace97eba650
+generales-2023-07-23	trasvase	provincias	a007abea153ed516	1ca744203ad46913
+generales-2023-07-23	trasvase	debajo	783ffd2afcd41ca2	c03220c539e2380d
+generales-2023-07-23	trasvase	editor	33c02f2c5b22344b	ba18bbedd05c30e8
+generales-2023-07-23	trasvase	paneles	bbcfaacda56be792	8fe798ddf7dd6a79
+generales-2023-07-23	swing nacional	provincias	4172afd14ba6fdfc	b96d5eb8c8a9f9f6
+generales-2023-07-23	swing nacional	debajo	817b5def819549da	11ddc24624b90df6
+generales-2023-07-23	swing nacional	editor	33c02f2c5b22344b	ba18bbedd05c30e8
+generales-2023-07-23	swing nacional	paneles	6d02c2cf19312f8f	17b2354fbdd68c7a
+generales-2023-07-23	Sainte-Laguë y 5 %	provincias	0f37ffbbccff9165	364667454f611a6a
+generales-2023-07-23	Sainte-Laguë y 5 %	debajo	cf4f26ba63b5c8c5	1fa798d40c96d7c1
+generales-2023-07-23	Sainte-Laguë y 5 %	editor	33c02f2c5b22344b	ba18bbedd05c30e8
+generales-2023-07-23	Sainte-Laguë y 5 %	paneles	56a8be0cee66ee72	9cfa9ea839a00f0b
+generales-2023-07-23	escaños editados y partido oculto	provincias	894b1bf062ff363f	74bd65937e7f90c5
+generales-2023-07-23	escaños editados y partido oculto	debajo	7619847fe68405e0	7cc43a20901a48a0
+generales-2023-07-23	escaños editados y partido oculto	editor	4d36f6ddf7b32f6e	47bc44d0d82ecd38
+generales-2023-07-23	escaños editados y partido oculto	paneles	93e5da00ed9bd9e9	88cf6203a239b27e
+generales-2023-07-23	fusión	provincias	8648781e4f428994	c916186d9029239e
+generales-2023-07-23	fusión	debajo	f28c7f14b7b90e7d	5441c5639ad0f1cd
+generales-2023-07-23	fusión	editor	c05473d31142417e	dff8ce04259da7b8
+generales-2023-07-23	fusión	paneles	8e8e694b3dde0af2	dcc994b7d3e04ceb
+generales-2023-07-23	cadena de tres que hereda y pisa	provincias	6acee970b071b4bc	eb7c8896305fa8de
+generales-2023-07-23	cadena de tres que hereda y pisa	debajo	5d26d3ebe7e53ff7	b9e8c48b5a474c09
+generales-2023-07-23	cadena de tres que hereda y pisa	editor	a5923d990cf6d0a9	54222852d619cfd1
+generales-2023-07-23	cadena de tres que hereda y pisa	paneles	7a715dde2802fd35	310766bd7722e022
+generales-2023-07-23	hija sin operaciones de una con swing	provincias	d8f7f0bd8049cacc	3f8a8579f2593755
+generales-2023-07-23	hija sin operaciones de una con swing	debajo	e93f2ee3e7fbbd3e	2811d7e50b5aa81e
+generales-2023-07-23	hija sin operaciones de una con swing	editor	31c2f6118dd80d9b	88ad5f14955af061
+generales-2023-07-23	hija sin operaciones de una con swing	paneles	af3e12da8d291e8a	02a05b336002ba71
+generales-2023-07-23	real con reasignación	provincias	1fa6370a33db8f03	4790a292f3b7724b
+generales-2023-07-23	real con reasignación	debajo	2a5d589d1e9efbee	0f0ec6628fdf5a00
+generales-2023-07-23	real con reasignación	editor	b4caf2b94417c59f	134e11317d78b625
+generales-2023-07-23	real con reasignación	paneles	3eb97c94b6a822f1	420eaace97eba650
+generales-2023-07-23	sin cambios con reasignación	provincias	783795e039f359d6	a13b32ef87e80779
+generales-2023-07-23	sin cambios con reasignación	debajo	cf4f26ba63b5c8c5	1fa798d40c96d7c1
+generales-2023-07-23	sin cambios con reasignación	editor	7e4202e81b5fea2b	82d61246a9719204
+generales-2023-07-23	sin cambios con reasignación	paneles	3eb97c94b6a822f1	420eaace97eba650
+generales-2023-07-23	votos en una provincia con reasignación	provincias	9ddf6e10647d3f18	3639e9443271e169
+generales-2023-07-23	votos en una provincia con reasignación	debajo	49fedef4fbe2c57c	186c7c77ba61a871
+generales-2023-07-23	votos en una provincia con reasignación	editor	310f2a640166db7d	791d0c34210dd5e0
+generales-2023-07-23	votos en una provincia con reasignación	paneles	4be2b1c02102b6a9	f735f176f296c84e
+generales-2023-07-23	participación con reasignación	provincias	c8b7afc2ab0cb3d7	45b977468f25b34e
+generales-2023-07-23	participación con reasignación	debajo	cfdc90c50d96baa7	f28e7c2c538a56fd
+generales-2023-07-23	participación con reasignación	editor	59d02136ba6845a0	3e3da099e41a497a
+generales-2023-07-23	participación con reasignación	paneles	3eb97c94b6a822f1	420eaace97eba650
+generales-2023-07-23	censo con reasignación	provincias	ac9669f9579ebede	57ae5360cddb44d3
+generales-2023-07-23	censo con reasignación	debajo	7e1daa07ce1d016c	ad52e52809db2f65
+generales-2023-07-23	censo con reasignación	editor	03d2a132ed1f3095	cd623515e90e9655
+generales-2023-07-23	censo con reasignación	paneles	3eb97c94b6a822f1	420eaace97eba650
+generales-2023-07-23	trasvase con reasignación	provincias	92cbe3cf30f5e422	99ffde7066fec6a1
+generales-2023-07-23	trasvase con reasignación	debajo	783ffd2afcd41ca2	c03220c539e2380d
+generales-2023-07-23	trasvase con reasignación	editor	7e4202e81b5fea2b	82d61246a9719204
+generales-2023-07-23	trasvase con reasignación	paneles	bbcfaacda56be792	8fe798ddf7dd6a79
+generales-2023-07-23	swing nacional con reasignación	provincias	3db755e3a89df55c	9d433d1be1368ece
+generales-2023-07-23	swing nacional con reasignación	debajo	817b5def819549da	11ddc24624b90df6
+generales-2023-07-23	swing nacional con reasignación	editor	7e4202e81b5fea2b	82d61246a9719204
+generales-2023-07-23	swing nacional con reasignación	paneles	28e8174a76251d79	dc8a8190114876aa
+generales-2023-07-23	Sainte-Laguë y 5 % con reasignación	provincias	0bcbaf6f9020b988	a571686da7d215de
+generales-2023-07-23	Sainte-Laguë y 5 % con reasignación	debajo	cf4f26ba63b5c8c5	1fa798d40c96d7c1
+generales-2023-07-23	Sainte-Laguë y 5 % con reasignación	editor	7e4202e81b5fea2b	82d61246a9719204
+generales-2023-07-23	Sainte-Laguë y 5 % con reasignación	paneles	56a8be0cee66ee72	9cfa9ea839a00f0b
+generales-2023-07-23	escaños editados y partido oculto con reasignación	provincias	84567703853e79e0	ba0c296d1bb7954e
+generales-2023-07-23	escaños editados y partido oculto con reasignación	debajo	7619847fe68405e0	7cc43a20901a48a0
+generales-2023-07-23	escaños editados y partido oculto con reasignación	editor	3623a418a73c708d	20e64f1639393b9b
+generales-2023-07-23	escaños editados y partido oculto con reasignación	paneles	93e5da00ed9bd9e9	88cf6203a239b27e
+generales-2023-07-23	fusión con reasignación	provincias	e5c968cc94ee66f3	afdef6756f3d0851
+generales-2023-07-23	fusión con reasignación	debajo	f28c7f14b7b90e7d	5441c5639ad0f1cd
+generales-2023-07-23	fusión con reasignación	editor	5de0932f85f15a97	ee17d9f51b1035f3
+generales-2023-07-23	fusión con reasignación	paneles	8e8e694b3dde0af2	dcc994b7d3e04ceb
+generales-2023-07-23	cadena de tres que hereda y pisa con reasignación	provincias	b8bd3fbe2ef17a1a	03ee5ebda0776e55
+generales-2023-07-23	cadena de tres que hereda y pisa con reasignación	debajo	5d26d3ebe7e53ff7	b9e8c48b5a474c09
+generales-2023-07-23	cadena de tres que hereda y pisa con reasignación	editor	801929affa40e042	bdbd4277165c6a00
+generales-2023-07-23	cadena de tres que hereda y pisa con reasignación	paneles	2515e8c8e62711b9	2f5b55cdc197c28a
+generales-2023-07-23	hija sin operaciones de una con swing con reasignación	provincias	7b70e73c21c0d8a8	48b3ebda280e52aa
+generales-2023-07-23	hija sin operaciones de una con swing con reasignación	debajo	e93f2ee3e7fbbd3e	2811d7e50b5aa81e
+generales-2023-07-23	hija sin operaciones de una con swing con reasignación	editor	ac34767fead374bb	c1b388a288f71732
+generales-2023-07-23	hija sin operaciones de una con swing con reasignación	paneles	0b6e8d101db4e4b0	86600deab449e145

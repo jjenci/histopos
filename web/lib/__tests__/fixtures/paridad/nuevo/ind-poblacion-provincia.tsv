@@ -1,0 +1,60 @@
+# peticion	ind-poblacion-provincia
+# ruta	/api/indicadores?completar=1&dim={"normalizacion":"total"}&indicador=poblacion&nivel=provincia
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	{"dataset":null,"fuente":null,"indicador":"poblacion","licencia":{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"ine_datos_abiertos","redistribuible":true},"nivel":"provincia","periodo":"2021"}
+## items	52
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+01						{"valor":333626}
+02						{"valor":386464}
+03						{"valor":1881762}
+04						{"valor":731792}
+05						{"valor":158421}
+06						{"valor":669943}
+07						{"valor":1173008}
+08						{"valor":5714730}
+09						{"valor":356055}
+10						{"valor":389558}
+11						{"valor":1245960}
+12						{"valor":587064}
+13						{"valor":492591}
+14						{"valor":776789}
+15						{"valor":1120134}
+16						{"valor":195516}
+17						{"valor":786596}
+18						{"valor":921338}
+19						{"valor":265588}
+20						{"valor":726033}
+21						{"valor":525835}
+22						{"valor":224264}
+23						{"valor":627190}
+24						{"valor":451706}
+25						{"valor":439727}
+26						{"valor":319796}
+27						{"valor":326013}
+28						{"valor":6751251}
+29						{"valor":1695651}
+30						{"valor":1518486}
+31						{"valor":661537}
+32						{"valor":305223}
+33						{"valor":1011792}
+34						{"valor":159123}
+35						{"valor":1128539}
+36						{"valor":944275}
+37						{"valor":327338}
+38						{"valor":1044405}
+39						{"valor":584507}
+40						{"valor":153663}
+41						{"valor":1947852}
+42						{"valor":88747}
+43						{"valor":822309}
+44						{"valor":134545}
+45						{"valor":709403}
+46						{"valor":2589312}
+47						{"valor":519361}
+48						{"valor":1154334}
+49						{"valor":168725}
+50						{"valor":967452}
+51						{"valor":83517}
+52						{"valor":86261}

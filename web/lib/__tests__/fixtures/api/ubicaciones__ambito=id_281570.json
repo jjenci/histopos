@@ -1,0 +1,198 @@
+{
+  "ambito": {
+    "clave": "id:281570",
+    "nombre": "Alemania",
+    "codigo": "DEU",
+    "esquema": "iso_3166_1_alpha3",
+    "clase": "pais",
+    "profundidad": 0,
+    "bbox": [
+      5.86678,
+      47.27009,
+      15.04192,
+      55.05543
+    ]
+  },
+  "cartografia": {
+    "id": "geoboundaries_cgaz",
+    "conFecha": false
+  },
+  "niveles": [
+    {
+      "clave": "1",
+      "etiqueta": "Länder",
+      "etiquetaPlural": "Länder",
+      "nUnidades": 16,
+      "conFrontera": true,
+      "areaKm2": 357509.63710690057,
+      "zoomMin": null,
+      "nivelDato": "adm1"
+    },
+    {
+      "clave": "2",
+      "etiqueta": "Government District",
+      "etiquetaPlural": "Government District",
+      "nUnidades": 38,
+      "conFrontera": true,
+      "areaKm2": 357400.34188376897,
+      "zoomMin": null,
+      "nivelDato": "adm2"
+    },
+    {
+      "clave": "3",
+      "etiqueta": "Independent City or District",
+      "etiquetaPlural": "Independent City or District",
+      "nUnidades": 428,
+      "conFrontera": true,
+      "areaKm2": 357732.6310627188,
+      "zoomMin": null,
+      "nivelDato": "adm3"
+    }
+  ],
+  "ubicaciones": [
+    {
+      "clave": "id:561105",
+      "nombre": "Baden-Württemberg",
+      "codigo": "1116",
+      "esquema": "world_admin_area",
+      "padre": "id:281570",
+      "nHijos": 4,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:566944",
+      "nombre": "Bayern",
+      "codigo": "1117",
+      "esquema": "world_admin_area",
+      "padre": "id:281570",
+      "nHijos": 7,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:567007",
+      "nombre": "Berlin",
+      "codigo": "1153",
+      "esquema": "world_admin_area",
+      "padre": "id:281570",
+      "nHijos": 1,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:566401",
+      "nombre": "Brandenburg",
+      "codigo": "1154",
+      "esquema": "world_admin_area",
+      "padre": "id:281570",
+      "nHijos": 1,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:565584",
+      "nombre": "Bremen",
+      "codigo": "1155",
+      "esquema": "world_admin_area",
+      "padre": "id:281570",
+      "nHijos": 1,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:563603",
+      "nombre": "Hamburg",
+      "codigo": "1158",
+      "esquema": "world_admin_area",
+      "padre": "id:281570",
+      "nHijos": 1,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:565762",
+      "nombre": "Hessen",
+      "codigo": "1159",
+      "esquema": "world_admin_area",
+      "padre": "id:281570",
+      "nHijos": 3,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:566757",
+      "nombre": "Mecklenburg-Vorpommern",
+      "codigo": "1160",
+      "esquema": "world_admin_area",
+      "padre": "id:281570",
+      "nHijos": 1,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:566763",
+      "nombre": "Niedersachsen",
+      "codigo": "1161",
+      "esquema": "world_admin_area",
+      "padre": "id:281570",
+      "nHijos": 4,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:567792",
+      "nombre": "Nordrhein-Westfalen",
+      "codigo": "1162",
+      "esquema": "world_admin_area",
+      "padre": "id:281570",
+      "nHijos": 5,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:565492",
+      "nombre": "Rheinland-Pfalz",
+      "codigo": "1163",
+      "esquema": "world_admin_area",
+      "padre": "id:281570",
+      "nHijos": 3,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:565076",
+      "nombre": "Saarland",
+      "codigo": "1164",
+      "esquema": "world_admin_area",
+      "padre": "id:281570",
+      "nHijos": 1,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:561653",
+      "nombre": "Sachsen",
+      "codigo": "1165",
+      "esquema": "world_admin_area",
+      "padre": "id:281570",
+      "nHijos": 3,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:564639",
+      "nombre": "Sachsen-Anhalt",
+      "codigo": "1166",
+      "esquema": "world_admin_area",
+      "padre": "id:281570",
+      "nHijos": 1,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:563899",
+      "nombre": "Schleswig-Holstein",
+      "codigo": "1167",
+      "esquema": "world_admin_area",
+      "padre": "id:281570",
+      "nHijos": 1,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:568652",
+      "nombre": "Thüringen",
+      "codigo": "1168",
+      "esquema": "world_admin_area",
+      "padre": "id:281570",
+      "nHijos": 1,
+      "profundidad": 1
+    }
+  ]
+}

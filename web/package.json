@@ -1,0 +1,43 @@
+{
+  "name": "datamaps-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "node --test --test-concurrency=1 --test-timeout=3600000 \"e2e/*.test.mjs\"",
+    "marca": "node --experimental-strip-types --import ./scripts/marca/registrar.mjs scripts/marca/exportar-topo.mts"
+  },
+  "dependencies": {
+    "@floating-ui/react": "^0.27.19",
+    "@tanstack/react-query": "^5.62.0",
+    "@tanstack/react-virtual": "^3.14.13",
+    "lucide-react": "^1.21.0",
+    "maplibre-gl": "^5.6.0",
+    "next": "16.4.3",
+    "postgres": "^3.4.5",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "zod": "^4.0.0",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@testing-library/react": "^16.1.0",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.3",
+    "jsdom": "^25.0.1",
+    "playwright-core": "1.48.0",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "vitest": "^3.0.0"
+  }
+}

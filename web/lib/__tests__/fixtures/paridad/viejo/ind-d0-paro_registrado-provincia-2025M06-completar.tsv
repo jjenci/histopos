@@ -1,0 +1,73 @@
+# peticion	ind-d0-paro_registrado-provincia-2025M06-completar
+# ruta	/api/indicadores?completar=1&dim={"normalizacion":"total"}&entidad=1&indicador=paro_registrado&nivel=provincia&periodo=2025-M06
+# resumen	dato
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# dato.dataset	null
+# dato.fuente	null
+# dato.indicador	"paro_registrado"
+# dato.licencia	{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"sepe_paro_municipios","redistribuible":true}
+# dato.nivel	"provincia"
+# dato.periodo	"2025-M06"
+# dato.resolucion.alternativas	[]
+# dato.resolucion.anio	2025
+# dato.resolucion.explicita	false
+# dato.resolucion.preferida	{"dataset":"sepe_paro_municipios","nombre":"SEPE — paro registrado por municipio","servible":true,"sourceId":"sepe_paro_municipios","vintage":"continuo"}
+# dato.resolucion.sinDato	false
+# dato.resolucion.sustitucion	null
+# dato.resolucion.usada	{"dataset":"sepe_paro_municipios","nombre":"SEPE — paro registrado por municipio","servible":true,"sourceId":"sepe_paro_municipios","vintage":"continuo"}
+## items	52
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+01						{"entidad_id":283136,"procedencia":{"nHijos":48,"nHijosTotal":51,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":17902}
+02						{"entidad_id":283144,"procedencia":{"nHijos":82,"nHijosTotal":87,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":21434}
+03						{"entidad_id":283147,"procedencia":{"nHijos":137,"nHijosTotal":141,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":118152}
+04						{"entidad_id":283134,"procedencia":{"nHijos":100,"nHijosTotal":103,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":44412}
+05						{"entidad_id":283146,"procedencia":{"nHijos":130,"nHijosTotal":248,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":7545}
+06						{"entidad_id":283148,"procedencia":{"nHijos":165,"nHijosTotal":165,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":43774}
+07						{"entidad_id":283102,"procedencia":{"nHijos":64,"nHijosTotal":67,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":24715}
+08						{"entidad_id":283100,"procedencia":{"nHijos":290,"nHijosTotal":311,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":235978}
+09						{"entidad_id":283101,"procedencia":{"nHijos":207,"nHijosTotal":371,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":12131}
+10						{"entidad_id":283103,"procedencia":{"nHijos":221,"nHijosTotal":223,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":22191}
+11						{"entidad_id":283105,"procedencia":{"nHijos":45,"nHijosTotal":45,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":111628}
+12						{"entidad_id":283109,"procedencia":{"nHijos":115,"nHijosTotal":135,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":31966}
+13						{"entidad_id":283104,"procedencia":{"nHijos":100,"nHijosTotal":102,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":31812}
+14						{"entidad_id":283112,"procedencia":{"nHijos":77,"nHijosTotal":77,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":52475}
+15						{"entidad_id":283106,"procedencia":{"nHijos":93,"nHijosTotal":93,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":42296}
+16						{"entidad_id":283114,"procedencia":{"nHijos":167,"nHijosTotal":238,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":8492}
+17						{"entidad_id":283107,"procedencia":{"nHijos":187,"nHijosTotal":221,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":27006}
+18						{"entidad_id":283115,"procedencia":{"nHijos":174,"nHijosTotal":174,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":67278}
+19						{"entidad_id":283108,"procedencia":{"nHijos":165,"nHijosTotal":288,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":11734}
+20						{"entidad_id":283110,"procedencia":{"nHijos":80,"nHijosTotal":88,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":27192}
+21						{"entidad_id":283116,"procedencia":{"nHijos":80,"nHijosTotal":80,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":31454}
+22						{"entidad_id":283118,"procedencia":{"nHijos":129,"nHijosTotal":202,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":5993}
+23						{"entidad_id":283111,"procedencia":{"nHijos":96,"nHijosTotal":97,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":35466}
+24						{"entidad_id":283121,"procedencia":{"nHijos":179,"nHijosTotal":211,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":19604}
+25						{"entidad_id":283122,"procedencia":{"nHijos":169,"nHijosTotal":231,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":15025}
+26						{"entidad_id":283124,"procedencia":{"nHijos":114,"nHijosTotal":174,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":11684}
+27						{"entidad_id":283128,"procedencia":{"nHijos":67,"nHijosTotal":67,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":10446}
+28						{"entidad_id":283130,"procedencia":{"nHijos":172,"nHijosTotal":179,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":274719}
+29						{"entidad_id":283119,"procedencia":{"nHijos":101,"nHijosTotal":103,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":110002}
+30						{"entidad_id":283120,"procedencia":{"nHijos":45,"nHijosTotal":45,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":74831}
+31						{"entidad_id":283137,"procedencia":{"nHijos":203,"nHijosTotal":272,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":28065}
+32						{"entidad_id":283138,"procedencia":{"nHijos":92,"nHijosTotal":92,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":12964}
+33						{"entidad_id":283123,"procedencia":{"nHijos":78,"nHijosTotal":78,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":49725}
+34						{"entidad_id":283139,"procedencia":{"nHijos":118,"nHijosTotal":191,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":5643}
+35						{"entidad_id":283113,"procedencia":{"nHijos":34,"nHijosTotal":34,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":78753}
+36						{"entidad_id":283125,"procedencia":{"nHijos":60,"nHijosTotal":61,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":41219}
+37						{"entidad_id":283126,"procedencia":{"nHijos":248,"nHijosTotal":362,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":15278}
+38						{"entidad_id":283132,"procedencia":{"nHijos":54,"nHijosTotal":54,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":71951}
+39						{"entidad_id":283127,"procedencia":{"nHijos":99,"nHijosTotal":102,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":27003}
+40						{"entidad_id":283140,"procedencia":{"nHijos":120,"nHijosTotal":209,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":4215}
+41						{"entidad_id":283141,"procedencia":{"nHijos":105,"nHijosTotal":106,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":145975}
+42						{"entidad_id":283135,"procedencia":{"nHijos":112,"nHijosTotal":183,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":2219}
+43						{"entidad_id":283142,"procedencia":{"nHijos":166,"nHijosTotal":184,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":36536}
+44						{"entidad_id":283129,"procedencia":{"nHijos":125,"nHijosTotal":236,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":3621}
+45						{"entidad_id":283143,"procedencia":{"nHijos":199,"nHijosTotal":204,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":44950}
+46						{"entidad_id":283145,"procedencia":{"nHijos":258,"nHijosTotal":266,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":142970}
+47						{"entidad_id":283117,"procedencia":{"nHijos":132,"nHijosTotal":225,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":20719}
+48						{"entidad_id":283097,"procedencia":{"nHijos":110,"nHijosTotal":113,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":58224}
+49						{"entidad_id":283131,"procedencia":{"nHijos":192,"nHijosTotal":248,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":7661}
+50						{"entidad_id":283133,"procedencia":{"nHijos":196,"nHijosTotal":293,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":37002}
+51						{"entidad_id":283098,"procedencia":{"nHijos":1,"nHijosTotal":1,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":9260}
+52						{"entidad_id":283099,"procedencia":{"nHijos":1,"nHijosTotal":1,"nivelOrigen":"municipio","tipo":"reconstruido"},"valor":7736}

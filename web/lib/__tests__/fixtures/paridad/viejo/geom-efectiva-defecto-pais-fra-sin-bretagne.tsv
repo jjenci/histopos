@@ -1,0 +1,9 @@
+# peticion	geom-efectiva-defecto-pais-fra-sin-bretagne
+# ruta	/api/geom/efectiva?simplify=0.05&sin=id:564216&ubicacion=id:281571
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"cartografia":{"conFecha":false,"id":"geoboundaries_cgaz"},"tolerancia":0.05,"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+id:281571	Francia		1321	638000	-178.175,-49.730,172.058,51.090	{"@id":281571,"con":0,"efectiva":true,"profundidad":0,"sin":1}

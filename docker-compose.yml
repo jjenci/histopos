@@ -1,0 +1,135 @@
+name: datamaps
+
+# Rotación de los logs de Docker (json-file): sin `max-size` crecen sin límite. 3 ficheros de
+# 10 MB por contenedor. Se aplica con `logging: *logs` a cada servicio (docs/arquitectura.md).
+x-logging: &logs
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+networks:
+  datamaps_net:
+    name: datamaps_net
+    driver: bridge
+
+volumes:
+  db_data:
+
+services:
+
+  # ── PostgreSQL + PostGIS ────────────────────────────────────────────────────
+  db:
+    # 16-3.5 (PostGIS 3.5, GEOS 3.14) y no 16-3.4: su GEOS 3.12.2 tiene un use-after-free en
+    # ST_SimplifyPreserveTopology (GEOS GH-1107, arreglado en 3.12.3) que tumba el backend al
+    # simplificar fronteras. Tras cambiar la imagen de una BD existente:
+    # SELECT postgis_extensions_upgrade(); en cada base con PostGIS.
+    image: postgis/postgis:16-3.5-alpine
+    container_name: datamaps-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+      TZ: ${TZ:-Europe/Madrid}
+    # Memoria: con la configuración por defecto (shared_buffers 128 MB, work_mem 4 MB) una BD
+    # de ~8 GB vuelca a disco cada agregación grande. Valores pensados para un servidor de
+    # 8 GB compartido con web y worker; se pueden cambiar desde .env. max_connections bajo hace seguro un work_mem más
+    # alto (la web abre 8 como mucho, el worker y adminer un puñado). jit=off: con estas
+    # consultas compilaba más de lo que ahorraba y reserva memoria por backend.
+    command:
+      - postgres
+      - -c
+      - shared_buffers=${PG_SHARED_BUFFERS:-1GB}
+      - -c
+      - effective_cache_size=${PG_EFFECTIVE_CACHE_SIZE:-3GB}
+      - -c
+      - work_mem=${PG_WORK_MEM:-24MB}
+      - -c
+      - maintenance_work_mem=${PG_MAINTENANCE_WORK_MEM:-256MB}
+      - -c
+      - max_connections=${PG_MAX_CONNECTIONS:-40}
+      - -c
+      - jit=off
+      - -c
+      - random_page_cost=1.1
+      - -c
+      - shared_preload_libraries=pg_stat_statements
+      - -c
+      - log_temp_files=16MB
+    # Postgres usa /dev/shm para la memoria compartida de las consultas en paralelo; los
+    # 64 MB por defecto de Docker se quedan cortos con hash joins grandes.
+    shm_size: ${PG_SHM_SIZE:-512m}
+    mem_limit: ${PG_MEM_LIMIT:-2560m}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5433}:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    # Parada limpia: con shared_buffers de 1 GB el checkpoint de apagado puede pasar de los 10 s
+    # por defecto de Docker, y un SIGKILL deja recuperación al arrancar y las estadísticas a cero.
+    stop_grace_period: 2m
+    logging: *logs
+    networks: [datamaps_net]
+
+  # Las migraciones y la ingesta viven en el repo jjenci/histopos-ingest
+  # (dueño del esquema); se conectan a esta BD por la red `datamaps_net`.
+
+  # ── Adminer (UI ligera para inspeccionar DB) ────────────────────────────────
+  adminer:
+    image: adminer:4.8.1
+    container_name: datamaps-adminer
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${ADMINER_PORT:-8081}:8080"
+    environment:
+      ADMINER_DEFAULT_SERVER: db
+    depends_on:
+      db:
+        condition: service_healthy
+    logging: *logs
+    networks: [datamaps_net]
+
+  # ── Web (Next.js dev mode; producción: docker-compose.prod.yml) ─────────────
+  # Sin `logging: *logs` a propósito: es el servidor de desarrollo. La rotación de la web de
+  # producción va en docker-compose.prod.yml.
+  web:
+    image: node:22-alpine
+    container_name: datamaps-web
+    restart: unless-stopped
+    working_dir: /app
+    environment:
+      # La web se conecta con su propio rol (`app_web`, migración 148 de histopos-ingest:
+      # solo puede escribir lo que la app escribe). Sin DATABASE_URL_WEB cae al DSN común.
+      DATABASE_URL: ${DATABASE_URL_WEB:-${DATABASE_URL}}
+      DATAMAPS_ADMIN_TOKEN: ${DATAMAPS_ADMIN_TOKEN:-}
+      # Subirla revoca todas las sesiones de operador (cookie `dm_sesion`, `lib/acceso.ts`).
+      DATAMAPS_SESION_GENERACION: ${DATAMAPS_SESION_GENERACION:-0}
+      # Fronteras históricas no comerciales (CShapes, Historical Basemaps): apagadas por defecto.
+      DATAMAPS_PERMITIR_NO_COMERCIAL: ${DATAMAPS_PERMITIR_NO_COMERCIAL:-false}
+      NEXT_TELEMETRY_DISABLED: "1"
+      NODE_ENV: ${NODE_ENV:-development}
+      # Orígenes extra del servidor de desarrollo (`allowedDevOrigins`, web/next.config.ts).
+      DEV_ORIGENES_EXTRA: ${DEV_ORIGENES_EXTRA:-}
+      TZ: ${TZ:-Europe/Madrid}
+      # Red de seguridad para el dev server: sin tope, V8 deja crecer el heap hasta ~4 GB
+      # antes de recolectar en serio. Producción usa docker-compose.prod.yml (standalone).
+      NODE_OPTIONS: --max-old-space-size=${WEB_DEV_HEAP_MB:-1536}
+    mem_limit: ${WEB_DEV_MEM_LIMIT:-3g}
+    ports:
+      - "127.0.0.1:${WEB_PORT:-3000}:3000"
+      # Segundo publish para usar la app desde otro equipo por una red privada. El bind
+      # completo ("IP:puerto") vive en .env para no fijar aquí una IP de una máquina concreta;
+      # por defecto se queda en loopback, nunca en 0.0.0.0 (la interfaz pública).
+      - "${WEB_ALT_BIND:-127.0.0.1:3001}:3000"
+    volumes:
+      - ./web:/app
+    command: sh -c "corepack enable && [ -d node_modules ] || pnpm install --no-frozen-lockfile; pnpm dev -H 0.0.0.0 -p 3000"
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [datamaps_net]

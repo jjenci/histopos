@@ -1,0 +1,9 @@
+# peticion	ind-epa_tasa_paro-nacion-completar-entidad
+# ruta	/api/indicadores?completar=1&entidad=1&indicador=epa_tasa_paro&nivel=nacion
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=86400
+# cuerpo	{"dataset":null,"fuente":null,"indicador":"epa_tasa_paro","licencia":{"clasificacion":"evidencia","comercial":true,"copyleft":false,"derivable":true,"fuente":"ine_datos_abiertos","redistribuible":true},"nivel":"nacion","periodo":"2026-T3"}
+## items	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+ES						{"entidad_id":281531,"valor":10.18}

@@ -1,0 +1,10 @@
+# peticion	geom-fuentes-subregion
+# ruta	/api/geom/fuentes?nivel=subregion
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=300, s-maxage=3600
+# cuerpo	{"porDefecto":"geoboundaries_cgaz"}
+## fuentes	2
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+geoboundaries_cgaz	geoBoundaries CGAZ (CGAZ)					sha1:b628aac182c4
+natural_earth	Natural Earth (5.1.1)					sha1:62f20cda522d

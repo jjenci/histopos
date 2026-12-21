@@ -1,0 +1,6 @@
+# peticion	geom-cartografia-pais-cshapes-1938
+# ruta	/api/geom?asOf=1938&cartografia=cshapes_2_0&nivel=0
+# estado	400
+# content-type	application/json
+# cache-control	
+# cuerpo	{"error":"bad_request","message":"la cartografía cshapes_2_0 no tiene geometría servible"}

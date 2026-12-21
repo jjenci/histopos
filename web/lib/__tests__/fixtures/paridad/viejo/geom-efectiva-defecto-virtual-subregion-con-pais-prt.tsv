@@ -1,0 +1,9 @@
+# peticion	geom-efectiva-defecto-virtual-subregion-con-pais-prt
+# ruta	/api/geom/efectiva?con=id:281539&nivel=-1&simplify=0.05&ubicacion=VIR:s1
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"cartografia":{"conFecha":false,"id":"geoboundaries_cgaz"},"tolerancia":0.05,"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+VIR:s1			146	91300	-31.258,32.403,-6.189,42.153	{"con":1,"efectiva":true,"profundidad":-1,"sin":0}

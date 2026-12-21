@@ -1,0 +1,9 @@
+# peticion	geom-efectiva-pais-fra-sin-adm1-505
+# ruta	/api/geom/efectiva?codigo=FRA&nivel=pais&simplify=0.05&sin=adm1:ADM:505
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"type":"FeatureCollection"}
+## features	1
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+FRA	Francia		1351	657000	-178.175,-49.730,172.058,51.090	{"con":0,"efectiva":true,"sin":1}

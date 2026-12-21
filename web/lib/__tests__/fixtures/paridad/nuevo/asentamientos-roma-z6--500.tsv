@@ -1,0 +1,59 @@
+# peticion	asentamientos-roma-z6--500
+# ruta	/api/asentamientos?bbox=11.25,40.781,14.063,42.188&zoom=6&asOf=-500
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"meta":{"limite":4000,"truncado":false},"type":"FeatureCollection"}
+## features	49
+#= n_puntos	1
+#= area_km2	0
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+ohm_node:2102492334	Chisra				12.106,42.005,12.106,42.005	sha1:650a6345d39f
+pleiades:413022	Aquae Apollinares				12.038,42.116,12.038,42.116	sha1:14e303c9bdba
+pleiades:413213	Monterano				12.090,42.136,12.090,42.136	sha1:13f605aabe60
+pleiades:422806	Ad Decimum				12.438,41.757,12.438,41.757	sha1:94ef0875a039
+pleiades:422843	Ardea				12.550,41.612,12.550,41.612	sha1:7ec88f03048d
+pleiades:422857	Cabum?				12.710,41.761,12.710,41.761	sha1:ec2bb5d957d1
+pleiades:422884	Castel Savello				12.637,41.723,12.637,41.723	sha1:c75a4d79f28a
+pleiades:422986	Nomentum				12.642,42.034,12.642,42.034	sha1:6a3af1470f9a
+pleiades:422994	Osteria dell’Osa				12.701,41.891,12.701,41.891	sha1:2c8ad154dbcf
+pleiades:423068	Setia				13.059,41.498,13.059,41.498	sha1:05053462436c
+pleiades:426616	Colle Rasto Settlement				12.846,41.843,12.846,41.843	sha1:3e3b1eda31a4
+pleiades:433041	Pontia				12.963,40.909,12.963,40.909	sha1:36b0e8b05bd6
+pleiades:438872	Verrugo				13.181,41.455,13.181,41.455	sha1:c74d6b190ebe
+wikidata:Q1012797	Ostia Antica				12.287,41.754,12.287,41.754	sha1:f54ae01fd90b
+wikidata:Q105747143	Anagnia				13.159,41.742,13.159,41.742	sha1:e3a87055c6c7
+wikidata:Q1108919	Colacia				12.667,41.925,12.667,41.925	sha1:0c91c79b5519
+wikidata:Q1131991	Corbio				12.918,41.777,12.918,41.777	sha1:619067ea3665
+wikidata:Q1142110	Crustumerium				12.548,42.013,12.548,42.013	sha1:f87be2082a1d
+wikidata:Q119240047	Suessa Aurunca				13.934,41.242,13.934,41.242	sha1:2356b6c851d3
+wikidata:Q12291411	Privernum				13.185,41.491,13.185,41.491	sha1:e1c917fe973a
+wikidata:Q1234405	Fidenas				12.512,41.979,12.512,41.979	sha1:171581c0b393
+wikidata:Q1352586	Lavinio				12.473,41.653,12.473,41.653	sha1:268e9c6949db
+wikidata:Q1579896	Labicum				12.736,41.806,12.736,41.806	sha1:2f9da06e7614
+wikidata:Q16010710	Antium				12.629,41.448,12.629,41.448	sha1:06903c55ae08
+wikidata:Q1639494	Longula				12.609,41.593,12.609,41.593	sha1:42605b264d06
+wikidata:Q16827938	Cora				12.913,41.645,12.913,41.645	sha1:f4da109a1ede
+wikidata:Q1724661	Pirgi				11.963,42.015,11.963,42.015	sha1:21441463cebd
+wikidata:Q18043236	Aricia				12.673,41.721,12.673,41.721	sha1:32f4dc110f88
+wikidata:Q19760797	Pedum				12.795,41.881,12.795,41.881	sha1:c0a763c0e1db
+wikidata:Q20109102	Velletri				12.777,41.687,12.777,41.687	sha1:57a4595e6635
+wikidata:Q2026618	Norba				12.964,41.590,12.964,41.590	sha1:f72caa9d7f6b
+wikidata:Q2137162	Q2137162				12.755,41.513,12.755,41.513	sha1:e7656efef263
+wikidata:Q220	Roma				12.483,41.893,12.483,41.893	sha1:27d6436dff33
+wikidata:Q2246183	Cures				12.687,42.183,12.687,42.183	sha1:0251f6b30430
+wikidata:Q2254425	Vescia				13.929,41.191,13.929,41.191	sha1:c459a8d34b95
+wikidata:Q243456	Cumas				14.056,40.847,14.056,40.847	sha1:9cfde693dcd8
+wikidata:Q26819697	Carsioli				13.044,42.079,13.044,42.079	sha1:38fb8de119bf
+wikidata:Q2832670	Lanuvio				12.698,41.675,12.698,41.675	sha1:957669510553
+wikidata:Q335070	Alba Longa				12.650,41.747,12.650,41.747	sha1:3c873efc8cd3
+wikidata:Q3563844	Volturnum				13.942,41.034,13.942,41.034	sha1:3286a7c6292d
+wikidata:Q3744504	Ficana				12.359,41.798,12.359,41.798	sha1:8586df666201
+wikidata:Q3977650	Superaequum				13.732,42.129,13.732,42.129	sha1:e631a2c60385
+wikidata:Q4735811	Alsium				12.100,41.933,12.100,41.933	sha1:91e4175ade6b
+wikidata:Q5171759	Corniculum				12.757,42.020,12.757,42.020	sha1:23ca10a3bbb7
+wikidata:Q51731901	Aefula				12.822,41.930,12.822,41.930	sha1:e4f452c57dda
+wikidata:Q56409652	Civita di Artena				12.911,41.728,12.911,41.728	sha1:3466f143ee50
+wikidata:Q571799	Antemnas				12.500,41.938,12.500,41.938	sha1:d320fb93d97e
+wikidata:Q614510	Gabii				12.716,41.887,12.716,41.887	sha1:28005a8dfd6a
+wikidata:Q677935	Veii				12.401,42.024,12.401,42.024	sha1:4769d6f6b2d9

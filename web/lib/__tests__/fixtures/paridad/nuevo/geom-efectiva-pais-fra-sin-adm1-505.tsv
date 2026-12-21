@@ -1,0 +1,11 @@
+# peticion	geom-efectiva-pais-fra-sin-adm1-505
+# ruta	/api/geom/efectiva?codigo=FRA&nivel=pais&simplify=0.05&sin=adm1:ADM:505
+# estado	400
+# content-type	application/json
+# cache-control	
+# cuerpo	{"error":"bad_request"}
+## issues	3
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+						{"code":"invalid_format","format":"regex","message":"Invalid input","origin":"string","path":["nivel"],"pattern":"/^-?\\d{1,2}$/"}
+						{"code":"invalid_type","expected":"string","message":"Invalid input","path":["ubicacion"]}
+						{"code":"unrecognized_keys","keys":["codigo"],"message":"Invalid input","path":[]}

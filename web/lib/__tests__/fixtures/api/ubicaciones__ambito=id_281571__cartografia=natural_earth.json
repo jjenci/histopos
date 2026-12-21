@@ -1,0 +1,943 @@
+{
+  "ambito": {
+    "clave": "id:281571",
+    "nombre": "Francia",
+    "codigo": "FRA",
+    "esquema": "iso_3166_1_alpha3",
+    "clase": "pais",
+    "profundidad": 0,
+    "bbox": [
+      -109.23424,
+      -21.37078,
+      55.8545,
+      51.08754
+    ]
+  },
+  "cartografia": {
+    "id": "natural_earth",
+    "conFecha": false
+  },
+  "niveles": [
+    {
+      "clave": "1",
+      "etiqueta": null,
+      "etiquetaPlural": null,
+      "nUnidades": 101,
+      "conFrontera": true,
+      "areaKm2": 636558.1794359757,
+      "zoomMin": null,
+      "nivelDato": "adm1"
+    }
+  ],
+  "ubicaciones": [
+    {
+      "clave": "id:564818",
+      "nombre": "Ain",
+      "codigo": "7102",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:567407",
+      "nombre": "Aisne",
+      "codigo": "3578",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:561446",
+      "nombre": "Allier",
+      "codigo": "4233",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:563710",
+      "nombre": "Alpes Marítimos",
+      "codigo": "7535",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:564775",
+      "nombre": "Alpes de Alta Provenza",
+      "codigo": "7540",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:568387",
+      "nombre": "Alta Córcega",
+      "codigo": "5155",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:565068",
+      "nombre": "Alta Saboya",
+      "codigo": "7545",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:561375",
+      "nombre": "Alto Garona",
+      "codigo": "7749",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:568186",
+      "nombre": "Alto Loira",
+      "codigo": "4244",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:562183",
+      "nombre": "Alto Marne",
+      "codigo": "4224",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:568374",
+      "nombre": "Alto Rin",
+      "codigo": "7090",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:568205",
+      "nombre": "Alto Saona",
+      "codigo": "4250",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:568352",
+      "nombre": "Alto Vienne",
+      "codigo": "4209",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:564074",
+      "nombre": "Altos Alpes",
+      "codigo": "7542",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:563042",
+      "nombre": "Altos Pirineos",
+      "codigo": "6948",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:566769",
+      "nombre": "Altos del Sena",
+      "codigo": "4234",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:561600",
+      "nombre": "Ardecha",
+      "codigo": "4232",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:567338",
+      "nombre": "Ardenas",
+      "codigo": "3575",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:568622",
+      "nombre": "Ariège",
+      "codigo": "6949",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:561856",
+      "nombre": "Aube",
+      "codigo": "4240",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:566333",
+      "nombre": "Aude",
+      "codigo": "4938",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:561792",
+      "nombre": "Aveyron",
+      "codigo": "4216",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:568530",
+      "nombre": "Bajo Rin",
+      "codigo": "7089",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:564117",
+      "nombre": "Bocas del Ródano",
+      "codigo": "4933",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:568060",
+      "nombre": "Calvados",
+      "codigo": "4970",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:562816",
+      "nombre": "Cantal",
+      "codigo": "4245",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:561516",
+      "nombre": "Charente",
+      "codigo": "4241",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:566474",
+      "nombre": "Charente Marítimo",
+      "codigo": "4971",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:561369",
+      "nombre": "Cher",
+      "codigo": "4242",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:564803",
+      "nombre": "Corréze",
+      "codigo": "4210",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:568496",
+      "nombre": "Creuse",
+      "codigo": "4221",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:561070",
+      "nombre": "Córcega del Sur",
+      "codigo": "5161",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:563464",
+      "nombre": "Côte-d’Or",
+      "codigo": "4249",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:565234",
+      "nombre": "Côtes-d'Armor",
+      "codigo": "4981",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:566254",
+      "nombre": "Deux-Sèvres",
+      "codigo": "4254",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:562074",
+      "nombre": "Dordoña",
+      "codigo": "4228",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:564562",
+      "nombre": "Doubs",
+      "codigo": "7099",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:564560",
+      "nombre": "Drôme",
+      "codigo": "4214",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:563165",
+      "nombre": "Essonne",
+      "codigo": "4264",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:565391",
+      "nombre": "Eure",
+      "codigo": "4974",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:565502",
+      "nombre": "Eure y Loir",
+      "codigo": "4243",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:562357",
+      "nombre": "Finisterre",
+      "codigo": "4978",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:563082",
+      "nombre": "Gard",
+      "codigo": "4936",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:562972",
+      "nombre": "Gers",
+      "codigo": "4208",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:562729",
+      "nombre": "Gironda",
+      "codigo": "4969",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:565160",
+      "nombre": "Guadalupe",
+      "codigo": "5019",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:565782",
+      "nombre": "Guayana Francesa",
+      "codigo": "3406",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:567090",
+      "nombre": "Hérault",
+      "codigo": "4934",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:566564",
+      "nombre": "Ille y Vilaine",
+      "codigo": "4983",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:563521",
+      "nombre": "Indre",
+      "codigo": "4219",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:564655",
+      "nombre": "Indre y Loira",
+      "codigo": "4218",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:568233",
+      "nombre": "Isère",
+      "codigo": "4213",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:562204",
+      "nombre": "Jura",
+      "codigo": "7101",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:561528",
+      "nombre": "Landas",
+      "codigo": "4963",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:562851",
+      "nombre": "Loir y Cher",
+      "codigo": "4220",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:564048",
+      "nombre": "Loira",
+      "codigo": "4225",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:562843",
+      "nombre": "Loira Atlántico",
+      "codigo": "4975",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:568705",
+      "nombre": "Loiret",
+      "codigo": "4237",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:562679",
+      "nombre": "Lot",
+      "codigo": "4217",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:564648",
+      "nombre": "Lot y Garona",
+      "codigo": "4246",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:561585",
+      "nombre": "Lozère",
+      "codigo": "4207",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:568676",
+      "nombre": "Maine y Loira",
+      "codigo": "4239",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:565977",
+      "nombre": "Mancha",
+      "codigo": "4984",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:566058",
+      "nombre": "Marne",
+      "codigo": "4226",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:562361",
+      "nombre": "Martinica",
+      "codigo": "5763",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:564628",
+      "nombre": "Mayenne",
+      "codigo": "4222",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:566712",
+      "nombre": "Mayotte",
+      "codigo": "5112",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:561826",
+      "nombre": "Meurthe y Mosela",
+      "codigo": "3584",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:564267",
+      "nombre": "Morbihan",
+      "codigo": "4977",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:567599",
+      "nombre": "Mosa",
+      "codigo": "3583",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:562539",
+      "nombre": "Mosela",
+      "codigo": "3615",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:561956",
+      "nombre": "Nièvre",
+      "codigo": "4247",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:561424",
+      "nombre": "Norte",
+      "codigo": "3572",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:561466",
+      "nombre": "Oise",
+      "codigo": "4248",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:562339",
+      "nombre": "Orne",
+      "codigo": "4251",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:564286",
+      "nombre": "París",
+      "codigo": "4230",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:566807",
+      "nombre": "Paso de Calais",
+      "codigo": "4987",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:563444",
+      "nombre": "Pirineos Atlánticos",
+      "codigo": "7741",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:566535",
+      "nombre": "Pirineos Orientales",
+      "codigo": "7735",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:566011",
+      "nombre": "Puy-de-Dôme",
+      "codigo": "4227",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:564670",
+      "nombre": "Reunión",
+      "codigo": "5103",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:565448",
+      "nombre": "Ródano",
+      "codigo": "4229",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:563558",
+      "nombre": "Saboya",
+      "codigo": "7544",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:567783",
+      "nombre": "Saona y Loira",
+      "codigo": "4253",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:564615",
+      "nombre": "Sarthe",
+      "codigo": "4223",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:568147",
+      "nombre": "Sena Marítimo",
+      "codigo": "4979",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:561977",
+      "nombre": "Sena y Marne",
+      "codigo": "4255",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:565401",
+      "nombre": "Sena-Saint Denis",
+      "codigo": "4235",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:563071",
+      "nombre": "Somme",
+      "codigo": "4985",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:563112",
+      "nombre": "Tarn",
+      "codigo": "4212",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:566192",
+      "nombre": "Tarn y Garona",
+      "codigo": "4211",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:567071",
+      "nombre": "Territorio de Belfort",
+      "codigo": "7055",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:568299",
+      "nombre": "Valle del Marne",
+      "codigo": "4257",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:562668",
+      "nombre": "Valle del Oise",
+      "codigo": "4236",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:568283",
+      "nombre": "Vandea",
+      "codigo": "4973",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:561776",
+      "nombre": "Var",
+      "codigo": "4931",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:566269",
+      "nombre": "Vaucluse",
+      "codigo": "4215",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:567222",
+      "nombre": "Vienne",
+      "codigo": "4256",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:565481",
+      "nombre": "Vosgos",
+      "codigo": "4231",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:564794",
+      "nombre": "Yonne",
+      "codigo": "4263",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    },
+    {
+      "clave": "id:566516",
+      "nombre": "Yvelines",
+      "codigo": "4238",
+      "esquema": "world_admin_area",
+      "padre": "id:281571",
+      "nHijos": 0,
+      "profundidad": 1
+    }
+  ]
+}

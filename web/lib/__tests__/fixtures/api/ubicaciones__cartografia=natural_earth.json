@@ -1,0 +1,105 @@
+{
+  "ambito": null,
+  "cartografia": {
+    "id": "natural_earth",
+    "conFecha": false
+  },
+  "niveles": [
+    {
+      "clave": "-2",
+      "etiqueta": "Región",
+      "etiquetaPlural": "Regiones",
+      "nUnidades": 6,
+      "conFrontera": false,
+      "areaKm2": null,
+      "zoomMin": null,
+      "nivelDato": null
+    },
+    {
+      "clave": "-1",
+      "etiqueta": "Subregión",
+      "etiquetaPlural": "Subregiones",
+      "nUnidades": 23,
+      "conFrontera": true,
+      "areaKm2": 146474409.20139998,
+      "zoomMin": null,
+      "nivelDato": null
+    },
+    {
+      "clave": "0",
+      "etiqueta": "País",
+      "etiquetaPlural": "Países",
+      "nUnidades": 248,
+      "conFrontera": true,
+      "areaKm2": 146505089.42326552,
+      "zoomMin": null,
+      "nivelDato": "pais"
+    },
+    {
+      "clave": "1",
+      "etiqueta": null,
+      "etiquetaPlural": null,
+      "nUnidades": 4554,
+      "conFrontera": true,
+      "areaKm2": 146591887.47261468,
+      "zoomMin": null,
+      "nivelDato": "adm1"
+    }
+  ],
+  "ubicaciones": [
+    {
+      "clave": "id:281368",
+      "nombre": "América",
+      "codigo": "019",
+      "esquema": "un_m49",
+      "padre": null,
+      "nHijos": 4,
+      "profundidad": -2
+    },
+    {
+      "clave": "id:281367",
+      "nombre": "Antártida",
+      "codigo": "010",
+      "esquema": "un_m49",
+      "padre": null,
+      "nHijos": 1,
+      "profundidad": -2
+    },
+    {
+      "clave": "id:281369",
+      "nombre": "Asia",
+      "codigo": "142",
+      "esquema": "un_m49",
+      "padre": null,
+      "nHijos": 5,
+      "profundidad": -2
+    },
+    {
+      "clave": "id:281370",
+      "nombre": "Europa",
+      "codigo": "150",
+      "esquema": "un_m49",
+      "padre": null,
+      "nHijos": 4,
+      "profundidad": -2
+    },
+    {
+      "clave": "id:281371",
+      "nombre": "Oceanía",
+      "codigo": "009",
+      "esquema": "un_m49",
+      "padre": null,
+      "nHijos": 4,
+      "profundidad": -2
+    },
+    {
+      "clave": "id:281372",
+      "nombre": "África",
+      "codigo": "002",
+      "esquema": "un_m49",
+      "padre": null,
+      "nHijos": 5,
+      "profundidad": -2
+    }
+  ]
+}

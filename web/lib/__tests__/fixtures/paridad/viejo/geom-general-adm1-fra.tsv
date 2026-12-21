@@ -1,0 +1,21 @@
+# peticion	geom-general-adm1-fra
+# ruta	/api/geom?nivel=adm1&ambitoNivel=pais&ambitoCodigo=FRA
+# estado	200
+# content-type	application/json
+# cache-control	public, max-age=3600, s-maxage=86400
+# cuerpo	{"ambito":{"codigo":"FRA","nombre":"Francia"},"type":"FeatureCollection"}
+## features	13
+clave	nombre	padre	n_puntos	area_km2	bbox	resto
+ADM:493	Île-de-France		187	12000	1.446,48.122,3.559,49.241	{"entidad_id":564274,"n_hijos":8,"nivel_adm":1,"pais_iso3":"FRA"}
+ADM:494	Centre-Val de Loire		317	39500	0.054,46.347,3.127,48.941	{"entidad_id":561447,"n_hijos":6,"nivel_adm":1,"pais_iso3":"FRA"}
+ADM:495	Bourgogne-Franche-Comté		360	48000	2.845,46.156,7.143,48.400	{"entidad_id":563726,"n_hijos":8,"nivel_adm":1,"pais_iso3":"FRA"}
+ADM:496	Normandie		399	30000	-1.947,48.180,1.803,50.070	{"entidad_id":561043,"n_hijos":5,"nivel_adm":1,"pais_iso3":"FRA"}
+ADM:497	Hauts-de-France		257	32200	1.380,48.838,4.573,51.089	{"entidad_id":565819,"n_hijos":5,"nivel_adm":1,"pais_iso3":"FRA"}
+ADM:498	Grand Est		383	58500	3.384,47.421,8.233,50.169	{"entidad_id":568107,"n_hijos":10,"nivel_adm":1,"pais_iso3":"FRA"}
+ADM:499	Pays de la Loire		351	32300	-2.559,46.267,0.917,48.566	{"entidad_id":564244,"n_hijos":5,"nivel_adm":1,"pais_iso3":"FRA"}
+ADM:500	Bretagne		1004	27300	-5.141,47.280,-1.021,48.881	{"entidad_id":564216,"n_hijos":4,"nivel_adm":1,"pais_iso3":"FRA"}
+ADM:501	Nouvelle-Aquitaine		598	84700	-1.790,42.778,2.611,47.176	{"entidad_id":562651,"n_hijos":12,"nivel_adm":1,"pais_iso3":"FRA"}
+ADM:502	Occitanie		550	73300	-0.327,42.333,4.843,45.047	{"entidad_id":568424,"n_hijos":13,"nivel_adm":1,"pais_iso3":"FRA"}
+ADM:503	Auvergne-Rhône-Alpes		514	71100	2.063,44.116,7.185,46.804	{"entidad_id":566721,"n_hijos":12,"nivel_adm":1,"pais_iso3":"FRA"}
+ADM:504	Provence-Alpes-Côte d'Azur		567	31600	4.238,43.030,7.717,45.127	{"entidad_id":566918,"n_hijos":6,"nivel_adm":1,"pais_iso3":"FRA"}
+ADM:505	Corse		189	8710	8.540,41.366,9.560,43.012	{"entidad_id":567893,"n_hijos":2,"nivel_adm":1,"pais_iso3":"FRA"}

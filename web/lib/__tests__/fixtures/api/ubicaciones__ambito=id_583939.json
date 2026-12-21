@@ -1,0 +1,44 @@
+{
+  "ambito": {
+    "clave": "id:583939",
+    "nombre": "Paris",
+    "codigo": "27673",
+    "esquema": "world_admin_area",
+    "clase": "division",
+    "profundidad": 2,
+    "padre": "id:564274",
+    "bbox": [
+      2.22423,
+      48.81595,
+      2.46987,
+      48.90212
+    ]
+  },
+  "cartografia": {
+    "id": "geoboundaries_cgaz",
+    "conFecha": false
+  },
+  "niveles": [
+    {
+      "clave": "3",
+      "etiqueta": null,
+      "etiquetaPlural": null,
+      "nUnidades": 1,
+      "conFrontera": true,
+      "areaKm2": 101.21622325568586,
+      "zoomMin": null,
+      "nivelDato": "adm3"
+    }
+  ],
+  "ubicaciones": [
+    {
+      "clave": "id:660101",
+      "nombre": "Paris",
+      "codigo": "105094",
+      "esquema": "world_admin_area",
+      "padre": "id:583939",
+      "nHijos": 0,
+      "profundidad": 3
+    }
+  ]
+}

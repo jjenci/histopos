@@ -1,0 +1,306 @@
+{
+  "ambito": null,
+  "cartografia": {
+    "id": "geoboundaries_cgaz",
+    "conFecha": false
+  },
+  "niveles": [
+    {
+      "clave": "-2",
+      "etiqueta": "Región",
+      "etiquetaPlural": "Regiones",
+      "nUnidades": 6,
+      "conFrontera": false,
+      "areaKm2": null,
+      "zoomMin": null,
+      "nivelDato": null,
+      "esquema": null
+    },
+    {
+      "clave": "-1",
+      "etiqueta": "Subregión",
+      "etiquetaPlural": "Subregiones",
+      "nUnidades": 23,
+      "conFrontera": true,
+      "areaKm2": 146613628.73602757,
+      "zoomMin": null,
+      "nivelDato": null,
+      "esquema": null
+    },
+    {
+      "clave": "0",
+      "etiqueta": "País",
+      "etiquetaPlural": "Países",
+      "nUnidades": 244,
+      "conFrontera": true,
+      "areaKm2": 146646534.1161488,
+      "zoomMin": null,
+      "nivelDato": "pais",
+      "esquema": "iso_3166_1_alpha3"
+    },
+    {
+      "clave": "1",
+      "etiqueta": null,
+      "etiquetaPlural": null,
+      "nUnidades": 3198,
+      "conFrontera": true,
+      "areaKm2": 145672999.22903347,
+      "zoomMin": null,
+      "nivelDato": "adm1",
+      "esquema": "world_admin_area"
+    },
+    {
+      "clave": "2",
+      "etiqueta": null,
+      "etiquetaPlural": null,
+      "nUnidades": 48977,
+      "conFrontera": true,
+      "areaKm2": 129417311.9907857,
+      "zoomMin": null,
+      "nivelDato": "adm2",
+      "esquema": "world_admin_area"
+    },
+    {
+      "clave": "3",
+      "etiqueta": null,
+      "etiquetaPlural": null,
+      "nUnidades": 105034,
+      "conFrontera": true,
+      "areaKm2": 49052983.9834605,
+      "zoomMin": null,
+      "nivelDato": "adm3",
+      "esquema": "world_admin_area"
+    },
+    {
+      "clave": "4",
+      "etiqueta": null,
+      "etiquetaPlural": null,
+      "nUnidades": 94076,
+      "conFrontera": true,
+      "areaKm2": 8468853.144105138,
+      "zoomMin": null,
+      "nivelDato": "adm4",
+      "esquema": "world_admin_area"
+    },
+    {
+      "clave": "5",
+      "etiqueta": null,
+      "etiquetaPlural": null,
+      "nUnidades": 699734,
+      "conFrontera": true,
+      "areaKm2": 3311392.251145244,
+      "zoomMin": null,
+      "nivelDato": "adm5",
+      "esquema": "world_admin_area"
+    }
+  ],
+  "ubicaciones": [
+    {
+      "clave": "id:281379",
+      "nombre": "América Central",
+      "codigo": "013",
+      "esquema": "un_m49",
+      "padre": "id:281368",
+      "nHijos": 8,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281380",
+      "nombre": "América del Norte",
+      "codigo": "021",
+      "esquema": "un_m49",
+      "padre": "id:281368",
+      "nHijos": 5,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281378",
+      "nombre": "América del Sur",
+      "codigo": "005",
+      "esquema": "un_m49",
+      "padre": "id:281368",
+      "nHijos": 14,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281395",
+      "nombre": "Antártida",
+      "codigo": null,
+      "esquema": null,
+      "padre": "id:281367",
+      "nHijos": 1,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281385",
+      "nombre": "Asia Central",
+      "codigo": "143",
+      "esquema": "un_m49",
+      "padre": "id:281369",
+      "nHijos": 5,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281383",
+      "nombre": "Asia Meridional",
+      "codigo": "034",
+      "esquema": "un_m49",
+      "padre": "id:281369",
+      "nHijos": 9,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281386",
+      "nombre": "Asia Occidental",
+      "codigo": "145",
+      "esquema": "un_m49",
+      "padre": "id:281369",
+      "nHijos": 18,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281382",
+      "nombre": "Asia Oriental",
+      "codigo": "030",
+      "esquema": "un_m49",
+      "padre": "id:281369",
+      "nHijos": 8,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281391",
+      "nombre": "Australia y Nueva Zelanda",
+      "codigo": "053",
+      "esquema": "un_m49",
+      "padre": "id:281371",
+      "nHijos": 5,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281381",
+      "nombre": "Caribe",
+      "codigo": "029",
+      "esquema": "un_m49",
+      "padre": "id:281368",
+      "nHijos": 28,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281387",
+      "nombre": "Europa Meridional",
+      "codigo": "039",
+      "esquema": "un_m49",
+      "padre": "id:281370",
+      "nHijos": 16,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281390",
+      "nombre": "Europa Occidental",
+      "codigo": "155",
+      "esquema": "un_m49",
+      "padre": "id:281370",
+      "nHijos": 9,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281388",
+      "nombre": "Europa Oriental",
+      "codigo": "151",
+      "esquema": "un_m49",
+      "padre": "id:281370",
+      "nHijos": 10,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281389",
+      "nombre": "Europa Septentrional",
+      "codigo": "154",
+      "esquema": "un_m49",
+      "padre": "id:281370",
+      "nHijos": 16,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281392",
+      "nombre": "Melanesia",
+      "codigo": "054",
+      "esquema": "un_m49",
+      "padre": "id:281371",
+      "nHijos": 5,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281393",
+      "nombre": "Micronesia",
+      "codigo": "057",
+      "esquema": "un_m49",
+      "padre": "id:281371",
+      "nHijos": 7,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281394",
+      "nombre": "Polinesia",
+      "codigo": "061",
+      "esquema": "un_m49",
+      "padre": "id:281371",
+      "nHijos": 10,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281384",
+      "nombre": "Sudeste Asiático",
+      "codigo": "035",
+      "esquema": "un_m49",
+      "padre": "id:281369",
+      "nHijos": 11,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281376",
+      "nombre": "África Central",
+      "codigo": "017",
+      "esquema": "un_m49",
+      "padre": "id:281372",
+      "nHijos": 9,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281377",
+      "nombre": "África Meridional",
+      "codigo": "018",
+      "esquema": "un_m49",
+      "padre": "id:281372",
+      "nHijos": 5,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281373",
+      "nombre": "África Occidental",
+      "codigo": "011",
+      "esquema": "un_m49",
+      "padre": "id:281372",
+      "nHijos": 17,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281374",
+      "nombre": "África Oriental",
+      "codigo": "014",
+      "esquema": "un_m49",
+      "padre": "id:281372",
+      "nHijos": 21,
+      "profundidad": -1
+    },
+    {
+      "clave": "id:281375",
+      "nombre": "África Septentrional",
+      "codigo": "015",
+      "esquema": "un_m49",
+      "padre": "id:281372",
+      "nHijos": 7,
+      "profundidad": -1
+    }
+  ]
+}
